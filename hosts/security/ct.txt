@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 72,293 | Updated: 2026-11-28
+# Domains: 72,291 | Updated: 2026-11-28
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4952,6 +4952,7 @@
 0.0.0.0 barixo-meta-quantel-business-28126.pages.dev
 0.0.0.0 barneyfrankfilm-google-baik.pages.dev
 0.0.0.0 barren-whatsapp.com.cn
+0.0.0.0 basbrrkmpyprmsyn1454.online
 0.0.0.0 base--ledgr-en.pages.dev
 0.0.0.0 base--start-trzor.pages.dev
 0.0.0.0 base-bridge-rewards-season-one-claim-free-tokens-id-100238.pages.dev
@@ -30112,7 +30113,6 @@
 0.0.0.0 jtexpress-tk.top
 0.0.0.0 jtexpress-tky.top
 0.0.0.0 jtexpress-tl.top
-0.0.0.0 jtexpress-tn.top
 0.0.0.0 jtexpress-to.top
 0.0.0.0 jtexpress-tp.top
 0.0.0.0 jtexpress-tv.top
@@ -49924,7 +49924,6 @@
 0.0.0.0 qantasfly-info.cc
 0.0.0.0 qantasflypoint.cc
 0.0.0.0 qantasinfo-au.cc
-0.0.0.0 qantasrb.vip
 0.0.0.0 qantasrewardsa-home.cc
 0.0.0.0 qantix-biz-xenvor-2n03t26.pages.dev
 0.0.0.0 qantor-biz-velnix-2n03t26-8hx.pages.dev
@@ -58689,7 +58688,6 @@
 0.0.0.0 support-wallet-raydiume.pages.dev
 0.0.0.0 support-wallet-web.pages.dev
 0.0.0.0 support-walletrestoration.pages.dev
-0.0.0.0 support-wallets-web3-binance.com
 0.0.0.0 support-wallt-eng.pages.dev
 0.0.0.0 support-web3-exods-en.pages.dev
 0.0.0.0 support-web3-exods.pages.dev
