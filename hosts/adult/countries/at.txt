@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Austria (at)
-# Domains: 23 | Updated: 2026-11-29
+# Domains: 22 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/at.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7,7 +7,6 @@
 0.0.0.0 amorelie.at
 0.0.0.0 czerningasse29.at
 0.0.0.0 desirel.at
-0.0.0.0 deutschepornos.tv
 0.0.0.0 eis.at
 0.0.0.0 funstasy.at
 0.0.0.0 gutscheincode.org

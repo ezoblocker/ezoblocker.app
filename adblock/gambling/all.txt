@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling
-! Domains: 971,296 | Updated: 2026-11-29
+! Domains: 971,301 | Updated: 2026-11-29
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -144,7 +144,6 @@
 ||007casino-royale-australia.com^
 ||007casino.co.uk^
 ||007casino.it^
-||007casino.online^
 ||007casinoroyal.com^
 ||007casinoroyale.it^
 ||007casinoroyale.lv^
@@ -72364,8 +72363,6 @@
 ||app-bizbet.com^
 ||app-bolatogel88.pages.dev^
 ||app-boomzbet-nl-28577297.pages.dev^
-||app-casino-jordan.online^
-||app-casino-win-jordan.site^
 ||app-casinos2025.ru^
 ||app-casoolacasino.pages.dev^
 ||app-cazeus-casino.pages.dev^
@@ -88766,6 +88763,7 @@
 ||azurcasinomoncompte-fr-25610.pages.dev^
 ||azurcasinomoncompte.fr^
 ||azurcasinoo.com^
+||azurcasinoofficiel.fr^
 ||azurcasinoonline.fr^
 ||azurcasinopk.com^
 ||azurcasinoplay.com^
@@ -122856,6 +122854,7 @@
 ||betify-casinos1-com-54449.pages.dev^
 ||betify-casinos1-fr-54451.pages.dev^
 ||betify-casinos1.com^
+||betify-casinos1.fr^
 ||betify-ch.ch^
 ||betify-ch.com^
 ||betify-choraledivona-net-aacecc86.pages.dev^
@@ -145572,7 +145571,6 @@
 ||bggbetlogin.com^
 ||bggbetluck.net^
 ||bggbetpix.com^
-||bggbets.org^
 ||bggbetss.com^
 ||bggwinbet.com^
 ||bggwinbet.com.br^
@@ -163581,7 +163579,6 @@
 ||bonus-casino-immediato.it^
 ||bonus-casino-money.com^
 ||bonus-casino-nl.top^
-||bonus-casino-no-deposit-jordan.online^
 ||bonus-casino-non-aams.it^
 ||bonus-casino-online-portugal.digital^
 ||bonus-casino-online.org^
@@ -206033,6 +206030,7 @@
 ||casino-websites.in^
 ||casino-websites.org^
 ||casino-wed.nl^
+||casino-wega.online^
 ||casino-weihnachtsfeier.com^
 ||casino-weihnachtsfeier.net^
 ||casino-weiss-ca.pages.dev^
@@ -206190,6 +206188,7 @@
 ||casino-wildz.org^
 ||casino-wildzy.co.uk^
 ||casino-wildzy.de^
+||casino-wildzy.fr^
 ||casino-wildzy.nl^
 ||casino-willbet.com^
 ||casino-william-hill.it^
@@ -215695,6 +215694,7 @@
 ||casinocasinozer-fr.com^
 ||casinocasinozer.com^
 ||casinocasinozer.de^
+||casinocasinozer.fr^
 ||casinocasinozer.org^
 ||casinocasinozerfr.com^
 ||casinocasiny-aus.click^
@@ -219192,7 +219192,6 @@
 ||casinoenlignecanada.net^
 ||casinoenlignecanada.org^
 ||casinoenlignecanada.vip^
-||casinoenlignecanadians.com^
 ||casinoenlignecanadien.gb.net^
 ||casinoenlignecanadien.net^
 ||casinoenlignecanda.online^
@@ -220339,6 +220338,7 @@
 ||casinofastgiriss.com^
 ||casinofastguncel.icu^
 ||casinofastguncelgiris.com^
+||casinofastkayit.com^
 ||casinofastlanebet.co.uk^
 ||casinofastlanebet.com^
 ||casinofastnews.com^
@@ -232554,6 +232554,7 @@
 ||casinomeridianpe.com^
 ||casinomerits.com^
 ||casinomerits.pages.dev^
+||casinomerkurcz.cz^
 ||casinomerlin.app^
 ||casinomerlin.co.uk^
 ||casinomerlin.com^
@@ -242629,7 +242630,6 @@
 ||casinoroyal.wine^
 ||casinoroyal.ws^
 ||casinoroyal123.com^
-||casinoroyal157.com^
 ||casinoroyal24.com^
 ||casinoroyal300.pages.dev^
 ||casinoroyal534.com^
@@ -335571,7 +335571,6 @@
 ||fast-payout-casinos-rest.pages.dev^
 ||fast-payout-casinos.best^
 ||fast-payout-casinos.co.uk^
-||fast-payout-casinos.com^
 ||fast-payout-casinos.net^
 ||fast-payout-online-casino-canada.com^
 ||fast-payout-online-casino.pages.dev^
@@ -356413,6 +356412,7 @@
 ||gagneraucasino.fr^
 ||gagneraupoker.org^
 ||gagnercasinoroulette.com^
+||gagnezaucasino.games^
 ||gagnora-casino-com.pages.dev^
 ||gags30poker-com.pages.dev^
 ||gagstupidcasino.com^
@@ -359970,6 +359970,7 @@
 ||gamdomcasinofr.shop^
 ||gamdomcasinofrance-net-2xv.pages.dev^
 ||gamdomcasinofrance-net.pages.dev^
+||gamdomcasinofrance.fr^
 ||gamdomcasinofrance.net^
 ||gamdomcasinohubau.com^
 ||gamdomcasinoie.com^
@@ -371565,6 +371566,7 @@
 ||glorion-casino.sk^
 ||glorion-casino.sl^
 ||glorion-casino.win^
+||glorion-casinocz.cz^
 ||glorion-casinoit.com^
 ||glorion-casinoo.gr^
 ||glorion-casinos-com.pages.dev^
@@ -450264,6 +450266,7 @@
 ||jojobetnew.pages.dev^
 ||jojobetpanel.com^
 ||jojobetramazanbonusu.vip^
+||jojobetresmigiris-adres.com^
 ||jojobetttt.pages.dev^
 ||jojobettv.com^
 ||jojobettv2.com^
@@ -472870,7 +472873,6 @@
 ||kingcasinode.com^
 ||kingcasinodev.pages.dev^
 ||kingcasinoevents.com^
-||kingcasinoguide.com^
 ||kingcasinoit-com-4e879d27.pages.dev^
 ||kingcasinoit-net.pages.dev^
 ||kingcasinoit.com^
@@ -541726,6 +541728,7 @@
 ||matbet--giris2026.com^
 ||matbet-adress.com^
 ||matbet-gir.vip^
+||matbet-giris4.com^
 ||matbet-jmu6.pages.dev^
 ||matbet-newresmigiris.com^
 ||matbet-yeni-giris.com^
@@ -559544,7 +559547,6 @@
 ||meritbet.ws^
 ||meritbet0875.com^
 ||meritbet1.de^
-||meritbet537.com^
 ||meritbetcasino-ca.pages.dev^
 ||meritbetcasino.ca^
 ||meritbetgiris2.com^
@@ -587541,6 +587543,7 @@
 ||mystakecasinofrance-com.pages.dev^
 ||mystakecasinofrance-net.pages.dev^
 ||mystakecasinofrance.com^
+||mystakecasinofrance.fr^
 ||mystakecasinofrance.net^
 ||mystakecasinogr-com.pages.dev^
 ||mystakecasinogr.com^
@@ -612018,7 +612021,6 @@
 ||noverifycasino-monster.pages.dev^
 ||noverifycasino-nz.com^
 ||noverifycasino-top.pages.dev^
-||noverifycasino.monster^
 ||noverifyukcasinos.com^
 ||noviac-immobilier.ch^
 ||novibet-02.com^
@@ -626480,7 +626482,6 @@
 ||online-casino-ireland.ae.org^
 ||online-casino-irwin.de^
 ||online-casino-jackpot.com^
-||online-casino-jordan.net^
 ||online-casino-kaasino.co.nl^
 ||online-casino-keine-verifizierung.de^
 ||online-casino-kings-co-uk-185.pages.dev^
@@ -690522,6 +690523,7 @@
 ||posaunenchor-bettingen.de^
 ||pose108-maxwin-besar.pages.dev^
 ||pose88-maxwin-besar.pages.dev^
+||poseido-casino.fr^
 ||poseidon-casino-ar.com^
 ||poseidon-casino-jugar.com^
 ||poseidon-casino.ca^
@@ -701190,6 +701192,7 @@
 ||pusulabet-804.com^
 ||pusulabet-amp.com^
 ||pusulabet-amp.xyz^
+||pusulabet-avrupa.vip^
 ||pusulabet-bayram-girisi.icu^
 ||pusulabet-casino-vip.pages.dev^
 ||pusulabet-casino.org^
@@ -751742,6 +751745,7 @@
 ||sahabetin.pages.dev^
 ||sahabetkayit.com^
 ||sahabetkayit.ink^
+||sahabetmobile.com^
 ||sahabeto.pages.dev^
 ||sahabetresmi.info^
 ||sahabetslott.com^
@@ -889246,6 +889250,7 @@
 ||unibetlogin.net^
 ||unibetlogin.org^
 ||unibetlogin.pages.dev^
+||unibetlogin.xyz^
 ||unibetlogin777.com^
 ||unibetlt.lt^
 ||unibetlv.lv^

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 69,604 | Updated: 2026-11-29
+# Domains: 69,599 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -5180,7 +5180,6 @@
 0.0.0.0 benetton-eu.shop
 0.0.0.0 beni-ldger-live.pages.dev
 0.0.0.0 bentor-kalvix-biz-20c-havmon-seltrix-sp23ct12.pages.dev
-0.0.0.0 beret-whatsapp.com.cn
 0.0.0.0 berqelo-mpt-zorvani-p1h8me94.pages.dev
 0.0.0.0 berzuni-mpt-qorvavi-p9d3me84.pages.dev
 0.0.0.0 berzuri-mpt-qorvani-r2x6ka81.pages.dev
@@ -13500,7 +13499,6 @@
 0.0.0.0 e-live-ledgre.pages.dev
 0.0.0.0 e-n-i-trezro.pages.dev
 0.0.0.0 e-n-phantomwales.pages.dev
-0.0.0.0 e-n-whats-app.com.cn
 0.0.0.0 e-portalflare.pages.dev
 0.0.0.0 e-postban-bg-support.online
 0.0.0.0 e-suites-trzr.pages.dev
@@ -48093,7 +48091,6 @@
 0.0.0.0 purchasedblockdags.pages.dev
 0.0.0.0 purchases3-blockdags-network.pages.dev
 0.0.0.0 purchasesblockdag.pages.dev
-0.0.0.0 purple-whatsapp.com.cn
 0.0.0.0 purpleguyroblox.pages.dev
 0.0.0.0 purplerobloxid.pages.dev
 0.0.0.0 purpose-whatsapp.com.cn
@@ -56777,7 +56774,6 @@
 0.0.0.0 teams-meetings.org
 0.0.0.0 teams-rnicrosorft.com
 0.0.0.0 teamsbookingz.top
-0.0.0.0 teamslivemicrosoft.com
 0.0.0.0 teamsmeett.click
 0.0.0.0 teamss-pay-palss-24-7-supportssp1.pages.dev
 0.0.0.0 teamss-pay-palss-24-7-supportssp2.pages.dev
@@ -69278,7 +69274,6 @@
 0.0.0.0 yarnol-biz-pelqir-123zwv26.pages.dev
 0.0.0.0 yasastevanus.pages.dev
 0.0.0.0 yasypay2pay.shop
-0.0.0.0 yb-whats-app.com.cn
 0.0.0.0 ybc-whatsapp.com.cn
 0.0.0.0 ydz-whatsapp.com.cn
 0.0.0.0 yeezy-supply.de
