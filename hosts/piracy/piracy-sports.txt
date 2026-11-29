@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 557 | Updated: 2026-11-28
+# Domains: 561 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -90,6 +90,7 @@
 0.0.0.0 dooball99.top
 0.0.0.0 dooballhere.com
 0.0.0.0 dooballleague.com
+0.0.0.0 dooballonline.net
 0.0.0.0 drecov.pandaoffice.com
 0.0.0.0 edu.gebbs.com
 0.0.0.0 elbotola.com
@@ -301,6 +302,7 @@
 0.0.0.0 pirlotv.download
 0.0.0.0 pirlotv.guru
 0.0.0.0 pirlotv.la
+0.0.0.0 pirlotv.lat
 0.0.0.0 pirlotv.plus
 0.0.0.0 pirlotv.red
 0.0.0.0 pirlotv.sh
@@ -331,6 +333,7 @@
 0.0.0.0 rojadirectafullhd.net
 0.0.0.0 rojadirectafulltv.org
 0.0.0.0 rojadirectago.org
+0.0.0.0 rojadirectagratis.net
 0.0.0.0 rojadirectaliga.me
 0.0.0.0 rojadirectaone.org
 0.0.0.0 rojadirectaonline.cc
@@ -338,6 +341,7 @@
 0.0.0.0 rojadirectas.business
 0.0.0.0 rojadirectas.cc
 0.0.0.0 rojadirectatv.asia
+0.0.0.0 rojadirectatv.ceo
 0.0.0.0 rojadirectatv.city
 0.0.0.0 rojadirectatv.skin
 0.0.0.0 rojadirectatvgo.net

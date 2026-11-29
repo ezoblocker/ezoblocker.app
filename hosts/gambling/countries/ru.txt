@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Russia (ru)
-# Domains: 17 | Updated: 2026-11-28
+# Domains: 18 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/ru.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7,6 +7,7 @@
 0.0.0.0 akchabet.com
 0.0.0.0 arteperfettoluce.ru
 0.0.0.0 bet-belarus.com
+0.0.0.0 betonmobile.by
 0.0.0.0 casinorutoponlinetop6.xn--80afwrr.xn--p1ai
 0.0.0.0 casinorutoponlinetop9.xn--80afwrr.xn--p1ai
 0.0.0.0 dirttechreck.com

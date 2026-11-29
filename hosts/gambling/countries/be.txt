@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Belgium (be)
-# Domains: 39 | Updated: 2026-11-28
+# Domains: 41 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/be.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -21,6 +21,7 @@
 0.0.0.0 jeu-argent.be
 0.0.0.0 kdekaro.be
 0.0.0.0 letsjackpotplay.com
+0.0.0.0 licentievrijcasinobonus.com
 0.0.0.0 licentievrijcasinokeuze.com
 0.0.0.0 licentievrijcasinonu.com
 0.0.0.0 licentievrijcasinoplus.com
@@ -40,6 +41,7 @@
 0.0.0.0 tetherwedden.com
 0.0.0.0 thebizzogroup.com
 0.0.0.0 vector-polska.pl
+0.0.0.0 vulkan-vegas-casino-mexico.com
 0.0.0.0 vulkanvegasbelgie.com
 0.0.0.0 wazambaclub.live
 0.0.0.0 www2.cronicas.com.uy

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Sweden (se)
-# Domains: 38 | Updated: 2026-11-28
+# Domains: 40 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/se.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -21,9 +21,11 @@
 0.0.0.0 cyrusbonus.se
 0.0.0.0 direct.smsparsi.ir
 0.0.0.0 duxcasino.eu
+0.0.0.0 gardmans.se
 0.0.0.0 ggaff.bet
 0.0.0.0 ggbet-casino-4-ywf.tervarinne.fi
 0.0.0.0 haku.vainu.com
+0.0.0.0 hourglasshats.com
 0.0.0.0 irishluck.ie
 0.0.0.0 kistabusinessnetwork.se
 0.0.0.0 kxb.coppercove.site

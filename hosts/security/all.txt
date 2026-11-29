@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 72,302 | Updated: 2026-11-28
+# Domains: 72,296 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2204,7 +2204,6 @@
 0.0.0.0 app-exxods-io-en.pages.dev
 0.0.0.0 app-exxods-io.pages.dev
 0.0.0.0 app-exxods-wallt.pages.dev
-0.0.0.0 app-findmy.sa.com
 0.0.0.0 app-gate--io.pages.dev
 0.0.0.0 app-gemini-logn.pages.dev
 0.0.0.0 app-gemni-logn.pages.dev
@@ -11847,7 +11846,6 @@
 0.0.0.0 deploy-trez-cdn.pages.dev
 0.0.0.0 deploy-trezure-home.pages.dev
 0.0.0.0 deploy-uplohod-login.pages.dev
-0.0.0.0 depoopverify.click
 0.0.0.0 depop-comfirmsetting3657.shop
 0.0.0.0 depop-order-processing.com
 0.0.0.0 depop-order.com
@@ -21970,6 +21968,7 @@
 0.0.0.0 gravo-lenct-biz-nokta-derin-sp8ct12.pages.dev
 0.0.0.0 graybeardhyperthermia.autos
 0.0.0.0 greenwall-monvex-pro-com.pages.dev
+0.0.0.0 greenwall-monvex-pro.com
 0.0.0.0 greenwoodfinlor-ai.com
 0.0.0.0 gremini-login.pages.dev
 0.0.0.0 grensik-zalsik-biz-dromel-quarmix-sp10ct5tir-1jd.pages.dev
@@ -26561,7 +26560,6 @@
 0.0.0.0 icloud-auth-es.com
 0.0.0.0 icloud-authenticator.wuselino.org
 0.0.0.0 icloud-caseid.support
-0.0.0.0 icloud-es-findmy.com
 0.0.0.0 icloud-find-2026.com
 0.0.0.0 icloud-find-alert.net.ph
 0.0.0.0 icloud-find-com.app
@@ -26651,7 +26649,6 @@
 0.0.0.0 icloudfind-connect.us
 0.0.0.0 icloudfind-signin.net
 0.0.0.0 icloudfinddevice.com
-0.0.0.0 icloudfindmyiphone.com
 0.0.0.0 icloudfindmyiphone.support
 0.0.0.0 icloudkredi.ph
 0.0.0.0 icloudlogins.ph
@@ -50477,7 +50474,6 @@
 0.0.0.0 rihannarobloxid.pages.dev
 0.0.0.0 rilox.pages.dev
 0.0.0.0 rimvar-lontex-biz-selgor-pastin-sp6ct12.pages.dev
-0.0.0.0 riohiotre.sa.com
 0.0.0.0 ripcurlwetsuits.shop
 0.0.0.0 ripplexrpteam.com
 0.0.0.0 ritmol-salven-biz-vontrax-kelri-sp9ct12.pages.dev
@@ -51952,7 +51948,6 @@
 0.0.0.0 securelogin-en-adobe.pages.dev
 0.0.0.0 securelogin-netcoins-com.pages.dev
 0.0.0.0 securelogin-paypal.pages.dev
-0.0.0.0 secureloginicloud.com
 0.0.0.0 securely-help-ledger.pages.dev
 0.0.0.0 securely-login-trzrwallet.pages.dev
 0.0.0.0 securely-login-uphldfast.pages.dev
@@ -68837,7 +68832,6 @@
 0.0.0.0 was-what.vip
 0.0.0.0 was-whoiuspp.com
 0.0.0.0 was-whonapp.com
-0.0.0.0 was-whxuiapp.com
 0.0.0.0 was-whziuapp.com
 0.0.0.0 watch-desktop-ldgerlive.pages.dev
 0.0.0.0 watch-jupiter-dex.pages.dev

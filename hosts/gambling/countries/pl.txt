@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Poland (pl)
-# Domains: 59 | Updated: 2026-11-28
+# Domains: 62 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/pl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -37,7 +37,9 @@
 0.0.0.0 kasynoopinie.net
 0.0.0.0 kasynoorzel.eu
 0.0.0.0 kasynopl.net
+0.0.0.0 kasynopolska.com
 0.0.0.0 legalnekasynopl.com
+0.0.0.0 legalnibukmacherzy.pl
 0.0.0.0 mkzc.sorrelhorse.pl
 0.0.0.0 monikaruchala.pl
 0.0.0.0 mynomini.com
@@ -47,9 +49,11 @@
 0.0.0.0 olszowy.com.pl
 0.0.0.0 pg.dakshacollege.com
 0.0.0.0 polskiekasyno.com
+0.0.0.0 polskiekasynolive.com
 0.0.0.0 ponadnorme.pl
 0.0.0.0 rankingcasino.pl
 0.0.0.0 rugged-mounts.com
+0.0.0.0 salonurodyisz.pl
 0.0.0.0 slotsjudge-pl.com
 0.0.0.0 slotticas.net.pl
 0.0.0.0 slotticasite.pl
@@ -61,5 +65,4 @@
 0.0.0.0 vulkanbetopinie.pl
 0.0.0.0 ww1.e-kasyna.com
 0.0.0.0 www-melbet-4-qsx.x-house.pl
-0.0.0.0 www11.kasynopolska.com
 0.0.0.0 zaklady-bukmacherskie-fortuna-w-trzemesznie-ulx.rozejrzyjsie.pl

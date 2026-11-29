@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Sweden (se)
-# Domains: 25 | Updated: 2026-11-28
+# Domains: 26 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/se.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -21,6 +21,7 @@
 0.0.0.0 kondomeriet.se
 0.0.0.0 lustjakt.com
 0.0.0.0 morethanlove.se
+0.0.0.0 njutningsguiden.se
 0.0.0.0 passionerad.se
 0.0.0.0 passionerat.se
 0.0.0.0 prospektly.se

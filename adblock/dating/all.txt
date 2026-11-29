@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Dating
-! Domains: 1,407 | Updated: 2026-11-28
+! Domains: 1,408 | Updated: 2026-11-29
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/dating/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -513,6 +513,7 @@
 ||gaigoihaiphong.xyz^
 |gaigoihanoivip2.vncns.com^
 |gaigoihanoivip7.vncns.com^
+|gaigoihanoivip9.vncns.com^
 ||gaigoihuekiemdinh.pro^
 ||gaigoiquynhon6.net^
 ||gaigoitv5.net^

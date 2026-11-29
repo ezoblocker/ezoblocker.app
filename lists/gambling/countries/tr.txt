@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Türkiye (tr)
-# Domains: 264 | Updated: 2026-11-28
+# Domains: 267 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -8,6 +8,7 @@
 *.1427betvole.com
 *.41betmatik.com
 *.55bonusu.com
+*.73bonus.com
 *.805piabet.com
 abfgd.chorc.co.uk
 abruzzo.fibrosicistica.it
@@ -119,6 +120,7 @@ antalya-korkuteli.chp.org.tr
 *.garantiweb.com
 *.gobahis.net
 *.goldenbahis.com
+*.gracelandarchitects.co.za
 *.grandcasinoadmiral.rs
 *.grandpashabet-logins.vip
 *.great.com
@@ -199,6 +201,7 @@ online.hubbardcity.com
 *.playnj.com
 *.plentyspins.com
 *.polobetgiris.co
+*.popolicr.com
 *.quantonics.com
 *.ramadabetgir.com
 *.restbet-bahissitesi.vip

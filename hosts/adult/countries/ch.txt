@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Switzerland (ch)
-# Domains: 60 | Updated: 2026-11-28
+# Domains: 61 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/ch.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -58,6 +58,7 @@
 0.0.0.0 schweiz.inserate.gratis
 0.0.0.0 sexyshopticino.ch
 0.0.0.0 swisscam.com.br
+0.0.0.0 teamm8.com
 0.0.0.0 thekidsfunfactory.ca
 0.0.0.0 untamed.love
 0.0.0.0 verdener-auktion-online.com

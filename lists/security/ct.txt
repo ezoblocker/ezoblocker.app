@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 72,291 | Updated: 2026-11-28
+# Domains: 72,285 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2204,7 +2204,6 @@ apostille.mygov.bd.applications-details.shop
 *.app-exxods-io-en.pages.dev
 *.app-exxods-io.pages.dev
 *.app-exxods-wallt.pages.dev
-*.app-findmy.sa.com
 *.app-gate--io.pages.dev
 *.app-gemini-logn.pages.dev
 *.app-gemni-logn.pages.dev
@@ -11845,7 +11844,6 @@ demo-us-paypal.biomelife.com
 *.deploy-trez-cdn.pages.dev
 *.deploy-trezure-home.pages.dev
 *.deploy-uplohod-login.pages.dev
-*.depoopverify.click
 *.depop-comfirmsetting3657.shop
 *.depop-order-processing.com
 *.depop-order.com
@@ -21967,6 +21965,7 @@ grand-bonus-up-rush-sign-17.hamdah.shop
 *.gravo-lenct-biz-nokta-derin-sp8ct12.pages.dev
 *.graybeardhyperthermia.autos
 *.greenwall-monvex-pro-com.pages.dev
+*.greenwall-monvex-pro.com
 *.greenwoodfinlor-ai.com
 *.gremini-login.pages.dev
 *.grensik-zalsik-biz-dromel-quarmix-sp10ct5tir-1jd.pages.dev
@@ -26558,7 +26557,6 @@ i8cxyjpmeomm69conmeq1kd4xcnp.member00134.workers.dev
 *.icloud-auth-es.com
 icloud-authenticator.wuselino.org
 *.icloud-caseid.support
-*.icloud-es-findmy.com
 *.icloud-find-2026.com
 *.icloud-find-alert.net.ph
 *.icloud-find-com.app
@@ -26648,7 +26646,6 @@ icloud.support.iphone.internetfreebug.win
 *.icloudfind-connect.us
 *.icloudfind-signin.net
 *.icloudfinddevice.com
-*.icloudfindmyiphone.com
 *.icloudfindmyiphone.support
 *.icloudkredi.ph
 *.icloudlogins.ph
@@ -50469,7 +50466,6 @@ rezavorker.ivxnna.workers.dev
 *.rihannarobloxid.pages.dev
 *.rilox.pages.dev
 *.rimvar-lontex-biz-selgor-pastin-sp6ct12.pages.dev
-*.riohiotre.sa.com
 *.ripcurlwetsuits.shop
 *.ripplexrpteam.com
 *.ritmol-salven-biz-vontrax-kelri-sp9ct12.pages.dev
@@ -51944,7 +51940,6 @@ secure7.store.apple.sg-signin-encoding-webapps.net
 *.securelogin-en-adobe.pages.dev
 *.securelogin-netcoins-com.pages.dev
 *.securelogin-paypal.pages.dev
-*.secureloginicloud.com
 *.securely-help-ledger.pages.dev
 *.securely-login-trzrwallet.pages.dev
 *.securely-login-uphldfast.pages.dev
@@ -68826,7 +68821,6 @@ walmartsupport.emboldhealth.com
 *.was-what.vip
 *.was-whoiuspp.com
 *.was-whonapp.com
-*.was-whxuiapp.com
 *.was-whziuapp.com
 *.watch-desktop-ldgerlive.pages.dev
 *.watch-jupiter-dex.pages.dev

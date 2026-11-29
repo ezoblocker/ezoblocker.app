@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 969,360 | Updated: 2026-11-28
+# Domains: 969,366 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -134625,7 +134625,6 @@
 0.0.0.0 betsilin.net
 0.0.0.0 betsilin.xyz
 0.0.0.0 betsilin1000.com
-0.0.0.0 betsilin787.com
 0.0.0.0 betsilin958.com
 0.0.0.0 betsilin959.com
 0.0.0.0 betsilinbahis.com
@@ -220834,7 +220833,6 @@
 0.0.0.0 casinofrumzispain.com
 0.0.0.0 casinofruta.com
 0.0.0.0 casinofruta.fi
-0.0.0.0 casinofryd.bet
 0.0.0.0 casinofryd.com
 0.0.0.0 casinofs.com.pl
 0.0.0.0 casinofs.de
@@ -284994,6 +284992,7 @@
 0.0.0.0 cristalpokerbe.com
 0.0.0.0 cristalpokerbg-com.pages.dev
 0.0.0.0 cristalpokerbg.com
+0.0.0.0 cristalpokerca.com
 0.0.0.0 cristalpokercanada-com.pages.dev
 0.0.0.0 cristalpokercanada.com
 0.0.0.0 cristalpokercasino.best
@@ -287623,6 +287622,7 @@
 0.0.0.0 cryptocasinos-canada.com
 0.0.0.0 cryptocasinos-gb.com
 0.0.0.0 cryptocasinos-help.pages.dev
+0.0.0.0 cryptocasinos-play.com
 0.0.0.0 cryptocasinos.ai
 0.0.0.0 cryptocasinos.bid
 0.0.0.0 cryptocasinos.cc
@@ -451133,6 +451133,7 @@
 0.0.0.0 jokerycasinos-com.pages.dev
 0.0.0.0 jokerycasinos-de.de
 0.0.0.0 jokerycasinos.co.uk
+0.0.0.0 jokerycasinos.fr
 0.0.0.0 jokerycasinos.org
 0.0.0.0 jokerycasinovip.com
 0.0.0.0 jokeryclub.com
@@ -473383,6 +473384,7 @@
 0.0.0.0 kingsbetcasino-cz.eu.com
 0.0.0.0 kingsbetcasino.de
 0.0.0.0 kingsbetcasinocz-com-d64f037b.pages.dev
+0.0.0.0 kingsbetcasinocz.cz
 0.0.0.0 kingsbettz.com
 0.0.0.0 kingsbilly-casino.com
 0.0.0.0 kingscasino-cz.cz
@@ -541668,6 +541670,7 @@
 0.0.0.0 max99casino.com
 0.0.0.0 max99casinos.com
 0.0.0.0 maxa-casino-com.pages.dev
+0.0.0.0 maxa-casino-cz.cz
 0.0.0.0 maxa-casino.com
 0.0.0.0 maxa-casino.cz
 0.0.0.0 maxa-casino.net
@@ -555307,7 +555310,6 @@
 0.0.0.0 melhorescasinoso.com
 0.0.0.0 melhorescasinosonline-portugal.com
 0.0.0.0 melhorescasinosonline-pt.com
-0.0.0.0 melhorescasinosonline.casino
 0.0.0.0 melhorescasinosonline.com
 0.0.0.0 melhorescasinosonline.com.pt
 0.0.0.0 melhorescasinosonline.games
@@ -706768,6 +706770,7 @@
 0.0.0.0 rainbet1-be.pages.dev
 0.0.0.0 rainbet1.dk
 0.0.0.0 rainbet1.it
+0.0.0.0 rainbet7.co.no
 0.0.0.0 rainbetaffiliatecode.com
 0.0.0.0 rainbetag.com
 0.0.0.0 rainbetapp.de
@@ -707387,10 +707390,12 @@
 0.0.0.0 rajabandot01.pages.dev
 0.0.0.0 rajabandot010jepe.site
 0.0.0.0 rajabandot011jepe.site
+0.0.0.0 rajabandot012jepe.site
 0.0.0.0 rajabandot01a.pages.dev
 0.0.0.0 rajabandot01a.site
 0.0.0.0 rajabandot02.com
 0.0.0.0 rajabandot0220.site
+0.0.0.0 rajabandot022jepe.site
 0.0.0.0 rajabandot023jepe.site
 0.0.0.0 rajabandot024jepe.site
 0.0.0.0 rajabandot025jepe.site
@@ -934961,6 +934966,7 @@
 0.0.0.0 winbeatz-official-it.pages.dev
 0.0.0.0 winbeatz-official.com
 0.0.0.0 winbeatz-official.it
+0.0.0.0 winbeatz-officielle.fr
 0.0.0.0 winbeatz-offiziell.de
 0.0.0.0 winbeatz-onl.com
 0.0.0.0 winbeatz-online.com

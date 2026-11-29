@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Thailand (th)
-# Domains: 22 | Updated: 2026-11-28
+# Domains: 23 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/th.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -9,6 +9,7 @@
 *.dooball99.top
 *.dooballhere.com
 *.dooballleague.com
+*.dooballonline.net
 *.doonung2u.blogspot.com
 *.doonungfree.com
 *.kickzone.click

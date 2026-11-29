@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Colombia (co)
-# Domains: 39 | Updated: 2026-11-28
+# Domains: 40 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/co.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -40,6 +40,7 @@
 0.0.0.0 sexsymbol.com.co
 0.0.0.0 sextosentiido.com
 0.0.0.0 stay-on.co
+0.0.0.0 temptationsex.shop
 0.0.0.0 travesuraseroticas69.com
 0.0.0.0 tudeseosexshop.com
 0.0.0.0 zonaerotica.com.co

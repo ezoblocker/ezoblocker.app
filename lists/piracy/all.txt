@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,379 | Updated: 2026-11-28
+# Domains: 1,388 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -266,6 +266,8 @@ directory.acci.gr
 *.dizilab.cc
 *.dizilab.to
 *.dizipaliptv.com.tr
+*.dizipalorijinal26.vip
+*.dizipalorjinal24.com
 *.diziyou.info
 *.diziyou.one
 *.diziyou.vip
@@ -276,6 +278,7 @@ dnsrepo.noc.org
 *.dooball99.top
 *.dooballhere.com
 *.dooballleague.com
+*.dooballonline.net
 *.doonung2u.blogspot.com
 *.doonungfree.com
 dovik.ferit.hr
@@ -791,6 +794,8 @@ mooreok.govbuilt.com
 *.moviesflixdl.org
 *.moviesflixzip.xyz
 *.movizland.app
+*.movizland.bar
+*.movizland.si
 *.mp3indirdur.com.tr
 *.mp3indirdur.pro
 muave.hanoifc.com.vn
@@ -916,6 +921,7 @@ pirlotv-futbol-en-vivo-directo.apps112.com
 *.pirlotv.download
 *.pirlotv.guru
 *.pirlotv.la
+*.pirlotv.lat
 *.pirlotv.plus
 *.pirlotv.red
 *.pirlotv.sh
@@ -1019,6 +1025,7 @@ refer.yasso.com
 *.rojadirectafullhd.net
 *.rojadirectafulltv.org
 *.rojadirectago.org
+*.rojadirectagratis.net
 *.rojadirectaliga.me
 *.rojadirectaone.org
 *.rojadirectaonline.cc
@@ -1026,6 +1033,7 @@ refer.yasso.com
 *.rojadirectas.business
 *.rojadirectas.cc
 *.rojadirectatv.asia
+*.rojadirectatv.ceo
 *.rojadirectatv.city
 *.rojadirectatv.skin
 *.rojadirectatvgo.net
@@ -1247,6 +1255,7 @@ tributario.piracicaba.sp.gov.br
 *.tugaiptvbest.net
 tv.kleague.com
 tv.makeevka.com
+tv.moviz.land
 tv.sfl.ch
 *.tvhayx.org
 *.tvmon.com.co

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Netherlands (nl)
-# Domains: 43 | Updated: 2026-11-28
+# Domains: 47 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/nl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7,6 +7,7 @@
 0.0.0.0 bitstarz-playau.com
 0.0.0.0 canadasportsbetting.ca
 0.0.0.0 captain-corona.nl
+0.0.0.0 carkit.nl
 0.0.0.0 casinobuitencruksnl.com
 0.0.0.0 casinonoudinromania.com
 0.0.0.0 casinosite.nl
@@ -27,10 +28,12 @@
 0.0.0.0 kentkgame.cc
 0.0.0.0 legzo.net.lv
 0.0.0.0 lettersenlinks.nl
+0.0.0.0 lijfitaal.nl
 0.0.0.0 luckywv.com
 0.0.0.0 marathonbet.dk
 0.0.0.0 marathonbet.ec
 0.0.0.0 marathonbet.partners
+0.0.0.0 marinhoboutique.com
 0.0.0.0 mybookmakers.nl
 0.0.0.0 nvensemble.nl
 0.0.0.0 parimatch-ind.com
@@ -46,4 +49,5 @@
 0.0.0.0 topbetsug.com
 0.0.0.0 vavada.co.nl
 0.0.0.0 wereldtiteldammen.nl
+0.0.0.0 wieczornyseans.pl
 0.0.0.0 zondercruks.nl
