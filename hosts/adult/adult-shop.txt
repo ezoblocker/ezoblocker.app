@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, adult shops
-# Domains: 1,223 | Updated: 2026-11-29
+# Domains: 1,222 | Updated: 2026-11-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/adult-shop.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -953,7 +953,6 @@
 0.0.0.0 sexshoppink.pl
 0.0.0.0 sexshoprating.ru
 0.0.0.0 sexshoprosario.net
-0.0.0.0 sexshopsexy.com
 0.0.0.0 sexshopsomosplacer.cl
 0.0.0.0 sexshopsouthampton.co.uk
 0.0.0.0 sexshoptouchme.cl
