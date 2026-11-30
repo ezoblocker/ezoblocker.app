@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 582 | Updated: 2026-11-30
+# Domains: 587 | Updated: 2026-11-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -139,6 +139,7 @@
 0.0.0.0 bannerspace.net
 0.0.0.0 bapi.userreport.com
 0.0.0.0 be-agent.teqblaze.io
+0.0.0.0 beaconmetrics.app
 0.0.0.0 bedrockplatform.bid
 0.0.0.0 betbqj.donlgx.net
 0.0.0.0 betcjeejoh.donlgx.net
@@ -309,6 +310,7 @@
 0.0.0.0 hb.hyperbrainz.com
 0.0.0.0 hb.incrementxserv.com
 0.0.0.0 hb.stngo.com
+0.0.0.0 hb.sweetgum.io
 0.0.0.0 hcurvecdn.com
 0.0.0.0 hermes.aidemsrv.com
 0.0.0.0 hmidssp.com
@@ -399,6 +401,7 @@
 0.0.0.0 pbs.elementaltv.io
 0.0.0.0 pbs.kiviads.live
 0.0.0.0 pbs.mobkoi.com
+0.0.0.0 pbs.phaistos.eu
 0.0.0.0 pbs.prebid-ownadx.com
 0.0.0.0 pbs.prebrid.tv
 0.0.0.0 pbsadverxo.com
@@ -522,6 +525,7 @@
 0.0.0.0 sync.pubrise.ai
 0.0.0.0 sync.spoutroserve.com
 0.0.0.0 sync.ssmas.com
+0.0.0.0 sync.sweetgum.io
 0.0.0.0 sync.tagoras.io
 0.0.0.0 sync.theagenticx.ai
 0.0.0.0 sync.twist.win
@@ -536,6 +540,7 @@
 0.0.0.0 tangooserver.com
 0.0.0.0 taol-srv.net
 0.0.0.0 thedigitaleffect.com
+0.0.0.0 tmbid.com
 0.0.0.0 tmsrv.net
 0.0.0.0 tpadx.com
 0.0.0.0 tqe36.flx10.com
