@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling, Argentina (ar)
-! Domains: 15 | Updated: 2026-11-29
+! Domains: 16 | Updated: 2026-11-30
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/countries/ar.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -13,6 +13,7 @@
 ||dondecomer.ar^
 ||guiade22betargentina.com^
 ||joymax-ar.com^
+||livix.com.mx^
 ||melbetargentina.cc^
 ||nominiar.top^
 ||nominicasinoar.com^

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 969,497 | Updated: 2026-11-29
+# Domains: 969,508 | Updated: 2026-11-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -126046,7 +126046,6 @@
 0.0.0.0 betmatch-ua.com.ua
 0.0.0.0 betmatch.app
 0.0.0.0 betmatch.co.at
-0.0.0.0 betmatch.co.com
 0.0.0.0 betmatch.co.za
 0.0.0.0 betmatch.com.se
 0.0.0.0 betmatch.ec
@@ -179638,7 +179637,6 @@
 0.0.0.0 caesarscasino.at
 0.0.0.0 caesarscasino.best
 0.0.0.0 caesarscasino.click
-0.0.0.0 caesarscasino.co.com
 0.0.0.0 caesarscasino.co.cz
 0.0.0.0 caesarscasino.co.it
 0.0.0.0 caesarscasino.com.de
@@ -185396,6 +185394,7 @@
 0.0.0.0 cashedcasinoitalia.com
 0.0.0.0 cashedcasinoitaly-com-be7b5610.pages.dev
 0.0.0.0 cashedcasinoitaly-it.pages.dev
+0.0.0.0 cashedcasinojouer.fr
 0.0.0.0 cashedcasinoligne.fr
 0.0.0.0 cashedcasinologin.ie
 0.0.0.0 cashedcasinonl-com.pages.dev
@@ -191263,6 +191262,7 @@
 0.0.0.0 casino-cadoola.org
 0.0.0.0 casino-cadoola.pl
 0.0.0.0 casino-caesars.bond
+0.0.0.0 casino-caesars.website
 0.0.0.0 casino-cafe-de-paris-online.com
 0.0.0.0 casino-cafedeparis.com
 0.0.0.0 casino-caire.com
@@ -202235,9 +202235,11 @@
 0.0.0.0 casino-samba-slots-casino-nederland.pages.dev
 0.0.0.0 casino-samba-slots-casino-nl.pages.dev
 0.0.0.0 casino-samba-slots-inloggen.pages.dev
+0.0.0.0 casino-samba-slots.fr
 0.0.0.0 casino-sambaslots-casino-nederland.pages.dev
 0.0.0.0 casino-sambaslots-com.pages.dev
 0.0.0.0 casino-sambaslots.com
+0.0.0.0 casino-sambaslots.fr
 0.0.0.0 casino-sambaslots.nl
 0.0.0.0 casino-sambaslotslogin.pages.dev
 0.0.0.0 casino-samiland-nl.pages.dev
@@ -239069,7 +239071,6 @@
 0.0.0.0 casinoplus1.com
 0.0.0.0 casinoplus15cashback.click
 0.0.0.0 casinoplus2.com
-0.0.0.0 casinoplus254.com
 0.0.0.0 casinoplus4.top
 0.0.0.0 casinoplus7.ph
 0.0.0.0 casinoplus8.com
@@ -266374,7 +266375,6 @@
 0.0.0.0 chachabet-de.pages.dev
 0.0.0.0 chachabet-france.com
 0.0.0.0 chachabet-nl-eu-6471.pages.dev
-0.0.0.0 chachabet-nl.co.nl
 0.0.0.0 chachabet-nl.com
 0.0.0.0 chachabet-nl.eu
 0.0.0.0 chachabet-nl.net
@@ -298001,6 +298001,7 @@
 0.0.0.0 dedebetgiris.com
 0.0.0.0 dedebetgirisi.net
 0.0.0.0 dedebetguncelgiris.com
+0.0.0.0 dedebetresmigirisi.com
 0.0.0.0 dedebets.net
 0.0.0.0 dedebetx1-61q.pages.dev
 0.0.0.0 dedebetx1-ea4.pages.dev
@@ -312337,6 +312338,7 @@
 0.0.0.0 dragonslotsca-com.pages.dev
 0.0.0.0 dragonslotsca.com
 0.0.0.0 dragonslotscanada-net.pages.dev
+0.0.0.0 dragonslotscanada.com
 0.0.0.0 dragonslotscanada.net
 0.0.0.0 dragonslotscasino-au.com
 0.0.0.0 dragonslotscasino-au.org
@@ -369960,6 +369962,7 @@
 0.0.0.0 gladiators-bet-org-uk.pages.dev
 0.0.0.0 gladiators-bet.com
 0.0.0.0 gladiators-bet.cz
+0.0.0.0 gladiators-bet.fr
 0.0.0.0 gladiators-bet.nl
 0.0.0.0 gladiators-bet.org.uk
 0.0.0.0 gladiators-betcasino.nl
@@ -384525,6 +384528,7 @@
 0.0.0.0 grandpashabet9580.com
 0.0.0.0 grandpashabet9634.com
 0.0.0.0 grandpashabet9643.com
+0.0.0.0 grandpashabet9667.com
 0.0.0.0 grandpashabet99890.com
 0.0.0.0 grandpashabetbr.com
 0.0.0.0 grandpashabetcasino-ca.pages.dev
@@ -387476,6 +387480,7 @@
 0.0.0.0 greenmooncasino.fr
 0.0.0.0 greenmooncasino.nl
 0.0.0.0 greenmooncasino.pl
+0.0.0.0 greenmooncasino.ro
 0.0.0.0 greennet-project.eu
 0.0.0.0 greenplay-casino.ca
 0.0.0.0 greenplay-casino.com
@@ -449383,6 +449388,7 @@
 0.0.0.0 jojobetnew.pages.dev
 0.0.0.0 jojobetpanel.com
 0.0.0.0 jojobetramazanbonusu.vip
+0.0.0.0 jojobetten.com
 0.0.0.0 jojobetttt.pages.dev
 0.0.0.0 jojobettv.com
 0.0.0.0 jojobettv2.com
@@ -545592,6 +545598,7 @@
 0.0.0.0 mb-8casino-com.pages.dev
 0.0.0.0 mb-casino.online
 0.0.0.0 mb178-slotworyn.pages.dev
+0.0.0.0 mb1bet.com
 0.0.0.0 mb2bet.co
 0.0.0.0 mb33bet.com
 0.0.0.0 mb33homebet.com
@@ -546426,6 +546433,7 @@
 0.0.0.0 mcwcasino.ae.org
 0.0.0.0 mcwcasino.app
 0.0.0.0 mcwcasino.asia
+0.0.0.0 mcwcasino.beauty
 0.0.0.0 mcwcasino.beer
 0.0.0.0 mcwcasino.bid
 0.0.0.0 mcwcasino.bingo
@@ -563373,6 +563381,7 @@
 0.0.0.0 milsuertess.com.co
 0.0.0.0 milsuertess.online
 0.0.0.0 milsuerteswin.online
+0.0.0.0 milton-casino.com
 0.0.0.0 miltoncasino.com
 0.0.0.0 miltonmohawkcasino.ca
 0.0.0.0 milwaukeecasinoevent.com
@@ -669132,6 +669141,7 @@
 0.0.0.0 planet7ozcasinoau.com
 0.0.0.0 planet7ozcasinos.com
 0.0.0.0 planet7ozpokies.com
+0.0.0.0 planet7slotsca.com
 0.0.0.0 planet88-linkslot-slot88-situsgacor-slot77-slotgacor.pages.dev
 0.0.0.0 planet88-slot-gacor.pages.dev
 0.0.0.0 planet88-slot-thailand-sachatextil.pages.dev
@@ -672141,6 +672151,7 @@
 0.0.0.0 playamocasinogermany.com
 0.0.0.0 playamocasinologin.org
 0.0.0.0 playamocasinoo.com
+0.0.0.0 playamocasinos-au.com
 0.0.0.0 playamocasinos-aus.com
 0.0.0.0 playamocasinos-official.com
 0.0.0.0 playamocasinos.biz
@@ -702742,7 +702753,6 @@
 0.0.0.0 quatro-casino-casino-anmelden.pages.dev
 0.0.0.0 quatro-casino-casino-app.pages.dev
 0.0.0.0 quatro-casino-erfahrungen.pages.dev
-0.0.0.0 quatro-casino-login.com
 0.0.0.0 quatro-casino-newzealand.com
 0.0.0.0 quatro-casino-osterreich.com
 0.0.0.0 quatro-casino-ro.com
@@ -721007,6 +721017,7 @@
 0.0.0.0 richardcasino-online.net
 0.0.0.0 richardcasino-online1.de
 0.0.0.0 richardcasino-review.pages.dev
+0.0.0.0 richardcasino-review1.com
 0.0.0.0 richardcasino-si-48305.pages.dev
 0.0.0.0 richardcasino-spielen.at
 0.0.0.0 richardcasino-spielen.de
@@ -734310,6 +734321,7 @@
 0.0.0.0 roobetcasinoo.com
 0.0.0.0 roobetcasinoo.net
 0.0.0.0 roobetcasinoofficial.ca
+0.0.0.0 roobetcasinoofficiel.fr
 0.0.0.0 roobetcasinoonline.pages.dev
 0.0.0.0 roobetcasinoosterreich-com.pages.dev
 0.0.0.0 roobetcasinoosterreich.com
@@ -954875,7 +954887,6 @@
 0.0.0.0 wynscasino.co.it
 0.0.0.0 wynscasino.co.nl
 0.0.0.0 wynscasino.co.nz
-0.0.0.0 wynscasino.com
 0.0.0.0 wynscasino.com.de
 0.0.0.0 wynscasino.com.es
 0.0.0.0 wynscasino.com.lv

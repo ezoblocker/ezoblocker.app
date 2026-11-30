@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Netherlands (nl)
-# Domains: 50 | Updated: 2026-11-29
+# Domains: 51 | Updated: 2026-11-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/nl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -21,6 +21,7 @@
 0.0.0.0 kortingscode.be
 0.0.0.0 kraina-doznan.pl
 0.0.0.0 ladiesnight.nl
+0.0.0.0 laduchesse.nl
 0.0.0.0 ladypleasure.nl
 0.0.0.0 livestrip.ch
 0.0.0.0 mailfemale.com

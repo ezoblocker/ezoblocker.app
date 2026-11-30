@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 69,599 | Updated: 2026-11-29
+# Domains: 69,555 | Updated: 2026-11-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -894,7 +894,6 @@
 0.0.0.0 account-robnhood-en.pages.dev
 0.0.0.0 account-robnhood-eng.pages.dev
 0.0.0.0 account-robnhood-us.pages.dev
-0.0.0.0 account-signin-googlle.nitlworld.com
 0.0.0.0 account-trezo-io.pages.dev
 0.0.0.0 account-trezro-strt-io.pages.dev
 0.0.0.0 account-trrzr-start-us.pages.dev
@@ -956,7 +955,6 @@
 0.0.0.0 acess-trzorio.pages.dev
 0.0.0.0 acess-trzr-io--start.pages.dev
 0.0.0.0 acesso-bancoctt-digital.billing-verification.click
-0.0.0.0 acesso-netemprrsasativar.click
 0.0.0.0 acessogarantido.it.com
 0.0.0.0 acessoscorporativobradesco.digital
 0.0.0.0 acnor4-1vexil.pages.dev
@@ -1154,7 +1152,6 @@
 0.0.0.0 adobepdf00002.pages.dev
 0.0.0.0 adobepdffiles.pages.dev
 0.0.0.0 adobepdfonline.com
-0.0.0.0 adobepdfsign.com
 0.0.0.0 adobereader-4b3.pages.dev
 0.0.0.0 adobereader.es
 0.0.0.0 adobereadersplugin.porr-groups.com
@@ -2949,7 +2946,6 @@
 0.0.0.0 apple-security-ex0.pages.dev
 0.0.0.0 apple-security.es
 0.0.0.0 apple-segiuridad-cuenta.com
-0.0.0.0 apple-service-point.ru
 0.0.0.0 apple-signin-test.pages.dev
 0.0.0.0 apple-store.me
 0.0.0.0 apple-support-auth.help
@@ -3146,7 +3142,6 @@
 0.0.0.0 appofficialtrezorstart.pages.dev
 0.0.0.0 approve-krakn-log.pages.dev
 0.0.0.0 approved-epayments-yajaira-perez-secured-portal.pages.dev
-0.0.0.0 approvesllerrconfrmationppage.shop
 0.0.0.0 apps----trzre----desktop.pages.dev
 0.0.0.0 apps---ldgre-live.pages.dev
 0.0.0.0 apps---live-laedger.pages.dev
@@ -5765,7 +5760,6 @@
 0.0.0.0 blockchainsupports.org
 0.0.0.0 blockchainverification.pages.dev
 0.0.0.0 blockchainwallet.pages.dev
-0.0.0.0 blockchainwallets.xyz
 0.0.0.0 blockchainwalletsupport.pages.dev
 0.0.0.0 blockdag---networks.pages.dev
 0.0.0.0 blockdag--networks.pages.dev
@@ -6017,7 +6011,6 @@
 0.0.0.0 booking-verify-usa.com
 0.0.0.0 booklng-extranet-panel9801.click
 0.0.0.0 booklng-gudtr.com
-0.0.0.0 booklng-reserve.com
 0.0.0.0 booklng-uptdgustes.com
 0.0.0.0 booklng.info
 0.0.0.0 booklngadmin.help
@@ -6729,7 +6722,6 @@
 0.0.0.0 brimo-festival-hadiah.pages.dev
 0.0.0.0 brimo-fstvl-berlimpah-hadiah.pages.dev
 0.0.0.0 brimzor-quelvik-biz-tramnel-forsiq-sp11ct5.pages.dev
-0.0.0.0 brinelavo.vu
 0.0.0.0 brinexis-haven.pages.dev
 0.0.0.0 brinexis-vault.pages.dev
 0.0.0.0 bring-cadastro-times.pages.dev
@@ -7687,7 +7679,6 @@
 0.0.0.0 ce-x-io-lgin.pages.dev
 0.0.0.0 ce41bsq7-appleid.pages.dev
 0.0.0.0 ceat-trezue-file.pages.dev
-0.0.0.0 cekilis-binance.com
 0.0.0.0 celorivaiv92.com
 0.0.0.0 celorix-haven.pages.dev
 0.0.0.0 celsiusnetwork.cloud
@@ -10343,7 +10334,6 @@
 0.0.0.0 conflrmatlon-id209.com
 0.0.0.0 conflrmsoldllsting.shop
 0.0.0.0 conflrrn-reserv-19467280.com
-0.0.0.0 conflrrn-reserv-26074891.com
 0.0.0.0 conflrrn-reserv-38175629.com
 0.0.0.0 conflrrn-reserv-58162943.com
 0.0.0.0 conflrrn-reserv-62790483.com
@@ -10822,7 +10812,6 @@
 0.0.0.0 coreim-whatapp.hl.cn
 0.0.0.0 coremeltdownroblox.pages.dev
 0.0.0.0 corex-trades-back.pages.dev
-0.0.0.0 correios-shipment.shop
 0.0.0.0 correo.ouigo-mulliez.es
 0.0.0.0 correo.outloo.it
 0.0.0.0 correoargentin-glsgroup.com.ph
@@ -10863,10 +10852,8 @@
 0.0.0.0 cranol-biz-pelqir-123zwv26.pages.dev
 0.0.0.0 crashrobloxid.pages.dev
 0.0.0.0 cratos-cratosroyalbetgirs.com
-0.0.0.0 cratosroyalbet-gen-tr.xyz
 0.0.0.0 cratosroyalbet-gir.vip
 0.0.0.0 cratosroyalbet-girisimiz.icu
-0.0.0.0 cratosroyalbetgirisleri.cc
 0.0.0.0 cre-ate-robinhod-login.pages.dev
 0.0.0.0 creat--trezer-iostart.pages.dev
 0.0.0.0 creat-coinbase-browser-extension.pages.dev
@@ -11282,9 +11269,6 @@
 0.0.0.0 datarockvalnex-engine-com.pages.dev
 0.0.0.0 datemesssxx21.pages.dev
 0.0.0.0 daten-29-kleinanzeigen.site
-0.0.0.0 daten-aktualisierung-jetzt.de
-0.0.0.0 daten-aktualisierungsdienst.de
-0.0.0.0 daten-compliance-now.de
 0.0.0.0 dating-whatsapp.pages.dev
 0.0.0.0 dating-whatsappme.pages.dev
 0.0.0.0 datingmoom-whatsapp.pages.dev
@@ -13045,7 +13029,6 @@
 0.0.0.0 docss-ledgger-us.pages.dev
 0.0.0.0 docstrezzr-wallet.pages.dev
 0.0.0.0 doctormartenscl.com
-0.0.0.0 doctormartensencolombia.com
 0.0.0.0 doctormartensmx.com
 0.0.0.0 docu-onedrive-view.cc
 0.0.0.0 docu-signature-online-doc-service.pages.dev
@@ -17717,7 +17700,6 @@
 0.0.0.0 expedlapartrnercentral.com
 0.0.0.0 expedlapasrtnrcentrsal.com
 0.0.0.0 expedlaprtnercentrail.com
-0.0.0.0 expedlaprtnercentral.com
 0.0.0.0 expedlascentralpartnersl.com
 0.0.0.0 expedlascentralpartnersli.com
 0.0.0.0 expedlascentralpartnerssli.com
@@ -19465,7 +19447,6 @@
 0.0.0.0 forte-rendovale-italy.top
 0.0.0.0 forth-ionos.pages.dev
 0.0.0.0 forti-rendovanz-italy.sbs
-0.0.0.0 forti-rendovanz-italy.top
 0.0.0.0 fortish-federal-oceans-reserve-bk.com
 0.0.0.0 fortnite-refund.info
 0.0.0.0 fortnitevbucks.pages.dev
@@ -21169,7 +21150,6 @@
 0.0.0.0 googlemeet08web.pages.dev
 0.0.0.0 googlemeetinvite.pages.dev
 0.0.0.0 googlemeetinviteus02.pages.dev
-0.0.0.0 googlemeets.live
 0.0.0.0 googlemeett.pages.dev
 0.0.0.0 googlemeetus06.pages.dev
 0.0.0.0 googlemeetus07.pages.dev
@@ -25089,7 +25069,6 @@
 0.0.0.0 hostmaster-us-paypal.goyafoodsuck.biz
 0.0.0.0 hot-vidios-on-my-whatsapp-ah4.pages.dev
 0.0.0.0 hoteelres-botuqesa9235.com
-0.0.0.0 hoteeslres-botuqesa18654.com
 0.0.0.0 hotel-conflrmreservatlon.com
 0.0.0.0 hotel-vfcation-guest.com
 0.0.0.0 hotelservce-relayroom41.com
@@ -26503,7 +26482,6 @@
 0.0.0.0 instagramverificationhelpcentersupport.com.ph
 0.0.0.0 instagramverificationloginhelplinenumberonline.ph
 0.0.0.0 instagramverificationsupportlinecontactdesk.com.ph
-0.0.0.0 instagramverify.ir
 0.0.0.0 instagramviral.vidaplenadigital.net
 0.0.0.0 install--ledger-live.pages.dev
 0.0.0.0 install--ledgerlive.pages.dev
@@ -28973,12 +28951,10 @@
 0.0.0.0 jt-express-brazil.asmontech.online
 0.0.0.0 jtexpress-ca.top
 0.0.0.0 jtexpress-cd.top
-0.0.0.0 jtexpress-cf.top
 0.0.0.0 jtexpress-cj.top
 0.0.0.0 jtexpress-cl.top
 0.0.0.0 jtexpress-cx.top
 0.0.0.0 jtexpress-cz.top
-0.0.0.0 jtexpress-da.top
 0.0.0.0 jtexpress-ds.top
 0.0.0.0 jtexpress-ea.top
 0.0.0.0 jtexpress-eb.top
@@ -29055,7 +29031,6 @@
 0.0.0.0 jtexpress-kx.top
 0.0.0.0 jtexpress-kyq.top
 0.0.0.0 jtexpress-kyt.top
-0.0.0.0 jtexpress-kz.top
 0.0.0.0 jtexpress-po.top
 0.0.0.0 jtexpress-pq.top
 0.0.0.0 jtexpress-pr.top
@@ -29350,8 +29325,6 @@
 0.0.0.0 ketos-reward-nft-meta-airdrop-6.cloudflare1602.workers.dev
 0.0.0.0 keuwvc-rddiplomrddiplomrddiplomrddiplomrddiplom-rddiplom.click
 0.0.0.0 kexkra27.vip
-0.0.0.0 kexkra83.vip
-0.0.0.0 kexkra86.vip
 0.0.0.0 key-coinbas-extension--get.pages.dev
 0.0.0.0 key-coinbas-extension-get.pages.dev
 0.0.0.0 key-coinbas-extension-getting.pages.dev
@@ -29534,7 +29507,6 @@
 0.0.0.0 konbase-pro-logn.pages.dev
 0.0.0.0 konbse-pro-loge.pages.dev
 0.0.0.0 konfirmasi-tiktok.pages.dev
-0.0.0.0 konto-daten-aktualisieren.de
 0.0.0.0 konto-twint.info
 0.0.0.0 kontoparibas-digital.pages.dev
 0.0.0.0 kontoparibassoft-click.pages.dev
@@ -29858,6 +29830,7 @@
 0.0.0.0 kryvonet-melthorix.pages.dev
 0.0.0.0 ks-binance.com.cn
 0.0.0.0 kspa-wallt-eng.pages.dev
+0.0.0.0 kt-binance.cn
 0.0.0.0 ktrewertyuytrdsxcghjioijhgfdfguytrewsghjkopkjhvcxswszxcghj.pages.dev
 0.0.0.0 ku-coin--login.pages.dev
 0.0.0.0 ku-coin-laosin.pages.dev
@@ -41585,7 +41558,6 @@
 0.0.0.0 murder-mystery-2-skin-script-download-mobile-free.pages.dev
 0.0.0.0 musdg128efablizb88jd.pages.dev
 0.0.0.0 musk-login.pages.dev
-0.0.0.0 mw-whats-app.com.cn
 0.0.0.0 mwtamsk-logn-uss.pages.dev
 0.0.0.0 mx-collabland.pages.dev
 0.0.0.0 mx-us-paypal.firstresortforlove.com
@@ -42449,7 +42421,6 @@
 0.0.0.0 net-coins-logn.pages.dev
 0.0.0.0 net-coins-pro-web.pages.dev
 0.0.0.0 net-coins-pro.pages.dev
-0.0.0.0 net-empresas-acesso.click
 0.0.0.0 net-en-ledgr.pages.dev
 0.0.0.0 net-fix-web.pages.dev
 0.0.0.0 net-google.com
@@ -42630,7 +42601,6 @@
 0.0.0.0 netcons-access-page-logins.pages.dev
 0.0.0.0 netcouin-login.pages.dev
 0.0.0.0 netcxoin-login.pages.dev
-0.0.0.0 netempresasapp.digital
 0.0.0.0 netempresaspj.net
 0.0.0.0 netfilx-clone.pages.dev
 0.0.0.0 netfilx-invoice.com
@@ -46154,7 +46124,6 @@
 0.0.0.0 pay-for-usdt-trc20-000495.pages.dev
 0.0.0.0 pay-for-usdt-trc20-000499.pages.dev
 0.0.0.0 pay-freedommobile.com
-0.0.0.0 pay-now-sg.shop
 0.0.0.0 pay-pal-24x7-quicksupp0rt-twentyf0uraab.pages.dev
 0.0.0.0 pay-pal-get-helps-number1800.pages.dev
 0.0.0.0 pay-pal-get-helps1800.pages.dev
@@ -48559,7 +48528,6 @@
 0.0.0.0 reeloadn.pages.dev
 0.0.0.0 referees-handballbelgium.be
 0.0.0.0 refphototan.dpdns.org
-0.0.0.0 refund-blockdag.network
 0.0.0.0 refund-kelpdao.info
 0.0.0.0 refund-saldo-dana.pages.dev
 0.0.0.0 reg-eigenlayerxyz.pages.dev
@@ -54600,6 +54568,7 @@
 0.0.0.0 store-trezr-start-en.pages.dev
 0.0.0.0 store-trezr.pages.dev
 0.0.0.0 store-web3-exodus.pages.dev
+0.0.0.0 stpmex.uk.com
 0.0.0.0 stpmex.us.com
 0.0.0.0 str-io-trezu-r.pages.dev
 0.0.0.0 strat-iotrxzr.pages.dev
@@ -55644,14 +55613,12 @@
 0.0.0.0 superbetin-girisyap.com
 0.0.0.0 superbetin-grsleri2026.vip
 0.0.0.0 superbetin-guncel2026.icu
-0.0.0.0 superbetin-guncelerisim.vip
 0.0.0.0 superbetin2026giris.icu
 0.0.0.0 superbetingiris-yeni.com
 0.0.0.0 superbetingiris728.vip
 0.0.0.0 superbetingirisadresin.vip
 0.0.0.0 superbetingirisie.com
 0.0.0.0 superbetingirisimiz.com
-0.0.0.0 superbetinguncel.site
 0.0.0.0 superbetinguncel2026.icu
 0.0.0.0 supercorehelpdaap.pages.dev
 0.0.0.0 superformfoundation.pages.dev
@@ -56852,7 +56819,6 @@
 0.0.0.0 teieparomn.co
 0.0.0.0 teievarimmn.net
 0.0.0.0 teievarlom.net
-0.0.0.0 teievaromnn.com
 0.0.0.0 teievarunm.net
 0.0.0.0 tejecgtcvp.club
 0.0.0.0 tejecgtcvp.ink
@@ -56944,7 +56910,6 @@
 0.0.0.0 tejegnaovld.ink
 0.0.0.0 tejegnhpxco.fit
 0.0.0.0 tejegnhpxco.wiki
-0.0.0.0 tejegnhpxco.work
 0.0.0.0 tejegnpbxo.top
 0.0.0.0 tejegnpbxo.wiki
 0.0.0.0 tejegnqszuf.ink
@@ -57058,7 +57023,6 @@
 0.0.0.0 tejeqtutbd.yachts
 0.0.0.0 tejequantuml.wiki
 0.0.0.0 tejevividgri.work
-0.0.0.0 tejevkwuzd.yachts
 0.0.0.0 tejor-io-strt.pages.dev
 0.0.0.0 tejrr-bridge-begin.pages.dev
 0.0.0.0 teken168-official.pages.dev
@@ -57162,19 +57126,15 @@
 0.0.0.0 telegrupsxx.pages.dev
 0.0.0.0 telegxxsab.bond
 0.0.0.0 telegxxsab.cyou
-0.0.0.0 telejunmyo.wiki
 0.0.0.0 telekom-invoice-checker-it.pages.dev
 0.0.0.0 telenor-mne-jxsul.icu
 0.0.0.0 teleproogr.click
 0.0.0.0 teleproogr.club
 0.0.0.0 teleproogu.click
-0.0.0.0 teleproogu.club
-0.0.0.0 teleproogu.help
 0.0.0.0 teleproogu.shop
 0.0.0.0 teleroxixw.beer
 0.0.0.0 teleroxroc.bond
 0.0.0.0 teleroxroc.cyou
-0.0.0.0 teleroxxog.club
 0.0.0.0 teletgyhuj.club
 0.0.0.0 teleusfrig.beer
 0.0.0.0 teleusfrig.luxe
@@ -57347,7 +57307,6 @@
 0.0.0.0 testing-us-paypal.brycon.us
 0.0.0.0 tevecoria.work
 0.0.0.0 tevehyzel.top
-0.0.0.0 tevewavix.club
 0.0.0.0 tew-whatsapp.com.cn
 0.0.0.0 texolura-janorive.pages.dev
 0.0.0.0 text-esl-org-fraud.cfd
@@ -65334,7 +65293,6 @@
 0.0.0.0 verificationpage-seller.click
 0.0.0.0 verificationpage.life
 0.0.0.0 verificationpage.net
-0.0.0.0 verificationpage.shop
 0.0.0.0 verificationpage3.shop
 0.0.0.0 verificationpage3121.pro
 0.0.0.0 verificationpaypal.cotesud33.org
@@ -68055,7 +68013,6 @@
 0.0.0.0 whatsapp-unidjania.pages.dev
 0.0.0.0 whatsapp-upload-ganesh.nuvielifeinclaude.xyz
 0.0.0.0 whatsapp-upload-parthbiz.nuvielifeinclaude.xyz
-0.0.0.0 whatsapp-upok.cloud
 0.0.0.0 whatsapp-upoy.fit
 0.0.0.0 whatsapp-use.pages.dev
 0.0.0.0 whatsapp-videocall.pages.dev
@@ -69553,7 +69510,6 @@
 0.0.0.0 zoommeeting-inquire.pages.dev
 0.0.0.0 zoommeeting-internet-protections.com
 0.0.0.0 zoommeetinginvites.pages.dev
-0.0.0.0 zoommeetingupdate.nitlworld.com
 0.0.0.0 zoommeetus.pages.dev
 0.0.0.0 zoomus.online
 0.0.0.0 zoomus.pages.dev
