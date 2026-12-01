@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 67,645 | Updated: 2026-12-01
+# Domains: 67,640 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3430,7 +3430,6 @@
 0.0.0.0 arkrobloxid.pages.dev
 0.0.0.0 arlo-whatapt.hl.cn
 0.0.0.0 aroma-whatsapp.com.cn
-0.0.0.0 array-whatsapp.com.cn
 0.0.0.0 arrow-whatsapp.com.cn
 0.0.0.0 arthion-assets-recovery.com
 0.0.0.0 article-ledger-desk-eng.pages.dev
@@ -11134,7 +11133,6 @@
 0.0.0.0 depop-verif.info
 0.0.0.0 depop-verification-help727472.help
 0.0.0.0 depop-verificationpage891581.click
-0.0.0.0 depop-verify-order.info
 0.0.0.0 depop-verify-part.com
 0.0.0.0 depop-verifypage0787.shop
 0.0.0.0 depop-verifyseller82938.shop
@@ -46681,7 +46679,6 @@
 0.0.0.0 pumpfunapp.pages.dev
 0.0.0.0 pumpfunboard.pages.dev
 0.0.0.0 pumpfuncoin.pages.dev
-0.0.0.0 pumpfunfaucet.fun
 0.0.0.0 pumpfunlive.pages.dev
 0.0.0.0 pumpfunlivestreams.xyz
 0.0.0.0 pumpfunmeme.pages.dev
@@ -49025,7 +49022,6 @@
 0.0.0.0 service-en-ledgr-learn.pages.dev
 0.0.0.0 service-en-ledgrcomio.pages.dev
 0.0.0.0 service-engg-ndaxio.pages.dev
-0.0.0.0 service-google.co
 0.0.0.0 service-icloud-account-secure-authenticated-cgi-tls.ph
 0.0.0.0 service-icloud-account-secure-authenticated-inc.ph
 0.0.0.0 service-io-ledgree.pages.dev
@@ -61608,7 +61604,6 @@
 0.0.0.0 u-live-ledgr-app.pages.dev
 0.0.0.0 u-phntom.pages.dev
 0.0.0.0 u-v-w-whatsapp.com.cn
-0.0.0.0 u-v-whats-app.hl.cn
 0.0.0.0 u-wha-tsapp.com.cn
 0.0.0.0 u-what-sapp.com.cn
 0.0.0.0 u-whats-app.hl.cn
