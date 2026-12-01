@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers, cname
-# Domains: 192 | Updated: 2026-12-01
+# Domains: 193 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/trackers/cname.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -103,6 +103,7 @@
 0.0.0.0 perpys-stats.exe.xyz
 0.0.0.0 phoenix-childrens-domain.oursprivacy.com
 0.0.0.0 pl02.prolitteris.2cnt.net
+0.0.0.0 pltraffic39.com
 0.0.0.0 pragtag.com
 0.0.0.0 proxyhog.com
 0.0.0.0 redirect271.tagcommander.com

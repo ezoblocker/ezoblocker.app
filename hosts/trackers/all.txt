@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers
-# Domains: 773 | Updated: 2026-12-01
+# Domains: 774 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/trackers/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -338,6 +338,7 @@
 0.0.0.0 pixels.lostmy.name
 0.0.0.0 pl02.prolitteris.2cnt.net
 0.0.0.0 platc-tester.com
+0.0.0.0 pltraffic39.com
 0.0.0.0 polarcdn-engine.com
 0.0.0.0 postview.devk.de
 0.0.0.0 powerium.net
