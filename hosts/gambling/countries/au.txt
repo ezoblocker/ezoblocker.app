@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Australia (au)
-# Domains: 59 | Updated: 2026-11-30
+# Domains: 60 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/au.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -46,6 +46,7 @@
 0.0.0.0 prismcasino7.com
 0.0.0.0 prismcasinologin.com
 0.0.0.0 prismext.com
+0.0.0.0 project-pause.com
 0.0.0.0 pushupsforcharity.com
 0.0.0.0 redstag.pro
 0.0.0.0 redstagcasino-au.net

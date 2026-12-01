@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, Switzerland (ch)
-# Domains: 10 | Updated: 2026-11-30
+# Domains: 11 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/countries/ch.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,6 +10,7 @@
 0.0.0.0 grande-dame-begleit-escort.ch
 0.0.0.0 ivana-models-escortservice.de
 0.0.0.0 luzern.studio-elite.ch
+0.0.0.0 m.visit-x.net
 0.0.0.0 schweiz.inserate.gratis
 0.0.0.0 sexchatroom.de
 0.0.0.0 swisschat.org

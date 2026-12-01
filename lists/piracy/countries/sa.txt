@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Saudi Arabia (sa)
-# Domains: 55 | Updated: 2026-11-30
+# Domains: 56 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/sa.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -47,6 +47,7 @@ cimaclub.ct.ws
 *.livehd7matche.com
 *.livehd7now.live
 *.livehd7pro.xyz
+*.livehd7soccer.live
 *.livehd7watch.com
 *.liveyallashot0.xyz
 m.snrtbotola.ma

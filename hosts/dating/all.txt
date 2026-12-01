@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,407 | Updated: 2026-11-30
+# Domains: 1,408 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -773,6 +773,7 @@
 0.0.0.0 m.relaxmsk.com
 0.0.0.0 m.sweetglam.co.kr
 0.0.0.0 m.tottaa.com
+0.0.0.0 m.visit-x.net
 0.0.0.0 m.xlist.gr
 0.0.0.0 m.ymeet.me
 0.0.0.0 machicon.um-club.jp

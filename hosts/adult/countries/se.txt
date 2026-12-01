@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Sweden (se)
-# Domains: 26 | Updated: 2026-11-30
+# Domains: 29 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/se.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -12,9 +12,11 @@
 0.0.0.0 blup.se
 0.0.0.0 blushme.se
 0.0.0.0 chambersoflove.se
+0.0.0.0 da0qw.parahimi.blog
 0.0.0.0 desirel.se
 0.0.0.0 erotikbutiken.se
 0.0.0.0 erotikguiden.nu
+0.0.0.0 h6vg30bo.eratdipu.blog
 0.0.0.0 himmelriket.se
 0.0.0.0 joyme.se
 0.0.0.0 kondomeriet.com
@@ -25,6 +27,7 @@
 0.0.0.0 passionerad.se
 0.0.0.0 passionerat.se
 0.0.0.0 prospektly.se
+0.0.0.0 r0995ipqe1.demamanu.blog
 0.0.0.0 sexbutiker.se
 0.0.0.0 sexleksakeroutlet.se
 0.0.0.0 sexpunkten.se

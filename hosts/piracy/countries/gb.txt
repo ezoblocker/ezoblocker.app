@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, United Kingdom (gb)
-# Domains: 54 | Updated: 2026-11-30
+# Domains: 57 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -19,6 +19,7 @@
 0.0.0.0 bflix.gold
 0.0.0.0 bflix.mx
 0.0.0.0 british.milarch.org
+0.0.0.0 crackstreamstv.my
 0.0.0.0 eyasflix.com
 0.0.0.0 fmoviesto.uk
 0.0.0.0 fmyflixer.com
@@ -36,6 +37,7 @@
 0.0.0.0 hesgoallive.quest
 0.0.0.0 hesgoals.one
 0.0.0.0 iptvukservice.com
+0.0.0.0 methstreamstv.bar
 0.0.0.0 myflixer.com.co
 0.0.0.0 myflixertv.io
 0.0.0.0 myflixertv.pw
@@ -52,6 +54,7 @@
 0.0.0.0 totalsportek1.online
 0.0.0.0 totalsporteke.online
 0.0.0.0 totalsportekhd.live
+0.0.0.0 totalsporteki.biz
 0.0.0.0 totalsporteki.fit
 0.0.0.0 totalsporteki.icu
 0.0.0.0 totalsporteki.lol

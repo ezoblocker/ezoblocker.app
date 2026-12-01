@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Türkiye (tr)
-# Domains: 701 | Updated: 2026-11-30
+# Domains: 701 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/adult/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -228,7 +228,6 @@ certification.ntop.com
 *.eromega.com
 *.eros.hr
 *.erotikfilmizle.to
-*.erotikle4.lat
 *.erotikshop.com.tr
 *.erotikshopankara.org
 *.erox.com.tr
@@ -548,6 +547,7 @@ pujcovna.wachal.cz
 *.tgturkifsa6.lat
 *.tgturkifsa8.lat
 *.theeskisehir.com
+*.themajor.online
 *.tokatescorthub.xyz
 *.trabzonescortiki.xyz
 *.trescortgirls.com

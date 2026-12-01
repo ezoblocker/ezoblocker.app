@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 565 | Updated: 2026-11-30
+# Domains: 571 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,6 +10,7 @@
 0.0.0.0 7msport.com
 0.0.0.0 90phut.dev
 0.0.0.0 90phutt.co
+0.0.0.0 90phutvn.online
 0.0.0.0 90phutzal.tv
 0.0.0.0 90phutzan.tv
 0.0.0.0 90phutzao.tv
@@ -74,6 +75,7 @@
 0.0.0.0 crackstreams.onl
 0.0.0.0 crackstreams1.cx
 0.0.0.0 crackstreamsmax.site
+0.0.0.0 crackstreamstv.my
 0.0.0.0 crazykoora.online
 0.0.0.0 cricfree.beer
 0.0.0.0 crichd.lol
@@ -90,6 +92,7 @@
 0.0.0.0 direttagoal.it
 0.0.0.0 djmattdaddy.com
 0.0.0.0 dooball99.top
+0.0.0.0 dooballathome.com
 0.0.0.0 dooballhere.com
 0.0.0.0 dooballleague.com
 0.0.0.0 dooballonline.net
@@ -245,6 +248,7 @@
 0.0.0.0 livehd7matche.com
 0.0.0.0 livehd7now.live
 0.0.0.0 livehd7pro.xyz
+0.0.0.0 livehd7soccer.live
 0.0.0.0 livehd7watch.com
 0.0.0.0 livekoora.com
 0.0.0.0 livekoora.today
@@ -271,6 +275,7 @@
 0.0.0.0 matches.arriyadiyah.com
 0.0.0.0 mecze24.pl
 0.0.0.0 methstreams.digital
+0.0.0.0 methstreamstv.bar
 0.0.0.0 mlbbite.plus
 0.0.0.0 muave.hanoifc.com.vn
 0.0.0.0 muayded789.com
@@ -490,6 +495,7 @@
 0.0.0.0 totalsportek1.online
 0.0.0.0 totalsporteke.online
 0.0.0.0 totalsportekhd.live
+0.0.0.0 totalsporteki.biz
 0.0.0.0 totalsporteki.fit
 0.0.0.0 totalsporteki.icu
 0.0.0.0 totalsporteki.lol

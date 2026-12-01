@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Switzerland (ch)
-# Domains: 61 | Updated: 2026-11-30
+# Domains: 62 | Updated: 2026-12-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/ch.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -13,6 +13,7 @@
 0.0.0.0 bremen.city-map.de
 0.0.0.0 brigademondaine.fr
 0.0.0.0 cchic-style.com
+0.0.0.0 cchic.ch
 0.0.0.0 cdn.siegessaeule.de
 0.0.0.0 club-echangiste.eu
 0.0.0.0 clubsaint-tropez.ch
