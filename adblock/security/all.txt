@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 66,322 | Updated: 2026-12-01
+! Domains: 66,341 | Updated: 2026-12-01
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -846,6 +846,7 @@
 ||account-robnhood-en.pages.dev^
 ||account-robnhood-eng.pages.dev^
 ||account-robnhood-us.pages.dev^
+|account-signin-googlle.nitlworld.com^
 ||account-trezo-io.pages.dev^
 ||account-trezro-strt-io.pages.dev^
 ||account-trrzr-start-us.pages.dev^
@@ -906,6 +907,7 @@
 ||acess-trzorio.pages.dev^
 ||acess-trzr-io--start.pages.dev^
 |acesso-bancoctt-digital.billing-verification.click^
+||acesso-netemprrsasativar.click^
 ||acessogarantido.it.com^
 ||acessoscorporativobradesco.digital^
 ||acnor4-1vexil.pages.dev^
@@ -920,7 +922,6 @@
 ||action-start-ledgers-com.pages.dev^
 ||action-trezors-io-start.pages.dev^
 ||actionkash-wallettrezur.pages.dev^
-||actions-binance.us^
 ||activar-traderepublic.com^
 ||activate-ledgarcom.pages.dev^
 ||activate-xfinitymobile-secure.pages.dev^
@@ -973,7 +974,6 @@
 ||addons-mozilla--org.pages.dev^
 ||adds--phantom-wallet.pages.dev^
 ||adelbrechtfalkenau.net^
-||adf-cfer-whatsapp.com.cn^
 ||adfdgdfgdfgdf.pages.dev^
 ||adger--live-desktop.pages.dev^
 ||adghgjkrtrtwetytjfgfghkgk.pages.dev^
@@ -1091,6 +1091,7 @@
 ||adobepdf00002.pages.dev^
 ||adobepdffiles.pages.dev^
 ||adobepdfonline.com^
+||adobepdfsign.com^
 ||adobereader-4b3.pages.dev^
 ||adobereader.es^
 |adobereadersplugin.porr-groups.com^
@@ -2808,6 +2809,7 @@
 ||apple-security-ex0.pages.dev^
 ||apple-security.es^
 ||apple-segiuridad-cuenta.com^
+||apple-service-point.ru^
 ||apple-signin-test.pages.dev^
 ||apple-store.me^
 ||apple-support-auth.help^
@@ -3003,6 +3005,7 @@
 ||appofficialtrezorstart.pages.dev^
 ||approve-krakn-log.pages.dev^
 ||approved-epayments-yajaira-perez-secured-portal.pages.dev^
+||approvesllerrconfrmationppage.shop^
 ||apps----suite---trez--app.pages.dev^
 ||apps----trzre----desktop.pages.dev^
 ||apps---coinsquare-cd-n.pages.dev^
@@ -4450,7 +4453,6 @@
 ||bainuthio.my.id^
 ||baixarjogosgratisparapcroblox.pages.dev^
 ||bajaj-finserv-1c3eb5.pages.dev^
-||bakabilirsintop1e.org^
 ||baker-mary-0-peak-arrangement-28.pages.dev^
 ||balenciagaofficialshop.com^
 ||balenciagas-taiwan.com^
@@ -5029,6 +5031,7 @@
 ||betanoappdownload-org.pages.dev^
 ||betanoappdownload-vip.pages.dev^
 ||betcio-adresi2026.com^
+||betgaranti-mobil.com^
 ||beton77loginnet-timnas-bola.pages.dev^
 ||betray-whatsapp.com.cn^
 ||betteroffalonerobloxid.pages.dev^
@@ -5516,6 +5519,7 @@
 ||blockchainsupport.uk.com^
 ||blockchainverification.pages.dev^
 ||blockchainwallet.pages.dev^
+||blockchainwallets.xyz^
 ||blockchainwalletsupport.pages.dev^
 ||blockdag--networks.pages.dev^
 ||blockdag-a5g.pages.dev^
@@ -5753,6 +5757,7 @@
 ||booking-verify-usa.com^
 ||booklng-extranet-panel9801.click^
 ||booklng-gudtr.com^
+||booklng-reserve.com^
 ||booklng-uptdgustes.com^
 ||booklng.info^
 ||booklngadmin.help^
@@ -9828,6 +9833,7 @@
 ||conflrmatlon-id209.com^
 ||conflrmsoldllsting.shop^
 ||conflrrn-reserv-19467280.com^
+||conflrrn-reserv-26074891.com^
 ||conflrrn-reserv-38175629.com^
 ||conflrrn-reserv-58162943.com^
 ||conflrrn-reserv-62790483.com^
@@ -10290,6 +10296,7 @@
 ||coreim-whatapp.hl.cn^
 ||coremeltdownroblox.pages.dev^
 ||corex-trades-back.pages.dev^
+||correios-shipment.shop^
 |correo.ouigo-mulliez.es^
 |correo.outloo.it^
 ||correoargentin-glsgroup.com.ph^
@@ -10328,8 +10335,10 @@
 ||cranol-biz-pelqir-123zwv26.pages.dev^
 ||crashrobloxid.pages.dev^
 ||cratos-cratosroyalbetgirs.com^
+||cratosroyalbet-gen-tr.xyz^
 ||cratosroyalbet-gir.vip^
 ||cratosroyalbet-girisimiz.icu^
+||cratosroyalbetgirisleri.cc^
 ||cre-ate-robinhod-login.pages.dev^
 ||creat--trezer-iostart.pages.dev^
 ||creat-coinbase-browser-extension.pages.dev^
@@ -10720,6 +10729,9 @@
 ||datarockvalnex-engine-com.pages.dev^
 ||datemesssxx21.pages.dev^
 ||daten-29-kleinanzeigen.site^
+||daten-aktualisierung-jetzt.de^
+||daten-aktualisierungsdienst.de^
+||daten-compliance-now.de^
 ||dating-whatsapp.pages.dev^
 ||dating-whatsappme.pages.dev^
 ||datingmoom-whatsapp.pages.dev^
@@ -10872,7 +10884,6 @@
 |demo-us-paypal.biomelife.com^
 ||denixo-biz-zenqil-28126.pages.dev^
 ||denixo-meta-quantir-business-28126.pages.dev^
-||denvixa.vu^
 ||deny-appleid.com^
 ||dep--live--ldger.pages.dev^
 ||deploy-coinbase-ext.pages.dev^
@@ -12409,6 +12420,7 @@
 ||docss-ledgger-us.pages.dev^
 ||docstrezzr-wallet.pages.dev^
 ||doctormartenscl.com^
+||doctormartensencolombia.com^
 ||doctormartensmx.com^
 ||docu-onedrive-view.cc^
 ||docu-signature-online-doc-service.pages.dev^
@@ -16963,6 +16975,7 @@
 ||expedlapartrnercentral.com^
 ||expedlapasrtnrcentrsal.com^
 ||expedlaprtnercentrail.com^
+||expedlaprtnercentral.com^
 ||expedlascentralpartnersl.com^
 ||expedlascentralpartnersli.com^
 ||expedlascentralpartnerssli.com^
@@ -17276,7 +17289,6 @@
 ||f-p-b-whatsapp.com.cn^
 ||f-p-w-whatsapp.com.cn^
 ||f-wha-tsapp.com.cn^
-||f-whats-app.hl.cn^
 ||f-whatsap-p.com.cn^
 ||f-x-p-whatsapp.com.cn^
 ||f0rmywhatsapp.pages.dev^
@@ -18646,6 +18658,7 @@
 ||forte-rendovale-italy.top^
 ||forth-ionos.pages.dev^
 ||forti-rendovanz-italy.sbs^
+||forti-rendovanz-italy.top^
 ||fortish-federal-oceans-reserve-bk.com^
 ||fortnite-refund.info^
 ||fortnitevbuckshack.online^
@@ -20284,6 +20297,7 @@
 ||googlemeet08web.pages.dev^
 ||googlemeetinvite.pages.dev^
 ||googlemeetinviteus02.pages.dev^
+||googlemeets.live^
 ||googlemeett.pages.dev^
 ||googlemeetus06.pages.dev^
 ||googlemeetus07.pages.dev^
@@ -22110,8 +22124,6 @@
 ||hitiktokseller.com^
 ||hivonarka-turemaxil.pages.dev^
 ||hizlica-gecis-ykleme.lol^
-||hizliodemeceza.info^
-||hizlirandevularbizz.org^
 ||hjasbdkjhasbdasd.pages.dev^
 |hjhjhj.hjkkjjk.workers.dev^
 ||hjhjhj7778.vip^
@@ -24016,6 +24028,7 @@
 |hostmaster-us-paypal.goyafoodsuck.biz^
 ||hot-vidios-on-my-whatsapp-ah4.pages.dev^
 ||hoteelres-botuqesa9235.com^
+||hoteeslres-botuqesa18654.com^
 ||hotel-conflrmreservatlon.com^
 ||hotel-vfcation-guest.com^
 ||hotelservce-relayroom41.com^
@@ -25387,6 +25400,7 @@
 ||instagramverificationhelpcentersupport.com.ph^
 ||instagramverificationloginhelplinenumberonline.ph^
 ||instagramverificationsupportlinecontactdesk.com.ph^
+||instagramverify.ir^
 |instagramviral.vidaplenadigital.net^
 ||install--ledger-live.pages.dev^
 ||install--ledgerlive.pages.dev^
@@ -27301,8 +27315,6 @@
 ||issue-login-netcoins.pages.dev^
 ||issues-ledgrr-live.pages.dev^
 ||istana139-link-platform-mudah.pages.dev^
-||istanbulbegimlcan.com^
-||istanbulbelgim.uk^
 ||istanbulbelgimbasvur.lol^
 ||isthory20-1vault.pages.dev^
 ||it-app-suit-trez.pages.dev^
@@ -27736,7 +27748,6 @@
 ||jorvex-tamlin-biz16-havmon-selrix-sp17ct12.pages.dev^
 ||jorvex-telnar-biz-haslin-sarvik-sp17ct12.pages.dev^
 ||jorvex.vu^
-||jorvexa.vu^
 ||jorvexil.net^
 ||jorvik-lasven-biz-sodrix-marnel-sp10ct12.pages.dev^
 ||journey-ledgrcom-start.pages.dev^
@@ -28051,6 +28062,8 @@
 |ketos-reward-nft-meta-airdrop-6.cloudflare1602.workers.dev^
 ||keuwvc-rddiplomrddiplomrddiplomrddiplomrddiplom-rddiplom.click^
 ||kexkra27.vip^
+||kexkra83.vip^
+||kexkra86.vip^
 ||key-coinbas-extension--get.pages.dev^
 ||key-coinbas-extension-get.pages.dev^
 ||key-coinbas-extension-getting.pages.dev^
@@ -28229,6 +28242,7 @@
 ||konbase-pro-logn.pages.dev^
 ||konbse-pro-loge.pages.dev^
 ||konfirmasi-tiktok.pages.dev^
+||konto-daten-aktualisieren.de^
 ||konto-twint.info^
 ||kontoparibas-digital.pages.dev^
 ||kontoparibassoft-click.pages.dev^
@@ -38087,6 +38101,7 @@
 ||meravon.top^
 ||mercadon.website^
 ||mercadona-vqrnma.rest^
+||mercadonacapitalai.com^
 ||merge-blockdag-network.pages.dev^
 ||merge-blockdagnetwork.pages.dev^
 ||mergeblockdag-network.pages.dev^
@@ -39493,7 +39508,6 @@
 ||morvex-biz-qentil-20126.pages.dev^
 ||morvex-linter-biz-jastik-kalven-sp8ct12.pages.dev^
 ||morvexa-cloudhaven.click^
-||morvexo.cfd^
 ||morvynthal-oblixarion.pages.dev^
 ||morvynthal-trexylphor.pages.dev^
 ||morvynthal-zyranthos.pages.dev^
@@ -40422,6 +40436,7 @@
 ||net-coins-logn.pages.dev^
 ||net-coins-pro-web.pages.dev^
 ||net-coins-pro.pages.dev^
+||net-empresas-acesso.click^
 ||net-en-ledgr.pages.dev^
 ||net-fix-web.pages.dev^
 ||net-google.com^
@@ -40588,6 +40603,7 @@
 ||netcons-access-page-logins.pages.dev^
 ||netcouin-login.pages.dev^
 ||netcxoin-login.pages.dev^
+||netempresasapp.digital^
 ||netempresaspj.net^
 ||netfilx-clone.pages.dev^
 ||netfilx-invoice.com^
@@ -42414,7 +42430,6 @@
 ||onlinemicrosoftlogin.pages.dev^
 |onlinemobile-accountupdate.bdo27dab9b28.workers.dev^
 ||onlinesbi-yono-login.com^
-||onlinevakifbank.com^
 ||onlliinevdk.mom^
 ||onllineasscess.org^
 ||onllinebank86.pages.dev^
@@ -43933,6 +43948,7 @@
 ||pay-for-usdt-trc20-000495.pages.dev^
 ||pay-for-usdt-trc20-000499.pages.dev^
 ||pay-freedommobile.com^
+||pay-now-sg.shop^
 ||pay-pal-24x7-quicksupp0rt-twentyf0uraab.pages.dev^
 ||pay-pal-get-helps-number1800.pages.dev^
 ||pay-pal-get-helps1800.pages.dev^
@@ -45066,7 +45082,6 @@
 ||presseuro.cc^
 ||preview-leddgr.pages.dev^
 ||preview-start-trezor.pages.dev^
-||prftlio-prsmyolhizmeti.com^
 ||prikop-sk-adres-sbp.online^
 ||prikop-sk-adres-sbp.ru^
 ||primark.pages.dev^
@@ -45493,7 +45508,6 @@
 ||psbank-manila-metro-ylaya.com.ph^
 ||psdjfdsfdesf435345wefwfds.pages.dev^
 ||psv9muqs-appleid.pages.dev^
-||ptt-avm-alisveris-islemleri.info^
 ||pttavmwhatsapp.pages.dev^
 ||ptv-w-hatsapp.hl.cn^
 ||pub-krakenlogin.pages.dev^
@@ -46098,7 +46112,6 @@
 ||ramix-hozin-biz-qevor-nalin-nd11kt12.pages.dev^
 ||ramra-zarxo-biz-lento-kemvi-sp21ct3.pages.dev^
 ||ranchimallsuiwallet.pages.dev^
-||randevulariniz.click^
 ||ranimorto-velunirex.pages.dev^
 ||ranixo-biz-senvix-12260.pages.dev^
 ||ranvex-jiltor-biz-salvon-kinter-sp12ct12.pages.dev^
@@ -46234,6 +46247,7 @@
 ||reeloadn.pages.dev^
 ||referees-handballbelgium.be^
 ||refphototan.dpdns.org^
+||refund-blockdag.network^
 ||refund-kelpdao.info^
 ||refund-saldo-dana.pages.dev^
 ||reg-eigenlayerxyz.pages.dev^
@@ -48330,7 +48344,6 @@
 ||sharepointdocumentxzcfilesonpdfilespdfx.pages.dev^
 ||sharepointserver.pages.dev^
 ||sharethere.net^
-||sharingitonedrives.com^
 ||sharpoints-fillesdownlod-docsx.pages.dev^
 ||shift-exodus.pages.dev^
 ||shift-ledgre-eng.pages.dev^
@@ -53020,6 +53033,7 @@
 ||superbetin-girisyap.com^
 ||superbetin-grsleri2026.vip^
 ||superbetin-guncel2026.icu^
+||superbetin-guncelerisim.vip^
 ||superbetin2026giris.icu^
 ||superbetingiris-yeni.com^
 ||superbetingiris728.vip^
@@ -54193,6 +54207,7 @@
 ||tejegnaovld.ink^
 ||tejegnhpxco.fit^
 ||tejegnhpxco.wiki^
+||tejegnhpxco.work^
 ||tejegnpbxo.top^
 ||tejegnpbxo.wiki^
 ||tejegnqszuf.ink^
@@ -54305,6 +54320,7 @@
 ||tejeqtutbd.yachts^
 ||tejequantuml.wiki^
 ||tejevividgri.work^
+||tejevkwuzd.yachts^
 ||tejor-io-strt.pages.dev^
 ||tejrr-bridge-begin.pages.dev^
 ||teken168-official.pages.dev^
@@ -54404,11 +54420,13 @@
 ||telegrupsxx.pages.dev^
 ||telegxxsab.bond^
 ||telegxxsab.cyou^
+||telejunmyo.wiki^
 ||telekom-invoice-checker-it.pages.dev^
 ||telenor-mne-jxsul.icu^
 ||teleproogr.click^
 ||teleproogr.club^
 ||teleproogu.click^
+||teleproogu.club^
 ||teleproogu.help^
 ||teleproogu.shop^
 ||teleroxixw.beer^
@@ -54582,6 +54600,7 @@
 |testing-us-paypal.brycon.us^
 ||tevecoria.work^
 ||tevehyzel.top^
+||tevewavix.club^
 ||tew-whatsapp.com.cn^
 ||texolura-janorive.pages.dev^
 ||text-esl-org-fraud.cfd^
@@ -62209,6 +62228,7 @@
 ||verificationpage-seller.click^
 ||verificationpage.life^
 ||verificationpage.net^
+||verificationpage.shop^
 ||verificationpage3.shop^
 ||verificationpage3121.pro^
 |verificationpaypal.cotesud33.org^
@@ -62355,7 +62375,6 @@
 ||vieew-base-pro-cdn.pages.dev^
 ||vientofinoryx.pro^
 ||vietcombanks.cc^
-||viettel-internetwifi.com^
 ||viettel-sqvmlaes.rest^
 ||viettel-synergy.io.vn^
 ||viettelmobile.com.vn^
@@ -65805,7 +65824,6 @@
 ||xen5qorin.life^
 ||xen635qorin.life^
 ||xenavirqolim.digital^
-||xenavo.vu^
 ||xenavora-haven.pages.dev^
 ||xenavora-vault.pages.dev^
 ||xenavoruldex.pro^
@@ -66278,6 +66296,7 @@
 ||zoommeeting-inquire.pages.dev^
 ||zoommeeting-internet-protections.com^
 ||zoommeetinginvites.pages.dev^
+|zoommeetingupdate.nitlworld.com^
 ||zoommeetus.pages.dev^
 ||zoomus.online^
 ||zoomus.pages.dev^
