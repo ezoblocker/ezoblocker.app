@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, United States (us)
-# Domains: 97 | Updated: 2026-12-01
+# Domains: 103 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -20,6 +20,7 @@
 0.0.0.0 bedpage.cc
 0.0.0.0 bedpage.com
 0.0.0.0 bozeman.bonepage.com
+0.0.0.0 california.bonepage.com
 0.0.0.0 callgirlsnearyou.com
 0.0.0.0 casualencountersusvibe.com
 0.0.0.0 chatville.com
@@ -28,6 +29,7 @@
 0.0.0.0 cougarlife.dating
 0.0.0.0 denver.bonepage.com
 0.0.0.0 dialhookups.com
+0.0.0.0 dynahookup.com
 0.0.0.0 emeraldchat.com
 0.0.0.0 escortlistingsnearme.com
 0.0.0.0 fargo-moorhead.bonepage.com
@@ -54,6 +56,7 @@
 0.0.0.0 kibana.compactorstore.com
 0.0.0.0 killeen-temple-ft-hood.bonepage.com
 0.0.0.0 knoxville.bonepage.com
+0.0.0.0 lehigh-valley.bonepage.com
 0.0.0.0 listcrawler.app
 0.0.0.0 listcrawler.eu
 0.0.0.0 lushhookups.com
@@ -67,6 +70,7 @@
 0.0.0.0 pittsburgh.bonepage.com
 0.0.0.0 pointcasualencounters.com
 0.0.0.0 portland-me.bonepage.com
+0.0.0.0 providence.bonepage.com
 0.0.0.0 randomchat.social
 0.0.0.0 randomvideochat.me
 0.0.0.0 rapidcasualencounters.com
@@ -95,9 +99,11 @@
 0.0.0.0 tulsa.bonepage.com
 0.0.0.0 usasexguide.nl
 0.0.0.0 uscasualencounters.com
+0.0.0.0 velohookup.com
 0.0.0.0 velvethookups.com
 0.0.0.0 ventura-county.bonepage.com
 0.0.0.0 westcoastswingers.com
+0.0.0.0 western-ma.bonepage.com
 0.0.0.0 wichita.myescort.network
 0.0.0.0 yesbackpage.com
 0.0.0.0 zipcodeswingers.com

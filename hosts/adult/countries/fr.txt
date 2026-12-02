@@ -1,11 +1,12 @@
 # Title: EZOBLOCKER Adult, France (fr)
-# Domains: 47 | Updated: 2026-12-01
+# Domains: 48 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/fr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 0.0.0.0 absolutube.com
 0.0.0.0 bodyhouse.fr
+0.0.0.0 boudoir-nimois.com
 0.0.0.0 boutique-erotique.fr
 0.0.0.0 boutiqueduplaisir.fr
 0.0.0.0 calendrierdelavent.com

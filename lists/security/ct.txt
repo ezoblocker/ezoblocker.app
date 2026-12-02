@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 66,330 | Updated: 2026-12-01
+# Domains: 66,288 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -46245,6 +46245,7 @@ rawhatsapp-s188-bocil.xn--w9q67a.xn--rhqv96g
 *.reg-eigenlayerxyz.pages.dev
 *.reg-soniclabscom.pages.dev
 *.regain-scotiaca61.xyz
+*.regalkapitvale.store
 *.register-fstvlbrimo0.pages.dev
 *.register-phase3-firelight.xyz
 *.register-worldlibertyfinancialcom.pages.dev
@@ -47942,79 +47943,38 @@ security-usbank.coml-support.workers.dev
 *.seo-cartel-lil-00008.cfd
 *.seo-cartel-lil-00012.lol
 *.seo-cartel-lil-00017.cfd
-*.seo-cartel-lil-00024.lol
 *.seo-cartel-lil-00064.bond
 *.seo-cartel-lil-00072.lol
 *.seo-cartel-lil-00080.cfd
-*.seo-cartel-lil-00102.lol
-*.seo-cartel-lil-00116.cfd
-*.seo-cartel-lil-00119.cfd
 *.seo-cartel-lil-00121.bond
-*.seo-cartel-lil-00122.cfd
 *.seo-cartel-lil-00124.bond
-*.seo-cartel-lil-00128.cfd
 *.seo-cartel-lil-00129.lol
-*.seo-cartel-lil-00131.cfd
 *.seo-cartel-lil-00133.bond
-*.seo-cartel-lil-00135.lol
-*.seo-cartel-lil-00137.cfd
 *.seo-cartel-lil-00140.cfd
 *.seo-cartel-lil-00147.lol
-*.seo-cartel-lil-00149.cfd
-*.seo-cartel-lil-00150.lol
-*.seo-cartel-lil-00155.cfd
 *.seo-cartel-lil-00158.cfd
-*.seo-cartel-lil-00164.cfd
-*.seo-cartel-lil-00165.lol
 *.seo-cartel-lil-00166.bond
-*.seo-cartel-lil-00167.cfd
 *.seo-cartel-lil-00168.lol
 *.seo-cartel-lil-00169.bond
-*.seo-cartel-lil-00170.cfd
-*.seo-cartel-lil-00171.lol
 *.seo-cartel-lil-00172.bond
-*.seo-cartel-lil-00173.cfd
-*.seo-cartel-lil-00174.lol
 *.seo-cartel-lil-00175.bond
-*.seo-cartel-lil-00176.cfd
-*.seo-cartel-lil-00177.lol
 *.seo-cartel-lil-00178.bond
-*.seo-cartel-lil-00179.cfd
-*.seo-cartel-lil-00180.lol
 *.seo-cartel-lil-00181.bond
-*.seo-cartel-lil-00182.cfd
-*.seo-cartel-lil-00183.lol
 *.seo-cartel-lil-00184.bond
-*.seo-cartel-lil-00185.cfd
 *.seo-cartel-lil-00186.lol
 *.seo-cartel-lil-00187.bond
-*.seo-cartel-lil-00188.cfd
-*.seo-cartel-lil-00189.lol
 *.seo-cartel-lil-00190.bond
 *.seo-cartel-lil-00191.cfd
-*.seo-cartel-lil-00192.lol
 *.seo-cartel-lil-00193.bond
 *.seo-cartel-lil-00194.cfd
-*.seo-cartel-lil-00195.lol
 *.seo-cartel-lil-00196.bond
 *.seo-cartel-lil-00197.cfd
 *.seo-cartel-lil-00199.bond
 *.seo-cartel-lil-00200.cfd
-*.seo-cartel-lil-00201.lol
 *.seo-cartel-lil-00202.bond
-*.seo-cartel-lil-00203.cfd
 *.seo-cartel-lil-00205.bond
-*.seo-cartel-lil-00207.lol
 *.seo-cartel-lil-00208.bond
 *.seo-cartel-lil-00210.lol
-*.seo-cartel-lil-00216.lol
-*.seo-cartel-lil-00236.cfd
-*.seo-cartel-lil-00239.cfd
-*.seo-cartel-lil-00242.cfd
-*.seo-cartel-lil-00243.lol
-*.seo-cartel-lil-00245.cfd
-*.seo-cartel-lil-00248.cfd
-*.seo-cartel-lil-00249.lol
 *.seo-cartel-lil-00250.bond
 *.seo-exdus-wallet-web.pages.dev
 *.seo-gemini-login.pages.dev
@@ -53868,7 +53828,6 @@ svb-edl-abrechnung.device.service.q-sam.de
 *.swap-blockdag-network.pages.dev
 *.swapkapidexhex.pro
 *.swapraydium-wallet-en.pages.dev
-*.swaps-blockdag.network
 *.sweetrbx-com-free-robux.pages.dev
 *.swiftconnect-dapps.pages.dev
 *.swiftconnectdapp.pages.dev
@@ -54171,7 +54130,6 @@ teenfotzen-sexkontakte.teen-telefonsex.xyz
 *.tejegiaztl.fit
 *.tejegiaztl.ink
 *.tejegiaztl.wiki
-*.tejegimwpn.work
 *.tejegirxdu.work
 *.tejegiufqpn.click
 *.tejegiufqpn.fit

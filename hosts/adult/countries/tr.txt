@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Türkiye (tr)
-# Domains: 701 | Updated: 2026-12-01
+# Domains: 703 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -246,6 +246,7 @@
 0.0.0.0 escortlar326.xyz
 0.0.0.0 escortlar432.xyz
 0.0.0.0 escortlar44.xyz
+0.0.0.0 escortlar455.xyz
 0.0.0.0 escortlar69.xyz
 0.0.0.0 escortnews.info
 0.0.0.0 escortsargentina.info
@@ -658,6 +659,7 @@
 0.0.0.0 uzuk.org
 0.0.0.0 v2olntq0.nettoyagereunion.re
 0.0.0.0 vanescort.baby
+0.0.0.0 vescortravel.com
 0.0.0.0 vetusti.com
 0.0.0.0 violetboutique.net
 0.0.0.0 vip-escorts.co.uk

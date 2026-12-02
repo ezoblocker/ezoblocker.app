@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 571 | Updated: 2026-12-01
+# Domains: 590 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -37,7 +37,9 @@ beinsports.satellite-tv.tv
 british.milarch.org
 browse.tonton.com.my
 *.buffstreams-live.online
+*.buffstreams-live.xyz
 *.buffstreams.ch
+*.buffstreams.support
 *.buffstreams24.org
 *.buffstreamsapp.com
 *.buffstreamz.fun
@@ -49,14 +51,17 @@ business.sky.at
 *.cakhia5.com
 *.cakhia6tv.tv
 *.cakhiadoday.com
+*.cakhiatv.bot
 *.cakhiatv.college
 *.cakhiatv.fit
 *.cakhiatv.money
 *.cakhiatvc.group
 *.cakhiatvhh.tv
+*.cakhiatvnk.com
 *.cakhiavip.life
 *.cakhiaxb.cc
 *.cakhiaxs.tv
+*.cakhiaxv.cc
 *.cakhiazbm.tv
 *.cakhiazbp.tv
 *.cakhiazcw.tv
@@ -76,6 +81,7 @@ clare.gaa.ie
 *.crackstreams1.cx
 *.crackstreamsmax.site
 *.crackstreamstv.my
+*.crackstreamsv.com
 *.crazykoora.online
 *.cricfree.beer
 *.crichd.lol
@@ -209,6 +215,7 @@ kooora.misrlinks.com
 *.koora4stream.site
 *.koora4u.club
 *.koora4uyt.blogspot.com
+*.kooraa4kooraa.com
 *.kooraforus.blogspot.com
 *.kooragoal.beer
 *.kooral.top
@@ -336,7 +343,10 @@ pirlotv-futbol-en-vivo-directo.apps112.com
 *.rojadirecta.cash
 *.rojadirecta.cloud
 *.rojadirecta.com.co
+*.rojadirecta.here
 *.rojadirectaatv.hair
+*.rojadirectaenhd.run
+*.rojadirectaes.app
 *.rojadirectaes.cloud
 *.rojadirectafullhd.net
 *.rojadirectafulltv.org
@@ -348,11 +358,14 @@ pirlotv-futbol-en-vivo-directo.apps112.com
 *.rojadirectaonline.me
 *.rojadirectas.business
 *.rojadirectas.cc
+*.rojadirectas.live
 *.rojadirectatv.asia
 *.rojadirectatv.ceo
 *.rojadirectatv.city
 *.rojadirectatv.skin
+*.rojadirectatv.win
 *.rojadirectatvgo.net
+*.rojadirectatvhd.lat
 *.rojadirectatvmas.org
 *.rojadirectatvonline.click
 *.rojadirectatvonline.org
@@ -383,6 +396,7 @@ silsigan-toto-saiteu-jip.hogal.co.kr
 *.socolivei.cc
 *.socolivept.top
 *.socolivet.cv
+*.socolivetv.mov
 *.socolivetvz.top
 *.socolivev.co
 *.socolivez.cv
@@ -420,6 +434,7 @@ start.sportdigital.de
 *.streameast24.online
 *.streameastapp.club
 *.streameastbost.top
+*.streameastfire.co
 *.streameasti.site
 *.streameastis.cfd
 *.streameastis.live
@@ -506,9 +521,11 @@ tipperary.gaa.ie
 *.totalsportsman.com
 tour.gra.uk.com
 trace.icheck.vn
+*.truc-tiep-bongda-socolive.quest
 *.truc-tiep-socolive.lol
 *.tructiep90phuttv.club
 *.ttbd-socolive.pro
+*.ttbd-socolive.wiki
 *.tufutbollibre.online
 tv.kleague.com
 tv.makeevka.com
@@ -535,7 +552,9 @@ www.smc.panevezys.lm.lt
 *.xoilac1.help
 *.xoilac3.cc
 *.xoilac365xb.cc
+*.xoilac365xe.cc
 *.xoilac5.top
+*.xoilac86xe.cc
 *.xoilaclivettbdad.tv
 *.xoilaclivettbds.tv
 *.xoilaclivettbdu.tv

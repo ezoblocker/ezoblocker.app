@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy
-! Domains: 1,409 | Updated: 2026-12-01
+! Domains: 1,438 | Updated: 2026-12-02
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -147,7 +147,9 @@
 |browse.tonton.com.my^
 ||btuga.pt^
 ||buffstreams-live.online^
+||buffstreams-live.xyz^
 ||buffstreams.ch^
+||buffstreams.support^
 ||buffstreams24.org^
 ||buffstreamsapp.com^
 ||buffstreamz.fun^
@@ -159,14 +161,17 @@
 ||cakhia5.com^
 ||cakhia6tv.tv^
 ||cakhiadoday.com^
+||cakhiatv.bot^
 ||cakhiatv.college^
 ||cakhiatv.fit^
 ||cakhiatv.money^
 ||cakhiatvc.group^
 ||cakhiatvhh.tv^
+||cakhiatvnk.com^
 ||cakhiavip.life^
 ||cakhiaxb.cc^
 ||cakhiaxs.tv^
+||cakhiaxv.cc^
 ||cakhiazbm.tv^
 ||cakhiazbp.tv^
 ||cakhiazcw.tv^
@@ -215,6 +220,7 @@
 ||crackstreams1.cx^
 ||crackstreamsmax.site^
 ||crackstreamstv.my^
+||crackstreamsv.com^
 ||cratosroyalbet-2026-girisiniz.com^
 ||crazykoora.online^
 ||cricfree.beer^
@@ -295,6 +301,7 @@
 ||duniafilm.cfd^
 ||dvdplay.courses^
 |edu.gebbs.com^
+||egybessstt.bond^
 ||egybesstt.asia^
 ||egybesstt.baby^
 ||egybesstt.bond^
@@ -580,6 +587,7 @@
 ||isaimini.spot^
 ||isaiminimoviesda.com^
 ||isaiminix.com^
+||ismyflixer.co^
 ||isportsurge.ws^
 ||istreameast.uno^
 ||istreameast.work^
@@ -649,6 +657,7 @@
 ||koora4stream.site^
 ||koora4u.club^
 ||koora4uyt.blogspot.com^
+||kooraa4kooraa.com^
 ||kooraforus.blogspot.com^
 ||kooragoal.beer^
 ||kooral.top^
@@ -825,6 +834,9 @@
 ||mycima.watch^
 ||mycimaa.cc^
 ||myflixer.com.co^
+||myflixerfree.cc^
+||myflixerfree.online^
+||myflixerhd.io^
 ||myflixertv.io^
 ||myflixertv.pw^
 ||mynetnaija.ng^
@@ -896,6 +908,7 @@
 ||pelisplus3.town^
 ||pelisplus4k.online^
 ||pelisplusapkmax.com^
+||pelispluses.lat^
 ||pelisplush.net^
 ||pelisplushd.mx^
 ||pelisplushd.one^
@@ -999,9 +1012,12 @@
 ||redecanais.in^
 ||redecanais.locker^
 ||redecanais.red^
+||redecanais.sk^
 ||redecanais.solutions^
 ||redecanais4k.my^
+||redecanaisby.my^
 ||redecanaisfhd.my^
+||redecanaishd.diy^
 ||redecanaishd.gay^
 ||redecanaishd.help^
 ||redecanaishd.press^
@@ -1010,6 +1026,7 @@
 ||redecanaisoficial.cc^
 ||redecanaisrc.baby^
 ||redecanaisrc.sale^
+||redecanaissh.biz^
 |refer.yasso.com^
 ||repelis.casa^
 ||repelis.mom^
@@ -1038,7 +1055,10 @@
 ||rojadirecta.cash^
 ||rojadirecta.cloud^
 ||rojadirecta.com.co^
+||rojadirecta.here^
 ||rojadirectaatv.hair^
+||rojadirectaenhd.run^
+||rojadirectaes.app^
 ||rojadirectaes.cloud^
 ||rojadirectafullhd.net^
 ||rojadirectafulltv.org^
@@ -1050,11 +1070,14 @@
 ||rojadirectaonline.me^
 ||rojadirectas.business^
 ||rojadirectas.cc^
+||rojadirectas.live^
 ||rojadirectatv.asia^
 ||rojadirectatv.ceo^
 ||rojadirectatv.city^
 ||rojadirectatv.skin^
+||rojadirectatv.win^
 ||rojadirectatvgo.net^
+||rojadirectatvhd.lat^
 ||rojadirectatvmas.org^
 ||rojadirectatvonline.click^
 ||rojadirectatvonline.org^
@@ -1111,6 +1134,7 @@
 ||socolivei.cc^
 ||socolivept.top^
 ||socolivet.cv^
+||socolivetv.mov^
 ||socolivetvz.top^
 ||socolivev.co^
 ||socolivez.cv^
@@ -1154,6 +1178,7 @@
 ||streameast24.online^
 ||streameastapp.club^
 ||streameastbost.top^
+||streameastfire.co^
 ||streameasti.site^
 ||streameastis.cfd^
 ||streameastis.live^
@@ -1268,9 +1293,11 @@
 |trace.icheck.vn^
 ||trdiziizle.tv^
 |tributario.piracicaba.sp.gov.br^
+||truc-tiep-bongda-socolive.quest^
 ||truc-tiep-socolive.lol^
 ||tructiep90phuttv.club^
 ||ttbd-socolive.pro^
+||ttbd-socolive.wiki^
 ||tufutbollibre.online^
 ||tugaiptv.com^
 ||tugaiptvbest.net^
@@ -1365,7 +1392,9 @@
 ||xoilac1.help^
 ||xoilac3.cc^
 ||xoilac365xb.cc^
+||xoilac365xe.cc^
 ||xoilac5.top^
+||xoilac86xe.cc^
 ||xoilaclivettbdad.tv^
 ||xoilaclivettbds.tv^
 ||xoilaclivettbdu.tv^

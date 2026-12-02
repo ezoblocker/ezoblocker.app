@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Argentina (ar)
-# Domains: 24 | Updated: 2026-12-01
+# Domains: 25 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/ar.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -17,6 +17,7 @@ gwy.contdocagi.blog
 *.pelisplus-3.lat
 *.pelisplus-tv.lat
 *.pelisplus.company
+*.pelispluses.lat
 *.pelisplushd.rip
 *.pelisplushd.xin
 *.repelisplus.autos

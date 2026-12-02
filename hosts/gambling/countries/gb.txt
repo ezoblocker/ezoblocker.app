@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United Kingdom (gb)
-# Domains: 89 | Updated: 2026-12-01
+# Domains: 94 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -33,6 +33,7 @@
 0.0.0.0 deckingimport.co.uk
 0.0.0.0 dtsa.org.uk
 0.0.0.0 easthopecaravanandcamping.co.uk
+0.0.0.0 economicsrevision.co.uk
 0.0.0.0 elanlaserclinics.co.uk
 0.0.0.0 emdads.iphasetech.com
 0.0.0.0 enzo-aesthetic.co.uk
@@ -43,6 +44,7 @@
 0.0.0.0 hozchip.org.uk
 0.0.0.0 immersionvr.co.uk
 0.0.0.0 j27accountants.co.uk
+0.0.0.0 joebangles.co.uk
 0.0.0.0 lolfoundation.co.uk
 0.0.0.0 makenobones.co.uk
 0.0.0.0 masterfitterchallenge.co.uk
@@ -56,6 +58,7 @@
 0.0.0.0 newgamstopgames.org
 0.0.0.0 newhansongrangeholidays.co.uk
 0.0.0.0 nodepositoffers.co.uk
+0.0.0.0 nogamestopukcasino.net
 0.0.0.0 non-gamstopcasinos.net
 0.0.0.0 nongamestop.ing
 0.0.0.0 nongamstop-casino.uk
@@ -64,11 +67,13 @@
 0.0.0.0 normantewfamilyhistory.org.uk
 0.0.0.0 notongamstopcasinos.co
 0.0.0.0 opx.co.uk
+0.0.0.0 oxideneutrino.co.uk
 0.0.0.0 paramountzone.com
 0.0.0.0 piotrbuildinganddecorations.co.uk
 0.0.0.0 premiervend.co.uk
 0.0.0.0 prideinlabour.org.uk
 0.0.0.0 reginalddhunter.co.uk
+0.0.0.0 retrofitreimagined.uk
 0.0.0.0 richardhawleyforum.co.uk
 0.0.0.0 rtscenic.co.uk
 0.0.0.0 shamianatakeaway.co.uk

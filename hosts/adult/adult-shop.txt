@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, adult shops
-# Domains: 1,237 | Updated: 2026-12-01
+# Domains: 1,240 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/adult-shop.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -129,6 +129,7 @@
 0.0.0.0 boozyshop.be
 0.0.0.0 boozyshop.nl
 0.0.0.0 bornovashop.com
+0.0.0.0 boudoir-nimois.com
 0.0.0.0 bousens.com
 0.0.0.0 boutique-bizarre.de
 0.0.0.0 boutique-erotique.fr
@@ -768,6 +769,7 @@
 0.0.0.0 pinkboxshop.com
 0.0.0.0 pinkcherrywholesale.ca
 0.0.0.0 pinktokyo.co.jp
+0.0.0.0 platanomelon.com
 0.0.0.0 platanomelon.com.co
 0.0.0.0 play-with-me.ch
 0.0.0.0 playblue.com
@@ -1148,6 +1150,7 @@
 0.0.0.0 trustedshops.at
 0.0.0.0 trustedshops.it
 0.0.0.0 trustedshops.nl
+0.0.0.0 tsecrets.com.br
 0.0.0.0 tsmayorista.com.ar
 0.0.0.0 tudeseosexshop.com
 0.0.0.0 tulipan.pl

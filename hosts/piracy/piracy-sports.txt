@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 571 | Updated: 2026-12-01
+# Domains: 590 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -37,7 +37,9 @@
 0.0.0.0 british.milarch.org
 0.0.0.0 browse.tonton.com.my
 0.0.0.0 buffstreams-live.online
+0.0.0.0 buffstreams-live.xyz
 0.0.0.0 buffstreams.ch
+0.0.0.0 buffstreams.support
 0.0.0.0 buffstreams24.org
 0.0.0.0 buffstreamsapp.com
 0.0.0.0 buffstreamz.fun
@@ -49,14 +51,17 @@
 0.0.0.0 cakhia5.com
 0.0.0.0 cakhia6tv.tv
 0.0.0.0 cakhiadoday.com
+0.0.0.0 cakhiatv.bot
 0.0.0.0 cakhiatv.college
 0.0.0.0 cakhiatv.fit
 0.0.0.0 cakhiatv.money
 0.0.0.0 cakhiatvc.group
 0.0.0.0 cakhiatvhh.tv
+0.0.0.0 cakhiatvnk.com
 0.0.0.0 cakhiavip.life
 0.0.0.0 cakhiaxb.cc
 0.0.0.0 cakhiaxs.tv
+0.0.0.0 cakhiaxv.cc
 0.0.0.0 cakhiazbm.tv
 0.0.0.0 cakhiazbp.tv
 0.0.0.0 cakhiazcw.tv
@@ -76,6 +81,7 @@
 0.0.0.0 crackstreams1.cx
 0.0.0.0 crackstreamsmax.site
 0.0.0.0 crackstreamstv.my
+0.0.0.0 crackstreamsv.com
 0.0.0.0 crazykoora.online
 0.0.0.0 cricfree.beer
 0.0.0.0 crichd.lol
@@ -209,6 +215,7 @@
 0.0.0.0 koora4stream.site
 0.0.0.0 koora4u.club
 0.0.0.0 koora4uyt.blogspot.com
+0.0.0.0 kooraa4kooraa.com
 0.0.0.0 kooraforus.blogspot.com
 0.0.0.0 kooragoal.beer
 0.0.0.0 kooral.top
@@ -336,7 +343,10 @@
 0.0.0.0 rojadirecta.cash
 0.0.0.0 rojadirecta.cloud
 0.0.0.0 rojadirecta.com.co
+0.0.0.0 rojadirecta.here
 0.0.0.0 rojadirectaatv.hair
+0.0.0.0 rojadirectaenhd.run
+0.0.0.0 rojadirectaes.app
 0.0.0.0 rojadirectaes.cloud
 0.0.0.0 rojadirectafullhd.net
 0.0.0.0 rojadirectafulltv.org
@@ -348,11 +358,14 @@
 0.0.0.0 rojadirectaonline.me
 0.0.0.0 rojadirectas.business
 0.0.0.0 rojadirectas.cc
+0.0.0.0 rojadirectas.live
 0.0.0.0 rojadirectatv.asia
 0.0.0.0 rojadirectatv.ceo
 0.0.0.0 rojadirectatv.city
 0.0.0.0 rojadirectatv.skin
+0.0.0.0 rojadirectatv.win
 0.0.0.0 rojadirectatvgo.net
+0.0.0.0 rojadirectatvhd.lat
 0.0.0.0 rojadirectatvmas.org
 0.0.0.0 rojadirectatvonline.click
 0.0.0.0 rojadirectatvonline.org
@@ -383,6 +396,7 @@
 0.0.0.0 socolivei.cc
 0.0.0.0 socolivept.top
 0.0.0.0 socolivet.cv
+0.0.0.0 socolivetv.mov
 0.0.0.0 socolivetvz.top
 0.0.0.0 socolivev.co
 0.0.0.0 socolivez.cv
@@ -420,6 +434,7 @@
 0.0.0.0 streameast24.online
 0.0.0.0 streameastapp.club
 0.0.0.0 streameastbost.top
+0.0.0.0 streameastfire.co
 0.0.0.0 streameasti.site
 0.0.0.0 streameastis.cfd
 0.0.0.0 streameastis.live
@@ -506,9 +521,11 @@
 0.0.0.0 totalsportsman.com
 0.0.0.0 tour.gra.uk.com
 0.0.0.0 trace.icheck.vn
+0.0.0.0 truc-tiep-bongda-socolive.quest
 0.0.0.0 truc-tiep-socolive.lol
 0.0.0.0 tructiep90phuttv.club
 0.0.0.0 ttbd-socolive.pro
+0.0.0.0 ttbd-socolive.wiki
 0.0.0.0 tufutbollibre.online
 0.0.0.0 tv.kleague.com
 0.0.0.0 tv.makeevka.com
@@ -535,7 +552,9 @@
 0.0.0.0 xoilac1.help
 0.0.0.0 xoilac3.cc
 0.0.0.0 xoilac365xb.cc
+0.0.0.0 xoilac365xe.cc
 0.0.0.0 xoilac5.top
+0.0.0.0 xoilac86xe.cc
 0.0.0.0 xoilaclivettbdad.tv
 0.0.0.0 xoilaclivettbds.tv
 0.0.0.0 xoilaclivettbdu.tv

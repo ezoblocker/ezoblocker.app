@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, United States (us)
-# Domains: 44 | Updated: 2026-12-01
+# Domains: 45 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -44,6 +44,7 @@
 0.0.0.0 stcamsjapan.com
 0.0.0.0 stripunion.com
 0.0.0.0 tokenhandbook.com
+0.0.0.0 toplisttube.com
 0.0.0.0 toynk.com
 0.0.0.0 useprivly.com
 0.0.0.0 x1z3.asacasa.eu

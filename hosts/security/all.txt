@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 66,341 | Updated: 2026-12-01
+# Domains: 66,299 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -46253,6 +46253,7 @@
 0.0.0.0 reg-eigenlayerxyz.pages.dev
 0.0.0.0 reg-soniclabscom.pages.dev
 0.0.0.0 regain-scotiaca61.xyz
+0.0.0.0 regalkapitvale.store
 0.0.0.0 register-fstvlbrimo0.pages.dev
 0.0.0.0 register-phase3-firelight.xyz
 0.0.0.0 register-worldlibertyfinancialcom.pages.dev
@@ -47950,79 +47951,38 @@
 0.0.0.0 seo-cartel-lil-00008.cfd
 0.0.0.0 seo-cartel-lil-00012.lol
 0.0.0.0 seo-cartel-lil-00017.cfd
-0.0.0.0 seo-cartel-lil-00024.lol
 0.0.0.0 seo-cartel-lil-00064.bond
 0.0.0.0 seo-cartel-lil-00072.lol
 0.0.0.0 seo-cartel-lil-00080.cfd
-0.0.0.0 seo-cartel-lil-00102.lol
-0.0.0.0 seo-cartel-lil-00116.cfd
-0.0.0.0 seo-cartel-lil-00119.cfd
 0.0.0.0 seo-cartel-lil-00121.bond
-0.0.0.0 seo-cartel-lil-00122.cfd
 0.0.0.0 seo-cartel-lil-00124.bond
-0.0.0.0 seo-cartel-lil-00128.cfd
 0.0.0.0 seo-cartel-lil-00129.lol
-0.0.0.0 seo-cartel-lil-00131.cfd
 0.0.0.0 seo-cartel-lil-00133.bond
-0.0.0.0 seo-cartel-lil-00135.lol
-0.0.0.0 seo-cartel-lil-00137.cfd
 0.0.0.0 seo-cartel-lil-00140.cfd
 0.0.0.0 seo-cartel-lil-00147.lol
-0.0.0.0 seo-cartel-lil-00149.cfd
-0.0.0.0 seo-cartel-lil-00150.lol
-0.0.0.0 seo-cartel-lil-00155.cfd
 0.0.0.0 seo-cartel-lil-00158.cfd
-0.0.0.0 seo-cartel-lil-00164.cfd
-0.0.0.0 seo-cartel-lil-00165.lol
 0.0.0.0 seo-cartel-lil-00166.bond
-0.0.0.0 seo-cartel-lil-00167.cfd
 0.0.0.0 seo-cartel-lil-00168.lol
 0.0.0.0 seo-cartel-lil-00169.bond
-0.0.0.0 seo-cartel-lil-00170.cfd
-0.0.0.0 seo-cartel-lil-00171.lol
 0.0.0.0 seo-cartel-lil-00172.bond
-0.0.0.0 seo-cartel-lil-00173.cfd
-0.0.0.0 seo-cartel-lil-00174.lol
 0.0.0.0 seo-cartel-lil-00175.bond
-0.0.0.0 seo-cartel-lil-00176.cfd
-0.0.0.0 seo-cartel-lil-00177.lol
 0.0.0.0 seo-cartel-lil-00178.bond
-0.0.0.0 seo-cartel-lil-00179.cfd
-0.0.0.0 seo-cartel-lil-00180.lol
 0.0.0.0 seo-cartel-lil-00181.bond
-0.0.0.0 seo-cartel-lil-00182.cfd
-0.0.0.0 seo-cartel-lil-00183.lol
 0.0.0.0 seo-cartel-lil-00184.bond
-0.0.0.0 seo-cartel-lil-00185.cfd
 0.0.0.0 seo-cartel-lil-00186.lol
 0.0.0.0 seo-cartel-lil-00187.bond
-0.0.0.0 seo-cartel-lil-00188.cfd
-0.0.0.0 seo-cartel-lil-00189.lol
 0.0.0.0 seo-cartel-lil-00190.bond
 0.0.0.0 seo-cartel-lil-00191.cfd
-0.0.0.0 seo-cartel-lil-00192.lol
 0.0.0.0 seo-cartel-lil-00193.bond
 0.0.0.0 seo-cartel-lil-00194.cfd
-0.0.0.0 seo-cartel-lil-00195.lol
 0.0.0.0 seo-cartel-lil-00196.bond
 0.0.0.0 seo-cartel-lil-00197.cfd
 0.0.0.0 seo-cartel-lil-00199.bond
 0.0.0.0 seo-cartel-lil-00200.cfd
-0.0.0.0 seo-cartel-lil-00201.lol
 0.0.0.0 seo-cartel-lil-00202.bond
-0.0.0.0 seo-cartel-lil-00203.cfd
 0.0.0.0 seo-cartel-lil-00205.bond
-0.0.0.0 seo-cartel-lil-00207.lol
 0.0.0.0 seo-cartel-lil-00208.bond
 0.0.0.0 seo-cartel-lil-00210.lol
-0.0.0.0 seo-cartel-lil-00216.lol
-0.0.0.0 seo-cartel-lil-00236.cfd
-0.0.0.0 seo-cartel-lil-00239.cfd
-0.0.0.0 seo-cartel-lil-00242.cfd
-0.0.0.0 seo-cartel-lil-00243.lol
-0.0.0.0 seo-cartel-lil-00245.cfd
-0.0.0.0 seo-cartel-lil-00248.cfd
-0.0.0.0 seo-cartel-lil-00249.lol
 0.0.0.0 seo-cartel-lil-00250.bond
 0.0.0.0 seo-exdus-wallet-web.pages.dev
 0.0.0.0 seo-gemini-login.pages.dev
@@ -53879,7 +53839,6 @@
 0.0.0.0 swap-blockdag-network.pages.dev
 0.0.0.0 swapkapidexhex.pro
 0.0.0.0 swapraydium-wallet-en.pages.dev
-0.0.0.0 swaps-blockdag.network
 0.0.0.0 sweetrbx-com-free-robux.pages.dev
 0.0.0.0 swiftconnect-dapps.pages.dev
 0.0.0.0 swiftconnectdapp.pages.dev
@@ -54182,7 +54141,6 @@
 0.0.0.0 tejegiaztl.fit
 0.0.0.0 tejegiaztl.ink
 0.0.0.0 tejegiaztl.wiki
-0.0.0.0 tejegimwpn.work
 0.0.0.0 tejegirxdu.work
 0.0.0.0 tejegiufqpn.click
 0.0.0.0 tejegiufqpn.fit
