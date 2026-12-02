@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 587 | Updated: 2026-12-02
+# Domains: 586 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -444,7 +444,6 @@
 0.0.0.0 provenpixel.com
 0.0.0.0 public.sonatalocal.com
 0.0.0.0 pubsmart-prebid.attekmi.co
-0.0.0.0 px-us-e.floxis.tech
 0.0.0.0 qwarry.co
 0.0.0.0 raaslab.tech
 0.0.0.0 radiantfusion-prebid.attekmi.co

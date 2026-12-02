@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, adult shops
-# Domains: 1,240 | Updated: 2026-12-02
+# Domains: 1,242 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/adult-shop.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -14,6 +14,7 @@
 0.0.0.0 24-horas.mx
 0.0.0.0 3fxgnz.sariopal.blog
 0.0.0.0 444shop.com.tr
+0.0.0.0 50nuances.ca
 0.0.0.0 69sexline.com.br
 0.0.0.0 69shop.cz
 0.0.0.0 8989usagiya.co.jp
@@ -73,6 +74,7 @@
 0.0.0.0 arzumshop.com.tr
 0.0.0.0 asexshop.gr
 0.0.0.0 askari-jagd.at
+0.0.0.0 askerotikshop.com.tr
 0.0.0.0 asosloja.com.br
 0.0.0.0 at-usagiya.com
 0.0.0.0 atacado.com
