@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult, Türkiye (tr)
-! Domains: 703 | Updated: 2026-12-02
+! Domains: 705 | Updated: 2026-12-02
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/tr.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -234,6 +234,7 @@
 ||escburda.com^
 ||escort-bayan.com^
 ||escortair.xyz^
+||escortbatumi.net^
 ||escortbayanlar.pro^
 ||escortbursam.com^
 ||escortgoruklede.com^
@@ -248,6 +249,7 @@
 ||escortlar44.xyz^
 ||escortlar455.xyz^
 ||escortlar69.xyz^
+||escortmescort.com^
 ||escortnews.info^
 ||escortsargentina.info^
 ||escortsdates.com^

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 66,299 | Updated: 2026-12-02
+# Domains: 66,293 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -18359,6 +18359,7 @@
 0.0.0.0 fed-uphold--login.pages.dev
 0.0.0.0 fedex-americanexpress.ph
 0.0.0.0 fedex-applesupport-secure.com.ph
+0.0.0.0 fedex-courier.com
 0.0.0.0 fedex-delivery-tracking.aiianc.com
 0.0.0.0 fedex-f.com
 0.0.0.0 fedex-stgus-etr.pelesys.com
@@ -27755,7 +27756,6 @@
 0.0.0.0 jovarith-vault.pages.dev
 0.0.0.0 jpmorgansupportchat.com
 0.0.0.0 jqx-w-hatsapp.hl.cn
-0.0.0.0 jr-whatapp.com.cn
 0.0.0.0 js-3-zalando-bfs.pages.dev
 0.0.0.0 js-ledgercom-en.pages.dev
 0.0.0.0 js-whatapp.hl.cn
@@ -47946,14 +47946,12 @@
 0.0.0.0 seo-cartel-94.online
 0.0.0.0 seo-cartel-lil-00001.bond
 0.0.0.0 seo-cartel-lil-00003.lol
-0.0.0.0 seo-cartel-lil-00005.cfd
 0.0.0.0 seo-cartel-lil-00007.bond
 0.0.0.0 seo-cartel-lil-00008.cfd
 0.0.0.0 seo-cartel-lil-00012.lol
 0.0.0.0 seo-cartel-lil-00017.cfd
 0.0.0.0 seo-cartel-lil-00064.bond
 0.0.0.0 seo-cartel-lil-00072.lol
-0.0.0.0 seo-cartel-lil-00080.cfd
 0.0.0.0 seo-cartel-lil-00121.bond
 0.0.0.0 seo-cartel-lil-00124.bond
 0.0.0.0 seo-cartel-lil-00129.lol
@@ -47978,7 +47976,6 @@
 0.0.0.0 seo-cartel-lil-00196.bond
 0.0.0.0 seo-cartel-lil-00197.cfd
 0.0.0.0 seo-cartel-lil-00199.bond
-0.0.0.0 seo-cartel-lil-00200.cfd
 0.0.0.0 seo-cartel-lil-00202.bond
 0.0.0.0 seo-cartel-lil-00205.bond
 0.0.0.0 seo-cartel-lil-00208.bond
@@ -52966,7 +52963,6 @@
 0.0.0.0 suiwalletsolve.pages.dev
 0.0.0.0 sul-whatapp.com.cn
 0.0.0.0 sumigawngrobloxid.pages.dev
-0.0.0.0 summary-appleid.com
 0.0.0.0 summer-xrp.com
 0.0.0.0 summerrobloxid.pages.dev
 0.0.0.0 summit-haven-1qo.pages.dev
@@ -54276,7 +54272,6 @@
 0.0.0.0 tejenebulace.work
 0.0.0.0 tejenexuspoi.help
 0.0.0.0 tejeqtutbd.yachts
-0.0.0.0 tejequantuml.wiki
 0.0.0.0 tejevividgri.work
 0.0.0.0 tejevkwuzd.yachts
 0.0.0.0 tejor-io-strt.pages.dev
@@ -54713,7 +54708,6 @@
 0.0.0.0 thuvouca.biz.id
 0.0.0.0 thylorin20-1haven.pages.dev
 0.0.0.0 thylorin20-1vault.pages.dev
-0.0.0.0 ticket-appleid.com
 0.0.0.0 ticket.xn--trkcell-n2a.com
 0.0.0.0 ticketnjji.com
 0.0.0.0 ticketsklpetronas.com

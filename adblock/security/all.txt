@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 66,299 | Updated: 2026-12-02
+! Domains: 66,293 | Updated: 2026-12-02
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -18359,6 +18359,7 @@
 ||fed-uphold--login.pages.dev^
 ||fedex-americanexpress.ph^
 ||fedex-applesupport-secure.com.ph^
+||fedex-courier.com^
 |fedex-delivery-tracking.aiianc.com^
 ||fedex-f.com^
 |fedex-stgus-etr.pelesys.com^
@@ -27755,7 +27756,6 @@
 ||jovarith-vault.pages.dev^
 ||jpmorgansupportchat.com^
 ||jqx-w-hatsapp.hl.cn^
-||jr-whatapp.com.cn^
 ||js-3-zalando-bfs.pages.dev^
 ||js-ledgercom-en.pages.dev^
 ||js-whatapp.hl.cn^
@@ -47946,14 +47946,12 @@
 ||seo-cartel-94.online^
 ||seo-cartel-lil-00001.bond^
 ||seo-cartel-lil-00003.lol^
-||seo-cartel-lil-00005.cfd^
 ||seo-cartel-lil-00007.bond^
 ||seo-cartel-lil-00008.cfd^
 ||seo-cartel-lil-00012.lol^
 ||seo-cartel-lil-00017.cfd^
 ||seo-cartel-lil-00064.bond^
 ||seo-cartel-lil-00072.lol^
-||seo-cartel-lil-00080.cfd^
 ||seo-cartel-lil-00121.bond^
 ||seo-cartel-lil-00124.bond^
 ||seo-cartel-lil-00129.lol^
@@ -47978,7 +47976,6 @@
 ||seo-cartel-lil-00196.bond^
 ||seo-cartel-lil-00197.cfd^
 ||seo-cartel-lil-00199.bond^
-||seo-cartel-lil-00200.cfd^
 ||seo-cartel-lil-00202.bond^
 ||seo-cartel-lil-00205.bond^
 ||seo-cartel-lil-00208.bond^
@@ -52966,7 +52963,6 @@
 ||suiwalletsolve.pages.dev^
 ||sul-whatapp.com.cn^
 ||sumigawngrobloxid.pages.dev^
-||summary-appleid.com^
 ||summer-xrp.com^
 ||summerrobloxid.pages.dev^
 ||summit-haven-1qo.pages.dev^
@@ -54276,7 +54272,6 @@
 ||tejenebulace.work^
 ||tejenexuspoi.help^
 ||tejeqtutbd.yachts^
-||tejequantuml.wiki^
 ||tejevividgri.work^
 ||tejevkwuzd.yachts^
 ||tejor-io-strt.pages.dev^
@@ -54713,7 +54708,6 @@
 ||thuvouca.biz.id^
 ||thylorin20-1haven.pages.dev^
 ||thylorin20-1vault.pages.dev^
-||ticket-appleid.com^
 |ticket.xn--trkcell-n2a.com^
 ||ticketnjji.com^
 ||ticketsklpetronas.com^

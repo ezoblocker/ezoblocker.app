@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult, Vietnam (vn)
-! Domains: 173 | Updated: 2026-12-02
+! Domains: 174 | Updated: 2026-12-02
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/vn.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -109,6 +109,7 @@
 ||qmhsexza.net^
 ||qmhsexzd.net^
 ||qmhsexze.net^
+||qmhsexzg.com^
 ||qmhsexzq.com^
 ||rungrung.vn^
 |s1.sexheo.blog^
