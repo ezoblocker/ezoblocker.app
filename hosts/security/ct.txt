@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 64,885 | Updated: 2026-12-02
+# Domains: 64,882 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -91,7 +91,6 @@
 0.0.0.0 18tiktokapk.com
 0.0.0.0 19-join-free-acses.pages.dev
 0.0.0.0 1cinbase01gxv7gadoxcworksc.pages.dev
-0.0.0.0 1dposhmark-verify.icu
 0.0.0.0 1e4dc380-b7ce-43a1-a94d-3b36920aacc1-netflix-clone.pages.dev
 0.0.0.0 1instagram-login-verify-authenticate-update.com.ph
 0.0.0.0 1instagramverificationloginhelplinenumberonline.ph
@@ -40242,7 +40241,6 @@
 0.0.0.0 nuo-ledgr-starts.pages.dev
 0.0.0.0 nurivalex-hopumatre.pages.dev
 0.0.0.0 nuvexa-bridgeapp.pages.dev
-0.0.0.0 nwe-whatapp.com.cn
 0.0.0.0 nxb-w-hatsapp.hl.cn
 0.0.0.0 nxf-w-hatsapp.hl.cn
 0.0.0.0 nxq-whatsapp.com.cn
@@ -45234,7 +45232,6 @@
 0.0.0.0 recoverfacebookaccount.pages.dev
 0.0.0.0 recovery--coinbasechromextension.pages.dev
 0.0.0.0 recovery-google.support
-0.0.0.0 recoveryroblox.com
 0.0.0.0 rect-brigetrzor.pages.dev
 0.0.0.0 rectify-integratechangellykyc.pages.dev
 0.0.0.0 recuperer-compte-instagram.fr

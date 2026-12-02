@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 586 | Updated: 2026-12-02
+# Domains: 579 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -74,7 +74,6 @@
 0.0.0.0 adservice.google.com.cy
 0.0.0.0 adsrv.as
 0.0.0.0 adstudio-cdn.asklocala.com
-0.0.0.0 adsurge.com
 0.0.0.0 adtech-host2.com
 0.0.0.0 adtech-host3.com
 0.0.0.0 adtech-host4.com
@@ -155,7 +154,6 @@
 0.0.0.0 bidder.apester.com
 0.0.0.0 bidder.onomagic.com
 0.0.0.0 bidder.yaleo.com
-0.0.0.0 bids.ws
 0.0.0.0 bidsmind.pbsadverxo.com
 0.0.0.0 bidswitch.bidder.mediakeys.io
 0.0.0.0 bksnimages.com
@@ -208,7 +206,6 @@
 0.0.0.0 cdn.rvty.net
 0.0.0.0 cdn.wearevyde.com
 0.0.0.0 cdn3.rezonence.com
-0.0.0.0 cdn3.richaudience.com
 0.0.0.0 cdnwebcloud.com
 0.0.0.0 cdnyeah.com
 0.0.0.0 cds.connatix.com
@@ -282,8 +279,6 @@
 0.0.0.0 featuredstory.io
 0.0.0.0 featuretv.bid
 0.0.0.0 ferio.bid
-0.0.0.0 fixfun.pareci.net
-0.0.0.0 fixhkl.pareci.net
 0.0.0.0 fran.frvr.com
 0.0.0.0 g.ezoic.net
 0.0.0.0 gadsme.gg
@@ -380,7 +375,6 @@
 0.0.0.0 o.clickiocdn.com
 0.0.0.0 openmass.io
 0.0.0.0 optoutadserving.com
-0.0.0.0 ortb.richaudience.com
 0.0.0.0 ortb2.pubstar-ad.com
 0.0.0.0 p16-ttam-va.ibyteimg.com
 0.0.0.0 panxo-sys.com
@@ -485,7 +479,6 @@
 0.0.0.0 servedbyivo.com
 0.0.0.0 service.gnetrtb.com
 0.0.0.0 servicesadmedia.io
-0.0.0.0 snigelweb.com
 0.0.0.0 sniperimg4.com
 0.0.0.0 spirable.com
 0.0.0.0 spotlightingbrands.com

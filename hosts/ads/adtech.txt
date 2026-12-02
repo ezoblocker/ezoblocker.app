@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, adtech
-# Domains: 319 | Updated: 2026-12-02
+# Domains: 318 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/adtech.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -261,7 +261,6 @@
 0.0.0.0 serve.aderserve.com
 0.0.0.0 servedbyivo.com
 0.0.0.0 servicesadmedia.io
-0.0.0.0 snigelweb.com
 0.0.0.0 sniperimg4.com
 0.0.0.0 spirable.com
 0.0.0.0 spotlightingbrands.com

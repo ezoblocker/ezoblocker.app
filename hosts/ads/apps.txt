@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, apps
-# Domains: 38 | Updated: 2026-12-02
+# Domains: 35 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/apps.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7,7 +7,6 @@
 0.0.0.0 aa.unioneeu.com
 0.0.0.0 acquire.unity3dusercontent.com
 0.0.0.0 ads-api-svr.6677g.com
-0.0.0.0 adsurge.com
 0.0.0.0 adveradvertismentthebest.com
 0.0.0.0 api.aiadsapp.net
 0.0.0.0 audiomob.io
@@ -24,8 +23,6 @@
 0.0.0.0 eu.rtb.munimob123.com
 0.0.0.0 event-eu.ssp.taxssp.com
 0.0.0.0 event.ssp.taxssp.com
-0.0.0.0 fixfun.pareci.net
-0.0.0.0 fixhkl.pareci.net
 0.0.0.0 gateway-b.offerwall.unity3d.com
 0.0.0.0 gateway.prod.anzu-us.com
 0.0.0.0 gecko-pangle-sg.byteoversea.com

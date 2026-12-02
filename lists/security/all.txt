@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 64,896 | Updated: 2026-12-02
+# Domains: 64,893 | Updated: 2026-12-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -91,7 +91,6 @@
 *.18tiktokapk.com
 *.19-join-free-acses.pages.dev
 *.1cinbase01gxv7gadoxcworksc.pages.dev
-*.1dposhmark-verify.icu
 *.1e4dc380-b7ce-43a1-a94d-3b36920aacc1-netflix-clone.pages.dev
 *.1instagram-login-verify-authenticate-update.com.ph
 *.1instagramverificationloginhelplinenumberonline.ph
@@ -40248,7 +40247,6 @@ nsmtdwww-us-paypal.atlanticusholdingscorporation.us
 *.nuo-ledgr-starts.pages.dev
 *.nurivalex-hopumatre.pages.dev
 *.nuvexa-bridgeapp.pages.dev
-*.nwe-whatapp.com.cn
 *.nxb-w-hatsapp.hl.cn
 *.nxf-w-hatsapp.hl.cn
 *.nxq-whatsapp.com.cn
@@ -45242,7 +45240,6 @@ rawhatsapp-s188-bocil.xn--w9q67a.xn--rhqv96g
 *.recoverfacebookaccount.pages.dev
 *.recovery--coinbasechromextension.pages.dev
 *.recovery-google.support
-*.recoveryroblox.com
 *.rect-brigetrzor.pages.dev
 *.rectify-integratechangellykyc.pages.dev
 *.recuperer-compte-instagram.fr
