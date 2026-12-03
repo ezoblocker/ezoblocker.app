@@ -1,16 +1,12 @@
 # Title: EZOBLOCKER Adult, ct
-# Domains: 10 | Updated: 2026-12-03
+# Domains: 6 | Updated: 2026-12-03
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
-0.0.0.0 3hentai.app
 0.0.0.0 chentaichibrisbane.com
 0.0.0.0 hentai2read.app
 0.0.0.0 hentai88.app
-0.0.0.0 pornhd4k.app
 0.0.0.0 sexviet888.app
 0.0.0.0 sexygame.asia
-0.0.0.0 sexygame168.pages.dev
 0.0.0.0 sexygame1688.live
-0.0.0.0 sexygamenan.co

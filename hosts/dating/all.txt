@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,417 | Updated: 2026-12-03
+# Domains: 1,418 | Updated: 2026-12-03
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -426,6 +426,7 @@
 0.0.0.0 escortforumgr.com
 0.0.0.0 escortforumit.xxx
 0.0.0.0 escorthub.org
+0.0.0.0 escortlady-hamburg.com
 0.0.0.0 escortlistingsnearme.com
 0.0.0.0 escortmanila.com
 0.0.0.0 escortnews.be

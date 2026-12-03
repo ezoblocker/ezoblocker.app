@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, France (fr)
-# Domains: 63 | Updated: 2026-12-03
+# Domains: 62 | Updated: 2026-12-03
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/fr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -27,7 +27,6 @@ betwinner-connexion-3-rcd.animateur-esport.fr
 *.crocoslots.eu
 *.croupiers-en-direct.com
 *.duxcasino.ca
-*.duxcasino.rest
 *.extracasinoenfrance.shop
 *.eyelashpro.fr
 *.fr-lucky8.net
