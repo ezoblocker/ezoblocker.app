@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Germany (de)
-# Domains: 45 | Updated: 2026-12-02
+# Domains: 47 | Updated: 2026-12-03
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/de.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -24,6 +24,7 @@
 0.0.0.0 m2sport.it
 0.0.0.0 motobrixton.fr
 0.0.0.0 mysportwetten.de
+0.0.0.0 one-i-a.de
 0.0.0.0 online.nlb.de
 0.0.0.0 resabike.ch
 0.0.0.0 rollettocasinoit.com
@@ -44,6 +45,7 @@
 0.0.0.0 sportwettentippstennis.com
 0.0.0.0 topcasinobewertungen.de
 0.0.0.0 vegasplussecurity.com
+0.0.0.0 vetscene.de
 0.0.0.0 watami.eu
 0.0.0.0 wildzcasino-canada.com
 0.0.0.0 wildzcasinonorway.shop

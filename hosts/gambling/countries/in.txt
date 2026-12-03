@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, India (in)
-# Domains: 44 | Updated: 2026-12-02
+# Domains: 45 | Updated: 2026-12-03
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/in.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -48,3 +48,4 @@
 0.0.0.0 wazambabet-si.com
 0.0.0.0 world-777.site
 0.0.0.0 world777.now
+0.0.0.0 world777in.live

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 64,882 | Updated: 2026-12-02
+# Domains: 64,877 | Updated: 2026-12-03
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -17156,7 +17156,6 @@
 0.0.0.0 faceit-verify-cs.com
 0.0.0.0 facelessonroblox.pages.dev
 0.0.0.0 facetime-9ao.pages.dev
-0.0.0.0 faere-whatsapp.hl.cn
 0.0.0.0 fafsfasfs.pages.dev
 0.0.0.0 fag-doc-exodus-web3.pages.dev
 0.0.0.0 fage-io-trust.pages.dev
@@ -19990,7 +19989,6 @@
 0.0.0.0 group-whatsapp.pages.dev
 0.0.0.0 group-whatsappfree.pages.dev
 0.0.0.0 group-whtsapp-for-booking-xx.pages.dev
-0.0.0.0 groupes-telegram-sexe.fun
 0.0.0.0 groupwhatsapps.pages.dev
 0.0.0.0 grow-ledgr-comstart.pages.dev
 0.0.0.0 grow-live-ldgar-us.pages.dev
@@ -53126,9 +53124,7 @@
 0.0.0.0 teleglaz.pages.dev
 0.0.0.0 teleglivesokktem.xyz
 0.0.0.0 telegraamb.com
-0.0.0.0 telegraamk.com
 0.0.0.0 telegraamn.com
-0.0.0.0 telegraamt.com
 0.0.0.0 telegraamy.com
 0.0.0.0 telegram-activation.today
 0.0.0.0 telegram-ai-click.pages.dev
@@ -64590,7 +64586,6 @@
 0.0.0.0 yingxionglianmengshijiebeipifu.lol
 0.0.0.0 yj-whats-app.com.cn
 0.0.0.0 ynm-trzoreo.pages.dev
-0.0.0.0 yo-ltf-whatsapp.com.cn
 0.0.0.0 yoconariver.printer.in.goog
 0.0.0.0 yog-legor-live.pages.dev
 0.0.0.0 yogi-ledgor-live.pages.dev

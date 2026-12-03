@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United Kingdom (gb)
-# Domains: 93 | Updated: 2026-12-02
+# Domains: 94 | Updated: 2026-12-03
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -12,6 +12,7 @@
 0.0.0.0 bantenna.co.uk
 0.0.0.0 bestgamstopcompare.net
 0.0.0.0 betrating.org
+0.0.0.0 bettingnogamstop.com
 0.0.0.0 biosure.co.uk
 0.0.0.0 bklnk.com
 0.0.0.0 brightontreesurgeon.co.uk

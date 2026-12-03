@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, India (in)
-# Domains: 34 | Updated: 2026-12-02
+# Domains: 36 | Updated: 2026-12-03
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/in.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -11,8 +11,10 @@
 0.0.0.0 crictime.is
 0.0.0.0 filmyzilla.holiday
 0.0.0.0 filmyzilla76.in
+0.0.0.0 footybite.beauty
 0.0.0.0 footybite.cyou
 0.0.0.0 footybite.skin
+0.0.0.0 footybite25.my
 0.0.0.0 footybites.biz
 0.0.0.0 hdhub4u.bi
 0.0.0.0 hdhub4udl.app

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,438 | Updated: 2026-12-02
+# Domains: 1,448 | Updated: 2026-12-03
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -379,6 +379,7 @@
 0.0.0.0 fmoviezs.top
 0.0.0.0 fmyflixer.com
 0.0.0.0 footballbet.gr
+0.0.0.0 footybite.beauty
 0.0.0.0 footybite.boats
 0.0.0.0 footybite.com.co
 0.0.0.0 footybite.cyou
@@ -396,6 +397,7 @@
 0.0.0.0 footybite1.li
 0.0.0.0 footybite1.live
 0.0.0.0 footybite2.live
+0.0.0.0 footybite25.my
 0.0.0.0 footybites.biz
 0.0.0.0 footybites.click
 0.0.0.0 freeshot.ch
@@ -549,6 +551,7 @@
 0.0.0.0 inpiad60.inpiad.co.kr
 0.0.0.0 inxvpm.menstotuivir.blog
 0.0.0.0 iptv-abonnement-france.youcan.store
+0.0.0.0 iptv-greektv.com
 0.0.0.0 iptv-new-york.lionott.vu
 0.0.0.0 iptv-portugal.youcan.store
 0.0.0.0 iptvaustralia.app
@@ -920,6 +923,7 @@
 0.0.0.0 pelotalibreenvivo.cl
 0.0.0.0 pelotalibreplus.com
 0.0.0.0 pelotalibreplus.pe
+0.0.0.0 pelotalibretotal.org
 0.0.0.0 pelotalibretv1.biz
 0.0.0.0 pezzottoiptv.com
 0.0.0.0 ph-panaloko.com
@@ -1057,6 +1061,9 @@
 0.0.0.0 rojadirecta.here
 0.0.0.0 rojadirectaatv.hair
 0.0.0.0 rojadirectaenhd.run
+0.0.0.0 rojadirectaenvivo.win
+0.0.0.0 rojadirectaenvivohd.net
+0.0.0.0 rojadirectaenvivotv.uno
 0.0.0.0 rojadirectaes.app
 0.0.0.0 rojadirectaes.cloud
 0.0.0.0 rojadirectafullhd.net
@@ -1077,6 +1084,7 @@
 0.0.0.0 rojadirectatv.win
 0.0.0.0 rojadirectatvgo.net
 0.0.0.0 rojadirectatvhd.lat
+0.0.0.0 rojadirectatvlite.net
 0.0.0.0 rojadirectatvmas.org
 0.0.0.0 rojadirectatvonline.click
 0.0.0.0 rojadirectatvonline.org
@@ -1302,6 +1310,7 @@
 0.0.0.0 tugaiptv.com
 0.0.0.0 tugaiptvbest.net
 0.0.0.0 tv.kleague.com
+0.0.0.0 tv.lord-filmu2.biz
 0.0.0.0 tv.makeevka.com
 0.0.0.0 tv.moviz.land
 0.0.0.0 tv.sfl.ch
@@ -1322,6 +1331,7 @@
 0.0.0.0 usek-website-dev-h4gzccerh0gyeuf8.a02.azurefd.net
 0.0.0.0 usenet1.de
 0.0.0.0 usenetreviewz.com
+0.0.0.0 utoot.mediaflare.fun
 0.0.0.0 v2-sportsurge.buzz
 0.0.0.0 v5.animelib.org
 0.0.0.0 vegamovies.gt.tc

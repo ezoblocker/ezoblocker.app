@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security, ct
-! Domains: 64,882 | Updated: 2026-12-02
+! Domains: 64,877 | Updated: 2026-12-03
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -17156,7 +17156,6 @@
 ||faceit-verify-cs.com^
 ||facelessonroblox.pages.dev^
 ||facetime-9ao.pages.dev^
-||faere-whatsapp.hl.cn^
 ||fafsfasfs.pages.dev^
 ||fag-doc-exodus-web3.pages.dev^
 ||fage-io-trust.pages.dev^
@@ -19990,7 +19989,6 @@
 ||group-whatsapp.pages.dev^
 ||group-whatsappfree.pages.dev^
 ||group-whtsapp-for-booking-xx.pages.dev^
-||groupes-telegram-sexe.fun^
 ||groupwhatsapps.pages.dev^
 ||grow-ledgr-comstart.pages.dev^
 ||grow-live-ldgar-us.pages.dev^
@@ -53126,9 +53124,7 @@
 ||teleglaz.pages.dev^
 ||teleglivesokktem.xyz^
 ||telegraamb.com^
-||telegraamk.com^
 ||telegraamn.com^
-||telegraamt.com^
 ||telegraamy.com^
 ||telegram-activation.today^
 ||telegram-ai-click.pages.dev^
@@ -64590,7 +64586,6 @@
 ||yingxionglianmengshijiebeipifu.lol^
 ||yj-whats-app.com.cn^
 ||ynm-trzoreo.pages.dev^
-||yo-ltf-whatsapp.com.cn^
 |yoconariver.printer.in.goog^
 ||yog-legor-live.pages.dev^
 ||yogi-ledgor-live.pages.dev^

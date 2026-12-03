@@ -1,9 +1,10 @@
 # Title: EZOBLOCKER Adult, Australia (au)
-# Domains: 38 | Updated: 2026-12-02
+# Domains: 39 | Updated: 2026-12-03
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/adult/countries/au.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
+67zr.resumecv.eu
 *.adulti.com.au
 *.adultmegastore.com.au
 adulttoymegastore.valuecom.com

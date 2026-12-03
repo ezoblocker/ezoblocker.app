@@ -1,9 +1,10 @@
 ! Title: EZOBLOCKER Gambling, Netherlands (nl)
-! Domains: 47 | Updated: 2026-12-02
+! Domains: 51 | Updated: 2026-12-03
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/countries/nl.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 ! App: https://ezoblocker.app
+||ajaxcafe.nl^
 ||bitstarz-playau.com^
 ||canadasportsbetting.ca^
 ||captain-corona.nl^
@@ -18,6 +19,7 @@
 ||casinozondercrukstest.com^
 ||casinozondercrukswereld.com^
 ||catcasino.nl^
+||cazinourionlineinlei.com^
 ||coslimburg.nl^
 ||eijssink-all-round.nl^
 ||healthacademyalmere.nl^
@@ -41,6 +43,7 @@
 ||playamopartners.com^
 ||praceaz.cz^
 ||profi-ontwerp.nl^
+||rex-co2.eu^
 ||sarto11.nl^
 ||solcasino.com^
 ||solcasino.es^
@@ -48,6 +51,7 @@
 ||technostuc.nl^
 ||topbetsug.com^
 ||vavada.co.nl^
+||viasimoon.nl^
 ||wereldtiteldammen.nl^
 ||wieczornyseans.pl^
 ||zondercruks.nl^
