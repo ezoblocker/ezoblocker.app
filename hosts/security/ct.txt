@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 63,543 | Updated: 2026-12-03
+# Domains: 63,541 | Updated: 2026-12-03
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -177,7 +177,6 @@
 0.0.0.0 3join-chat-whatsapp-my.pages.dev
 0.0.0.0 3m3c2dhr-appleid.pages.dev
 0.0.0.0 3mypersonal-whatsappsex.pages.dev
-0.0.0.0 3myxenthariqovexialcorporation.xyz
 0.0.0.0 3private-whatsappsex.pages.dev
 0.0.0.0 3rcbc-savings-bank-makati-city-metro-manila-rizal.ph
 0.0.0.0 4-1whatsappsex.pages.dev
@@ -852,7 +851,6 @@
 0.0.0.0 accounts-google-gmail.loltrymy321.workers.dev
 0.0.0.0 accounts-google.caddy.workers.dev
 0.0.0.0 accounts-live-legre.pages.dev
-0.0.0.0 accounts-migrations-binance.com
 0.0.0.0 accountt-uphuld-loggin.pages.dev
 0.0.0.0 accounttrendmicrocommicrosoftcommon222.pages.dev
 0.0.0.0 accountupdate.amazon.syhbkr.ph
@@ -17588,7 +17586,6 @@
 0.0.0.0 fed-kucoin--login.pages.dev
 0.0.0.0 fed-uphold--login.pages.dev
 0.0.0.0 fedex-applesupport-secure.com.ph
-0.0.0.0 fedex-courier.com
 0.0.0.0 fedex-delivery-tracking.aiianc.com
 0.0.0.0 fedex-f.com
 0.0.0.0 fedex-stgus-etr.pelesys.com
@@ -17852,6 +17849,7 @@
 0.0.0.0 focusfintrion.org
 0.0.0.0 fol-whatapp.com.cn
 0.0.0.0 follow-metamak-io-login.pages.dev
+0.0.0.0 foluxaravi.cfd
 0.0.0.0 fonari-vse-serii.skin
 0.0.0.0 forcontent.biz
 0.0.0.0 forjoinwhatsapp.pages.dev
@@ -19495,6 +19493,7 @@
 0.0.0.0 goojara-att.pages.dev
 0.0.0.0 goolgee.cc
 0.0.0.0 gooogle-onelink.pages.dev
+0.0.0.0 gooqle-mapes.1-3ca.com
 0.0.0.0 gopay-bantuan.laporan1.web.id
 0.0.0.0 gopay-bantuan.official1-pusatcaree.web.id
 0.0.0.0 gos-uslugi-info.com
@@ -33863,6 +33862,7 @@
 0.0.0.0 live-io-ledgr-eng.pages.dev
 0.0.0.0 live-io-ledgrs.pages.dev
 0.0.0.0 live-ioledgr.pages.dev
+0.0.0.0 live-join-gooqle-meet.1-3ca.com
 0.0.0.0 live-join-gooqle-meet.1-l0.com
 0.0.0.0 live-join-gooqle-meet.3-d4.com
 0.0.0.0 live-ladgar-cdn.pages.dev
@@ -37277,7 +37277,6 @@
 0.0.0.0 metamask-wallet.pages.dev
 0.0.0.0 metamask-web3-login.pages.dev
 0.0.0.0 metamask-web3-logn.pages.dev
-0.0.0.0 metamask-web3.com.cn
 0.0.0.0 metamask-wllt.pages.dev
 0.0.0.0 metamask-wxtension.pages.dev
 0.0.0.0 metamask-x-extnsion.pages.dev
@@ -43997,6 +43996,7 @@
 0.0.0.0 quantirone-haven.pages.dev
 0.0.0.0 quantirone-vault.pages.dev
 0.0.0.0 quantum-ai-best.pages.dev
+0.0.0.0 quantumledgerxsec.com
 0.0.0.0 quantunix-ai.info
 0.0.0.0 quantunixai.cfd
 0.0.0.0 quantylica.pages.dev
@@ -44584,7 +44584,6 @@
 0.0.0.0 robinhood--logins-us-3et.pages.dev
 0.0.0.0 robinhood--logins-us.pages.dev
 0.0.0.0 robinhood-a-login.pages.dev
-0.0.0.0 robinhood-account.support
 0.0.0.0 robinhood-acunt.pages.dev
 0.0.0.0 robinhood-airdrop.pages.dev
 0.0.0.0 robinhood-app-logn.pages.dev
@@ -45614,7 +45613,6 @@
 0.0.0.0 secure-uphoold-login.pages.dev
 0.0.0.0 secure-uphuld-loginacunt.pages.dev
 0.0.0.0 secure-us-legr-liivdetop-auths.pages.dev
-0.0.0.0 secure-wallet-binance.com
 0.0.0.0 secure-wallet-exoddus.pages.dev
 0.0.0.0 secure-wallet-trezor-auth.pages.dev
 0.0.0.0 secure-walllet.pages.dev
@@ -52062,6 +52060,7 @@
 0.0.0.0 telegramzc.redirecionar.online
 0.0.0.0 telegran.top
 0.0.0.0 telegrarn.pages.dev
+0.0.0.0 telegrem.uk
 0.0.0.0 telegrmx.pages.dev
 0.0.0.0 telegroxxs.luxe
 0.0.0.0 telegrrram.com
@@ -57768,7 +57767,6 @@
 0.0.0.0 turboaihiberix.com
 0.0.0.0 turbohiberix-ai.sbs
 0.0.0.0 turizor-suites.pages.dev
-0.0.0.0 turn-whatapp.hl.cn
 0.0.0.0 turystykagov-pl.pages.dev
 0.0.0.0 tutorial-desktop-ledgr.pages.dev
 0.0.0.0 tutto-subito-consegna.click
@@ -61330,7 +61328,6 @@
 0.0.0.0 web3-multichainconnect-dapps-listing.pages.dev
 0.0.0.0 web3-pancakeswap.pages.dev
 0.0.0.0 web3-smartchainfix.pages.dev
-0.0.0.0 web3-support-binance.com
 0.0.0.0 web3-walet-exo.pages.dev
 0.0.0.0 web3-walet-exoddus.pages.dev
 0.0.0.0 web3-walle-exodus.pages.dev
@@ -62630,7 +62627,6 @@
 0.0.0.0 work-app-suiterezor.pages.dev
 0.0.0.0 work-apps-trzor-suits.pages.dev
 0.0.0.0 work-base-extension.pages.dev
-0.0.0.0 work-coinbase.com
 0.0.0.0 work-en-ledgr-io-ex.pages.dev
 0.0.0.0 work-en-ledgre.pages.dev
 0.0.0.0 work-help-ledge.pages.dev
@@ -63091,6 +63087,7 @@
 0.0.0.0 xilvoria.click
 0.0.0.0 xin-whatsapp.hk.cn
 0.0.0.0 xio-start-trzr.pages.dev
+0.0.0.0 xiravoheni.cfd
 0.0.0.0 xjkydxx-diplomrealdiplomrealdiplomrealdiplomre-diplomreal.click
 0.0.0.0 xjwy-web-whatsapp.hk.cn
 0.0.0.0 xk-login-ali.com.cn
@@ -63529,6 +63526,7 @@
 0.0.0.0 ztgjmq2t.pages.dev
 0.0.0.0 ztut0wsn-web-telegram-org.pages.dev
 0.0.0.0 ztv-w-hatsapp.hl.cn
+0.0.0.0 zulaxivora.cfd
 0.0.0.0 zumvori-lavkelo-dormavi.pages.dev
 0.0.0.0 zun-whatsapp.com.cn
 0.0.0.0 zunavelqorixymetaspud.com

@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 63,554 | Updated: 2026-12-03
+! Domains: 63,552 | Updated: 2026-12-03
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -177,7 +177,6 @@
 ||3join-chat-whatsapp-my.pages.dev^
 ||3m3c2dhr-appleid.pages.dev^
 ||3mypersonal-whatsappsex.pages.dev^
-||3myxenthariqovexialcorporation.xyz^
 ||3private-whatsappsex.pages.dev^
 ||3rcbc-savings-bank-makati-city-metro-manila-rizal.ph^
 ||4-1whatsappsex.pages.dev^
@@ -852,7 +851,6 @@
 |accounts-google-gmail.loltrymy321.workers.dev^
 |accounts-google.caddy.workers.dev^
 ||accounts-live-legre.pages.dev^
-||accounts-migrations-binance.com^
 ||accountt-uphuld-loggin.pages.dev^
 ||accounttrendmicrocommicrosoftcommon222.pages.dev^
 |accountupdate.amazon.syhbkr.ph^
@@ -17591,7 +17589,6 @@
 ||fed-kucoin--login.pages.dev^
 ||fed-uphold--login.pages.dev^
 ||fedex-applesupport-secure.com.ph^
-||fedex-courier.com^
 |fedex-delivery-tracking.aiianc.com^
 ||fedex-f.com^
 |fedex-stgus-etr.pelesys.com^
@@ -17855,6 +17852,7 @@
 ||focusfintrion.org^
 ||fol-whatapp.com.cn^
 ||follow-metamak-io-login.pages.dev^
+||foluxaravi.cfd^
 ||fonari-vse-serii.skin^
 ||forcontent.biz^
 ||forjoinwhatsapp.pages.dev^
@@ -19498,6 +19496,7 @@
 ||goojara-att.pages.dev^
 ||goolgee.cc^
 ||gooogle-onelink.pages.dev^
+|gooqle-mapes.1-3ca.com^
 |gopay-bantuan.laporan1.web.id^
 |gopay-bantuan.official1-pusatcaree.web.id^
 ||gos-uslugi-info.com^
@@ -33869,6 +33868,7 @@
 ||live-io-ledgr-eng.pages.dev^
 ||live-io-ledgrs.pages.dev^
 ||live-ioledgr.pages.dev^
+|live-join-gooqle-meet.1-3ca.com^
 |live-join-gooqle-meet.1-l0.com^
 |live-join-gooqle-meet.3-d4.com^
 ||live-ladgar-cdn.pages.dev^
@@ -37283,7 +37283,6 @@
 ||metamask-wallet.pages.dev^
 ||metamask-web3-login.pages.dev^
 ||metamask-web3-logn.pages.dev^
-||metamask-web3.com.cn^
 ||metamask-wllt.pages.dev^
 ||metamask-wxtension.pages.dev^
 ||metamask-x-extnsion.pages.dev^
@@ -44005,6 +44004,7 @@
 ||quantirone-haven.pages.dev^
 ||quantirone-vault.pages.dev^
 ||quantum-ai-best.pages.dev^
+||quantumledgerxsec.com^
 ||quantunix-ai.info^
 ||quantunixai.cfd^
 ||quantylica.pages.dev^
@@ -44592,7 +44592,6 @@
 ||robinhood--logins-us-3et.pages.dev^
 ||robinhood--logins-us.pages.dev^
 ||robinhood-a-login.pages.dev^
-||robinhood-account.support^
 ||robinhood-acunt.pages.dev^
 ||robinhood-airdrop.pages.dev^
 ||robinhood-app-logn.pages.dev^
@@ -45622,7 +45621,6 @@
 ||secure-uphoold-login.pages.dev^
 ||secure-uphuld-loginacunt.pages.dev^
 ||secure-us-legr-liivdetop-auths.pages.dev^
-||secure-wallet-binance.com^
 ||secure-wallet-exoddus.pages.dev^
 ||secure-wallet-trezor-auth.pages.dev^
 ||secure-walllet.pages.dev^
@@ -52073,6 +52071,7 @@
 |telegramzc.redirecionar.online^
 ||telegran.top^
 ||telegrarn.pages.dev^
+||telegrem.uk^
 ||telegrmx.pages.dev^
 ||telegroxxs.luxe^
 ||telegrrram.com^
@@ -57779,7 +57778,6 @@
 ||turboaihiberix.com^
 ||turbohiberix-ai.sbs^
 ||turizor-suites.pages.dev^
-||turn-whatapp.hl.cn^
 ||turystykagov-pl.pages.dev^
 ||tutorial-desktop-ledgr.pages.dev^
 ||tutto-subito-consegna.click^
@@ -61341,7 +61339,6 @@
 ||web3-multichainconnect-dapps-listing.pages.dev^
 ||web3-pancakeswap.pages.dev^
 ||web3-smartchainfix.pages.dev^
-||web3-support-binance.com^
 ||web3-walet-exo.pages.dev^
 ||web3-walet-exoddus.pages.dev^
 ||web3-walle-exodus.pages.dev^
@@ -62641,7 +62638,6 @@
 ||work-app-suiterezor.pages.dev^
 ||work-apps-trzor-suits.pages.dev^
 ||work-base-extension.pages.dev^
-||work-coinbase.com^
 ||work-en-ledgr-io-ex.pages.dev^
 ||work-en-ledgre.pages.dev^
 ||work-help-ledge.pages.dev^
@@ -63102,6 +63098,7 @@
 ||xilvoria.click^
 ||xin-whatsapp.hk.cn^
 ||xio-start-trzr.pages.dev^
+||xiravoheni.cfd^
 ||xjkydxx-diplomrealdiplomrealdiplomrealdiplomre-diplomreal.click^
 ||xjwy-web-whatsapp.hk.cn^
 ||xk-login-ali.com.cn^
@@ -63540,6 +63537,7 @@
 ||ztgjmq2t.pages.dev^
 ||ztut0wsn-web-telegram-org.pages.dev^
 ||ztv-w-hatsapp.hl.cn^
+||zulaxivora.cfd^
 ||zumvori-lavkelo-dormavi.pages.dev^
 ||zun-whatsapp.com.cn^
 ||zunavelqorixymetaspud.com^
