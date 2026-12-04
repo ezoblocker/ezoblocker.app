@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,452 | Updated: 2026-12-04
+# Domains: 1,451 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -236,7 +236,6 @@
 0.0.0.0 cuevana3c.net
 0.0.0.0 cuevana3t.biz
 0.0.0.0 cuevana3t.lat
-0.0.0.0 cuevana3v.pro
 0.0.0.0 cuevanaa1.pro
 0.0.0.0 cuevanaserie.pro
 0.0.0.0 cuevanatv.vip

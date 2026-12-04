@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 958,868 | Updated: 2026-12-04
+# Domains: 958,874 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -189081,7 +189081,6 @@
 0.0.0.0 casino-777.lu
 0.0.0.0 casino-777.net.ua
 0.0.0.0 casino-777.nl
-0.0.0.0 casino-777.online
 0.0.0.0 casino-777.org.ua
 0.0.0.0 casino-777.pages.dev
 0.0.0.0 casino-777.ro
@@ -206699,6 +206698,7 @@
 0.0.0.0 casino2310u.top
 0.0.0.0 casino2310w.top
 0.0.0.0 casino2310y.top
+0.0.0.0 casino2311.top
 0.0.0.0 casino234bet.com
 0.0.0.0 casino2382c.sbs
 0.0.0.0 casino2392.team
@@ -236419,7 +236419,6 @@
 0.0.0.0 casinoroyal-85.pages.dev
 0.0.0.0 casinoroyal-chamonix.com
 0.0.0.0 casinoroyal-guncel-bahis-top.pages.dev
-0.0.0.0 casinoroyal-resmiadressi.com
 0.0.0.0 casinoroyal-tr.top
 0.0.0.0 casinoroyal.asia
 0.0.0.0 casinoroyal.best
@@ -551609,6 +551608,7 @@
 0.0.0.0 meritlimancasino476.com
 0.0.0.0 meritlimancasino486.com
 0.0.0.0 meritlimancasino487.com
+0.0.0.0 meritlimancasino500.com
 0.0.0.0 meritlimancasinom.org
 0.0.0.0 meritlimancasinosu.com
 0.0.0.0 meritparkcasinogiris.com
@@ -551786,6 +551786,7 @@
 0.0.0.0 merkurcasinocz.com
 0.0.0.0 merkurcasinocz.cz
 0.0.0.0 merkurcasinodeutschland-com.pages.dev
+0.0.0.0 merkurcasinohoidings.com
 0.0.0.0 merkurcasinonederland-com-c2e453be.pages.dev
 0.0.0.0 merkurcasinonederland-com.pages.dev
 0.0.0.0 merkurcasinonederland.com
@@ -696290,6 +696291,7 @@
 0.0.0.0 rainbetcasino-br.com
 0.0.0.0 rainbetcasino-canada.org
 0.0.0.0 rainbetcasino-deutsch.de
+0.0.0.0 rainbetcasino-fr.net
 0.0.0.0 rainbetcasino-fr1-com.pages.dev
 0.0.0.0 rainbetcasino-fr2-com.pages.dev
 0.0.0.0 rainbetcasino-lt-org-2ef8b9f0.pages.dev
@@ -696470,6 +696472,7 @@
 0.0.0.0 rainbett.im
 0.0.0.0 rainbettcasino.ca
 0.0.0.0 rainbettfr.com
+0.0.0.0 rainbettop-au.com
 0.0.0.0 rainbetvipmx.com
 0.0.0.0 rainbetvips.com
 0.0.0.0 rainbetwebsite.com
@@ -713418,6 +713421,10 @@
 0.0.0.0 riobet-zerkalo-246.ru
 0.0.0.0 riobet-zerkalo-297.ru
 0.0.0.0 riobet-zerkalo-352.ru
+0.0.0.0 riobet-zerkalo-430.ru
+0.0.0.0 riobet-zerkalo-468.ru
+0.0.0.0 riobet-zerkalo-510.ru
+0.0.0.0 riobet-zerkalo-582.ru
 0.0.0.0 riobet-zerkalo.biz
 0.0.0.0 riobet-zerkalo.world
 0.0.0.0 riobet-zqd.top
@@ -729920,7 +729927,6 @@
 0.0.0.0 royalvegascasinos.com
 0.0.0.0 royalvegasonlinecasino.com
 0.0.0.0 royalvegasonlinecasinos.com
-0.0.0.0 royalvincit-casino.com
 0.0.0.0 royalvincit-casino.fr
 0.0.0.0 royalvincit-casino.it
 0.0.0.0 royalvincit-play-e.com
@@ -859379,6 +859385,7 @@
 0.0.0.0 topratedbetting.com
 0.0.0.0 topratedbettingwebsites.com
 0.0.0.0 topratedbitcoincasinos.com
+0.0.0.0 topratedcanadaonlinecasinos.com
 0.0.0.0 topratedcanadiancasinos.com
 0.0.0.0 topratedcasinobonus.com
 0.0.0.0 topratedcasinos.net
@@ -872710,7 +872717,6 @@
 0.0.0.0 twintcasino.ch
 0.0.0.0 twintownscasino.com
 0.0.0.0 twintslotscasino.com
-0.0.0.0 twinvegas-casino.com
 0.0.0.0 twinvegas-ch-25106.pages.dev
 0.0.0.0 twinvegas-de-25107.pages.dev
 0.0.0.0 twinvegas-dk-25108.pages.dev
