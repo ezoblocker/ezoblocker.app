@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy
-! Domains: 1,451 | Updated: 2026-12-04
+! Domains: 1,454 | Updated: 2026-12-04
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -50,6 +50,7 @@
 ||9jaflaver.com^
 ||9jaflavergo.com^
 ||9tsu.vip^
+||9xmovielive.com^
 ||9xmovies.here^
 ||9xmovies.watch^
 |a.ezhp.co.kr^
@@ -134,6 +135,7 @@
 ||betteranime.io^
 ||bflix.gold^
 ||bflix.mx^
+||bigflixvideo.com^
 ||bioskop-keren.com^
 |blueassist.bluecard.com.ec^
 ||bola365.cc^
@@ -298,6 +300,7 @@
 |drecov.pandaoffice.com^
 ||duniafilm.cfd^
 ||dvdplay.courses^
+||dxmovie.pages.dev^
 |edu.gebbs.com^
 ||egybessstt.bond^
 ||egybesstt.asia^
