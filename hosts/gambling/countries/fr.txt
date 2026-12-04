@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, France (fr)
-# Domains: 62 | Updated: 2026-12-03
+# Domains: 64 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/fr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -15,6 +15,7 @@
 0.0.0.0 bioglamour-france.fr
 0.0.0.0 bonussansdepot.info
 0.0.0.0 burancasino-fr.eu
+0.0.0.0 calgaryrenovationpros.ca
 0.0.0.0 casinocanuck.ca
 0.0.0.0 casinocomparatif.fr
 0.0.0.0 casinoenligne.bet
@@ -50,6 +51,7 @@
 0.0.0.0 newbrunswickonlinecasino.com
 0.0.0.0 newcasinoonlinerealmoney.com
 0.0.0.0 nomini-enligne.fr
+0.0.0.0 nomini-kasyna.pl
 0.0.0.0 nomini-login.com
 0.0.0.0 nominiacasino.it
 0.0.0.0 nominicasino-fr.eu.com

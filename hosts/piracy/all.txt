@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,447 | Updated: 2026-12-03
+# Domains: 1,452 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -431,6 +431,7 @@
 0.0.0.0 futbollibretvplus.com
 0.0.0.0 futbollibreyape.com
 0.0.0.0 futbolyconsolas.es
+0.0.0.0 futebolplayhd.net
 0.0.0.0 futemax.at
 0.0.0.0 futemax.gay
 0.0.0.0 futemax.haus
@@ -745,6 +746,7 @@
 0.0.0.0 lockoora.top
 0.0.0.0 locopelis.com
 0.0.0.0 lordfilm-hd.mirfilm.net
+0.0.0.0 lordfilm-hd26.lat
 0.0.0.0 lordfilm-ru0.cc
 0.0.0.0 lordfilm.fi
 0.0.0.0 lordfilms.pub
@@ -1178,6 +1180,7 @@
 0.0.0.0 streameast.beauty
 0.0.0.0 streameast.com.se
 0.0.0.0 streameast.gold
+0.0.0.0 streameast.meme
 0.0.0.0 streameast.to
 0.0.0.0 streameast.uno
 0.0.0.0 streameast.wiki
@@ -1228,11 +1231,13 @@
 0.0.0.0 taraftarium24-live3.com
 0.0.0.0 taraftarium24-patron.com
 0.0.0.0 taraftarium24-ps3.com
+0.0.0.0 taraftarium24-resmi3.vip
 0.0.0.0 taraftarium24-zeustv18.live
 0.0.0.0 taraftarium24-zeustv95.live
 0.0.0.0 taraftarium24.sx
 0.0.0.0 taraftarium24bjk29.com
 0.0.0.0 taraftarium24bjk32.com
+0.0.0.0 taraftarium24bjk34.com
 0.0.0.0 taraftarium24soturkiye.org
 0.0.0.0 taraftarium24turkiyetv.net
 0.0.0.0 tarjeta-roja.live

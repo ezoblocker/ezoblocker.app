@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,418 | Updated: 2026-12-03
+# Domains: 1,423 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -215,6 +215,7 @@
 0.0.0.0 chatindonesia.com
 0.0.0.0 chatindonesia.org
 0.0.0.0 chatinireland.com
+0.0.0.0 chatiw.best
 0.0.0.0 chatiw.com
 0.0.0.0 chatiw.im
 0.0.0.0 chatlady.rei35.com
@@ -891,6 +892,7 @@
 0.0.0.0 newbridge-escorts.alsilk.ru
 0.0.0.0 newbridge.level-web.ru
 0.0.0.0 newcastle-nsw.bonepage.com
+0.0.0.0 newdosug.ru
 0.0.0.0 newomegle.live
 0.0.0.0 nigeriandating.com
 0.0.0.0 nikahplus.com
@@ -915,6 +917,7 @@
 0.0.0.0 omegleapp.me
 0.0.0.0 omeglefm.live
 0.0.0.0 omeglelife.com
+0.0.0.0 omeglelifetalk.com
 0.0.0.0 omegletv.net
 0.0.0.0 omeglevc.com
 0.0.0.0 omegleweb.com
@@ -1038,6 +1041,7 @@
 0.0.0.0 randkujemy.pl
 0.0.0.0 randomchat.com
 0.0.0.0 randomchat.day
+0.0.0.0 randomchat.io
 0.0.0.0 randomchat.pnyo.jp
 0.0.0.0 randomchat.social
 0.0.0.0 randomchat.today
@@ -1201,6 +1205,7 @@
 0.0.0.0 stnnsh.ivocaruso.it
 0.0.0.0 story.s-oil.com
 0.0.0.0 strangercam.com
+0.0.0.0 strangerchat.help
 0.0.0.0 strangerchat.live
 0.0.0.0 strangerchat.top
 0.0.0.0 strangerline.io

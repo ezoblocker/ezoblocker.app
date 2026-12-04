@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Poland (pl)
-# Domains: 69 | Updated: 2026-12-03
+# Domains: 71 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/pl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -47,6 +47,7 @@
 0.0.0.0 monikaruchala.pl
 0.0.0.0 mostbet-com.softonic.pl
 0.0.0.0 mynomini.com
+0.0.0.0 najlepsibukmacherzy.pl
 0.0.0.0 najlepsze-bitcoin-kasyno-zys.rozejrzyjsie.pl
 0.0.0.0 najnowszepolskiekasynoonline.com
 0.0.0.0 nomini.bet
@@ -73,3 +74,4 @@
 0.0.0.0 ww1.e-kasyna.com
 0.0.0.0 www-melbet-4-qsx.x-house.pl
 0.0.0.0 zaklady-bukmacherskie-fortuna-w-trzemesznie-ulx.rozejrzyjsie.pl
+0.0.0.0 zakladybukmacherskie.tv

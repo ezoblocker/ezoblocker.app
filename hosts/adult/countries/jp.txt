@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Japan (jp)
-# Domains: 47 | Updated: 2026-12-03
+# Domains: 48 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/jp.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -47,6 +47,7 @@
 0.0.0.0 picmo.jp
 0.0.0.0 pinktokyo.co.jp
 0.0.0.0 stop.or.jp
+0.0.0.0 streamfab.dvdfab.org
 0.0.0.0 usagi-shop.com
 0.0.0.0 usagi-ya.co.jp
 0.0.0.0 xtt172m-amphtml.dreamkids974.re

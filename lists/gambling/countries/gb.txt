@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United Kingdom (gb)
-# Domains: 94 | Updated: 2026-12-03
+# Domains: 96 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -70,8 +70,10 @@ emdads.iphasetech.com
 *.oxideneutrino.co.uk
 *.paramountzone.com
 *.piotrbuildinganddecorations.co.uk
+platinum.sundayrunningclub.co.uk
 *.premiervend.co.uk
 *.prideinlabour.org.uk
+*.qasbasilica.org
 *.reginalddhunter.co.uk
 *.retrofitreimagined.uk
 *.richardhawleyforum.co.uk

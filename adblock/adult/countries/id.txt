@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult, Indonesia (id)
-! Domains: 76 | Updated: 2026-12-03
+! Domains: 78 | Updated: 2026-12-04
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/id.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -9,6 +9,7 @@
 ||aiobokep.com^
 ||asoytube.com^
 |banyuwangi.jatimtimes.com^
+||berbokep.com^
 ||birahitv.site^
 |bmwlover.forumid.net^
 ||bocilhd.com^
@@ -55,6 +56,7 @@
 ||kemenagtimortengahselatan.com^
 ||kingbokep.si^
 ||kingbokep21s.com^
+||kissbokep.com^
 ||linkbokep.surf^
 ||masaporn.best^
 ||masterpitching.com^

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United States (us)
-# Domains: 25 | Updated: 2026-12-03
+# Domains: 27 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -13,9 +13,11 @@
 *.chumbalite.com
 *.dupontcheeseinc.com
 era.morninggloryway.world
+*.form-and.com
 *.globalpokerindex.com
 *.globalpokersites.com
 *.greatlakesgearexchange.com
+*.picksandparlays.net
 *.play-slotslv.com
 *.playcafecasino.com
 *.playmesquite.com

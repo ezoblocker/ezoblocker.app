@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, Japan (jp)
-# Domains: 65 | Updated: 2026-12-03
+# Domains: 67 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/dating/countries/jp.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -49,6 +49,7 @@ papakatsu.conohawing.com
 *.pcmax.jp
 *.pref-kyoto-konkatsu.jp
 *.randomchat.day
+*.randomchat.io
 *.roomchat.site
 sakai.club-rare.jp
 sapporo.chance.chat
@@ -56,6 +57,7 @@ sapporo.happiness-group.com
 service.link.link
 *.shokokai-konkatsu.com
 ss.okasan.net
+*.strangerchat.help
 *.strangerchat.live
 *.tapple.co.jp
 *.tapple.me

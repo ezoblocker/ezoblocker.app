@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, PK (pk)
-# Domains: 68 | Updated: 2026-12-03
+# Domains: 69 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/pk.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -30,6 +30,7 @@
 0.0.0.0 kamababa29.com
 0.0.0.0 kamabf.com
 0.0.0.0 lelo.com.pk
+0.0.0.0 lifeoncanvas.pk
 0.0.0.0 loveabletoys.com
 0.0.0.0 lovenest.pk
 0.0.0.0 lovestore.pk

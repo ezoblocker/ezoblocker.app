@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy
-! Domains: 1,447 | Updated: 2026-12-03
+! Domains: 1,452 | Updated: 2026-12-04
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -431,6 +431,7 @@
 ||futbollibretvplus.com^
 ||futbollibreyape.com^
 ||futbolyconsolas.es^
+||futebolplayhd.net^
 ||futemax.at^
 ||futemax.gay^
 ||futemax.haus^
@@ -745,6 +746,7 @@
 ||lockoora.top^
 ||locopelis.com^
 |lordfilm-hd.mirfilm.net^
+||lordfilm-hd26.lat^
 ||lordfilm-ru0.cc^
 ||lordfilm.fi^
 ||lordfilms.pub^
@@ -1178,6 +1180,7 @@
 ||streameast.beauty^
 ||streameast.com.se^
 ||streameast.gold^
+||streameast.meme^
 ||streameast.to^
 ||streameast.uno^
 ||streameast.wiki^
@@ -1228,11 +1231,13 @@
 ||taraftarium24-live3.com^
 ||taraftarium24-patron.com^
 ||taraftarium24-ps3.com^
+||taraftarium24-resmi3.vip^
 ||taraftarium24-zeustv18.live^
 ||taraftarium24-zeustv95.live^
 ||taraftarium24.sx^
 ||taraftarium24bjk29.com^
 ||taraftarium24bjk32.com^
+||taraftarium24bjk34.com^
 ||taraftarium24soturkiye.org^
 ||taraftarium24turkiyetv.net^
 ||tarjeta-roja.live^
