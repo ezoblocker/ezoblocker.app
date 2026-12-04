@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,454 | Updated: 2026-12-04
+# Domains: 1,455 | Updated: 2026-12-04
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -203,6 +203,7 @@
 0.0.0.0 cinecalidadonline.xyz
 0.0.0.0 cityofsurrey.perfectmind.com
 0.0.0.0 clare.gaa.ie
+0.0.0.0 coflix.blog
 0.0.0.0 comprariptv.com
 0.0.0.0 compucalitv.lol
 0.0.0.0 compucalitv.tv
