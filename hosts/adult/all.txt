@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult
-# Domains: 2,912 | Updated: 2026-12-05
+# Domains: 2,911 | Updated: 2026-12-05
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -328,7 +328,6 @@
 0.0.0.0 belupa.com
 0.0.0.0 bemeow.mx
 0.0.0.0 benyu.qom.vn
-0.0.0.0 berbokep.com
 0.0.0.0 berlin.city-map.de
 0.0.0.0 berluti.com
 0.0.0.0 besame.com
