@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Chile (cl)
-# Domains: 30 | Updated: 2026-12-04
+# Domains: 31 | Updated: 2026-12-05
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/cl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -9,6 +9,7 @@
 0.0.0.0 deseovibrante.cl
 0.0.0.0 dulceshop.cl
 0.0.0.0 duosexshop.cl
+0.0.0.0 elrinconsexshop.es
 0.0.0.0 japijane.cl
 0.0.0.0 jenylove.cl
 0.0.0.0 moira.cl

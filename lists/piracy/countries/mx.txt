@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Mexico (mx)
-# Domains: 79 | Updated: 2026-12-04
+# Domains: 80 | Updated: 2026-12-05
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/mx.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -8,6 +8,7 @@
 *.cuevanaa1.pro
 *.cuevanatv.vip
 *.cuevanavideo.me
+*.futbolibre.club
 *.futbollibreenvivo.net
 *.futbollibrefullhd.org
 *.futbollibretvplus.com

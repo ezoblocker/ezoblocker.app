@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 600 | Updated: 2026-12-04
+# Domains: 603 | Updated: 2026-12-05
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -147,6 +147,7 @@ french.visitkorea.or.kr
 *.futbolenvivocolombia.com
 *.futbolenvivomexico.com
 *.futbolete.com
+*.futbolibre.club
 *.futbolibre.xyz
 *.futbollibre.kim
 *.futbollibreenvivo.net
@@ -234,6 +235,7 @@ kooora.misrlinks.com
 *.kooratv.life
 kora-star.misrlinks.com
 *.kora4live.surf
+*.koralive.pics
 *.koraliveivo.com
 *.koraonline.quest
 *.librefutbol.vip
@@ -562,6 +564,7 @@ www.smc.panevezys.lm.lt
 *.xoilac1.help
 *.xoilac3.cc
 *.xoilac365xb.cc
+*.xoilac365xc.cc
 *.xoilac365xe.cc
 *.xoilac5.top
 *.xoilac86xe.cc

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Netherlands (nl)
-# Domains: 51 | Updated: 2026-12-04
+# Domains: 52 | Updated: 2026-12-05
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/nl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -22,6 +22,7 @@
 *.cazinourionlineinlei.com
 *.coslimburg.nl
 *.eijssink-all-round.nl
+*.freespinshoek.nl
 *.healthacademyalmere.nl
 *.intikkertje.nl
 *.izzi--casino.site

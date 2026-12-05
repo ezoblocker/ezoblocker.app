@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy
-! Domains: 1,455 | Updated: 2026-12-04
+! Domains: 1,463 | Updated: 2026-12-05
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -68,6 +68,7 @@
 |animefire.apk.cafe^
 |animefire.apkcafe.pt^
 ||animeflv.ar^
+||animeflv.at^
 ||animeflv.ba^
 |animeflv.chatovod.com^
 ||animeflv.gr^
@@ -323,6 +324,7 @@
 |egybest.appsmith.com^
 ||egybest.co.in^
 ||egybest.si^
+||egybesttv.net^
 ||egybestv.cam^
 |eiec.kdi.re.kr^
 |ekino-tv.sugester.pl^
@@ -425,6 +427,7 @@
 ||futbolenvivocolombia.com^
 ||futbolenvivomexico.com^
 ||futbolete.com^
+||futbolibre.club^
 ||futbolibre.xyz^
 ||futbollibre.kim^
 ||futbollibreenvivo.net^
@@ -546,6 +549,7 @@
 ||icuevana3.cam^
 ||icuevana3.mobi^
 ||idlix.za.com^
+||ikinogo.biz^
 ||ikinogo.io^
 ||ikinogo.one^
 |image.schrack.com^
@@ -579,6 +583,7 @@
 ||iptvpolska4k.pl^
 ||iptvportugal.com.pt^
 ||iptvsmarter.irish^
+||iptvsmartersubscription.com^
 ||iptvukservice.com^
 ||irishiptv.info^
 ||irishiptv.irish^
@@ -680,6 +685,7 @@
 ||kooratv.life^
 |kora-star.misrlinks.com^
 ||kora4live.surf^
+||koralive.pics^
 ||koraliveivo.com^
 ||koraonline.quest^
 ||korefilmizle.vip^
@@ -1057,6 +1063,7 @@
 ||repeliss.live^
 ||repelistv.cam^
 ||repelistv.lat^
+|reports.intbau.org^
 ||rfilmizle.com^
 ||rojadirect.best^
 ||rojadirecta.cash^
@@ -1409,6 +1416,7 @@
 ||xoilac1.help^
 ||xoilac3.cc^
 ||xoilac365xb.cc^
+||xoilac365xc.cc^
 ||xoilac365xe.cc^
 ||xoilac5.top^
 ||xoilac86xe.cc^

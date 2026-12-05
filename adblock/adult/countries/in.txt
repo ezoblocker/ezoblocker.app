@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult, India (in)
-! Domains: 77 | Updated: 2026-12-04
+! Domains: 79 | Updated: 2026-12-05
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/in.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -12,11 +12,13 @@
 ||desi49.chat^
 ||desi49.deals^
 ||desi49.diy^
+||desi491.watch^
 ||desi52.rest^
 ||desibp.guru^
 ||desidekho2.watch^
 ||desidekho4.watch^
 ||desidekho5.watch^
+||desidekho7.watch^
 ||desiflix.co.im^
 ||desikaka2.watch^
 ||desikaka3.watch^

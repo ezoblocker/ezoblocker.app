@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, South Africa (za)
-# Domains: 61 | Updated: 2026-12-04
+# Domains: 62 | Updated: 2026-12-05
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/za.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7,6 +7,7 @@
 0.0.0.0 0gomovies.one
 0.0.0.0 2fmovies.net
 0.0.0.0 animeflv.ar
+0.0.0.0 animeflv.at
 0.0.0.0 animeflv.chatovod.com
 0.0.0.0 animeflv.my
 0.0.0.0 animeflv.one

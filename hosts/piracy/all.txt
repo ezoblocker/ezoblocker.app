@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,455 | Updated: 2026-12-04
+# Domains: 1,463 | Updated: 2026-12-05
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -68,6 +68,7 @@
 0.0.0.0 animefire.apk.cafe
 0.0.0.0 animefire.apkcafe.pt
 0.0.0.0 animeflv.ar
+0.0.0.0 animeflv.at
 0.0.0.0 animeflv.ba
 0.0.0.0 animeflv.chatovod.com
 0.0.0.0 animeflv.gr
@@ -323,6 +324,7 @@
 0.0.0.0 egybest.appsmith.com
 0.0.0.0 egybest.co.in
 0.0.0.0 egybest.si
+0.0.0.0 egybesttv.net
 0.0.0.0 egybestv.cam
 0.0.0.0 eiec.kdi.re.kr
 0.0.0.0 ekino-tv.sugester.pl
@@ -425,6 +427,7 @@
 0.0.0.0 futbolenvivocolombia.com
 0.0.0.0 futbolenvivomexico.com
 0.0.0.0 futbolete.com
+0.0.0.0 futbolibre.club
 0.0.0.0 futbolibre.xyz
 0.0.0.0 futbollibre.kim
 0.0.0.0 futbollibreenvivo.net
@@ -546,6 +549,7 @@
 0.0.0.0 icuevana3.cam
 0.0.0.0 icuevana3.mobi
 0.0.0.0 idlix.za.com
+0.0.0.0 ikinogo.biz
 0.0.0.0 ikinogo.io
 0.0.0.0 ikinogo.one
 0.0.0.0 image.schrack.com
@@ -579,6 +583,7 @@
 0.0.0.0 iptvpolska4k.pl
 0.0.0.0 iptvportugal.com.pt
 0.0.0.0 iptvsmarter.irish
+0.0.0.0 iptvsmartersubscription.com
 0.0.0.0 iptvukservice.com
 0.0.0.0 irishiptv.info
 0.0.0.0 irishiptv.irish
@@ -680,6 +685,7 @@
 0.0.0.0 kooratv.life
 0.0.0.0 kora-star.misrlinks.com
 0.0.0.0 kora4live.surf
+0.0.0.0 koralive.pics
 0.0.0.0 koraliveivo.com
 0.0.0.0 koraonline.quest
 0.0.0.0 korefilmizle.vip
@@ -1057,6 +1063,7 @@
 0.0.0.0 repeliss.live
 0.0.0.0 repelistv.cam
 0.0.0.0 repelistv.lat
+0.0.0.0 reports.intbau.org
 0.0.0.0 rfilmizle.com
 0.0.0.0 rojadirect.best
 0.0.0.0 rojadirecta.cash
@@ -1409,6 +1416,7 @@
 0.0.0.0 xoilac1.help
 0.0.0.0 xoilac3.cc
 0.0.0.0 xoilac365xb.cc
+0.0.0.0 xoilac365xc.cc
 0.0.0.0 xoilac365xe.cc
 0.0.0.0 xoilac5.top
 0.0.0.0 xoilac86xe.cc
