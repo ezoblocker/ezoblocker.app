@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 59,791 | Updated: 2026-12-05
+# Domains: 59,786 | Updated: 2026-12-05
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -6245,7 +6245,6 @@
 0.0.0.0 c-oinsquarelogiapps.pages.dev
 0.0.0.0 c-op-whatsapp.com.cn
 0.0.0.0 c-q-whatsapp.com.cn
-0.0.0.0 c-wha-tsapp.com.cn
 0.0.0.0 c.paypal.auth-security-verify.com
 0.0.0.0 c1mypersonal-whatsappnumber.pages.dev
 0.0.0.0 c22whatsappsex.pages.dev
@@ -18334,7 +18333,6 @@
 0.0.0.0 govptkk.top
 0.0.0.0 govptnn.cc
 0.0.0.0 govptoo.cc
-0.0.0.0 govptoo.top
 0.0.0.0 govpts.cc
 0.0.0.0 govpttt.top
 0.0.0.0 govptut.top
@@ -33196,6 +33194,7 @@
 0.0.0.0 login-microsoftonline.pages.dev
 0.0.0.0 login-microsoftonline.safelink-protected.workers.dev
 0.0.0.0 login-mitamask.pages.dev
+0.0.0.0 login-mlcrosoft.com
 0.0.0.0 login-mlcrosoftp0rtal-secured.workers.dev
 0.0.0.0 login-msandata.pages.dev
 0.0.0.0 login-myndax-web.pages.dev
@@ -43566,7 +43565,6 @@
 0.0.0.0 simple-download-ledgr.pages.dev
 0.0.0.0 simple-ledgr-eng.pages.dev
 0.0.0.0 simple-light-safe-active.pages.dev
-0.0.0.0 simpleswap-exchange.to
 0.0.0.0 sinasports-cn-fifa.com
 0.0.0.0 singin-coinbasehelp.pages.dev
 0.0.0.0 sirano-meta-quantir-business-28126.pages.dev
@@ -43986,6 +43984,7 @@
 0.0.0.0 spotifypremiumapk.net.in
 0.0.0.0 spotifyrecover.pages.dev
 0.0.0.0 spotifyunlocked.pages.dev
+0.0.0.0 spotifyypremium.com
 0.0.0.0 spx38k-cointelegraph.com
 0.0.0.0 sq-coinelogin.pages.dev
 0.0.0.0 sq-coins.pages.dev
@@ -48631,7 +48630,6 @@
 0.0.0.0 teiedugnsf.club
 0.0.0.0 teiedxqjfu.club
 0.0.0.0 teiedxqjfu.ink
-0.0.0.0 teiegalonm.net
 0.0.0.0 teiegalormn.net
 0.0.0.0 teiegralomnn.net
 0.0.0.0 teieparomn.co
@@ -48891,7 +48889,6 @@
 0.0.0.0 telegramxforsexx18.pages.dev
 0.0.0.0 telegramxx2.pages.dev
 0.0.0.0 telegramzc.redirecionar.online
-0.0.0.0 telegran.top
 0.0.0.0 telegrarn.pages.dev
 0.0.0.0 telegrem.uk
 0.0.0.0 telegrmx.pages.dev
@@ -51695,7 +51692,6 @@
 0.0.0.0 trezor-start-web-pages.pages.dev
 0.0.0.0 trezor-start-web.pages.dev
 0.0.0.0 trezor-start-x-auth.pages.dev
-0.0.0.0 trezor-start.com
 0.0.0.0 trezor-start.pages.dev
 0.0.0.0 trezor-startcom.pages.dev
 0.0.0.0 trezor-starte.pages.dev
@@ -58258,7 +58254,6 @@
 0.0.0.0 whats4ppnora.pages.dev
 0.0.0.0 whats4ppornnfree.pages.dev
 0.0.0.0 whats4ppplus.pages.dev
-0.0.0.0 whatsa-appu.com
 0.0.0.0 whatsaaaaaappsexx2.pages.dev
 0.0.0.0 whatsaap-me.pages.dev
 0.0.0.0 whatsaapme-2tg.pages.dev

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 59,802 | Updated: 2026-12-05
+# Domains: 59,797 | Updated: 2026-12-05
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -6247,7 +6247,6 @@ br-postnord-testing.app-review.viaeurope.com
 *.c-oinsquarelogiapps.pages.dev
 *.c-op-whatsapp.com.cn
 *.c-q-whatsapp.com.cn
-*.c-wha-tsapp.com.cn
 c.paypal.auth-security-verify.com
 *.c1mypersonal-whatsappnumber.pages.dev
 *.c22whatsappsex.pages.dev
@@ -18337,7 +18336,6 @@ gopay-bantuan.official1-pusatcaree.web.id
 *.govptkk.top
 *.govptnn.cc
 *.govptoo.cc
-*.govptoo.top
 *.govpts.cc
 *.govpttt.top
 *.govptut.top
@@ -33202,6 +33200,7 @@ login-microsoftonline-fee5.b75f5749df48e2e127a70e498a596.workers.dev
 *.login-microsoftonline.pages.dev
 login-microsoftonline.safelink-protected.workers.dev
 *.login-mitamask.pages.dev
+*.login-mlcrosoft.com
 *.login-mlcrosoftp0rtal-secured.workers.dev
 *.login-msandata.pages.dev
 *.login-myndax-web.pages.dev
@@ -43575,7 +43574,6 @@ silicon-ioi-cloud-api.v16.ioi.online
 *.simple-download-ledgr.pages.dev
 *.simple-ledgr-eng.pages.dev
 *.simple-light-safe-active.pages.dev
-*.simpleswap-exchange.to
 *.sinasports-cn-fifa.com
 *.sincereaccertain.com
 *.singin-coinbasehelp.pages.dev
@@ -43996,6 +43994,7 @@ spotifymusic.tiendaprime.xyz
 *.spotifypremiumapk.net.in
 *.spotifyrecover.pages.dev
 *.spotifyunlocked.pages.dev
+*.spotifyypremium.com
 *.spx38k-cointelegraph.com
 *.sq-coinelogin.pages.dev
 *.sq-coins.pages.dev
@@ -48642,7 +48641,6 @@ teenfotzen-sexkontakte.teen-telefonsex.xyz
 *.teiedugnsf.club
 *.teiedxqjfu.club
 *.teiedxqjfu.ink
-*.teiegalonm.net
 *.teiegalormn.net
 *.teiegralomnn.net
 *.teieparomn.co
@@ -48902,7 +48900,6 @@ telegram-notification.ethiokeradionconstruction.org
 *.telegramxforsexx18.pages.dev
 *.telegramxx2.pages.dev
 telegramzc.redirecionar.online
-*.telegran.top
 *.telegrarn.pages.dev
 *.telegrem.uk
 *.telegrmx.pages.dev
@@ -51706,7 +51703,6 @@ trade.grup.store
 *.trezor-start-web-pages.pages.dev
 *.trezor-start-web.pages.dev
 *.trezor-start-x-auth.pages.dev
-*.trezor-start.com
 *.trezor-start.pages.dev
 *.trezor-startcom.pages.dev
 *.trezor-starte.pages.dev
@@ -58269,7 +58265,6 @@ whastapp.cecilionarcade.games
 *.whats4ppnora.pages.dev
 *.whats4ppornnfree.pages.dev
 *.whats4ppplus.pages.dev
-*.whatsa-appu.com
 *.whatsaaaaaappsexx2.pages.dev
 *.whatsaap-me.pages.dev
 *.whatsaapme-2tg.pages.dev
