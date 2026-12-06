@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 954,532 | Updated: 2026-12-06
+# Domains: 954,538 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -193589,6 +193589,7 @@
 0.0.0.0 casino-gratuits.net
 0.0.0.0 casino-gravira-ca.pages.dev
 0.0.0.0 casino-gravira.com
+0.0.0.0 casino-gray.online
 0.0.0.0 casino-graz-online.com
 0.0.0.0 casino-graz.at
 0.0.0.0 casino-graz.co.at
@@ -204299,7 +204300,6 @@
 0.0.0.0 casino-x-official-site.site
 0.0.0.0 casino-x-officialniy-sait.com
 0.0.0.0 casino-x-oficialniy-sayt.com
-0.0.0.0 casino-x-online.beauty
 0.0.0.0 casino-x-online.info
 0.0.0.0 casino-x-online.one
 0.0.0.0 casino-x-online1.ru
@@ -219589,7 +219589,6 @@
 0.0.0.0 casinohotelstravel.co.uk
 0.0.0.0 casinohotelsvegas.com
 0.0.0.0 casinohotelsx.com
-0.0.0.0 casinohoteltravel.com
 0.0.0.0 casinohoteluk.com
 0.0.0.0 casinohotgambling.com
 0.0.0.0 casinohotjackpots.com
@@ -234410,7 +234409,6 @@
 0.0.0.0 casinoroyalen.nl
 0.0.0.0 casinoroyaleonline.com.ph
 0.0.0.0 casinoroyaleonline.it
-0.0.0.0 casinoroyaleonline02.com
 0.0.0.0 casinoroyaleparty.com
 0.0.0.0 casinoroyaleplay.com
 0.0.0.0 casinoroyalepoker.org
@@ -275007,6 +275005,7 @@
 0.0.0.0 crowncasinopokies.sbs
 0.0.0.0 crowncasinorealmoney.pages.dev
 0.0.0.0 crowncasinorealmoney.top
+0.0.0.0 crowncasinoreviews.com
 0.0.0.0 crowncasinoreviews.pages.dev
 0.0.0.0 crowncasinosydney.com
 0.0.0.0 crowncasinosydney.net
@@ -324808,7 +324807,6 @@
 0.0.0.0 fatbetbet-net.pages.dev
 0.0.0.0 fatbetbet.com
 0.0.0.0 fatbetbonus.com.de
-0.0.0.0 fatbetcasino-au.com
 0.0.0.0 fatbetcasino-aus.com
 0.0.0.0 fatbetcasino-bet-com.pages.dev
 0.0.0.0 fatbetcasino-bet.pages.dev
@@ -438464,6 +438462,7 @@
 0.0.0.0 jojobet-demo.pages.dev
 0.0.0.0 jojobet-directgir-com-7fj.pages.dev
 0.0.0.0 jojobet-directgir-com.pages.dev
+0.0.0.0 jojobet-enhizli.site
 0.0.0.0 jojobet-giriis2026.com
 0.0.0.0 jojobet-giris-online.pages.dev
 0.0.0.0 jojobet-giris-turkiye2.com
@@ -438477,6 +438476,7 @@
 0.0.0.0 jojobet-orijinal-adres.com
 0.0.0.0 jojobet-resmi-girisi-com.pages.dev
 0.0.0.0 jojobet-resmitrgiris.com
+0.0.0.0 jojobet-sitesi.digital
 0.0.0.0 jojobet-situs-slot.pages.dev
 0.0.0.0 jojobet-sonadresix.icu
 0.0.0.0 jojobet-tr.com
@@ -512316,7 +512316,6 @@
 0.0.0.0 luckyzap-casino.nl
 0.0.0.0 luckyzapcasino-com-3a9d79.pages.dev
 0.0.0.0 luckyzapcasino-net-b748c4.pages.dev
-0.0.0.0 luckyzapcasino.com
 0.0.0.0 luckyzapcasino.nl
 0.0.0.0 luckyzinocasino.com
 0.0.0.0 luckyzoncasino.com
@@ -517703,6 +517702,7 @@
 0.0.0.0 mad-slots-uk.uk
 0.0.0.0 mad-slots.com
 0.0.0.0 mad-squabbles.com
+0.0.0.0 mad88casino.com
 0.0.0.0 mada999-slot-mada-jackpot.pages.dev
 0.0.0.0 mada999-slottiger.pages.dev
 0.0.0.0 madaboutcasinos.com
@@ -603842,6 +603842,7 @@
 0.0.0.0 odi-bets.xyz
 0.0.0.0 odibet-app.com
 0.0.0.0 odibet-aviator.net
+0.0.0.0 odibet-ke.com
 0.0.0.0 odibet-kenya.com
 0.0.0.0 odibet-registration.com
 0.0.0.0 odibet.cam
@@ -709960,6 +709961,9 @@
 0.0.0.0 riobet-zerkalo-709.ru
 0.0.0.0 riobet-zerkalo-778.ru
 0.0.0.0 riobet-zerkalo-831.ru
+0.0.0.0 riobet-zerkalo-838.ru
+0.0.0.0 riobet-zerkalo-899.ru
+0.0.0.0 riobet-zerkalo-941.ru
 0.0.0.0 riobet-zerkalo-segodnya.com
 0.0.0.0 riobet-zerkalo.bet
 0.0.0.0 riobet-zerkalo.biz
@@ -717227,6 +717231,7 @@
 0.0.0.0 rollcasino.dk
 0.0.0.0 rollcasino.fun
 0.0.0.0 rollcasino.jetzt
+0.0.0.0 rollcasino.ltd
 0.0.0.0 rollcasino.me
 0.0.0.0 rollcasino.pages.dev
 0.0.0.0 rollcasino.pro
@@ -837107,6 +837112,7 @@
 0.0.0.0 tejavalentin-rajatogel.pages.dev
 0.0.0.0 tejitopokerito.com
 0.0.0.0 tejo69net-livebetting.pages.dev
+0.0.0.0 tejocasinoguia.com
 0.0.0.0 tejocasinoguia.pages.dev
 0.0.0.0 tejoncasino.com
 0.0.0.0 tejoncasinos.com
@@ -903204,7 +903210,6 @@
 0.0.0.0 voodoo-spins.net
 0.0.0.0 voodoo-wins-casino-com-77.pages.dev
 0.0.0.0 voodoo-wins-casino.co.uk
-0.0.0.0 voodoo-wins-casino.com
 0.0.0.0 voodoo-wins-casino.uk
 0.0.0.0 voodooaucasino.com
 0.0.0.0 voodoocasino-au.net
@@ -912981,6 +912986,7 @@
 0.0.0.0 wepokerqq.com
 0.0.0.0 wepokerqq.pages.dev
 0.0.0.0 wepokers.icu
+0.0.0.0 wepokers.vip
 0.0.0.0 wepokersafe.com
 0.0.0.0 wepokersicu.pages.dev
 0.0.0.0 wepokersijujiaru.com.cn
@@ -916792,7 +916798,6 @@
 0.0.0.0 wildrobincasinoaus-com-b641f605.pages.dev
 0.0.0.0 wildrobincasinode.com
 0.0.0.0 wildrobincasinoenligne.com
-0.0.0.0 wildrobincasinofr.com
 0.0.0.0 wildrobincasinofr.shop
 0.0.0.0 wildrobincasinofrance.com
 0.0.0.0 wildrobincasinogr.com
@@ -920329,6 +920334,7 @@
 0.0.0.0 winbeast-bonus.com
 0.0.0.0 winbeast-bonus.net
 0.0.0.0 winbeast-bonus.nl
+0.0.0.0 winbeast-casiino.fr
 0.0.0.0 winbeast-casino-de.com
 0.0.0.0 winbeast-casino-it.pages.dev
 0.0.0.0 winbeast-casino-nl-nl.pages.dev

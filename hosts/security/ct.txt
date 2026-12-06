@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 59,786 | Updated: 2026-12-06
+# Domains: 59,769 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4017,7 +4017,6 @@
 0.0.0.0 barberiavirtual.fun
 0.0.0.0 barclays-banking.pages.dev
 0.0.0.0 barclays-support.com
-0.0.0.0 barclaysbank.co
 0.0.0.0 baridge-treazors.pages.dev
 0.0.0.0 barino-biz-lentok-28126.pages.dev
 0.0.0.0 barino-biz-lentok-29126.pages.dev
@@ -15630,7 +15629,6 @@
 0.0.0.0 ezpass-payvuaj.cc
 0.0.0.0 ezpass.csc.patumpike.com
 0.0.0.0 ezpasss.pages.dev
-0.0.0.0 ezpasstq.bond
 0.0.0.0 ezwhatsapp.pages.dev
 0.0.0.0 f-en-whatsapp.com.cn
 0.0.0.0 f-f-yd4-6-15-2-zalando-43b.pages.dev
@@ -16880,7 +16878,6 @@
 0.0.0.0 freerobuxforyou.pages.dev
 0.0.0.0 freerobuxpage.pages.dev
 0.0.0.0 freestylerobloxid.pages.dev
-0.0.0.0 freetiktokcoins.org
 0.0.0.0 freewhats4pps3x.pages.dev
 0.0.0.0 freewhatsappnummber2.pages.dev
 0.0.0.0 freewhatsappnummber454.pages.dev
@@ -17134,24 +17131,12 @@
 0.0.0.0 gen-metamst.pages.dev
 0.0.0.0 gen-overview--start-trezr-das.pages.dev
 0.0.0.0 gen-overview-start-trezr-das.pages.dev
-0.0.0.0 generalmotorscareercenter.com
 0.0.0.0 generalmotorscareergroup.com
-0.0.0.0 generalmotorscareernetwork.com
-0.0.0.0 generalmotorscareerportal.com
 0.0.0.0 generalmotorsconnect.com
-0.0.0.0 generalmotorshiringportal.com
-0.0.0.0 generalmotorshiringteam.com
-0.0.0.0 generalmotorsjobboard.com
-0.0.0.0 generalmotorsjobshub.com
-0.0.0.0 generalmotorsjobsportal.com
-0.0.0.0 generalmotorsnextcareer.com
 0.0.0.0 generalmotorspeopleteam.com
-0.0.0.0 generalmotorsrecruiting.com
 0.0.0.0 generalmotorsstaffhub.com
 0.0.0.0 generalmotorstalent.com
-0.0.0.0 generalmotorstalentgroup.com
 0.0.0.0 generalmotorstalentnetwork.com
-0.0.0.0 generalmotorstalentsource.com
 0.0.0.0 generalmotorsworkforce.com
 0.0.0.0 generate-zksync.pages.dev
 0.0.0.0 geneva-ledger-live-desktop.pages.dev
@@ -18000,6 +17985,7 @@
 0.0.0.0 giveaway-klaim-dana-id.pages.dev
 0.0.0.0 givo-whatapt.hl.cn
 0.0.0.0 gizmorobloxid.pages.dev
+0.0.0.0 gkk777login.bet
 0.0.0.0 gkk99login.bet
 0.0.0.0 glaro1-2lavex.pages.dev
 0.0.0.0 glaro1-2phexor.pages.dev
@@ -19971,7 +19957,6 @@
 0.0.0.0 hjhjhj7778.vip
 0.0.0.0 hjhjhjhjhjhj.workers.dev
 0.0.0.0 hjhjhji.cc
-0.0.0.0 hk-telegram.pro
 0.0.0.0 hk-whatapps.com.cn
 0.0.0.0 hk-whatsaspp-cmp.hk.cn
 0.0.0.0 hk-whatsaspp-dnj.hk.cn
@@ -33717,7 +33702,6 @@
 0.0.0.0 lokalne-ofety9637.click
 0.0.0.0 lokalne-ofety964543.click
 0.0.0.0 lokalne-ogloszenia12537462-dla-ciebie.cyou
-0.0.0.0 lokalne-ogloszenie1384726387-dla-ciebie.cyou
 0.0.0.0 lokalne-ogloszenie14826349-dla-ciebie.cyou
 0.0.0.0 lokalne-ogloszenie152622452-dla-ciebie.cyou
 0.0.0.0 lokalne-ogloszenie191622482-dla-ciebie.cyou
@@ -34254,6 +34238,7 @@
 0.0.0.0 mervuni-mpt-qorvani-r3d8ka46.pages.dev
 0.0.0.0 mervuni-mpt-qorvaza-k1d9fa75.pages.dev
 0.0.0.0 mervzuni-mpt-qorvavo-r7x3ka62.pages.dev
+0.0.0.0 mes-operations-credit-mutuel.com
 0.0.0.0 messenger-connect-check-auth-authorize-confirm-validate.ph
 0.0.0.0 messenger-connect-confirm.ph
 0.0.0.0 messenger-customer-support.ph
@@ -40340,7 +40325,6 @@
 0.0.0.0 ports-trezrr-bridge.pages.dev
 0.0.0.0 porythinbfgbfgb.shop
 0.0.0.0 posh-verlfy.cfd
-0.0.0.0 poshersveriflcation.com
 0.0.0.0 poshmark-check.com
 0.0.0.0 poshmark-confirm.info
 0.0.0.0 poshmark-id02582.pages.dev
@@ -40452,6 +40436,7 @@
 0.0.0.0 premium-telegram-activation-bonus.world
 0.0.0.0 premiummatrixflow.site
 0.0.0.0 premiumpayback756.pages.dev
+0.0.0.0 premiumspotify.click
 0.0.0.0 premiumvideos.pages.dev
 0.0.0.0 premiumwhatsapp1.pages.dev
 0.0.0.0 premiumwhatsapp2.pages.dev
@@ -41612,7 +41597,6 @@
 0.0.0.0 rerqorvax-biz-mortil-603026.pages.dev
 0.0.0.0 rervix-biz-torvex-1626.pages.dev
 0.0.0.0 resecure-apple.com
-0.0.0.0 reserv-booking-confirmed.com
 0.0.0.0 reservcheckinbooking.com
 0.0.0.0 resetyahooemail.pages.dev
 0.0.0.0 resilier-assurance-maladie.ch
@@ -48731,7 +48715,6 @@
 0.0.0.0 tejegqjrmkt.ink
 0.0.0.0 tejegqrfyob.wiki
 0.0.0.0 tejegrihxm.fit
-0.0.0.0 tejegrihxm.ink
 0.0.0.0 tejegriokx.fit
 0.0.0.0 tejegriwbxp.ink
 0.0.0.0 tejegriwbxp.wiki
@@ -49227,6 +49210,7 @@
 0.0.0.0 thuvouca.biz.id
 0.0.0.0 thylorin20-1haven.pages.dev
 0.0.0.0 thylorin20-1vault.pages.dev
+0.0.0.0 ticket-appleid.com
 0.0.0.0 ticketnjji.com
 0.0.0.0 ticketsklpetronas.com
 0.0.0.0 tiger-777-login.com
@@ -54430,7 +54414,6 @@
 0.0.0.0 u-k-whatsapp.com.cn
 0.0.0.0 u-live-ledgr-app.pages.dev
 0.0.0.0 u-phntom.pages.dev
-0.0.0.0 u-wha-tsapp.com.cn
 0.0.0.0 u-what-sapp.com.cn
 0.0.0.0 u5f15q32-appleid.pages.dev
 0.0.0.0 uass-bank-loginn.pages.dev
@@ -56076,6 +56059,7 @@
 0.0.0.0 verification-page.cfd
 0.0.0.0 verification-page1-dyw.pages.dev
 0.0.0.0 verification-paiement.duckdns.org
+0.0.0.0 verification-paypal-deutschland.net
 0.0.0.0 verification002-rapid-bonus-b4b7.sharedisc.workers.dev
 0.0.0.0 verificationpage-seller.click
 0.0.0.0 verificationpage.net
@@ -56485,7 +56469,6 @@
 0.0.0.0 vyrqolen-belgium.com
 0.0.0.0 vyrqolen-italy.com
 0.0.0.0 vyrqolen-netherlands.com
-0.0.0.0 w-b-whats-app.com.cn
 0.0.0.0 w-binanc.com.cn
 0.0.0.0 w-e-q-whatsapp.com.cn
 0.0.0.0 w-enledgrlive.pages.dev
