@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Indonesia (id)
-# Domains: 39 | Updated: 2026-12-05
+# Domains: 41 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/id.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -31,6 +31,8 @@
 0.0.0.0 nagapokersuper303.net
 0.0.0.0 nailsocietyspaashburn.com
 0.0.0.0 numaxmuzaffarnagar.com
+0.0.0.0 ontaponline.com
+0.0.0.0 paradigmgoldgroup.com
 0.0.0.0 pedzelek.bdpn.pl
 0.0.0.0 projects-communications.thephorixgroupz.pages.dev
 0.0.0.0 raihmakmurbesar.com

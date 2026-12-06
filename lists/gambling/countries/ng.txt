@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Nigeria (ng)
-# Domains: 21 | Updated: 2026-12-05
+# Domains: 22 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/ng.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -22,6 +22,7 @@
 *.nationalparks.org.nz
 *.oddvora.com
 *.realmoneycasinogame.net
+*.vulkanbet.games
 *.vulkanua.in.ua
 *.xn--80aaxqmhr4b.online
 *.xn--80aaxqmhr4b.vip

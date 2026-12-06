@@ -1,11 +1,12 @@
 # Title: EZOBLOCKER Gambling, Belgium (be)
-# Domains: 42 | Updated: 2026-12-05
+# Domains: 45 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/be.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 *.allusystem.pl
 *.arkinbasisggz.nl
+*.artabstrait.be
 *.bet-experts.nl
 *.betwinner-africa.com
 *.betwinnerburundi.com
@@ -36,11 +37,13 @@
 *.pin-up.be
 *.pin-up.global
 presepi.basilicamariaausiliatrice.it
+*.rokengeschiedenis.be
 *.site-paris-sportifs-benin.com
 *.site-paris-sportifs-guinee.com
 *.tattoo-box.be
 *.tetherwedden.com
 *.thebizzogroup.com
+*.toerismeturnhoutvzw.be
 *.vector-polska.pl
 *.vulkan-vegas-casino-mexico.com
 *.vulkanvegasbelgie.com

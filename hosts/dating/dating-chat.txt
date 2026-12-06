@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, chat rooms and random video chat
-# Domains: 437 | Updated: 2026-12-05
+# Domains: 438 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/dating-chat.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -313,6 +313,7 @@
 0.0.0.0 panduan.sekolah.mu
 0.0.0.0 parenthub.brillfrc.ie
 0.0.0.0 pinoychat.net
+0.0.0.0 pkchatroom.com
 0.0.0.0 portaleducacional.unisanta.br
 0.0.0.0 project.scichallenge.eu
 0.0.0.0 pub15xd6wt.thomisdeva.blog

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,421 | Updated: 2026-12-05
+# Domains: 1,424 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -516,6 +516,7 @@
 0.0.0.0 gaigoi.date
 0.0.0.0 gaigoi3.vc
 0.0.0.0 gaigoi4.vc
+0.0.0.0 gaigoi5.vc
 0.0.0.0 gaigoihaiphong.xyz
 0.0.0.0 gaigoihanoivip2.vncns.com
 0.0.0.0 gaigoihanoivip7.vncns.com
@@ -986,6 +987,7 @@
 0.0.0.0 pinkcupid.com
 0.0.0.0 pinoychat.net
 0.0.0.0 pittsburgh.bonepage.com
+0.0.0.0 pkchatroom.com
 0.0.0.0 plancul-gratuit.fr
 0.0.0.0 plentyoffish.com
 0.0.0.0 pof.com
@@ -1413,6 +1415,7 @@
 0.0.0.0 za.xtonight.com
 0.0.0.0 zap.struckd.com
 0.0.0.0 zaporojskiy-chat.fosite.ru
+0.0.0.0 zaporozhe.kek-sik.com
 0.0.0.0 zcheckerviet.co
 0.0.0.0 zcheckerviet.com
 0.0.0.0 zcheckerviet.net

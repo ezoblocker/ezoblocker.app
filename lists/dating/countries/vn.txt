@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, Vietnam (vn)
-# Domains: 41 | Updated: 2026-12-05
+# Domains: 42 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/dating/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -14,6 +14,7 @@
 *.gaigoi.date
 *.gaigoi3.vc
 *.gaigoi4.vc
+*.gaigoi5.vc
 *.gaigoihaiphong.xyz
 gaigoihanoivip2.vncns.com
 gaigoihanoivip7.vncns.com

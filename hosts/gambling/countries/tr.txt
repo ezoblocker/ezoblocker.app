@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Türkiye (tr)
-# Domains: 285 | Updated: 2026-12-05
+# Domains: 288 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -147,6 +147,7 @@
 0.0.0.0 imajbetresmigunceel.vip
 0.0.0.0 jetbahis.co
 0.0.0.0 jojobetresmigiris-adres.com
+0.0.0.0 judzsinpatikaja.com
 0.0.0.0 kingdenemebonusu.com
 0.0.0.0 kodikosbonus.com
 0.0.0.0 kralbet.com
@@ -158,6 +159,7 @@
 0.0.0.0 lordcasino.com.tr
 0.0.0.0 lordcasino.org
 0.0.0.0 lordcasinokayit.com
+0.0.0.0 lunabahis1535.com
 0.0.0.0 m.index.nickswestside.com
 0.0.0.0 m.north.maxilashboston.com
 0.0.0.0 m.wi.borderlandsbrewing.com
@@ -188,6 +190,7 @@
 0.0.0.0 mostbet-mobile.net
 0.0.0.0 mostbet-resmi.co.com
 0.0.0.0 museum.slavgorod.ru
+0.0.0.0 mytbonus.com
 0.0.0.0 mythbonus.com
 0.0.0.0 mzobonus.com
 0.0.0.0 mzombonus.com

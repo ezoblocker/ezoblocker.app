@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, PK (pk)
-# Domains: 38 | Updated: 2026-12-05
+# Domains: 39 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/countries/pk.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -38,6 +38,7 @@
 0.0.0.0 pakistanichatrooms.pk
 0.0.0.0 pakistaniescortservices.com
 0.0.0.0 pek.zelliey.com
+0.0.0.0 pkchatroom.com
 0.0.0.0 profiles.d8u.com
 0.0.0.0 puk.oobben.com
 0.0.0.0 swingers.theadulthub.com

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, United States (us)
-# Domains: 46 | Updated: 2026-12-05
+# Domains: 50 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7,7 +7,9 @@
 0.0.0.0 adamevehouston.com
 0.0.0.0 adultproxy.men
 0.0.0.0 amorstores.myshopify.com
+0.0.0.0 camcloud.to
 0.0.0.0 camerinsite.com
+0.0.0.0 camgirl.to
 0.0.0.0 camsflow.com
 0.0.0.0 camsodagear.com
 0.0.0.0 chaturbate-v.com
@@ -18,10 +20,12 @@
 0.0.0.0 discreetie.com.au
 0.0.0.0 doxxes.love
 0.0.0.0 fapradar.com
+0.0.0.0 fluffcams.com
 0.0.0.0 genbunny.com
 0.0.0.0 gfbi-digital.de
 0.0.0.0 git.ngtech.co.il
 0.0.0.0 hustlerhollywood.com
+0.0.0.0 isporndown.com
 0.0.0.0 kemono.cv
 0.0.0.0 kemono.games
 0.0.0.0 kibana.compactorstore.com
