@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 57,885 | Updated: 2026-12-06
+# Domains: 57,855 | Updated: 2026-12-06
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3750,7 +3750,6 @@
 0.0.0.0 autodappresolve.pages.dev
 0.0.0.0 autodappresolver.pages.dev
 0.0.0.0 autodiscover.kraftoon-reward.zones-event.com
-0.0.0.0 autodiscover.official-blockchain-wallets.events-gift.com
 0.0.0.0 autoinstallationpluginsupdate.pages.dev
 0.0.0.0 automation-enhanced-digital-operations-lab.pages.dev
 0.0.0.0 autoridade-govpt.com
@@ -8933,13 +8932,10 @@
 0.0.0.0 cowswap.pages.dev
 0.0.0.0 cpanel-us-paypal.logicalis.org.cn
 0.0.0.0 cpanel.kraftoon-reward.zones-event.com
-0.0.0.0 cpanel.official-blockchain-wallets.events-gift.com
 0.0.0.0 cpcalendars.kraftoon-reward.zones-event.com
-0.0.0.0 cpcalendars.official-blockchain-wallets.events-gift.com
 0.0.0.0 cpcjr2jy-appleid.pages.dev
 0.0.0.0 cpcontacts-us-paypal.somersetpa.net
 0.0.0.0 cpcontacts.kraftoon-reward.zones-event.com
-0.0.0.0 cpcontacts.official-blockchain-wallets.events-gift.com
 0.0.0.0 cpp-bitbuy-io.pages.dev
 0.0.0.0 cpp-exodus.pages.dev
 0.0.0.0 craken-log-en.pages.dev
@@ -14279,7 +14275,6 @@
 0.0.0.0 etsy-verif-shop.pages.dev
 0.0.0.0 etsy-verification-shop.info
 0.0.0.0 etsy-verify.cfd
-0.0.0.0 etsyverification.cfd
 0.0.0.0 etsyverification242660-shop.pages.dev
 0.0.0.0 eu-appledgr.pages.dev
 0.0.0.0 eu-bridge-trezor.pages.dev
@@ -15252,7 +15247,6 @@
 0.0.0.0 facebookviewsupport.pages.dev
 0.0.0.0 faceboook-reels938y487u.pages.dev
 0.0.0.0 faceboook.dev
-0.0.0.0 faceboook.sarani.online
 0.0.0.0 faceit-approve.pro
 0.0.0.0 faceit-verify-cs.com
 0.0.0.0 facelessonroblox.pages.dev
@@ -16636,11 +16630,11 @@
 0.0.0.0 gen-overview-start-trezr-das.pages.dev
 0.0.0.0 generalmotorscareergroup.com
 0.0.0.0 generalmotorsconnect.com
+0.0.0.0 generalmotorsjobsportal.com
 0.0.0.0 generalmotorspeopleteam.com
 0.0.0.0 generalmotorsstaffhub.com
 0.0.0.0 generalmotorstalent.com
 0.0.0.0 generalmotorstalentnetwork.com
-0.0.0.0 generalmotorsworkforce.com
 0.0.0.0 generate-zksync.pages.dev
 0.0.0.0 geneva-ledger-live-desktop.pages.dev
 0.0.0.0 genkgentgoogle.com
@@ -21735,7 +21729,6 @@
 0.0.0.0 ilocation-apple.us
 0.0.0.0 ilthorin16-1vault.pages.dev
 0.0.0.0 ilthory20-1vault.pages.dev
-0.0.0.0 im-go-whatapp.hl.cn
 0.0.0.0 im-pro-whatapp.hl.cn
 0.0.0.0 im-whastapp.hl.cn
 0.0.0.0 imapsapple.live
@@ -24648,7 +24641,6 @@
 0.0.0.0 kovaro-meta-lentok-business-28126.pages.dev
 0.0.0.0 kp-nnf-whatsapp.com.cn
 0.0.0.0 kpi-whatsapp.com.cn
-0.0.0.0 kq-ssc-whatsapp.com.cn
 0.0.0.0 kqz-whatsapp.com.cn
 0.0.0.0 kr-binance.com.cn
 0.0.0.0 kr-ken-log-in.pages.dev
@@ -32761,7 +32753,6 @@
 0.0.0.0 lv-whats-app.com.cn
 0.0.0.0 lvdgre-live.pages.dev
 0.0.0.0 lw-binance.com.cn
-0.0.0.0 lw-wsx-whatsapp.com.cn
 0.0.0.0 lwedger-com-strt.pages.dev
 0.0.0.0 lwk-whatsapp.com.cn
 0.0.0.0 ly-tgb-whatsapp.com.cn
@@ -32876,11 +32867,9 @@
 0.0.0.0 mail.acesso-bancoctt-digital.billing-verification.click
 0.0.0.0 mail.assurance-sante.comparea.ch
 0.0.0.0 mail.kraftoon-reward.zones-event.com
-0.0.0.0 mail.official-blockchain-wallets.events-gift.com
 0.0.0.0 mailapple.help
 0.0.0.0 mailapple.support
 0.0.0.0 maillll.pro
-0.0.0.0 mails-creditagricole.com
 0.0.0.0 mailserverautnethicationdomainhosting1.pages.dev
 0.0.0.0 mailserverautnethicationdomainhosting2.pages.dev
 0.0.0.0 mailyahoo.pages.dev
@@ -35878,7 +35867,6 @@
 0.0.0.0 official-app-trezor-suite-en.pages.dev
 0.0.0.0 official-app-trz.pages.dev
 0.0.0.0 official-apps-suiite.pages.dev
-0.0.0.0 official-blockchain-wallets.events-gift.com
 0.0.0.0 official-blockfii-io-en.pages.dev
 0.0.0.0 official-centrelinkservice-p0rtal.icu
 0.0.0.0 official-cex-io.pages.dev
@@ -38438,7 +38426,6 @@
 0.0.0.0 personal-verif.shop
 0.0.0.0 personalwhatsapp.pages.dev
 0.0.0.0 petronaskltower.com
-0.0.0.0 pff-whatsapp.com.cn
 0.0.0.0 pfq-whatsapp.com.cn
 0.0.0.0 pgb-whatsapp.com.cn
 0.0.0.0 pge-login-liv-leddger.pages.dev
@@ -38676,7 +38663,6 @@
 0.0.0.0 plynthora.info
 0.0.0.0 pnc-log.workers.dev
 0.0.0.0 poeral-kraken-en-us.pages.dev
-0.0.0.0 poi-whatsapp.com.cn
 0.0.0.0 poin-fstvl-brimo-com.pages.dev
 0.0.0.0 poin-fstvl-co-id.pages.dev
 0.0.0.0 poin-fstvl-com.pages.dev
@@ -38711,7 +38697,6 @@
 0.0.0.0 polymarket-affiliate.pages.dev
 0.0.0.0 polymarket-alerts-staging.pages.dev
 0.0.0.0 polymarket-algo-web.pages.dev
-0.0.0.0 polymarket-apk.com
 0.0.0.0 polymarket-app.pages.dev
 0.0.0.0 polymarket-arb-dashboard.pages.dev
 0.0.0.0 polymarket-arena.pages.dev
@@ -38724,7 +38709,6 @@
 0.0.0.0 polymarket-snapshot.pages.dev
 0.0.0.0 polymarket-stellar.com
 0.0.0.0 polymarket-trading.pages.dev
-0.0.0.0 polymarketai.sale
 0.0.0.0 polymarkets.pages.dev
 0.0.0.0 polymarkett.pages.dev
 0.0.0.0 pomniroblox.pages.dev
@@ -38736,7 +38720,6 @@
 0.0.0.0 pop-trez-usa.pages.dev
 0.0.0.0 pop-trezoridge.pages.dev
 0.0.0.0 pop-us-paypal.vrsspanish.org
-0.0.0.0 pop-whatsapp.com.cn
 0.0.0.0 popmart-dmo.pages.dev
 0.0.0.0 poppy-playtime-mobile-play-store.jiliwin88.com
 0.0.0.0 popstarrobloxid.pages.dev
@@ -39075,7 +39058,6 @@
 0.0.0.0 poshmark-id84589.pages.dev
 0.0.0.0 poshmark-id84958.pages.dev
 0.0.0.0 poshmark-identityprofile.click
-0.0.0.0 poshmark-order187473.cfd
 0.0.0.0 poshmark-pays53268.com
 0.0.0.0 poshmark-pays7319.com
 0.0.0.0 poshmark-procedure.repair
@@ -39848,7 +39830,6 @@
 0.0.0.0 put-logt-trezro.pages.dev
 0.0.0.0 puzzlerobloxid.pages.dev
 0.0.0.0 pxtiktok-02.pages.dev
-0.0.0.0 pxx-whatsapp.com.cn
 0.0.0.0 py-apss-whatapp.com.cn
 0.0.0.0 pypal-online-help.pages.dev
 0.0.0.0 pzz-whatsapp.com.cn
@@ -42025,7 +42006,6 @@
 0.0.0.0 sharepoint-docs-cloud.pages.dev
 0.0.0.0 sharepoint-document457685676576546.pages.dev
 0.0.0.0 sharepoint-documents-040182.workers.dev
-0.0.0.0 sharepoint-documents.com
 0.0.0.0 sharepoint-graham-knowles-iqrenew-final-cancellation.pages.dev
 0.0.0.0 sharepoint-louise-abraham-coonambleshire-inv-cancellation.pages.dev
 0.0.0.0 sharepoint-sheikhmohammedae-ar-ae-pages-home-aspx.pages.dev
@@ -47038,7 +47018,6 @@
 0.0.0.0 teethrobloxid.pages.dev
 0.0.0.0 teg-page-ledger.pages.dev
 0.0.0.0 teganfraserlivechat.pages.dev
-0.0.0.0 teiecalorinn.net
 0.0.0.0 teiecbhejd.wiki
 0.0.0.0 teieccjiby.wiki
 0.0.0.0 teieccjiby.work
@@ -51589,7 +51568,6 @@
 0.0.0.0 trionexishoje.online
 0.0.0.0 trivexon-myrkal-com.pages.dev
 0.0.0.0 trivone.gifts
-0.0.0.0 trivonet.top
 0.0.0.0 trizer-start-io.pages.dev
 0.0.0.0 trizior-io-strated.pages.dev
 0.0.0.0 trizoor-suite.pages.dev
@@ -54287,11 +54265,8 @@
 0.0.0.0 verification-paypal-deutschland.net
 0.0.0.0 verification002-rapid-bonus-b4b7.sharedisc.workers.dev
 0.0.0.0 verificationpage-seller.click
-0.0.0.0 verificationpage.life
-0.0.0.0 verificationpage.net
 0.0.0.0 verificationpage.shop
 0.0.0.0 verificationpage3.shop
-0.0.0.0 verificationpage3121.pro
 0.0.0.0 verificationpaypal.cotesud33.org
 0.0.0.0 verificatlon-my-booking33628.com
 0.0.0.0 verified-secure-docusign-com-sessionaspx038997388-e9owe98e.pages.dev
@@ -55886,7 +55861,6 @@
 0.0.0.0 webdapp-reset.pages.dev
 0.0.0.0 webdisk-us-paypal.molnarweb.com
 0.0.0.0 webdisk.kraftoon-reward.zones-event.com
-0.0.0.0 webdisk.official-blockchain-wallets.events-gift.com
 0.0.0.0 webdoc-exods.pages.dev
 0.0.0.0 webed-bridge-trezors-en.pages.dev
 0.0.0.0 webed-trezzored-log-ins.pages.dev
@@ -55904,7 +55878,6 @@
 0.0.0.0 webmail.acesso-bancoctt-digital.billing-verification.click
 0.0.0.0 webmail.apple.com-support.update-account.ptveracruz.org
 0.0.0.0 webmail.kraftoon-reward.zones-event.com
-0.0.0.0 webmail.official-blockchain-wallets.events-gift.com
 0.0.0.0 webmailserverautnethicationdomainhostinga9uahd02.pages.dev
 0.0.0.0 webmailserverautnethicationdomainhostinga9uahd03.pages.dev
 0.0.0.0 webmailserverautnethicationdomainhostinga9uahd04.pages.dev
@@ -56001,7 +55974,6 @@
 0.0.0.0 webtrezr-iostrt.pages.dev
 0.0.0.0 webtrzor-welt.pages.dev
 0.0.0.0 webvvalletconnect.pages.dev
-0.0.0.0 webwhatsapp.info
 0.0.0.0 webzeriondapp.pages.dev
 0.0.0.0 weeb3-wallet-exodus.pages.dev
 0.0.0.0 wei-opensea-login.pages.dev
@@ -57084,7 +57056,6 @@
 0.0.0.0 workshopviewmods.com
 0.0.0.0 world-broad-outlookweb.c1ou-d-o-storage.workers.dev
 0.0.0.0 world-still-outlookwebapp.c-1ou-d-o-storage.workers.dev
-0.0.0.0 world-verification.com
 0.0.0.0 world-zksyncio.pages.dev
 0.0.0.0 world2.verify-store-pickup-item-api.mirage.stin.cc
 0.0.0.0 world2.verify-store-pickup-item-page.mirage.stin.cc
@@ -57312,7 +57283,6 @@
 0.0.0.0 www.moonpay.dragonpayy.online
 0.0.0.0 www.netfixservice-payment.sbsalsa.com
 0.0.0.0 www.netflixcosta.movinet.top
-0.0.0.0 www.official-blockchain-wallets.events-gift.com
 0.0.0.0 www.onedrivese.online.pgcollege-ui.com.ng
 0.0.0.0 www.opay-50k-cash-transfer.fast-claim.website
 0.0.0.0 www.pantherplus.gtvapps.shop
