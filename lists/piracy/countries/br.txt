@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Brazil (br)
-# Domains: 80 | Updated: 2026-12-07
+# Domains: 81 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/br.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -39,6 +39,7 @@ farmacia.vilhena.ro.gov.br
 membros.baixedetudo.net.br
 *.multicanaisbr.com
 *.multicanaishdtv.com.br
+*.multicanaistv.agency
 *.overflix.download
 pirlotv-futbol-en-vivo-directo.apps112.com
 *.pirlotv.shop

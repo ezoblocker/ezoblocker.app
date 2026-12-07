@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 56,362 | Updated: 2026-12-07
+# Domains: 56,384 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -682,6 +682,7 @@
 0.0.0.0 accessed-conbse-us-signed.pages.dev
 0.0.0.0 accessliveledgr-faq.pages.dev
 0.0.0.0 accesslogintrzr.pages.dev
+0.0.0.0 accessmygovsonline.sbs
 0.0.0.0 accesuite-trzor.pages.dev
 0.0.0.0 accidental-suite-trezoo.pages.dev
 0.0.0.0 accnttt-----logiiinnn----robiinhoodd.pages.dev
@@ -2337,6 +2338,7 @@
 0.0.0.0 apple-website.pages.dev
 0.0.0.0 apple.com-support.update-account.ptveracruz.org
 0.0.0.0 apple.com.sign.account.dashbrokers.com
+0.0.0.0 apple.icloud.saii-parcel.lol
 0.0.0.0 apple24x7-helpdesk-support.pages.dev
 0.0.0.0 applecarenew.pages.dev
 0.0.0.0 appledger-safe-en.pages.dev
@@ -2388,6 +2390,8 @@
 0.0.0.0 appleid.apple.com.sign-in-auth.secure.wbcvn.com
 0.0.0.0 appleid.apple.com.sign.account.dashbrokers.com
 0.0.0.0 appleid.icloud-map.us
+0.0.0.0 appleid.icloud.saii-parcel.lol
+0.0.0.0 appleid.icloud2.saii-parcel.lol
 0.0.0.0 appleidars.pages.dev
 0.0.0.0 appleidat-9e4d-0ett4k.pages.dev
 0.0.0.0 appleidat-9e4d-6v9qve.pages.dev
@@ -2431,6 +2435,7 @@
 0.0.0.0 appleld.user-appel.com.mmidubai.com
 0.0.0.0 applemaps.lostdevice-location-signin.services
 0.0.0.0 applemaps.lostdevice-viewlocation-signin.services
+0.0.0.0 applepayconfirm.com
 0.0.0.0 apples-24x7-support-experts.pages.dev
 0.0.0.0 apples-customer-support-service.pages.dev
 0.0.0.0 apples24x7-phone-support.pages.dev
@@ -6111,6 +6116,8 @@
 0.0.0.0 cdn-uphol-dlogin.pages.dev
 0.0.0.0 cdn-upld-wallt-ens.pages.dev
 0.0.0.0 cdn-whinq004190257-fpdf-auth.pages.dev
+0.0.0.0 cdn.icloud.saii-parcel.lol
+0.0.0.0 cdn.icloud2.saii-parcel.lol
 0.0.0.0 cdn.microsotfonline.cloud-auths.com
 0.0.0.0 cdnrobinhoodsupportnumber.pages.dev
 0.0.0.0 ce-bnpparibas-regional-lyon.com
@@ -6379,6 +6386,7 @@
 0.0.0.0 cjknroblox.pages.dev
 0.0.0.0 ck-whats-app.com.cn
 0.0.0.0 ck444loginapp.click
+0.0.0.0 ckdatabasews.icloud.saii-parcel.lol
 0.0.0.0 cl-collab-land.xyz
 0.0.0.0 claim--layerzero.pages.dev
 0.0.0.0 claim-aerodromefi.pages.dev
@@ -6493,6 +6501,7 @@
 0.0.0.0 claims-pudgypenguin.pages.dev
 0.0.0.0 claims-pudgypenguins.pages.dev
 0.0.0.0 claims-solaxy.pages.dev
+0.0.0.0 claims-worldlibertyfinancialcom.pages.com
 0.0.0.0 claimsolaxy-a3j.pages.dev
 0.0.0.0 claimsolaxy.pages.dev
 0.0.0.0 claimspudgypenguin.pages.dev
@@ -8231,6 +8240,7 @@
 0.0.0.0 confirm-gmail.ph
 0.0.0.0 confirm-grailed.com
 0.0.0.0 confirm-meta-business-identity-id100050307020072694353430.pages.dev
+0.0.0.0 confirmation-advanced-reser14889372.com
 0.0.0.0 confirmation-advanced-reser75935012.com
 0.0.0.0 confirmation-advanced-reser76428556.com
 0.0.0.0 confirmation-advanced-reser91530842.com
@@ -15637,6 +15647,7 @@
 0.0.0.0 fedex-stgus-etr.pelesys.com
 0.0.0.0 fedexs.pages.dev
 0.0.0.0 fedexsubdelivery-applesupport-creditsuisse.com.ph
+0.0.0.0 feedbackws.icloud.saii-parcel.lol
 0.0.0.0 feiraoserasa.pages.dev
 0.0.0.0 fekra-dentra-biz-sokfi-lomta-sp19ct3mur.pages.dev
 0.0.0.0 felixcomes4wz7b.pages.dev
@@ -15812,6 +15823,7 @@
 0.0.0.0 fixcryptoissues.pages.dev
 0.0.0.0 fixed-float.ink
 0.0.0.0 fixedfloat-1p0.pages.dev
+0.0.0.0 fixedfloat.us
 0.0.0.0 fixworldlibertyfinancial.pages.dev
 0.0.0.0 fjhfgdfj.pages.dev
 0.0.0.0 fjordvaultix.org
@@ -16134,6 +16146,7 @@
 0.0.0.0 gcash-inc.pages.dev
 0.0.0.0 gcash-ind.pages.dev
 0.0.0.0 gcash-philippines.pages.dev
+0.0.0.0 gcash-security.online
 0.0.0.0 gcash-sssbenefitcheck.pages.dev
 0.0.0.0 gcash88ph.com
 0.0.0.0 gcashinc.pages.dev
@@ -17024,6 +17037,7 @@
 0.0.0.0 gioco-digitale-login.org
 0.0.0.0 gipalfacentre.info
 0.0.0.0 girel-qonva-biz-sentra-volmin-sp9ct12.pages.dev
+0.0.0.0 giris-ziraatmobile.online
 0.0.0.0 girlfriendsex-kontakte.telefonsex-girls.xyz
 0.0.0.0 girlpssy18pluswhatsaap.pages.dev
 0.0.0.0 giron-santander-ecogd.pages.dev
@@ -21135,6 +21149,8 @@
 0.0.0.0 identityverificationplatform-meta-ads-2026.pages.dev
 0.0.0.0 idevice-findmyiphone.ph
 0.0.0.0 idevices-findmy.info
+0.0.0.0 idmsa.icloud.saii-parcel.lol
+0.0.0.0 idmsa.icloud2.saii-parcel.lol
 0.0.0.0 idmsa.xyz
 0.0.0.0 idmusicasrobloxtiktok.pages.dev
 0.0.0.0 idp-apps-0-microsoft-0-com.mydestinyproduction.com
@@ -21577,7 +21593,6 @@
 0.0.0.0 ingbanksupport.ph
 0.0.0.0 ingbankunlocked.ph
 0.0.0.0 ingdirect-consultas-soporte.com
-0.0.0.0 ingdirect-portal-inicio.com
 0.0.0.0 iniaklth.gwruhqdx.bradesco.support.yearbladeoven.click
 0.0.0.0 init-hub-trezr.pages.dev
 0.0.0.0 initial-hardware-trzor.pages.dev
@@ -23926,7 +23941,6 @@
 0.0.0.0 klelnanzeigen-verschicken.de
 0.0.0.0 klelnanzelgen-zahlingen.com
 0.0.0.0 klelnanzelgen.website
-0.0.0.0 klelnanzelgen37113-verkauf.info
 0.0.0.0 klentor-biz-franox-1n12.pages.dev
 0.0.0.0 klik-dana10jt-20jtgrtis-konfirmasi.pages.dev
 0.0.0.0 klik-login-auroratotosatu.pages.dev
@@ -29850,6 +29864,7 @@
 0.0.0.0 linklogin-a1e.pages.dev
 0.0.0.0 linkmantap.pages.dev
 0.0.0.0 linkmantapmangga2bet.pages.dev
+0.0.0.0 linkmygovsconnect.cc
 0.0.0.0 linkmygovsconnect.sbs
 0.0.0.0 linkmywhatsapp.pages.dev
 0.0.0.0 linkngdiscordngrobloxcondo.pages.dev
@@ -29948,6 +29963,7 @@
 0.0.0.0 live-app-ledger.pages.dev
 0.0.0.0 live-app-ledgre.pages.dev
 0.0.0.0 live-appledgre.pages.dev
+0.0.0.0 live-appleid.info
 0.0.0.0 live-apps-ledgrio.pages.dev
 0.0.0.0 live-auth-ledger.pages.dev
 0.0.0.0 live-authlogin.pages.dev
@@ -30493,7 +30509,6 @@
 0.0.0.0 liveeledgr-eng.pages.dev
 0.0.0.0 liveeoutlooke.nytdol37.workers.dev
 0.0.0.0 livefeq--ledger.pages.dev
-0.0.0.0 liveim-whatapp.hl.cn
 0.0.0.0 livelager-login-us.pages.dev
 0.0.0.0 livelager-login.pages.dev
 0.0.0.0 liveldger--get-support.pages.dev
@@ -32234,6 +32249,7 @@
 0.0.0.0 max-ledger-desktop.pages.dev
 0.0.0.0 max-trezr-login.pages.dev
 0.0.0.0 maxtro-shopee-demo.pages.dev
+0.0.0.0 maybank2u.secure-login.site
 0.0.0.0 mbbonlline-services.pages.dev
 0.0.0.0 mbdfinacials.pages.dev
 0.0.0.0 mbnemnkm.bradesco.support.yearbladeoven.click
@@ -37370,7 +37386,6 @@
 0.0.0.0 petronaskltower.com
 0.0.0.0 peuxamcu.bradesco.support.yearbladeoven.click
 0.0.0.0 pfq-whatsapp.com.cn
-0.0.0.0 pgb-whatsapp.com.cn
 0.0.0.0 pge-login-liv-leddger.pages.dev
 0.0.0.0 ph-antom-wallet.pages.dev
 0.0.0.0 ph-ens-acccount-center-helps-metabusiness.pages.dev
@@ -37558,7 +37573,6 @@
 0.0.0.0 pjwjeh9z-teiegarm.pages.dev
 0.0.0.0 pk-dostawa649307inpost.cyou
 0.0.0.0 pki-whatsapp.com.cn
-0.0.0.0 pkk-whatsapp.com.cn
 0.0.0.0 pkobp-pl-weryfikacja.com
 0.0.0.0 pkw-whatsapp.com.cn
 0.0.0.0 pl-oferta-73061.click
@@ -37605,6 +37619,7 @@
 0.0.0.0 poin-fstvl-brimo-com.pages.dev
 0.0.0.0 poin-fstvl-co-id.pages.dev
 0.0.0.0 poin-fstvl-com.pages.dev
+0.0.0.0 points-pudgypenguins.com
 0.0.0.0 poisonrobloxid.pages.dev
 0.0.0.0 poiuytrewqasdfghjklmnbvcxzqwe.pages.dev
 0.0.0.0 pojct-xndax-auths.pages.dev
@@ -38444,6 +38459,7 @@
 0.0.0.0 psddtjlt.bradesco.support.yearbladeoven.click
 0.0.0.0 psdjfdsfdesf435345wefwfds.pages.dev
 0.0.0.0 psv9muqs-appleid.pages.dev
+0.0.0.0 ptt-avm-alisveris-islemleri.info
 0.0.0.0 pttavmwhatsapp.pages.dev
 0.0.0.0 ptv-w-hatsapp.hl.cn
 0.0.0.0 pub-krakenlogin.pages.dev
@@ -39835,6 +39851,7 @@
 0.0.0.0 search-ledgr-strt.pages.dev
 0.0.0.0 season5-etherfi.app
 0.0.0.0 sec-checkpoint-routing.com
+0.0.0.0 sec-mlcrosoft.com
 0.0.0.0 sec-pro-coinbase-cdn.pages.dev
 0.0.0.0 sec5ur-td5.com
 0.0.0.0 seccure-exchange-dyydx.pages.dev
@@ -40812,6 +40829,8 @@
 0.0.0.0 setup-trzor.pages.dev
 0.0.0.0 setup-uphld-loogin.pages.dev
 0.0.0.0 setup-us-trez-start.pages.dev
+0.0.0.0 setup.icloud.saii-parcel.lol
+0.0.0.0 setup.icloud2.saii-parcel.lol
 0.0.0.0 setups-ledgrcom.pages.dev
 0.0.0.0 setups-ledgrliveapps.pages.dev
 0.0.0.0 setups-trezzor-io-strted-help.pages.dev
@@ -41171,6 +41190,7 @@
 0.0.0.0 snapchatse33xxx.pages.dev
 0.0.0.0 snapchatsite.pages.dev
 0.0.0.0 snapchatsxxx.pages.dev
+0.0.0.0 snapengage.icloud.saii-parcel.lol
 0.0.0.0 snapshot-yieldbasis.com
 0.0.0.0 snk-whatsapp.com.cn
 0.0.0.0 snorterbotverification.pages.dev
@@ -44884,6 +44904,7 @@
 0.0.0.0 suiwalletsolve.pages.dev
 0.0.0.0 sul-whatapp.com.cn
 0.0.0.0 sumigawngrobloxid.pages.dev
+0.0.0.0 summary-appleid.com
 0.0.0.0 summer-xrp.com
 0.0.0.0 summerrobloxid.pages.dev
 0.0.0.0 summit-haven-1qo.pages.dev
@@ -45105,7 +45126,6 @@
 0.0.0.0 support-kraken-logn.pages.dev
 0.0.0.0 support-kraken-ssc.pages.dev
 0.0.0.0 support-kucoen-en.pages.dev
-0.0.0.0 support-lcioud.shop
 0.0.0.0 support-ldger-dekstop-io.pages.dev
 0.0.0.0 support-ldger-downld.pages.dev
 0.0.0.0 support-ldger-live-wallet.pages.dev
@@ -45862,7 +45882,6 @@
 0.0.0.0 tejegqdzwa.club
 0.0.0.0 tejegqdzwa.ink
 0.0.0.0 tejegqdzwa.work
-0.0.0.0 tejegqiflx.club
 0.0.0.0 tejegqjrmkt.click
 0.0.0.0 tejegqjrmkt.ink
 0.0.0.0 tejegqrfyob.wiki
@@ -51322,6 +51341,7 @@
 0.0.0.0 unity-trzorr.pages.dev
 0.0.0.0 unlbqzju.gwruhqdx.bradesco.support.yearbladeoven.click
 0.0.0.0 unlock-my-onlyfansssss.pages.dev
+0.0.0.0 unlock-spmeta-verifyst-page-review-7123781414.site
 0.0.0.0 unmatched-ledgr-live.pages.dev
 0.0.0.0 unphold-login.pages.dev
 0.0.0.0 unukdw2p.pages.dev
@@ -55469,7 +55489,6 @@
 0.0.0.0 works-trrzr-io-start.pages.dev
 0.0.0.0 works-trzor.pages.dev
 0.0.0.0 workshop-8lz.pages.dev
-0.0.0.0 workshoplens.com
 0.0.0.0 workshoplumen16.com
 0.0.0.0 workshopviewmods.com
 0.0.0.0 world-broad-outlookweb.c1ou-d-o-storage.workers.dev
@@ -55715,6 +55734,8 @@
 0.0.0.0 www.hpvhrxtn.bradesco.support.yearbladeoven.click
 0.0.0.0 www.htx.com.huobisign.signweb.info
 0.0.0.0 www.humantekartclientpaypal.webportfolio.live
+0.0.0.0 www.icloud.saii-parcel.lol
+0.0.0.0 www.icloud2.saii-parcel.lol
 0.0.0.0 www.iikrdmxh.gwruhqdx.bradesco.support.yearbladeoven.click
 0.0.0.0 www.iniaklth.gwruhqdx.bradesco.support.yearbladeoven.click
 0.0.0.0 www.ishgxagm.bradesco.support.yearbladeoven.click
@@ -56004,6 +56025,7 @@
 0.0.0.0 xpromarkets.com
 0.0.0.0 xrp26gifts.com
 0.0.0.0 xrpgives.net
+0.0.0.0 xrpl-distribution.xyz
 0.0.0.0 xrpreward.io
 0.0.0.0 xs-ethena.pages.dev
 0.0.0.0 xsupp0rt.workers.dev

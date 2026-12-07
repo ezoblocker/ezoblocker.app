@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, South Africa (za)
-# Domains: 42 | Updated: 2026-12-07
+# Domains: 41 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/za.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -26,7 +26,6 @@
 0.0.0.0 little-secret.co.za
 0.0.0.0 lizzybliss.co.za
 0.0.0.0 lolamontez.co.za
-0.0.0.0 lovecraft.co.za
 0.0.0.0 lovehoney.co
 0.0.0.0 lovehoney.net
 0.0.0.0 lovehoneygroup.com

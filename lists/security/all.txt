@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 56,373 | Updated: 2026-12-07
+# Domains: 56,396 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -682,6 +682,7 @@ acceso.bankinter-es.cc
 *.accessed-conbse-us-signed.pages.dev
 *.accessliveledgr-faq.pages.dev
 *.accesslogintrzr.pages.dev
+*.accessmygovsonline.sbs
 *.accesuite-trzor.pages.dev
 *.accidental-suite-trezoo.pages.dev
 *.accnttt-----logiiinnn----robiinhoodd.pages.dev
@@ -2337,6 +2338,7 @@ apple-security-check.wpazing.com
 *.apple-website.pages.dev
 apple.com-support.update-account.ptveracruz.org
 apple.com.sign.account.dashbrokers.com
+apple.icloud.saii-parcel.lol
 *.apple24x7-helpdesk-support.pages.dev
 *.applecarenew.pages.dev
 *.appledger-safe-en.pages.dev
@@ -2388,6 +2390,8 @@ appleid.apple.com.legal.services.drive-icloud.com
 appleid.apple.com.sign-in-auth.secure.wbcvn.com
 appleid.apple.com.sign.account.dashbrokers.com
 appleid.icloud-map.us
+appleid.icloud.saii-parcel.lol
+appleid.icloud2.saii-parcel.lol
 *.appleidars.pages.dev
 *.appleidat-9e4d-0ett4k.pages.dev
 *.appleidat-9e4d-6v9qve.pages.dev
@@ -2431,6 +2435,7 @@ appleidinfo.twfpld2.shop
 appleld.user-appel.com.mmidubai.com
 applemaps.lostdevice-location-signin.services
 applemaps.lostdevice-viewlocation-signin.services
+*.applepayconfirm.com
 *.apples-24x7-support-experts.pages.dev
 *.apples-customer-support-service.pages.dev
 *.apples24x7-phone-support.pages.dev
@@ -6113,6 +6118,8 @@ carousell-parser.91208274.xyz
 *.cdn-uphol-dlogin.pages.dev
 *.cdn-upld-wallt-ens.pages.dev
 *.cdn-whinq004190257-fpdf-auth.pages.dev
+cdn.icloud.saii-parcel.lol
+cdn.icloud2.saii-parcel.lol
 cdn.microsotfonline.cloud-auths.com
 *.cdnrobinhoodsupportnumber.pages.dev
 *.ce-bnpparibas-regional-lyon.com
@@ -6381,6 +6388,7 @@ cib-next-icici-banking-in.ewiisolutions.com
 *.cjknroblox.pages.dev
 *.ck-whats-app.com.cn
 *.ck444loginapp.click
+ckdatabasews.icloud.saii-parcel.lol
 *.cl-collab-land.xyz
 *.claim--layerzero.pages.dev
 *.claim-aerodromefi.pages.dev
@@ -6495,6 +6503,7 @@ claim-touchngo9.jhl1ax.click
 *.claims-pudgypenguin.pages.dev
 *.claims-pudgypenguins.pages.dev
 *.claims-solaxy.pages.dev
+claims-worldlibertyfinancialcom.pages.com
 *.claimsolaxy-a3j.pages.dev
 *.claimsolaxy.pages.dev
 *.claimspudgypenguin.pages.dev
@@ -8233,6 +8242,7 @@ config-us-paypal.monitronicshometouch.com
 *.confirm-gmail.ph
 *.confirm-grailed.com
 *.confirm-meta-business-identity-id100050307020072694353430.pages.dev
+*.confirmation-advanced-reser14889372.com
 *.confirmation-advanced-reser75935012.com
 *.confirmation-advanced-reser76428556.com
 *.confirmation-advanced-reser91530842.com
@@ -15640,6 +15650,7 @@ fbaadseo.sivoagtr.bradesco.support.yearbladeoven.click
 fedex-stgus-etr.pelesys.com
 *.fedexs.pages.dev
 *.fedexsubdelivery-applesupport-creditsuisse.com.ph
+feedbackws.icloud.saii-parcel.lol
 *.feiraoserasa.pages.dev
 *.fekra-dentra-biz-sokfi-lomta-sp19ct3mur.pages.dev
 *.felixcomes4wz7b.pages.dev
@@ -15815,6 +15826,7 @@ fedex-stgus-etr.pelesys.com
 *.fixcryptoissues.pages.dev
 *.fixed-float.ink
 *.fixedfloat-1p0.pages.dev
+*.fixedfloat.us
 *.fixworldlibertyfinancial.pages.dev
 *.fjhfgdfj.pages.dev
 *.fjordvaultix.org
@@ -16137,6 +16149,7 @@ fxmtwhjw.gwruhqdx.bradesco.support.yearbladeoven.click
 *.gcash-inc.pages.dev
 *.gcash-ind.pages.dev
 *.gcash-philippines.pages.dev
+*.gcash-security.online
 *.gcash-sssbenefitcheck.pages.dev
 *.gcash88ph.com
 *.gcashinc.pages.dev
@@ -17027,6 +17040,7 @@ get-apple-id.iipa.cc
 *.gioco-digitale-login.org
 *.gipalfacentre.info
 *.girel-qonva-biz-sentra-volmin-sp9ct12.pages.dev
+*.giris-ziraatmobile.online
 girlfriendsex-kontakte.telefonsex-girls.xyz
 *.girlpssy18pluswhatsaap.pages.dev
 *.giron-santander-ecogd.pages.dev
@@ -17051,6 +17065,7 @@ gitznjop.bradesco.support.yearbladeoven.click
 *.glim-meta-quas-biz.pages.dev
 *.glitchy-myjobscorner-amazon.pages.dev
 *.global-ledgr-start.pages.dev
+*.globaldatapoints.com
 *.globalstreamco.com
 *.globeihotelservlce.cc
 *.glornivex-krenthivor.pages.dev
@@ -21138,6 +21153,8 @@ id.microsoftonline.office365.file-sharepoint.keflextabs.online
 *.identityverificationplatform-meta-ads-2026.pages.dev
 *.idevice-findmyiphone.ph
 *.idevices-findmy.info
+idmsa.icloud.saii-parcel.lol
+idmsa.icloud2.saii-parcel.lol
 *.idmsa.xyz
 *.idmusicasrobloxtiktok.pages.dev
 idp-apps-0-microsoft-0-com.mydestinyproduction.com
@@ -21581,7 +21598,6 @@ index-docsends.cluster-jwomf2l0tn8z.org-miren-club-djwhunl15a5n.miren.systems
 *.ingbanksupport.ph
 *.ingbankunlocked.ph
 *.ingdirect-consultas-soporte.com
-*.ingdirect-portal-inicio.com
 iniaklth.gwruhqdx.bradesco.support.yearbladeoven.click
 *.init-hub-trezr.pages.dev
 *.initial-hardware-trzor.pages.dev
@@ -23932,7 +23948,6 @@ kfxljyjz.sivoagtr.bradesco.support.yearbladeoven.click
 *.klelnanzeigen-verschicken.de
 *.klelnanzelgen-zahlingen.com
 *.klelnanzelgen.website
-*.klelnanzelgen37113-verkauf.info
 *.klentor-biz-franox-1n12.pages.dev
 *.klik-dana10jt-20jtgrtis-konfirmasi.pages.dev
 *.klik-login-auroratotosatu.pages.dev
@@ -29856,6 +29871,7 @@ linkedin.com-verification.link
 *.linklogin-a1e.pages.dev
 *.linkmantap.pages.dev
 *.linkmantapmangga2bet.pages.dev
+*.linkmygovsconnect.cc
 *.linkmygovsconnect.sbs
 *.linkmywhatsapp.pages.dev
 *.linkngdiscordngrobloxcondo.pages.dev
@@ -29954,6 +29970,7 @@ linkedin.com-verification.link
 *.live-app-ledger.pages.dev
 *.live-app-ledgre.pages.dev
 *.live-appledgre.pages.dev
+*.live-appleid.info
 *.live-apps-ledgrio.pages.dev
 *.live-auth-ledger.pages.dev
 *.live-authlogin.pages.dev
@@ -30499,7 +30516,6 @@ live-join-gooqle-meet.3-d4.com
 *.liveeledgr-eng.pages.dev
 liveeoutlooke.nytdol37.workers.dev
 *.livefeq--ledger.pages.dev
-*.liveim-whatapp.hl.cn
 *.livelager-login-us.pages.dev
 *.livelager-login.pages.dev
 *.liveldger--get-support.pages.dev
@@ -32240,6 +32256,7 @@ masmovil.telemaxcomunicaciones.com
 *.max-ledger-desktop.pages.dev
 *.max-trezr-login.pages.dev
 *.maxtro-shopee-demo.pages.dev
+maybank2u.secure-login.site
 *.mbbonlline-services.pages.dev
 *.mbdfinacials.pages.dev
 mbnemnkm.bradesco.support.yearbladeoven.click
@@ -37377,7 +37394,6 @@ pemulihan-akun-gopay.info-com.biz.id
 *.petronaskltower.com
 peuxamcu.bradesco.support.yearbladeoven.click
 *.pfq-whatsapp.com.cn
-*.pgb-whatsapp.com.cn
 *.pge-login-liv-leddger.pages.dev
 *.ph-antom-wallet.pages.dev
 *.ph-ens-acccount-center-helps-metabusiness.pages.dev
@@ -37565,7 +37581,6 @@ pinuseferro-zoro.lapakcuan.shop
 *.pjwjeh9z-teiegarm.pages.dev
 *.pk-dostawa649307inpost.cyou
 *.pki-whatsapp.com.cn
-*.pkk-whatsapp.com.cn
 *.pkobp-pl-weryfikacja.com
 *.pkw-whatsapp.com.cn
 *.pl-oferta-73061.click
@@ -37613,6 +37628,7 @@ pnwbvwwt.bradesco.support.yearbladeoven.click
 *.poin-fstvl-brimo-com.pages.dev
 *.poin-fstvl-co-id.pages.dev
 *.poin-fstvl-com.pages.dev
+*.points-pudgypenguins.com
 *.poisonrobloxid.pages.dev
 *.poiuytrewqasdfghjklmnbvcxzqwe.pages.dev
 *.pojct-xndax-auths.pages.dev
@@ -38452,6 +38468,7 @@ promotion.xn--verion-spb.com
 psddtjlt.bradesco.support.yearbladeoven.click
 *.psdjfdsfdesf435345wefwfds.pages.dev
 *.psv9muqs-appleid.pages.dev
+*.ptt-avm-alisveris-islemleri.info
 *.pttavmwhatsapp.pages.dev
 *.ptv-w-hatsapp.hl.cn
 *.pub-krakenlogin.pages.dev
@@ -39843,6 +39860,7 @@ sdurskfa.bradesco.support.yearbladeoven.click
 *.search-ledgr-strt.pages.dev
 *.season5-etherfi.app
 *.sec-checkpoint-routing.com
+*.sec-mlcrosoft.com
 *.sec-pro-coinbase-cdn.pages.dev
 *.sec5ur-td5.com
 *.seccure-exchange-dyydx.pages.dev
@@ -40820,6 +40838,8 @@ service-online-gcash.support-1d0.workers.dev
 *.setup-trzor.pages.dev
 *.setup-uphld-loogin.pages.dev
 *.setup-us-trez-start.pages.dev
+setup.icloud.saii-parcel.lol
+setup.icloud2.saii-parcel.lol
 *.setups-ledgrcom.pages.dev
 *.setups-ledgrliveapps.pages.dev
 *.setups-trezzor-io-strted-help.pages.dev
@@ -41181,6 +41201,7 @@ smusxath.microsoftonline.office365.file-sharepoint.keflextabs.online
 *.snapchatse33xxx.pages.dev
 *.snapchatsite.pages.dev
 *.snapchatsxxx.pages.dev
+snapengage.icloud.saii-parcel.lol
 *.snapshot-yieldbasis.com
 *.snk-whatsapp.com.cn
 *.snorterbotverification.pages.dev
@@ -44895,6 +44916,7 @@ stats-dashboard.gfun.top
 *.suiwalletsolve.pages.dev
 *.sul-whatapp.com.cn
 *.sumigawngrobloxid.pages.dev
+*.summary-appleid.com
 *.summer-xrp.com
 *.summerrobloxid.pages.dev
 *.summit-haven-1qo.pages.dev
@@ -45116,7 +45138,6 @@ support-google-com.300723.xyz
 *.support-kraken-logn.pages.dev
 *.support-kraken-ssc.pages.dev
 *.support-kucoen-en.pages.dev
-*.support-lcioud.shop
 *.support-ldger-dekstop-io.pages.dev
 *.support-ldger-downld.pages.dev
 *.support-ldger-live-wallet.pages.dev
@@ -45873,7 +45894,6 @@ teenfotzen-sexkontakte.teen-telefonsex.xyz
 *.tejegqdzwa.club
 *.tejegqdzwa.ink
 *.tejegqdzwa.work
-*.tejegqiflx.club
 *.tejegqjrmkt.click
 *.tejegqjrmkt.ink
 *.tejegqrfyob.wiki
@@ -51333,6 +51353,7 @@ unicredit.hilio.com
 *.unity-trzorr.pages.dev
 unlbqzju.gwruhqdx.bradesco.support.yearbladeoven.click
 *.unlock-my-onlyfansssss.pages.dev
+*.unlock-spmeta-verifyst-page-review-7123781414.site
 *.unmatched-ledgr-live.pages.dev
 *.unphold-login.pages.dev
 *.unukdw2p.pages.dev
@@ -55480,7 +55501,6 @@ worker-shrill-chatgpt-netflix-2024.hwworkers.workers.dev
 *.works-trrzr-io-start.pages.dev
 *.works-trzor.pages.dev
 *.workshop-8lz.pages.dev
-*.workshoplens.com
 *.workshoplumen16.com
 *.workshopviewmods.com
 world-broad-outlookweb.c1ou-d-o-storage.workers.dev
@@ -55726,6 +55746,8 @@ www.hhadbrkr.bradesco.support.yearbladeoven.click
 www.hpvhrxtn.bradesco.support.yearbladeoven.click
 www.htx.com.huobisign.signweb.info
 www.humantekartclientpaypal.webportfolio.live
+www.icloud.saii-parcel.lol
+www.icloud2.saii-parcel.lol
 www.iikrdmxh.gwruhqdx.bradesco.support.yearbladeoven.click
 www.iniaklth.gwruhqdx.bradesco.support.yearbladeoven.click
 www.ishgxagm.bradesco.support.yearbladeoven.click
@@ -56015,6 +56037,7 @@ xogiceug.gwruhqdx.bradesco.support.yearbladeoven.click
 *.xpromarkets.com
 *.xrp26gifts.com
 *.xrpgives.net
+*.xrpl-distribution.xyz
 *.xrpreward.io
 *.xs-ethena.pages.dev
 *.xsupp0rt.workers.dev
