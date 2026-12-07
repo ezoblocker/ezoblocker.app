@@ -32,7 +32,6 @@
 0.0.0.0 adlywise-prebid.attekmi.co
 0.0.0.0 adm.vidyome.com
 0.0.0.0 adn-srv.reckoner-api.com
-0.0.0.0 adn.pilotx.tv
 0.0.0.0 adnex-prebid.attekmi.co
 0.0.0.0 adplugg.io
 0.0.0.0 adport.pbsadverxo.com
@@ -66,7 +65,6 @@
 0.0.0.0 ads.purelocalmedia.de
 0.0.0.0 ads.surveymachine.io
 0.0.0.0 ads.theagenticx.ai
-0.0.0.0 ads.thenexusengine.com
 0.0.0.0 ads.use.madsense.io
 0.0.0.0 ads2.innovativeadserver.com
 0.0.0.0 adserver.axelspringer.ad
@@ -128,6 +126,7 @@
 0.0.0.0 aupsrv.com
 0.0.0.0 auth.ssp.taxssp.com
 0.0.0.0 authorizedbuyers.boomplay.com
+0.0.0.0 axon.adtechlab.eu
 0.0.0.0 axpcdn.ovh
 0.0.0.0 azuresrv.com
 0.0.0.0 backend.pubrise.ai
@@ -379,6 +378,7 @@
 0.0.0.0 optoutadserving.com
 0.0.0.0 ortb2.pubstar-ad.com
 0.0.0.0 p16-ttam-va.ibyteimg.com
+0.0.0.0 pan.docdisplay.fr
 0.0.0.0 panxo-sys.com
 0.0.0.0 paradoxgroup.co
 0.0.0.0 pb.anyrtb.com

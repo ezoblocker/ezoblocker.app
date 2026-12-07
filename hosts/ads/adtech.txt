@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, adtech
-# Domains: 318 | Updated: 2026-12-07
+# Domains: 320 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/adtech.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -69,6 +69,7 @@
 0.0.0.0 audi-on.com
 0.0.0.0 aupsrv.com
 0.0.0.0 authorizedbuyers.boomplay.com
+0.0.0.0 axon.adtechlab.eu
 0.0.0.0 axpcdn.ovh
 0.0.0.0 azuresrv.com
 0.0.0.0 banner.bluesummit.de
@@ -226,6 +227,7 @@
 0.0.0.0 npidpbs.com
 0.0.0.0 openmass.io
 0.0.0.0 optoutadserving.com
+0.0.0.0 pan.docdisplay.fr
 0.0.0.0 paradoxgroup.co
 0.0.0.0 pbjs.algotoro.com
 0.0.0.0 pbs.phaistos.eu

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Germany (de)
-# Domains: 75 | Updated: 2026-12-07
+# Domains: 74 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/de.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -68,7 +68,6 @@
 0.0.0.0 sluttygram.com
 0.0.0.0 spankify.de
 0.0.0.0 spexter.com
-0.0.0.0 spotti.net
 0.0.0.0 styleplanet.com
 0.0.0.0 teeny29.ch
 0.0.0.0 toy-versand.com

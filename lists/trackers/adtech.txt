@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers, adtech
-# Domains: 463 | Updated: 2026-12-07
+# Domains: 467 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/trackers/adtech.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -88,6 +88,7 @@
 *.cdn.exactag.com
 *.cdn.lamp.avct.cloud
 *.cdn.visits.dqapis.com
+*.celtraidentity.com
 *.collector.pbimetrics.com
 *.commander1.com
 *.context-api.brainnordic.com
@@ -96,6 +97,7 @@
 *.cptrack.de
 *.databridge.tdbtrk.com
 *.datalayer.p7s1.io
+*.dmp.adtechlab.eu
 *.dot.dm-io.com
 *.dot.visitordatainc.com
 *.easycustomers.de
@@ -438,6 +440,8 @@
 *.trck.stromvergleich.de
 *.trck.tastillery.com
 *.trck.terd.de
+*.trck.titan-bags.com
+*.trck.travelite.com
 *.trck.trendtours.at
 *.trck.trendtours.ch
 *.trck.trendtours.de

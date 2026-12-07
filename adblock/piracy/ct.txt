@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, ct
-! Domains: 22 | Updated: 2026-12-07
+! Domains: 23 | Updated: 2026-12-07
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -15,6 +15,7 @@
 ||gamebet.cfd^
 ||grandpashabet-2026-giris.com^
 ||grandpashabet7567.com^
+||hanime-v4.pages.dev^
 ||izlemac629.sbs^
 ||izlemac636.sbs^
 ||izlemac639.sbs^

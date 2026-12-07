@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers
-# Domains: 774 | Updated: 2026-12-07
+# Domains: 778 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/trackers/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -153,6 +153,7 @@
 0.0.0.0 cdn.lamp.avct.cloud
 0.0.0.0 cdn.visits.dqapis.com
 0.0.0.0 cdp.cloud.unity3d.com
+0.0.0.0 celtraidentity.com
 0.0.0.0 cerebro.services
 0.0.0.0 citymaster.io
 0.0.0.0 cjpowercast.com
@@ -201,6 +202,7 @@
 0.0.0.0 discover-tech.io
 0.0.0.0 discovertech-alb-100966113.us-east-1.elb.amazonaws.com
 0.0.0.0 discovertech.us.auth0.com
+0.0.0.0 dmp.adtechlab.eu
 0.0.0.0 dnsdelegation.io
 0.0.0.0 domain.vibetrack.com
 0.0.0.0 dot.dm-io.com
@@ -730,6 +732,8 @@
 0.0.0.0 trck.stromvergleich.de
 0.0.0.0 trck.tastillery.com
 0.0.0.0 trck.terd.de
+0.0.0.0 trck.titan-bags.com
+0.0.0.0 trck.travelite.com
 0.0.0.0 trck.trendtours.at
 0.0.0.0 trck.trendtours.ch
 0.0.0.0 trck.trendtours.de
