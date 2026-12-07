@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Mexico (mx)
-# Domains: 80 | Updated: 2026-12-06
+# Domains: 84 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/mx.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -33,6 +33,7 @@
 *.mejortorrent.cc
 *.mejortorrent.eu
 *.mejortorrent.mov
+*.mirojadirecta.me
 *.pelisplus.sarl
 *.pelisplusapkmax.com
 *.pelisplushd.mx
@@ -42,6 +43,7 @@
 *.pirlotv.team
 *.pirlotv.works
 *.pirlotvenvivo.biz
+*.pirlotvlive.store
 *.repelisplus.fit
 *.rojadirecta.cash
 *.rojadirecta.cloud
@@ -57,12 +59,14 @@
 *.rojadirectagratis.net
 *.rojadirectaliga.me
 *.rojadirectaone.org
+*.rojadirectarv.club
 *.rojadirectas.business
 *.rojadirectas.live
 *.rojadirectatv.asia
 *.rojadirectatv.ceo
 *.rojadirectatv.city
 *.rojadirectatv.skin
+*.rojadirectatv.tools
 *.rojadirectatv.win
 *.rojadirectatvgo.net
 *.rojadirectatvhd.lat

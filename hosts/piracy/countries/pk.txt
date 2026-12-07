@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, PK (pk)
-# Domains: 27 | Updated: 2026-12-06
+# Domains: 30 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/pk.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -13,6 +13,8 @@
 0.0.0.0 footybite.boats
 0.0.0.0 footybite.football
 0.0.0.0 footybite.im
+0.0.0.0 footybite1.xyz
+0.0.0.0 footybitel.is
 0.0.0.0 getlive.pcb.com.pk
 0.0.0.0 hesgoal.download
 0.0.0.0 hesgoal.zone
@@ -25,6 +27,7 @@
 0.0.0.0 moviesflixzip.xyz
 0.0.0.0 salina.govbuilt.com
 0.0.0.0 sports-cricket-live-live-cricket-tv1.apk.cafe
+0.0.0.0 streameast.cymru
 0.0.0.0 totalsportsindex.com
 0.0.0.0 totalsportsman.com
 0.0.0.0 worldfree4u.events

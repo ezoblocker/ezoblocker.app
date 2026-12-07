@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Czechia (cz)
-# Domains: 30 | Updated: 2026-12-06
+# Domains: 31 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/cz.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -8,6 +8,7 @@
 0.0.0.0 betarena.cz
 0.0.0.0 betwinner.co.ua
 0.0.0.0 betwinners.one
+0.0.0.0 bottlesshop.sk
 0.0.0.0 ceskecasino.com
 0.0.0.0 countryex.cz
 0.0.0.0 damaslovakia.sk

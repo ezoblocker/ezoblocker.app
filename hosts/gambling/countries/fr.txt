@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, France (fr)
-# Domains: 64 | Updated: 2026-12-06
+# Domains: 67 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/fr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -9,6 +9,7 @@
 0.0.0.0 africabet365.net
 0.0.0.0 african-football.com
 0.0.0.0 alicelebrigant-dieteticienne.fr
+0.0.0.0 bestnewonlinecasinosites.com
 0.0.0.0 betsportlive.com
 0.0.0.0 bettors-ma.com
 0.0.0.0 betwinner-connexion-3-rcd.animateur-esport.fr
@@ -25,8 +26,10 @@
 0.0.0.0 casinozer-fr.square.site
 0.0.0.0 casinozerbonus.com
 0.0.0.0 crashgamescasinocanada.com
+0.0.0.0 crikaramel.fr
 0.0.0.0 crocoslots.eu
 0.0.0.0 croupiers-en-direct.com
+0.0.0.0 drlallemandgyn.fr
 0.0.0.0 duxcasino.ca
 0.0.0.0 extracasinoenfrance.shop
 0.0.0.0 eyelashpro.fr

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Türkiye (tr)
-# Domains: 288 | Updated: 2026-12-06
+# Domains: 292 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -218,10 +218,12 @@ online.hubbardcity.com
 *.piegaming.com
 *.pinbahisgiris.site
 *.pinfa159.com
+*.playfortuneforfun.com
 *.playnj.com
 *.plentyspins.com
 *.polobetgiris.co
 *.popolicr.com
+*.poscaribbean.com
 *.quantonics.com
 *.ramadabetgir.com
 *.restbet-bahissitesi.vip
@@ -231,6 +233,7 @@ online.hubbardcity.com
 *.rexbet2131.com
 *.rotabet.net
 *.rotabetkripto1.com
+*.s27.at
 *.saha-bet.org
 *.sahabet.com
 *.sahabetmobile.com
@@ -242,6 +245,7 @@ online.hubbardcity.com
 *.sonbahisgirislinki.live
 south.asarecycling.com
 *.spinazonke.io
+*.stockholmpizza.com.tr
 *.sugarstilettosstyle.com
 superbahis.guncel-giris.org
 *.superbahisyeniadresleri.com

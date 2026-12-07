@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, illegal sports streams
-! Domains: 602 | Updated: 2026-12-06
+! Domains: 614 | Updated: 2026-12-07
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/piracy-sports.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -36,8 +36,10 @@
 ||bongdatv.me^
 |british.milarch.org^
 |browse.tonton.com.my^
+||buffstreams-live.me^
 ||buffstreams-live.online^
 ||buffstreams-live.xyz^
+||buffstreams-net.xyz^
 ||buffstreams.ch^
 ||buffstreams.support^
 ||buffstreams24.org^
@@ -97,11 +99,13 @@
 |dev-forms-engine-api.brisbane.qld.gov.au^
 ||direttagoal.it^
 ||djmattdaddy.com^
+||dooball66.sbs^
 ||dooball99.top^
 ||dooballathome.com^
 ||dooballhere.com^
 ||dooballleague.com^
 ||dooballonline.net^
+||dooballpenn.com^
 |drecov.pandaoffice.com^
 |edu.gebbs.com^
 ||elbotola.com^
@@ -131,8 +135,10 @@
 ||footybite.vg^
 ||footybite1.li^
 ||footybite1.live^
+||footybite1.xyz^
 ||footybite2.live^
 ||footybite25.my^
+||footybitel.is^
 ||footybites.biz^
 ||footybites.click^
 ||freeshot.ch^
@@ -286,6 +292,7 @@
 ||mecze24.pl^
 ||methstreams.digital^
 ||methstreamstv.bar^
+||mirojadirecta.me^
 ||mlbbite.plus^
 |muave.hanoifc.com.vn^
 ||muayded789.com^
@@ -338,6 +345,7 @@
 ||pirlotvhd.kim^
 ||pirlotvhd.shop^
 ||pirlotvhq.me^
+||pirlotvlive.store^
 ||pirlotvonoine.site^
 ||pirlotvplay.online^
 ||pirlotvv.org^
@@ -363,6 +371,7 @@
 ||rojadirectaone.org^
 ||rojadirectaonline.cc^
 ||rojadirectaonline.me^
+||rojadirectarv.club^
 ||rojadirectas.business^
 ||rojadirectas.cc^
 ||rojadirectas.live^
@@ -370,6 +379,7 @@
 ||rojadirectatv.ceo^
 ||rojadirectatv.city^
 ||rojadirectatv.skin^
+||rojadirectatv.tools^
 ||rojadirectatv.win^
 ||rojadirectatvgo.net^
 ||rojadirectatvhd.lat^
@@ -432,9 +442,11 @@
 |staging.elkford.ca^
 |start.sportdigital.de^
 ||streamcode.fit^
+||streameast-live.lol^
 ||streameast-xyz.live^
 ||streameast.beauty^
 ||streameast.com.se^
+||streameast.cymru^
 ||streameast.gold^
 ||streameast.meme^
 ||streameast.to^

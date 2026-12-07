@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Czechia (cz)
-# Domains: 38 | Updated: 2026-12-06
+# Domains: 39 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/cz.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -11,6 +11,7 @@
 0.0.0.0 czechcasting.tv
 0.0.0.0 deeplove.cz
 0.0.0.0 duisburg.city-map.de
+0.0.0.0 elegant.cz
 0.0.0.0 elektro-motor.cz
 0.0.0.0 epoptavka.cz
 0.0.0.0 erotickepomucky.net

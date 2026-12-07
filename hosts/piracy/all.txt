@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,459 | Updated: 2026-12-06
+# Domains: 1,473 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -49,6 +49,7 @@
 0.0.0.0 9animetvs.pro
 0.0.0.0 9jaflaver.com
 0.0.0.0 9jaflavergo.com
+0.0.0.0 9tsu.in
 0.0.0.0 9tsu.vip
 0.0.0.0 9xmovielive.com
 0.0.0.0 9xmovies.here
@@ -149,8 +150,10 @@
 0.0.0.0 brm7hazb-amphtml.lackierprofi.ch
 0.0.0.0 browse.tonton.com.my
 0.0.0.0 btuga.pt
+0.0.0.0 buffstreams-live.me
 0.0.0.0 buffstreams-live.online
 0.0.0.0 buffstreams-live.xyz
+0.0.0.0 buffstreams-net.xyz
 0.0.0.0 buffstreams.ch
 0.0.0.0 buffstreams.support
 0.0.0.0 buffstreams24.org
@@ -280,6 +283,7 @@
 0.0.0.0 diziizle2.icu
 0.0.0.0 dizilab.cc
 0.0.0.0 dizilab.to
+0.0.0.0 dizipal154hd.com
 0.0.0.0 dizipal1831.com
 0.0.0.0 dizipaliptv.com.tr
 0.0.0.0 diziyou.info
@@ -289,11 +293,13 @@
 0.0.0.0 dnsrepo.noc.org
 0.0.0.0 dontorrent.blog
 0.0.0.0 dontorrent.club
+0.0.0.0 dooball66.sbs
 0.0.0.0 dooball99.top
 0.0.0.0 dooballathome.com
 0.0.0.0 dooballhere.com
 0.0.0.0 dooballleague.com
 0.0.0.0 dooballonline.net
+0.0.0.0 dooballpenn.com
 0.0.0.0 doonung2u.blogspot.com
 0.0.0.0 doonungfree.com
 0.0.0.0 dovik.ferit.hr
@@ -399,8 +405,10 @@
 0.0.0.0 footybite.vg
 0.0.0.0 footybite1.li
 0.0.0.0 footybite1.live
+0.0.0.0 footybite1.xyz
 0.0.0.0 footybite2.live
 0.0.0.0 footybite25.my
+0.0.0.0 footybitel.is
 0.0.0.0 footybites.biz
 0.0.0.0 footybites.click
 0.0.0.0 freeshot.ch
@@ -803,6 +811,7 @@
 0.0.0.0 milwaukie.govbuilt.com
 0.0.0.0 minidiziizle.com
 0.0.0.0 miotv-live-tv-stream.softonic.jp
+0.0.0.0 mirojadirecta.me
 0.0.0.0 mkvcinemaapp.com.in
 0.0.0.0 mkvcinemas.com.w3snoop.com
 0.0.0.0 mkvcinemas.org
@@ -978,6 +987,7 @@
 0.0.0.0 pirlotvhd.kim
 0.0.0.0 pirlotvhd.shop
 0.0.0.0 pirlotvhq.me
+0.0.0.0 pirlotvlive.store
 0.0.0.0 pirlotvonoine.site
 0.0.0.0 pirlotvplay.online
 0.0.0.0 pirlotvv.org
@@ -1082,6 +1092,7 @@
 0.0.0.0 rojadirectaone.org
 0.0.0.0 rojadirectaonline.cc
 0.0.0.0 rojadirectaonline.me
+0.0.0.0 rojadirectarv.club
 0.0.0.0 rojadirectas.business
 0.0.0.0 rojadirectas.cc
 0.0.0.0 rojadirectas.live
@@ -1089,6 +1100,7 @@
 0.0.0.0 rojadirectatv.ceo
 0.0.0.0 rojadirectatv.city
 0.0.0.0 rojadirectatv.skin
+0.0.0.0 rojadirectatv.tools
 0.0.0.0 rojadirectatv.win
 0.0.0.0 rojadirectatvgo.net
 0.0.0.0 rojadirectatvhd.lat
@@ -1183,9 +1195,11 @@
 0.0.0.0 staging.elkford.ca
 0.0.0.0 start.sportdigital.de
 0.0.0.0 streamcode.fit
+0.0.0.0 streameast-live.lol
 0.0.0.0 streameast-xyz.live
 0.0.0.0 streameast.beauty
 0.0.0.0 streameast.com.se
+0.0.0.0 streameast.cymru
 0.0.0.0 streameast.gold
 0.0.0.0 streameast.meme
 0.0.0.0 streameast.to

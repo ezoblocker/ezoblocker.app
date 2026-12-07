@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Netherlands (nl)
-# Domains: 53 | Updated: 2026-12-06
+# Domains: 54 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/nl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -16,6 +16,7 @@
 0.0.0.0 evenflirten.nl
 0.0.0.0 freyashiphf.com
 0.0.0.0 galaxus.be
+0.0.0.0 geileporno.nl
 0.0.0.0 gigi-unknownpleasures.com
 0.0.0.0 hello-nancy.tenereteam.com
 0.0.0.0 kechtube.com
