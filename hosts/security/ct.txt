@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 57,855 | Updated: 2026-12-07
+# Domains: 57,842 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -908,7 +908,6 @@
 0.0.0.0 adobe-update.pages.dev
 0.0.0.0 adobeacrobatapk.com
 0.0.0.0 adobeacrobatdoc5.pages.dev
-0.0.0.0 adobedoc-cloud.top
 0.0.0.0 adobedoc-pdf.dillmintol.com
 0.0.0.0 adobedoc.pages.dev
 0.0.0.0 adobedocument-374.pages.dev
@@ -1556,7 +1555,6 @@
 0.0.0.0 app-desktop-live-ledgr.pages.dev
 0.0.0.0 app-doc-crypto-sso.pages.dev
 0.0.0.0 app-doppler-finance.pages.dev
-0.0.0.0 app-down-whatapp.hl.cn
 0.0.0.0 app-download-ledge-home.pages.dev
 0.0.0.0 app-e-n-ledgr-live.pages.dev
 0.0.0.0 app-edgr-liveed.pages.dev
@@ -3655,6 +3653,7 @@
 0.0.0.0 authd-docs-kraken-logg.pages.dev
 0.0.0.0 authd-uphold-login.pages.dev
 0.0.0.0 authe-layzzer-logns.pages.dev
+0.0.0.0 authencaptcha-metasuite.com
 0.0.0.0 authh-trezr-login.pages.dev
 0.0.0.0 authh-trezzor-wallet.pages.dev
 0.0.0.0 authkucoinlogin.pages.dev
@@ -3958,7 +3957,6 @@
 0.0.0.0 based-coiin-lgn-pro-web.pages.dev
 0.0.0.0 based-trezo-en.pages.dev
 0.0.0.0 baseextension-help-browser.pages.dev
-0.0.0.0 baseim-whatapp.hl.cn
 0.0.0.0 basekoin-login-access.pages.dev
 0.0.0.0 baselogin-coinbase.pages.dev
 0.0.0.0 baseprosignin.pages.dev
@@ -7076,6 +7074,7 @@
 0.0.0.0 cn-bot-whatsapp.com.cn
 0.0.0.0 cn-feed-whatsapp.com.cn
 0.0.0.0 cn-metamask.com.cn
+0.0.0.0 cn-root-whatsapp.com.cn
 0.0.0.0 cn-seed-whatsapp.com.cn
 0.0.0.0 cn-telegram-app.pages.dev
 0.0.0.0 cn-trezor-io-start.pages.dev
@@ -11245,7 +11244,6 @@
 0.0.0.0 easy-log-trez-walle.pages.dev
 0.0.0.0 easy-trezo-login.pages.dev
 0.0.0.0 easy-trezo-start.pages.dev
-0.0.0.0 easyim-whatapp.hl.cn
 0.0.0.0 easypaigov.com
 0.0.0.0 easypaisa-dj.cc
 0.0.0.0 eaziepeazienaturals.com
@@ -15954,7 +15952,6 @@
 0.0.0.0 fast-app-whatsapp.com.cn
 0.0.0.0 fast-extn-coinbase.pages.dev
 0.0.0.0 fast-opnse-logn.pages.dev
-0.0.0.0 fastim-whatapp.hl.cn
 0.0.0.0 fastpay-pal-helpservice-supp0rtlive24x7aac.pages.dev
 0.0.0.0 fat-ledgr-download.pages.dev
 0.0.0.0 fathomkapitvale.store
@@ -16008,6 +16005,7 @@
 0.0.0.0 fed-io-start-trezor.pages.dev
 0.0.0.0 fed-uphold--login.pages.dev
 0.0.0.0 fedex-applesupport-secure.com.ph
+0.0.0.0 fedex-courier.com
 0.0.0.0 fedex-f.com
 0.0.0.0 fedex-stgus-etr.pelesys.com
 0.0.0.0 fedex-tracking.pages.dev
@@ -21729,7 +21727,6 @@
 0.0.0.0 ilocation-apple.us
 0.0.0.0 ilthorin16-1vault.pages.dev
 0.0.0.0 ilthory20-1vault.pages.dev
-0.0.0.0 im-pro-whatapp.hl.cn
 0.0.0.0 im-whastapp.hl.cn
 0.0.0.0 imapsapple.live
 0.0.0.0 imbase-whatapp.hl.cn
@@ -24269,6 +24266,7 @@
 0.0.0.0 js-whatapp.hl.cn
 0.0.0.0 jsmetas-bussine-suppot.pages.dev
 0.0.0.0 jt-express-brazil.asmontech.online
+0.0.0.0 jtexpress-cg.top
 0.0.0.0 jtexpress-cx.top
 0.0.0.0 jtexpress-idb.top
 0.0.0.0 jtexpress-idc.top
@@ -25047,7 +25045,6 @@
 0.0.0.0 kuucoin-loginn.pages.dev
 0.0.0.0 kuucoins.pages.dev
 0.0.0.0 kvalexiu.pages.dev
-0.0.0.0 kw-ssf-whatsapp.com.cn
 0.0.0.0 kwaff47w-teiegarm.pages.dev
 0.0.0.0 kyberswapp-9tl.pages.dev
 0.0.0.0 kycaxisbank.pages.dev
@@ -25957,7 +25954,6 @@
 0.0.0.0 le-dger-live-web.pages.dev
 0.0.0.0 le-dgr-live-desk-top.pages.dev
 0.0.0.0 le-dgrlive-en.pages.dev
-0.0.0.0 le-edc-whatsapp.com.cn
 0.0.0.0 le-ger-live-desk.pages.dev
 0.0.0.0 le-ger-live-deskop.pages.dev
 0.0.0.0 le-ger-live-destop.pages.dev
@@ -32755,7 +32751,6 @@
 0.0.0.0 lw-binance.com.cn
 0.0.0.0 lwedger-com-strt.pages.dev
 0.0.0.0 lwk-whatsapp.com.cn
-0.0.0.0 ly-tgb-whatsapp.com.cn
 0.0.0.0 lyra-value.pages.dev
 0.0.0.0 lyravelvet.digital
 0.0.0.0 lyravorn-vault.pages.dev
@@ -35360,7 +35355,6 @@
 0.0.0.0 netflx-aide.com
 0.0.0.0 netflxservice.workers.dev
 0.0.0.0 netiflix-com.pages.dev
-0.0.0.0 netim-whatapp.hl.cn
 0.0.0.0 netkoin-login-web.pages.dev
 0.0.0.0 netkoin-login.pages.dev
 0.0.0.0 netledgr-live-logn.pages.dev
@@ -37308,7 +37302,6 @@
 0.0.0.0 page-blockfilogini.pages.dev
 0.0.0.0 page-bridge-trzor.pages.dev
 0.0.0.0 page-bridge-trzru.pages.dev
-0.0.0.0 page-chat-whatapp.hl.cn
 0.0.0.0 page-cnbase-auths-pro.pages.dev
 0.0.0.0 page-coin-bess.pages.dev
 0.0.0.0 page-coin-en-eo.pages.dev
@@ -38291,7 +38284,6 @@
 0.0.0.0 paypalvip.pages.dev
 0.0.0.0 paypaypay.shop
 0.0.0.0 paytoll-due.help
-0.0.0.0 pbb-whatsapp.com.cn
 0.0.0.0 pblic-trezo-start-io.pages.dev
 0.0.0.0 pc-down-whatapp.hl.cn
 0.0.0.0 pc-web-whatsapp.com.cn
@@ -38429,7 +38421,6 @@
 0.0.0.0 pfq-whatsapp.com.cn
 0.0.0.0 pgb-whatsapp.com.cn
 0.0.0.0 pge-login-liv-leddger.pages.dev
-0.0.0.0 pgj-whatsapp.com.cn
 0.0.0.0 ph-antom-wallet.pages.dev
 0.0.0.0 ph-ens-acccount-center-helps-metabusiness.pages.dev
 0.0.0.0 ph-omt-walet.pages.dev
@@ -39832,7 +39823,6 @@
 0.0.0.0 pxtiktok-02.pages.dev
 0.0.0.0 py-apss-whatapp.com.cn
 0.0.0.0 pypal-online-help.pages.dev
-0.0.0.0 pzz-whatsapp.com.cn
 0.0.0.0 q-ledger.pages.dev
 0.0.0.0 q-r-v-whatsapp.com.cn
 0.0.0.0 q-r-whats-app.hl.cn
@@ -40197,7 +40187,6 @@
 0.0.0.0 reeloadn.pages.dev
 0.0.0.0 referees-handballbelgium.be
 0.0.0.0 refphototan.dpdns.org
-0.0.0.0 refund-blockdag.network
 0.0.0.0 refund-kelpdao.info
 0.0.0.0 reg-soniclabscom.pages.dev
 0.0.0.0 regain-scotiaca61.xyz
@@ -40253,7 +40242,6 @@
 0.0.0.0 reqi-ledgelive.pages.dev
 0.0.0.0 reqire-ledgelives.pages.dev
 0.0.0.0 request-appleid.com
-0.0.0.0 request-things-from-big-tesco.service.glastonledburyshire-on-severn-gov.uk
 0.0.0.0 requests-appleid.com
 0.0.0.0 requi-paketzentrum.pages.dev
 0.0.0.0 require-io-strt.pages.dev
@@ -55194,7 +55182,6 @@
 0.0.0.0 web-cdn-coinbase-pro.pages.dev
 0.0.0.0 web-cdn-dax-log.pages.dev
 0.0.0.0 web-cdn-trozo-logn.pages.dev
-0.0.0.0 web-chat-whatapp.hl.cn
 0.0.0.0 web-cloud-conbase-sighnins-us-ens.pages.dev
 0.0.0.0 web-cloud-en-ledger-liveapp.pages.dev
 0.0.0.0 web-cloud-ldgr-logix.pages.dev

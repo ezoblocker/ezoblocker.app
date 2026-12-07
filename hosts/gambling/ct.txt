@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 950,991 | Updated: 2026-12-07
+# Domains: 950,993 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -180425,6 +180425,7 @@
 0.0.0.0 canadianonlinecasino.work
 0.0.0.0 canadianonlinecasino.yachts
 0.0.0.0 canadianonlinecasinoca.com
+0.0.0.0 canadianonlinecasinofilter.org
 0.0.0.0 canadianonlinecasinopayouts.com
 0.0.0.0 canadianonlinecasinorealmoney.com
 0.0.0.0 canadianonlinecasinoreviews.ca
@@ -209629,7 +209630,6 @@
 0.0.0.0 casinobonushubau.com
 0.0.0.0 casinobonushubcz.com
 0.0.0.0 casinobonushubes.com
-0.0.0.0 casinobonushungary.online
 0.0.0.0 casinobonushunt.com
 0.0.0.0 casinobonushunt.net
 0.0.0.0 casinobonushunters.com
@@ -372451,6 +372451,7 @@
 0.0.0.0 greatnorthern-casino.com
 0.0.0.0 greatnortherngrandeprairiecasino.ca
 0.0.0.0 greatonlinecasino.co.uk
+0.0.0.0 greatonlinecasinocanada.com
 0.0.0.0 greatonlinecasinos.co.com
 0.0.0.0 greatplainspoker.club
 0.0.0.0 greatpoker.pages.dev
@@ -503590,7 +503591,6 @@
 0.0.0.0 lucky-block-casino.eu
 0.0.0.0 lucky-block-casino.fr
 0.0.0.0 lucky-block-casino.it.com
-0.0.0.0 lucky-block-casino.org
 0.0.0.0 lucky-block-casino.pl
 0.0.0.0 lucky-block-casinoonline.de
 0.0.0.0 lucky-block-casinos.com
@@ -593721,7 +593721,6 @@
 0.0.0.0 nordscasinonl.shop
 0.0.0.0 nordscasinopl.pl
 0.0.0.0 nordsee-hengststation.de
-0.0.0.0 nordslot-casino.com
 0.0.0.0 nordslotcasino-us.pages.dev
 0.0.0.0 nordslotcasino.co.nl
 0.0.0.0 nordslotcasino.org
@@ -655512,6 +655511,7 @@
 0.0.0.0 playatlantismegaways.co.uk
 0.0.0.0 playatoffshorebettingapps.com
 0.0.0.0 playatoffshorecasinosites.com
+0.0.0.0 playatonlinecasinoscanada.com
 0.0.0.0 playatrealmoneycasinos.com
 0.0.0.0 playatrealmoneycasinosites.com
 0.0.0.0 playatsweepscasinos.com
@@ -707380,6 +707380,8 @@
 0.0.0.0 riobet-zerkalo-838.ru
 0.0.0.0 riobet-zerkalo-899.ru
 0.0.0.0 riobet-zerkalo-941.ru
+0.0.0.0 riobet-zerkalo-942.ru
+0.0.0.0 riobet-zerkalo-972.ru
 0.0.0.0 riobet-zerkalo-segodnya.com
 0.0.0.0 riobet-zerkalo.bet
 0.0.0.0 riobet-zerkalo.run
@@ -775080,6 +775082,7 @@
 0.0.0.0 slotonline-thailand.pages.dev
 0.0.0.0 slotonline-tri7bet.pages.dev
 0.0.0.0 slotonline-uam.pages.dev
+0.0.0.0 slotonline-vio5000.com
 0.0.0.0 slotonline-wd33.pages.dev
 0.0.0.0 slotonline-wede.pages.dev
 0.0.0.0 slotonline-zodiakslot.pages.dev
@@ -779557,7 +779560,6 @@
 0.0.0.0 slotsdjskde-com.pages.dev
 0.0.0.0 slotsdoc.com
 0.0.0.0 slotsdogecoin.com
-0.0.0.0 slotsdon-casino.com
 0.0.0.0 slotsdon.co
 0.0.0.0 slotsdon.co.uk
 0.0.0.0 slotsdon.net

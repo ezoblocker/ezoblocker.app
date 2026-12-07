@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 579 | Updated: 2026-12-07
+# Domains: 581 | Updated: 2026-12-07
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -32,6 +32,7 @@ adinify-prebid.attekmi.co
 adlywise-prebid.attekmi.co
 adm.vidyome.com
 adn-srv.reckoner-api.com
+adn.pilotx.tv
 adnex-prebid.attekmi.co
 *.adplugg.io
 adport.pbsadverxo.com
@@ -65,6 +66,7 @@ ads.nuba.io
 *.ads.purelocalmedia.de
 *.ads.surveymachine.io
 ads.theagenticx.ai
+ads.thenexusengine.com
 *.ads.use.madsense.io
 *.ads2.innovativeadserver.com
 *.adserver.axelspringer.ad
