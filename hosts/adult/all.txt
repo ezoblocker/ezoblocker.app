@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult
-# Domains: 2,959 | Updated: 2026-12-08
+# Domains: 2,958 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1458,7 +1458,6 @@
 0.0.0.0 lovetoys.com.pk
 0.0.0.0 lovetoys.nu
 0.0.0.0 lovita.pl
-0.0.0.0 luciesex3.blog
 0.0.0.0 lucky-bull.hr
 0.0.0.0 lumore.rs
 0.0.0.0 lunaeskrt.com
