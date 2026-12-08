@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 54,335 | Updated: 2026-12-08
+# Domains: 54,330 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4221,7 +4221,6 @@
 0.0.0.0 binance-site.hl.cn
 0.0.0.0 binance-site.pages.dev
 0.0.0.0 binance-staking.pages.dev
-0.0.0.0 binance-store.com.cn
 0.0.0.0 binance-support-frozen.pages.dev
 0.0.0.0 binance-the-world-s-most-trusted-cryptocurrency-exchange-t.pages.dev
 0.0.0.0 binance-tron.com
@@ -7976,9 +7975,6 @@
 0.0.0.0 confirmation-advanced-reser91530842.com
 0.0.0.0 confirmation-coinbase.com
 0.0.0.0 confirmation-id.datings-idn.workers.dev
-0.0.0.0 confirmation-id128.com
-0.0.0.0 confirmation-id131.com
-0.0.0.0 confirmation-id132.com
 0.0.0.0 confirmation.ourtime-infinyti.workers.dev
 0.0.0.0 confirmbankofamerica.duckdns.org
 0.0.0.0 confirmid128-booking.com
@@ -15755,6 +15751,7 @@
 0.0.0.0 gen-metamst.pages.dev
 0.0.0.0 gen-overview--start-trezr-das.pages.dev
 0.0.0.0 gen-overview-start-trezr-das.pages.dev
+0.0.0.0 generalmotorscareerspropects.com
 0.0.0.0 generate-zksync.pages.dev
 0.0.0.0 genkgentgoogle.com
 0.0.0.0 genuine--coinbase-wallet-extension.pages.dev
@@ -22908,7 +22905,6 @@
 0.0.0.0 jtexpress-rh.top
 0.0.0.0 jtexpress-snv.top
 0.0.0.0 jtexpress-tj.top
-0.0.0.0 jtexpress-tyr.top
 0.0.0.0 jtexpress-xn.top
 0.0.0.0 jtexpressencomendas.click
 0.0.0.0 jtst-4-aliexpress-c1z.pages.dev
@@ -36005,6 +36001,7 @@
 0.0.0.0 pepeunchained-refid89278-log.pages.dev
 0.0.0.0 pepeunchained-refid9208-log.pages.dev
 0.0.0.0 pepeunchained-saleslive.pages.dev
+0.0.0.0 pepeunchained.co
 0.0.0.0 pepeunchained.pages.dev
 0.0.0.0 pepeunchained1.pages.dev
 0.0.0.0 pepeunchained8.pages.dev
@@ -44145,6 +44142,7 @@
 0.0.0.0 teieparomn.co
 0.0.0.0 teievarunm.net
 0.0.0.0 tejecoreteje.click
+0.0.0.0 tejecoreteje.fit
 0.0.0.0 tejecoreteje.top
 0.0.0.0 tejecrtfuog.club
 0.0.0.0 tejecvlgmup.club
@@ -44416,8 +44414,6 @@
 0.0.0.0 televroxxs.luxe
 0.0.0.0 televroxxs.yoga
 0.0.0.0 telexxsbrw.beer
-0.0.0.0 telexxsbrw.luxe
-0.0.0.0 telexxsbrw.yoga
 0.0.0.0 telexxskis.shop
 0.0.0.0 teleyprosm.help
 0.0.0.0 teleyproxs.club
@@ -44949,7 +44945,6 @@
 0.0.0.0 torvixa-lenqaro.shop
 0.0.0.0 torxa-velmi-biz-lento-kemvi-sp21ct3.pages.dev
 0.0.0.0 total-energie.online
-0.0.0.0 totalenergies-ai.fr
 0.0.0.0 totalenergies-reports.pages.dev
 0.0.0.0 totalenergies-uk-visit.co.uk
 0.0.0.0 totopedia-deposit-bank-bca-tanpa-potongan.pages.dev
