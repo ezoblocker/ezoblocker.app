@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers, cname
-# Domains: 193 | Updated: 2026-12-08
+# Domains: 195 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/trackers/cname.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -63,7 +63,9 @@
 0.0.0.0 dnsdelegation.io
 0.0.0.0 domain.vibetrack.com
 0.0.0.0 e.truedata.co
+0.0.0.0 edge-staging.roaspy.com
 0.0.0.0 edge.funneltrack.com
+0.0.0.0 edge.roaspy.com
 0.0.0.0 edgetag.io
 0.0.0.0 emtag.net
 0.0.0.0 eu-1.tagmanagerserverside.it

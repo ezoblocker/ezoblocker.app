@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Egypt (eg)
-# Domains: 18 | Updated: 2026-12-08
+# Domains: 17 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/eg.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -16,7 +16,6 @@
 0.0.0.0 eg1xbet.com
 0.0.0.0 kmiat.com
 0.0.0.0 maxandaegle.com
-0.0.0.0 mostbet-official.international
 0.0.0.0 pinupreviewqatar.com
 0.0.0.0 playfortuna.azino-bonus.casino
 0.0.0.0 rabet-botswana.trunkt.org
