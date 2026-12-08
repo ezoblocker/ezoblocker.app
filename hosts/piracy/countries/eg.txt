@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Egypt (eg)
-# Domains: 44 | Updated: 2026-12-07
+# Domains: 45 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/eg.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -35,6 +35,7 @@
 0.0.0.0 kooralive07.com
 0.0.0.0 kooramatch.club
 0.0.0.0 koorashootnews.com
+0.0.0.0 koorater.net
 0.0.0.0 kooratop.live
 0.0.0.0 kora-star.misrlinks.com
 0.0.0.0 kora4live.surf

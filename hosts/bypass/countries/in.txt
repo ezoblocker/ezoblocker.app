@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Bypass, India (in)
-# Domains: 7 | Updated: 2026-12-07
+# Domains: 8 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/bypass/countries/in.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -9,5 +9,6 @@
 0.0.0.0 turbo-vpn.androidapks.com
 0.0.0.0 ultrasurf.cn.softmany.com
 0.0.0.0 ultrasurf.softmany.com
+0.0.0.0 windscribe-vpn.en.softmany.com
 0.0.0.0 windscribe.valuecom.com
 0.0.0.0 windscribe.worthepenny.com

@@ -1,9 +1,10 @@
 # Title: EZOBLOCKER Gambling, Japan (jp)
-# Domains: 42 | Updated: 2026-12-07
+# Domains: 47 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/jp.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
+*.arayz.com
 *.bitgirls.io
 *.booking-girl.com
 *.bookmaker.guide
@@ -27,14 +28,18 @@
 *.japan-101.com
 *.japancasinos.online
 *.joycasino-blog.com
+*.joyguide.org
 *.k8casino.info
 *.kajinojapan10.com
 *.keichannosato.com
+*.lebowskifest.com
 *.minnano-casino.com
 *.mystino-japan77.com
 *.na-pub.com
+*.nhk-hubarai.jp
 *.nikiluck777.com
 *.nomad-english.com
+*.olivedesolive-ec.jp
 *.oncasi-times.jp
 *.oncasitown.com
 *.secretcasino.org

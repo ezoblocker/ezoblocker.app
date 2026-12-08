@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 615 | Updated: 2026-12-07
+# Domains: 632 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -20,6 +20,7 @@
 0.0.0.0 90phutzbb.tv
 0.0.0.0 90phutzbk.tv
 0.0.0.0 90phutzbm.tv
+0.0.0.0 90phutzbv.tv
 0.0.0.0 acestreamid.com
 0.0.0.0 admin.avalie.pi.gov.br
 0.0.0.0 agenda.ipece.ce.gov.br
@@ -66,6 +67,7 @@
 0.0.0.0 cakhiaxv.cc
 0.0.0.0 cakhiazbm.tv
 0.0.0.0 cakhiazbp.tv
+0.0.0.0 cakhiazcf.tv
 0.0.0.0 cakhiazcw.tv
 0.0.0.0 canlimacizlet.altervista.org
 0.0.0.0 cepi.cb.ce.gov.br
@@ -73,6 +75,7 @@
 0.0.0.0 clare.gaa.ie
 0.0.0.0 crack-streams.st
 0.0.0.0 crackstreams.ch
+0.0.0.0 crackstreams.foo
 0.0.0.0 crackstreams.gdn
 0.0.0.0 crackstreams.gold
 0.0.0.0 crackstreams.guru
@@ -81,7 +84,9 @@
 0.0.0.0 crackstreams.mx
 0.0.0.0 crackstreams.onl
 0.0.0.0 crackstreams1.cx
+0.0.0.0 crackstreams2.li
 0.0.0.0 crackstreamsmax.site
+0.0.0.0 crackstreamstv.club
 0.0.0.0 crackstreamstv.my
 0.0.0.0 crackstreamsv.com
 0.0.0.0 crazykoora.online
@@ -138,6 +143,7 @@
 0.0.0.0 footybite1.xyz
 0.0.0.0 footybite2.live
 0.0.0.0 footybite25.my
+0.0.0.0 footybitee.live
 0.0.0.0 footybitel.is
 0.0.0.0 footybites.biz
 0.0.0.0 footybites.click
@@ -236,6 +242,7 @@
 0.0.0.0 kooralivematch.club
 0.0.0.0 kooramatch.club
 0.0.0.0 koorashootnews.com
+0.0.0.0 koorater.net
 0.0.0.0 kooratop.live
 0.0.0.0 kooratv.club
 0.0.0.0 kooratv.life
@@ -256,6 +263,7 @@
 0.0.0.0 livehd7.forum
 0.0.0.0 livehd7.quest
 0.0.0.0 livehd7.uno
+0.0.0.0 livehd7.wtf
 0.0.0.0 livehd71.live
 0.0.0.0 livehd71.top
 0.0.0.0 livehd73.com
@@ -267,6 +275,7 @@
 0.0.0.0 livehd7pro.xyz
 0.0.0.0 livehd7soccer.live
 0.0.0.0 livehd7watch.com
+0.0.0.0 livehdkooratv.live
 0.0.0.0 livekoora.com
 0.0.0.0 livekoora.today
 0.0.0.0 livescore.co.kr
@@ -298,6 +307,7 @@
 0.0.0.0 muave.hanoifc.com.vn
 0.0.0.0 muayded789.com
 0.0.0.0 multicanaishdtv.com.br
+0.0.0.0 multicanaistv.agency
 0.0.0.0 mysportsurge.fit
 0.0.0.0 mystreameast.fun
 0.0.0.0 mystreameast.link
@@ -351,6 +361,7 @@
 0.0.0.0 pirlotvplay.online
 0.0.0.0 pirlotvv.org
 0.0.0.0 premierleague.com
+0.0.0.0 promethstreams.cc
 0.0.0.0 quicksportstv.com
 0.0.0.0 rojadirect.best
 0.0.0.0 rojadirecta.cash
@@ -376,6 +387,7 @@
 0.0.0.0 rojadirectas.business
 0.0.0.0 rojadirectas.cc
 0.0.0.0 rojadirectas.live
+0.0.0.0 rojadirectas.us
 0.0.0.0 rojadirectatv.asia
 0.0.0.0 rojadirectatv.ceo
 0.0.0.0 rojadirectatv.city
@@ -387,6 +399,7 @@
 0.0.0.0 rojadirectatvlite.net
 0.0.0.0 rojadirectatvmas.org
 0.0.0.0 rojadirectatvonline.click
+0.0.0.0 rojadirectatvonline.nl
 0.0.0.0 rojadirectatvonline.org
 0.0.0.0 rojadirectatvplay.com
 0.0.0.0 rojadirectatvplay.net
@@ -401,6 +414,7 @@
 0.0.0.0 selcuksportshd.is
 0.0.0.0 seupoceu-toto-junggye-qf.natty.co.kr
 0.0.0.0 siamsport.co.th
+0.0.0.0 sid.sejus.df.gov.br
 0.0.0.0 silsigan-toto-saiteu-jip.hogal.co.kr
 0.0.0.0 socolive-bd-tv.art
 0.0.0.0 socolive-tv.quest
@@ -444,6 +458,7 @@
 0.0.0.0 start.sportdigital.de
 0.0.0.0 streamcode.fit
 0.0.0.0 streameast-live.lol
+0.0.0.0 streameast-tv.my
 0.0.0.0 streameast-xyz.live
 0.0.0.0 streameast.beauty
 0.0.0.0 streameast.com.se
@@ -607,7 +622,9 @@
 0.0.0.0 xoilacxbt.tv
 0.0.0.0 xoilacxxm.cc
 0.0.0.0 xoilaczcd.tv
+0.0.0.0 yalla-live.gg
 0.0.0.0 yalla1shoot.club
+0.0.0.0 yalla365.co
 0.0.0.0 yallah-shooot.top
 0.0.0.0 yallakora.cam
 0.0.0.0 yallakora.com

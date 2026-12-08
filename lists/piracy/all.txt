@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,473 | Updated: 2026-12-07
+# Domains: 1,497 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -32,6 +32,7 @@
 *.90phutzbb.tv
 *.90phutzbk.tv
 *.90phutzbm.tv
+*.90phutzbv.tv
 *.9anime-tv.co
 9anime.apk.cafe
 *.9anime.asn.lv
@@ -180,6 +181,7 @@ business.sky.at
 *.cakhiaxv.cc
 *.cakhiazbm.tv
 *.cakhiazbp.tv
+*.cakhiazcf.tv
 *.cakhiazcw.tv
 *.canlifilmizle.com
 *.canlimacizlet.altervista.org
@@ -214,6 +216,7 @@ coronavirus.natal.rn.gov.br
 *.cpasmieux.team
 *.crack-streams.st
 *.crackstreams.ch
+*.crackstreams.foo
 *.crackstreams.gdn
 *.crackstreams.gold
 *.crackstreams.guru
@@ -222,7 +225,9 @@ coronavirus.natal.rn.gov.br
 *.crackstreams.mx
 *.crackstreams.onl
 *.crackstreams1.cx
+*.crackstreams2.li
 *.crackstreamsmax.site
+*.crackstreamstv.club
 *.crackstreamstv.my
 *.crackstreamsv.com
 *.crazykoora.online
@@ -238,9 +243,11 @@ coronavirus.natal.rn.gov.br
 *.cuevana3.sc
 *.cuevana3ai.top
 *.cuevana3c.net
+*.cuevana3o.lat
 *.cuevana3t.biz
 *.cuevana3t.lat
 *.cuevanaa1.pro
+*.cuevanaq.biz
 *.cuevanaserie.pro
 *.cuevanatv.vip
 *.cuevanavideo.me
@@ -405,6 +412,7 @@ fishing.adcomm.kr
 *.footybite1.xyz
 *.footybite2.live
 *.footybite25.my
+*.footybitee.live
 *.footybitel.is
 *.footybites.biz
 *.footybites.click
@@ -469,6 +477,7 @@ getlive.pcb.com.pk
 *.gnula.buzz
 *.gnula.cc
 *.gnula.forum
+*.gnula.guru
 *.gnula.hair
 *.gnula.im
 *.gnula.living
@@ -476,6 +485,7 @@ getlive.pcb.com.pk
 *.gnula.skin
 *.gnula.surf
 *.gnula.xin
+*.gnulahd.best
 *.gnulahd.casa
 *.gnulahd.space
 *.gnulahd.watch
@@ -601,6 +611,7 @@ iptv-portugal.youcan.store
 *.isaimini.men
 *.isaimini.poker
 *.isaimini.sale
+*.isaimini.sarl
 *.isaimini.spot
 *.isaiminimoviesda.com
 *.isaiminix.com
@@ -687,6 +698,7 @@ kooora.misrlinks.com
 *.kooralivematch.club
 *.kooramatch.club
 *.koorashootnews.com
+*.koorater.net
 *.kooratop.live
 *.kooratv.club
 *.kooratv.life
@@ -727,6 +739,7 @@ live.pcb.com.pk
 *.livehd7.forum
 *.livehd7.quest
 *.livehd7.uno
+*.livehd7.wtf
 *.livehd71.live
 *.livehd71.top
 *.livehd73.com
@@ -738,6 +751,7 @@ live.pcb.com.pk
 *.livehd7pro.xyz
 *.livehd7soccer.live
 *.livehd7watch.com
+*.livehdkooratv.live
 *.livekoora.com
 *.livekoora.today
 *.livescore.co.kr
@@ -834,6 +848,7 @@ mooreok.govbuilt.com
 *.movierulz.center
 *.movierulzpk.pro
 *.moviesda.plus
+*.moviesda.stream
 *.moviesflix.com.im
 *.moviesflixdl.com
 *.moviesflixdl.org
@@ -926,6 +941,7 @@ online.tainiothiki.gr
 *.pelisplus3.town
 *.pelisplus4k.online
 *.pelisplusapkmax.com
+*.pelispluses.cam
 *.pelispluses.lat
 *.pelisplush.net
 *.pelisplushd.mx
@@ -952,6 +968,7 @@ phimmoi.doraflixvn.com
 *.phimmoii.mx
 *.phimmoii.my
 *.phimmoii.sale
+*.phimmoin.fun
 *.phimmoiw.to
 phutu.forumvi.com
 *.pinoyanimegroup.com
@@ -1014,6 +1031,7 @@ produtor.adagri.ce.gov.br
 *.proiptvcanada.ca
 *.projectfreetv-official.lol
 *.projectfreetvm.lol
+*.promethstreams.cc
 *.pusatfilm.id
 *.quicksportstv.com
 *.rapidgators.net
@@ -1096,6 +1114,7 @@ reports.intbau.org
 *.rojadirectas.business
 *.rojadirectas.cc
 *.rojadirectas.live
+*.rojadirectas.us
 *.rojadirectatv.asia
 *.rojadirectatv.ceo
 *.rojadirectatv.city
@@ -1107,6 +1126,7 @@ reports.intbau.org
 *.rojadirectatvlite.net
 *.rojadirectatvmas.org
 *.rojadirectatvonline.click
+*.rojadirectatvonline.nl
 *.rojadirectatvonline.org
 *.rojadirectatvplay.com
 *.rojadirectatvplay.net
@@ -1140,6 +1160,7 @@ show.sky.ch
 sia.aracati.ce.gov.br
 *.siamsport.co.th
 siat.maceio.al.gov.br
+sid.sejus.df.gov.br
 silsigan-toto-saiteu-jip.hogal.co.kr
 *.sinemafilmizle.com.tr
 sismrae.sead.pi.gov.br
@@ -1196,6 +1217,7 @@ staging.elkford.ca
 start.sportdigital.de
 *.streamcode.fit
 *.streameast-live.lol
+*.streameast-tv.my
 *.streameast-xyz.live
 *.streameast.beauty
 *.streameast.com.se
@@ -1460,7 +1482,9 @@ www2.gema.org
 xznavkgp.ahrtaler-gourmetschmiede.de
 *.yaacinetv.com
 *.yabancidizi.news
+*.yalla-live.gg
 *.yalla1shoot.club
+*.yalla365.co
 *.yallah-shooot.top
 *.yallakora.cam
 *.yallakora.com

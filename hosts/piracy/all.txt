@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,473 | Updated: 2026-12-07
+# Domains: 1,497 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -32,6 +32,7 @@
 0.0.0.0 90phutzbb.tv
 0.0.0.0 90phutzbk.tv
 0.0.0.0 90phutzbm.tv
+0.0.0.0 90phutzbv.tv
 0.0.0.0 9anime-tv.co
 0.0.0.0 9anime.apk.cafe
 0.0.0.0 9anime.asn.lv
@@ -180,6 +181,7 @@
 0.0.0.0 cakhiaxv.cc
 0.0.0.0 cakhiazbm.tv
 0.0.0.0 cakhiazbp.tv
+0.0.0.0 cakhiazcf.tv
 0.0.0.0 cakhiazcw.tv
 0.0.0.0 canlifilmizle.com
 0.0.0.0 canlimacizlet.altervista.org
@@ -214,6 +216,7 @@
 0.0.0.0 cpasmieux.team
 0.0.0.0 crack-streams.st
 0.0.0.0 crackstreams.ch
+0.0.0.0 crackstreams.foo
 0.0.0.0 crackstreams.gdn
 0.0.0.0 crackstreams.gold
 0.0.0.0 crackstreams.guru
@@ -222,7 +225,9 @@
 0.0.0.0 crackstreams.mx
 0.0.0.0 crackstreams.onl
 0.0.0.0 crackstreams1.cx
+0.0.0.0 crackstreams2.li
 0.0.0.0 crackstreamsmax.site
+0.0.0.0 crackstreamstv.club
 0.0.0.0 crackstreamstv.my
 0.0.0.0 crackstreamsv.com
 0.0.0.0 crazykoora.online
@@ -238,9 +243,11 @@
 0.0.0.0 cuevana3.sc
 0.0.0.0 cuevana3ai.top
 0.0.0.0 cuevana3c.net
+0.0.0.0 cuevana3o.lat
 0.0.0.0 cuevana3t.biz
 0.0.0.0 cuevana3t.lat
 0.0.0.0 cuevanaa1.pro
+0.0.0.0 cuevanaq.biz
 0.0.0.0 cuevanaserie.pro
 0.0.0.0 cuevanatv.vip
 0.0.0.0 cuevanavideo.me
@@ -405,6 +412,7 @@
 0.0.0.0 footybite1.xyz
 0.0.0.0 footybite2.live
 0.0.0.0 footybite25.my
+0.0.0.0 footybitee.live
 0.0.0.0 footybitel.is
 0.0.0.0 footybites.biz
 0.0.0.0 footybites.click
@@ -469,6 +477,7 @@
 0.0.0.0 gnula.buzz
 0.0.0.0 gnula.cc
 0.0.0.0 gnula.forum
+0.0.0.0 gnula.guru
 0.0.0.0 gnula.hair
 0.0.0.0 gnula.im
 0.0.0.0 gnula.living
@@ -476,6 +485,7 @@
 0.0.0.0 gnula.skin
 0.0.0.0 gnula.surf
 0.0.0.0 gnula.xin
+0.0.0.0 gnulahd.best
 0.0.0.0 gnulahd.casa
 0.0.0.0 gnulahd.space
 0.0.0.0 gnulahd.watch
@@ -601,6 +611,7 @@
 0.0.0.0 isaimini.men
 0.0.0.0 isaimini.poker
 0.0.0.0 isaimini.sale
+0.0.0.0 isaimini.sarl
 0.0.0.0 isaimini.spot
 0.0.0.0 isaiminimoviesda.com
 0.0.0.0 isaiminix.com
@@ -687,6 +698,7 @@
 0.0.0.0 kooralivematch.club
 0.0.0.0 kooramatch.club
 0.0.0.0 koorashootnews.com
+0.0.0.0 koorater.net
 0.0.0.0 kooratop.live
 0.0.0.0 kooratv.club
 0.0.0.0 kooratv.life
@@ -727,6 +739,7 @@
 0.0.0.0 livehd7.forum
 0.0.0.0 livehd7.quest
 0.0.0.0 livehd7.uno
+0.0.0.0 livehd7.wtf
 0.0.0.0 livehd71.live
 0.0.0.0 livehd71.top
 0.0.0.0 livehd73.com
@@ -738,6 +751,7 @@
 0.0.0.0 livehd7pro.xyz
 0.0.0.0 livehd7soccer.live
 0.0.0.0 livehd7watch.com
+0.0.0.0 livehdkooratv.live
 0.0.0.0 livekoora.com
 0.0.0.0 livekoora.today
 0.0.0.0 livescore.co.kr
@@ -834,6 +848,7 @@
 0.0.0.0 movierulz.center
 0.0.0.0 movierulzpk.pro
 0.0.0.0 moviesda.plus
+0.0.0.0 moviesda.stream
 0.0.0.0 moviesflix.com.im
 0.0.0.0 moviesflixdl.com
 0.0.0.0 moviesflixdl.org
@@ -926,6 +941,7 @@
 0.0.0.0 pelisplus3.town
 0.0.0.0 pelisplus4k.online
 0.0.0.0 pelisplusapkmax.com
+0.0.0.0 pelispluses.cam
 0.0.0.0 pelispluses.lat
 0.0.0.0 pelisplush.net
 0.0.0.0 pelisplushd.mx
@@ -952,6 +968,7 @@
 0.0.0.0 phimmoii.mx
 0.0.0.0 phimmoii.my
 0.0.0.0 phimmoii.sale
+0.0.0.0 phimmoin.fun
 0.0.0.0 phimmoiw.to
 0.0.0.0 phutu.forumvi.com
 0.0.0.0 pinoyanimegroup.com
@@ -1014,6 +1031,7 @@
 0.0.0.0 proiptvcanada.ca
 0.0.0.0 projectfreetv-official.lol
 0.0.0.0 projectfreetvm.lol
+0.0.0.0 promethstreams.cc
 0.0.0.0 pusatfilm.id
 0.0.0.0 quicksportstv.com
 0.0.0.0 rapidgators.net
@@ -1096,6 +1114,7 @@
 0.0.0.0 rojadirectas.business
 0.0.0.0 rojadirectas.cc
 0.0.0.0 rojadirectas.live
+0.0.0.0 rojadirectas.us
 0.0.0.0 rojadirectatv.asia
 0.0.0.0 rojadirectatv.ceo
 0.0.0.0 rojadirectatv.city
@@ -1107,6 +1126,7 @@
 0.0.0.0 rojadirectatvlite.net
 0.0.0.0 rojadirectatvmas.org
 0.0.0.0 rojadirectatvonline.click
+0.0.0.0 rojadirectatvonline.nl
 0.0.0.0 rojadirectatvonline.org
 0.0.0.0 rojadirectatvplay.com
 0.0.0.0 rojadirectatvplay.net
@@ -1140,6 +1160,7 @@
 0.0.0.0 sia.aracati.ce.gov.br
 0.0.0.0 siamsport.co.th
 0.0.0.0 siat.maceio.al.gov.br
+0.0.0.0 sid.sejus.df.gov.br
 0.0.0.0 silsigan-toto-saiteu-jip.hogal.co.kr
 0.0.0.0 sinemafilmizle.com.tr
 0.0.0.0 sismrae.sead.pi.gov.br
@@ -1196,6 +1217,7 @@
 0.0.0.0 start.sportdigital.de
 0.0.0.0 streamcode.fit
 0.0.0.0 streameast-live.lol
+0.0.0.0 streameast-tv.my
 0.0.0.0 streameast-xyz.live
 0.0.0.0 streameast.beauty
 0.0.0.0 streameast.com.se
@@ -1460,7 +1482,9 @@
 0.0.0.0 xznavkgp.ahrtaler-gourmetschmiede.de
 0.0.0.0 yaacinetv.com
 0.0.0.0 yabancidizi.news
+0.0.0.0 yalla-live.gg
 0.0.0.0 yalla1shoot.club
+0.0.0.0 yalla365.co
 0.0.0.0 yallah-shooot.top
 0.0.0.0 yallakora.cam
 0.0.0.0 yallakora.com

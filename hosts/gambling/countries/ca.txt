@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Canada (ca)
-# Domains: 24 | Updated: 2026-12-07
+# Domains: 25 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/ca.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -11,6 +11,7 @@
 0.0.0.0 compare-bet.fr
 0.0.0.0 coolbet.co
 0.0.0.0 fabuplusmagazine.com
+0.0.0.0 jeux-gratuits-casino.com
 0.0.0.0 jeux.com
 0.0.0.0 lavoixdespremieresnations.ca
 0.0.0.0 lebonparisportif.com

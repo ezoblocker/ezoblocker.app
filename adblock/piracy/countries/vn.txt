@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, Vietnam (vn)
-! Domains: 119 | Updated: 2026-12-07
+! Domains: 122 | Updated: 2026-12-08
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/countries/vn.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -17,6 +17,7 @@
 ||90phutzbb.tv^
 ||90phutzbk.tv^
 ||90phutzbm.tv^
+||90phutzbv.tv^
 ||bongdatv.me^
 ||cakhia-10-link.art^
 ||cakhia14.com^
@@ -38,6 +39,7 @@
 ||cakhiaxv.cc^
 ||cakhiazbm.tv^
 ||cakhiazbp.tv^
+||cakhiazcf.tv^
 ||cakhiazcw.tv^
 |edu.gebbs.com^
 |jobboard.simplifaster.com^
@@ -58,6 +60,7 @@
 ||phimmoii.bid^
 ||phimmoii.my^
 ||phimmoii.sale^
+||phimmoin.fun^
 ||phimmoiw.to^
 |phutu.forumvi.com^
 ||socolive-bd-tv.art^

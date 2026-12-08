@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Türkiye (tr)
-# Domains: 804 | Updated: 2026-12-07
+# Domains: 805 | Updated: 2026-12-08
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -479,6 +479,7 @@
 0.0.0.0 newseskorts.shop
 0.0.0.0 niluferkizlari.site
 0.0.0.0 norvecsohbet.gen.tr
+0.0.0.0 ofilmizle9.cc
 0.0.0.0 onlineedistrict.amtron.in
 0.0.0.0 oscarshop.net
 0.0.0.0 pamonopri.blog
