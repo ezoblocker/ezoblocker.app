@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 52,994 | Updated: 2026-12-09
+! Domains: 52,999 | Updated: 2026-12-09
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -29099,6 +29099,7 @@
 ||log-in-trzr.pages.dev^
 ||log-in-uphold-eng.pages.dev^
 ||log-in-us-live-ledgr.pages.dev^
+||log-inapple.info^
 ||log-io-kucoin.pages.dev^
 ||log-io-trzor-eng.pages.dev^
 ||log-koinbaselogiin.pages.dev^
@@ -32500,7 +32501,6 @@
 ||netlfixconfirminfo.pages.dev^
 ||netlfixes.com^
 ||netlix-clone.pages.dev^
-||netrivexo.digital^
 ||nett--coin-login.pages.dev^
 ||nett-coiins-awn.pages.dev^
 ||nett-coin-log-in.pages.dev^
@@ -36777,6 +36777,7 @@
 ||raydum-swap-guide.pages.dev^
 ||raydum-swapp-access.pages.dev^
 ||rayls-airdrop.pages.dev^
+||rayls-rewards.xyz^
 ||rayls.pages.dev^
 ||rbc-secure-login.com^
 ||rbcsecurity-signin.com^
@@ -36887,7 +36888,6 @@
 ||reqi-ledgelive.pages.dev^
 ||reqire-ledgelives.pages.dev^
 ||request-appleid.com^
-||requests-appleid.com^
 ||requi-paketzentrum.pages.dev^
 ||require-io-strt.pages.dev^
 ||required-help-trzor.pages.dev^
@@ -38238,7 +38238,10 @@
 ||seo-cartel-lil-00017.cfd^
 ||seo-cartel-lil-00064.bond^
 ||seo-cartel-lil-00072.lol^
+||seo-cartel-lil-00102.lol^
+||seo-cartel-lil-00119.cfd^
 ||seo-cartel-lil-00121.bond^
+||seo-cartel-lil-00122.cfd^
 ||seo-cartel-lil-00124.bond^
 ||seo-cartel-lil-00129.lol^
 ||seo-cartel-lil-00133.bond^
@@ -38250,16 +38253,19 @@
 ||seo-cartel-lil-00166.bond^
 ||seo-cartel-lil-00168.lol^
 ||seo-cartel-lil-00169.bond^
+||seo-cartel-lil-00171.lol^
 ||seo-cartel-lil-00172.bond^
 ||seo-cartel-lil-00173.cfd^
 ||seo-cartel-lil-00174.lol^
 ||seo-cartel-lil-00175.bond^
+||seo-cartel-lil-00177.lol^
 ||seo-cartel-lil-00178.bond^
 ||seo-cartel-lil-00181.bond^
 ||seo-cartel-lil-00182.cfd^
 ||seo-cartel-lil-00184.bond^
 ||seo-cartel-lil-00186.lol^
 ||seo-cartel-lil-00187.bond^
+||seo-cartel-lil-00188.cfd^
 ||seo-cartel-lil-00190.bond^
 ||seo-cartel-lil-00191.cfd^
 ||seo-cartel-lil-00193.bond^
@@ -38268,6 +38274,7 @@
 ||seo-cartel-lil-00197.cfd^
 ||seo-cartel-lil-00199.bond^
 ||seo-cartel-lil-00202.bond^
+||seo-cartel-lil-00203.cfd^
 ||seo-cartel-lil-00205.bond^
 ||seo-cartel-lil-00208.bond^
 ||seo-cartel-lil-00210.lol^
@@ -38625,6 +38632,7 @@
 |signin.aws.sign-in-core.one^
 |signin.awsapps.annazon.one^
 |signin.login.annazon.one^
+|signin.microsoftonline.office365.file-sharepoint.keflextabs.online^
 |signin.office.keflextabs.online^
 |signin.office.microsoftonline.keflextabs.online^
 |signin.sso.annazon.one^
@@ -43095,7 +43103,6 @@
 ||teieparomn.co^
 ||teievarunm.net^
 ||tejecoreteje.click^
-||tejecoreteje.fit^
 ||tejecoreteje.top^
 ||tejecrtfuog.club^
 ||tejecvlgmup.club^
@@ -43339,7 +43346,6 @@
 ||telegrupsxx.pages.dev^
 ||telegxxsab.bond^
 ||telegxxsab.cyou^
-||telejunmyo.wiki^
 ||telekom-invoice-checker-it.pages.dev^
 ||telenor-mne-jxsul.icu^
 ||teleproogr.click^
@@ -43366,7 +43372,6 @@
 ||teleyprosm.help^
 ||teleyproxs.club^
 ||teleyproxs.help^
-||teleyprpxs.club^
 ||telgramdatingsex.pages.dev^
 |tellephant-upgrade.tlphnt.co^
 ||telmexa-kxt-zorvani-a3x8dw45.pages.dev^
@@ -52159,6 +52164,7 @@
 ||work-app-suiterezor.pages.dev^
 ||work-apps-trzor-suits.pages.dev^
 ||work-base-extension.pages.dev^
+||work-coinbase.com^
 ||work-en-ledgr-io-ex.pages.dev^
 ||work-help-ledge.pages.dev^
 ||work-trezo-io.pages.dev^
@@ -52788,7 +52794,6 @@
 |yyhgydsj.gwruhqdx.bradesco.support.yearbladeoven.click^
 ||z-a-b-whatsapp.com.cn^
 ||z-whatsap-p.com.cn^
-||z-zilla-whatsapp-bot.online^
 ||z11whatsappsex.pages.dev^
 ||z5-w-hatsapp.com.cn^
 ||za-deilivery-thecourier-guy.pages.dev^

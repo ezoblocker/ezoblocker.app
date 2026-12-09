@@ -1,12 +1,11 @@
 ! Title: EZOBLOCKER Adult, Vietnam (vn)
-! Domains: 183 | Updated: 2026-12-09
+! Domains: 177 | Updated: 2026-12-09
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/vn.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 ! App: https://ezoblocker.app
 ||123yeu.com^
 ||88phimsexhay.com^
-||88phimsexviet.com^
 ||99phimsexhay.com^
 ||appsexhot.com^
 ||arkana-muebles.com^
@@ -51,6 +50,7 @@
 ||gunshop.vn^
 ||hangngon.blog^
 ||heo3x.pro^
+||hihisex.tv^
 ||htvc.com.vn^
 |i.clipviet.blog^
 ||javcen.net^
@@ -97,19 +97,15 @@
 ||phimsexhayz.net^
 ||phimsexkhongche.co.uk^
 ||phimsexmy.click^
-||phimsexsuong.blog^
-||phimsexvietaa.com^
+||phimsextapthe.net^
 ||phimsexvietbj.com^
 ||phimsexvietnhat.com^
-||phimsexvietoki.com^
 ||phimsexvietsubx.blog^
-||phimsexvietvelo.com^
 ||phimsexvnquaylen.com^
 ||phimsub.blog^
 ||phimxex.net^
 ||qmhphimsex.com^
 ||qmhsexhd.com^
-||qmhsexvn.com^
 ||qmhsexza.net^
 ||qmhsexzd.net^
 ||qmhsexze.net^
@@ -121,8 +117,6 @@
 |s1.sexheo.blog^
 ||santasheaven.ch^
 ||setishop.com^
-||sex-viet69.com^
-||sexgaixinh123.com^
 ||sexhayvc.tv^
 ||sexhotviet.com^
 ||sexngot.blog^

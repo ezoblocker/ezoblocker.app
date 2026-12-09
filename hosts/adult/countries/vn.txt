@@ -1,12 +1,11 @@
 # Title: EZOBLOCKER Adult, Vietnam (vn)
-# Domains: 183 | Updated: 2026-12-09
+# Domains: 177 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 0.0.0.0 123yeu.com
 0.0.0.0 88phimsexhay.com
-0.0.0.0 88phimsexviet.com
 0.0.0.0 99phimsexhay.com
 0.0.0.0 appsexhot.com
 0.0.0.0 arkana-muebles.com
@@ -51,6 +50,7 @@
 0.0.0.0 gunshop.vn
 0.0.0.0 hangngon.blog
 0.0.0.0 heo3x.pro
+0.0.0.0 hihisex.tv
 0.0.0.0 htvc.com.vn
 0.0.0.0 i.clipviet.blog
 0.0.0.0 javcen.net
@@ -97,19 +97,15 @@
 0.0.0.0 phimsexhayz.net
 0.0.0.0 phimsexkhongche.co.uk
 0.0.0.0 phimsexmy.click
-0.0.0.0 phimsexsuong.blog
-0.0.0.0 phimsexvietaa.com
+0.0.0.0 phimsextapthe.net
 0.0.0.0 phimsexvietbj.com
 0.0.0.0 phimsexvietnhat.com
-0.0.0.0 phimsexvietoki.com
 0.0.0.0 phimsexvietsubx.blog
-0.0.0.0 phimsexvietvelo.com
 0.0.0.0 phimsexvnquaylen.com
 0.0.0.0 phimsub.blog
 0.0.0.0 phimxex.net
 0.0.0.0 qmhphimsex.com
 0.0.0.0 qmhsexhd.com
-0.0.0.0 qmhsexvn.com
 0.0.0.0 qmhsexza.net
 0.0.0.0 qmhsexzd.net
 0.0.0.0 qmhsexze.net
@@ -121,8 +117,6 @@
 0.0.0.0 s1.sexheo.blog
 0.0.0.0 santasheaven.ch
 0.0.0.0 setishop.com
-0.0.0.0 sex-viet69.com
-0.0.0.0 sexgaixinh123.com
 0.0.0.0 sexhayvc.tv
 0.0.0.0 sexhotviet.com
 0.0.0.0 sexngot.blog

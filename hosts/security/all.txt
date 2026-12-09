@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 52,994 | Updated: 2026-12-09
+# Domains: 52,999 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -29099,6 +29099,7 @@
 0.0.0.0 log-in-trzr.pages.dev
 0.0.0.0 log-in-uphold-eng.pages.dev
 0.0.0.0 log-in-us-live-ledgr.pages.dev
+0.0.0.0 log-inapple.info
 0.0.0.0 log-io-kucoin.pages.dev
 0.0.0.0 log-io-trzor-eng.pages.dev
 0.0.0.0 log-koinbaselogiin.pages.dev
@@ -32500,7 +32501,6 @@
 0.0.0.0 netlfixconfirminfo.pages.dev
 0.0.0.0 netlfixes.com
 0.0.0.0 netlix-clone.pages.dev
-0.0.0.0 netrivexo.digital
 0.0.0.0 nett--coin-login.pages.dev
 0.0.0.0 nett-coiins-awn.pages.dev
 0.0.0.0 nett-coin-log-in.pages.dev
@@ -36777,6 +36777,7 @@
 0.0.0.0 raydum-swap-guide.pages.dev
 0.0.0.0 raydum-swapp-access.pages.dev
 0.0.0.0 rayls-airdrop.pages.dev
+0.0.0.0 rayls-rewards.xyz
 0.0.0.0 rayls.pages.dev
 0.0.0.0 rbc-secure-login.com
 0.0.0.0 rbcsecurity-signin.com
@@ -36887,7 +36888,6 @@
 0.0.0.0 reqi-ledgelive.pages.dev
 0.0.0.0 reqire-ledgelives.pages.dev
 0.0.0.0 request-appleid.com
-0.0.0.0 requests-appleid.com
 0.0.0.0 requi-paketzentrum.pages.dev
 0.0.0.0 require-io-strt.pages.dev
 0.0.0.0 required-help-trzor.pages.dev
@@ -38238,7 +38238,10 @@
 0.0.0.0 seo-cartel-lil-00017.cfd
 0.0.0.0 seo-cartel-lil-00064.bond
 0.0.0.0 seo-cartel-lil-00072.lol
+0.0.0.0 seo-cartel-lil-00102.lol
+0.0.0.0 seo-cartel-lil-00119.cfd
 0.0.0.0 seo-cartel-lil-00121.bond
+0.0.0.0 seo-cartel-lil-00122.cfd
 0.0.0.0 seo-cartel-lil-00124.bond
 0.0.0.0 seo-cartel-lil-00129.lol
 0.0.0.0 seo-cartel-lil-00133.bond
@@ -38250,16 +38253,19 @@
 0.0.0.0 seo-cartel-lil-00166.bond
 0.0.0.0 seo-cartel-lil-00168.lol
 0.0.0.0 seo-cartel-lil-00169.bond
+0.0.0.0 seo-cartel-lil-00171.lol
 0.0.0.0 seo-cartel-lil-00172.bond
 0.0.0.0 seo-cartel-lil-00173.cfd
 0.0.0.0 seo-cartel-lil-00174.lol
 0.0.0.0 seo-cartel-lil-00175.bond
+0.0.0.0 seo-cartel-lil-00177.lol
 0.0.0.0 seo-cartel-lil-00178.bond
 0.0.0.0 seo-cartel-lil-00181.bond
 0.0.0.0 seo-cartel-lil-00182.cfd
 0.0.0.0 seo-cartel-lil-00184.bond
 0.0.0.0 seo-cartel-lil-00186.lol
 0.0.0.0 seo-cartel-lil-00187.bond
+0.0.0.0 seo-cartel-lil-00188.cfd
 0.0.0.0 seo-cartel-lil-00190.bond
 0.0.0.0 seo-cartel-lil-00191.cfd
 0.0.0.0 seo-cartel-lil-00193.bond
@@ -38268,6 +38274,7 @@
 0.0.0.0 seo-cartel-lil-00197.cfd
 0.0.0.0 seo-cartel-lil-00199.bond
 0.0.0.0 seo-cartel-lil-00202.bond
+0.0.0.0 seo-cartel-lil-00203.cfd
 0.0.0.0 seo-cartel-lil-00205.bond
 0.0.0.0 seo-cartel-lil-00208.bond
 0.0.0.0 seo-cartel-lil-00210.lol
@@ -38625,6 +38632,7 @@
 0.0.0.0 signin.aws.sign-in-core.one
 0.0.0.0 signin.awsapps.annazon.one
 0.0.0.0 signin.login.annazon.one
+0.0.0.0 signin.microsoftonline.office365.file-sharepoint.keflextabs.online
 0.0.0.0 signin.office.keflextabs.online
 0.0.0.0 signin.office.microsoftonline.keflextabs.online
 0.0.0.0 signin.sso.annazon.one
@@ -43095,7 +43103,6 @@
 0.0.0.0 teieparomn.co
 0.0.0.0 teievarunm.net
 0.0.0.0 tejecoreteje.click
-0.0.0.0 tejecoreteje.fit
 0.0.0.0 tejecoreteje.top
 0.0.0.0 tejecrtfuog.club
 0.0.0.0 tejecvlgmup.club
@@ -43339,7 +43346,6 @@
 0.0.0.0 telegrupsxx.pages.dev
 0.0.0.0 telegxxsab.bond
 0.0.0.0 telegxxsab.cyou
-0.0.0.0 telejunmyo.wiki
 0.0.0.0 telekom-invoice-checker-it.pages.dev
 0.0.0.0 telenor-mne-jxsul.icu
 0.0.0.0 teleproogr.click
@@ -43366,7 +43372,6 @@
 0.0.0.0 teleyprosm.help
 0.0.0.0 teleyproxs.club
 0.0.0.0 teleyproxs.help
-0.0.0.0 teleyprpxs.club
 0.0.0.0 telgramdatingsex.pages.dev
 0.0.0.0 tellephant-upgrade.tlphnt.co
 0.0.0.0 telmexa-kxt-zorvani-a3x8dw45.pages.dev
@@ -52159,6 +52164,7 @@
 0.0.0.0 work-app-suiterezor.pages.dev
 0.0.0.0 work-apps-trzor-suits.pages.dev
 0.0.0.0 work-base-extension.pages.dev
+0.0.0.0 work-coinbase.com
 0.0.0.0 work-en-ledgr-io-ex.pages.dev
 0.0.0.0 work-help-ledge.pages.dev
 0.0.0.0 work-trezo-io.pages.dev
@@ -52788,7 +52794,6 @@
 0.0.0.0 yyhgydsj.gwruhqdx.bradesco.support.yearbladeoven.click
 0.0.0.0 z-a-b-whatsapp.com.cn
 0.0.0.0 z-whatsap-p.com.cn
-0.0.0.0 z-zilla-whatsapp-bot.online
 0.0.0.0 z11whatsappsex.pages.dev
 0.0.0.0 z5-w-hatsapp.com.cn
 0.0.0.0 za-deilivery-thecourier-guy.pages.dev
