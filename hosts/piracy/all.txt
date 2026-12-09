@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,517 | Updated: 2026-12-09
+# Domains: 1,518 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -67,6 +67,7 @@
 0.0.0.0 aguaevida.sead.pi.gov.br
 0.0.0.0 akhbarelkoora.com
 0.0.0.0 alkkoora.live
+0.0.0.0 anihentai.pages.dev
 0.0.0.0 anime4up.bond
 0.0.0.0 anime4up.rest
 0.0.0.0 anime4you.01.ma
