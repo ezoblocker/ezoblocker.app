@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, Vietnam (vn)
-! Domains: 122 | Updated: 2026-12-08
+! Domains: 127 | Updated: 2026-12-09
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/countries/vn.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -20,12 +20,14 @@
 ||90phutzbv.tv^
 ||bongdatv.me^
 ||cakhia-10-link.art^
+||cakhia108.tv^
 ||cakhia14.com^
 ||cakhia21.tv^
 ||cakhia4.org^
 ||cakhia5.com^
 ||cakhia6tv.tv^
 ||cakhiadoday.com^
+||cakhiakx.cc^
 ||cakhiatv.bot^
 ||cakhiatv.college^
 ||cakhiatv.fit^
@@ -68,12 +70,14 @@
 ||socolive1.nl^
 ||socolive18.com^
 ||socolive55.net^
+||socolive55g.com^
 ||socolive55y.top^
 ||socolive74.tv^
 ||socolive75.tv^
 ||socoliveb.io^
 ||socolivef.cc^
 ||socolivei.cc^
+||socoliveo.cc^
 ||socolivept.top^
 ||socolivet.cv^
 ||socolivetv.mov^
@@ -84,6 +88,7 @@
 ||socolivezh.top^
 ||socolivezq.tv^
 ||socolivezw.tv^
+||socolivezzoo.cc^
 |trace.icheck.vn^
 ||truc-tiep-bongda-socolive.quest^
 ||truc-tiep-socolive.lol^

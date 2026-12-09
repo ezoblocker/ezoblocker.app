@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,425 | Updated: 2026-12-08
+# Domains: 1,429 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -104,6 +104,7 @@
 0.0.0.0 bharatmatrimony.com
 0.0.0.0 bharatmatrimony.in
 0.0.0.0 bihor.abcescorte.com
+0.0.0.0 binghamton.bonepage.com
 0.0.0.0 birmingham-uk.bonepage.com
 0.0.0.0 birmingham.bonepage.com
 0.0.0.0 birmingham.chaosads.co.uk
@@ -800,6 +801,7 @@
 0.0.0.0 marriage.iid.co.jp
 0.0.0.0 marrieddatinguk.com
 0.0.0.0 marseille.sanslendemain.net
+0.0.0.0 martinsburg.bonepage.com
 0.0.0.0 masajistasunicas.com
 0.0.0.0 massachusetts.bonepage.com
 0.0.0.0 massagedubaiescorts.com
@@ -1079,6 +1081,7 @@
 0.0.0.0 sam.interactive-development.ru
 0.0.0.0 samara-chat.ru.gg
 0.0.0.0 samara.spravmer.ru
+0.0.0.0 samara.teploradnv.ru
 0.0.0.0 santa-fe-taos.bonepage.com
 0.0.0.0 santiago.elsilencio.cl
 0.0.0.0 saopaulo.classificadosdegraca.com
@@ -1094,6 +1097,7 @@
 0.0.0.0 schweiz.inserate.gratis
 0.0.0.0 scorts.elfaroprepago.cl
 0.0.0.0 scruff.com
+0.0.0.0 seattle-tacoma.bonepage.com
 0.0.0.0 seeking.com
 0.0.0.0 seitensprung-fibel.de
 0.0.0.0 seitensprung21.ch

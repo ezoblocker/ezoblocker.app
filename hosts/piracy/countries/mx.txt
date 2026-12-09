@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Mexico (mx)
-# Domains: 84 | Updated: 2026-12-08
+# Domains: 88 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/mx.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -48,6 +48,7 @@
 0.0.0.0 rojadirecta.cash
 0.0.0.0 rojadirecta.cloud
 0.0.0.0 rojadirecta.here
+0.0.0.0 rojadirecta90.org
 0.0.0.0 rojadirectaatv.hair
 0.0.0.0 rojadirectaenvivo.win
 0.0.0.0 rojadirectaenvivohd.net
@@ -58,10 +59,12 @@
 0.0.0.0 rojadirectago.org
 0.0.0.0 rojadirectagratis.net
 0.0.0.0 rojadirectaliga.me
+0.0.0.0 rojadirectamax.com
 0.0.0.0 rojadirectaone.org
 0.0.0.0 rojadirectarv.club
 0.0.0.0 rojadirectas.business
 0.0.0.0 rojadirectas.live
+0.0.0.0 rojadirectas.top
 0.0.0.0 rojadirectatv.asia
 0.0.0.0 rojadirectatv.ceo
 0.0.0.0 rojadirectatv.city
@@ -87,4 +90,5 @@
 0.0.0.0 tarjetarojadirectatv.me
 0.0.0.0 tarjetarojatv.boats
 0.0.0.0 tarjetarojatv.cam
+0.0.0.0 tarjetarojatv.skin
 0.0.0.0 tarjetarojatvhd.live

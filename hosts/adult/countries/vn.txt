@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Vietnam (vn)
-# Domains: 183 | Updated: 2026-12-08
+# Domains: 183 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -91,13 +91,13 @@
 0.0.0.0 phimsexhaydc.com
 0.0.0.0 phimsexhaylu.com
 0.0.0.0 phimsexhaynon.com
+0.0.0.0 phimsexhayx.lol
 0.0.0.0 phimsexhayxinh.com
 0.0.0.0 phimsexhayxxvl.com
 0.0.0.0 phimsexhayz.net
 0.0.0.0 phimsexkhongche.co.uk
 0.0.0.0 phimsexmy.click
 0.0.0.0 phimsexsuong.blog
-0.0.0.0 phimsexvieta69.com
 0.0.0.0 phimsexvietaa.com
 0.0.0.0 phimsexvietbj.com
 0.0.0.0 phimsexvietnhat.com

@@ -1,10 +1,11 @@
 ! Title: EZOBLOCKER Adult, Philippines (ph)
-! Domains: 32 | Updated: 2026-12-08
+! Domains: 33 | Updated: 2026-12-09
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/ph.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 ! App: https://ezoblocker.app
 ||asianpinay.uk^
+||bembang.tv^
 ||fascinations.net^
 ||kaldagan.tv^
 ||katorsex.city^

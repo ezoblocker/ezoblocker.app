@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 54,319 | Updated: 2026-12-08
+# Domains: 54,319 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2367,7 +2367,6 @@
 0.0.0.0 apples-customer-support-service.pages.dev
 0.0.0.0 apples24x7-phone-support.pages.dev
 0.0.0.0 applesecurebalance.pages.dev
-0.0.0.0 applesecurity.live
 0.0.0.0 applesecurity.pages.dev
 0.0.0.0 appleservice-af1cd994dfcb9286c394d142687ff5a0af1cd994dfcb9.pages.dev
 0.0.0.0 applesgitunesg.pages.dev
@@ -4696,6 +4695,7 @@
 0.0.0.0 booking-for-dating-telegramsite-9xc.pages.dev
 0.0.0.0 booking-id54637463.info
 0.0.0.0 booking-id64433555.info
+0.0.0.0 booking-reservation-confirmation-id-8159691.com
 0.0.0.0 booking-secure-verify.com
 0.0.0.0 booking-verify-usa.com
 0.0.0.0 booklng-extranet-panel9801.click
@@ -7859,6 +7859,7 @@
 0.0.0.0 com-us-ledgr-strt.pages.dev
 0.0.0.0 com-us-live-legr.pages.dev
 0.0.0.0 com-us-paypal.pmilist.org
+0.0.0.0 com-verlfication.help
 0.0.0.0 com-view-start-trezr--io.pages.dev
 0.0.0.0 com-wallet-trsor.pages.dev
 0.0.0.0 com-wallet.support
@@ -15156,6 +15157,7 @@
 0.0.0.0 fed-io-start-trezor.pages.dev
 0.0.0.0 fed-uphold--login.pages.dev
 0.0.0.0 fedex-applesupport-secure.com.ph
+0.0.0.0 fedex-courier.com
 0.0.0.0 fedex-f.com
 0.0.0.0 fedex-stgus-etr.pelesys.com
 0.0.0.0 fedexs.pages.dev
@@ -33185,7 +33187,6 @@
 0.0.0.0 netflixcredit.sweepstakealert.info
 0.0.0.0 netflixe-helpline-tollfree.pages.dev
 0.0.0.0 netflixexperience.pages.dev
-0.0.0.0 netflixgames.club
 0.0.0.0 netflixgc.pages.dev
 0.0.0.0 netflixgratis.pages.dev
 0.0.0.0 netflixhargabaru.pages.dev
@@ -39137,6 +39138,7 @@
 0.0.0.0 seo-cartel-lil-00168.lol
 0.0.0.0 seo-cartel-lil-00169.bond
 0.0.0.0 seo-cartel-lil-00172.bond
+0.0.0.0 seo-cartel-lil-00173.cfd
 0.0.0.0 seo-cartel-lil-00174.lol
 0.0.0.0 seo-cartel-lil-00175.bond
 0.0.0.0 seo-cartel-lil-00178.bond
@@ -44425,7 +44427,6 @@
 0.0.0.0 telvexa-kxt-farqora-a2x8fc46.pages.dev
 0.0.0.0 telvornexi.live
 0.0.0.0 telzuni-mpt-qorvani-r9x4me57.pages.dev
-0.0.0.0 temple-whatsapp.com.cn
 0.0.0.0 tender-bang.com
 0.0.0.0 tender-invite.pages.dev
 0.0.0.0 tenderbanzai9652.pages.dev
@@ -53346,7 +53347,6 @@
 0.0.0.0 whattsapp-4yo.pages.dev
 0.0.0.0 whattsapp-57a.pages.dev
 0.0.0.0 whattsapp-648.pages.dev
-0.0.0.0 whattsapp-web.hl.cn
 0.0.0.0 whattsapp.com
 0.0.0.0 whattsapp.pages.dev
 0.0.0.0 whattsappme.pages.dev

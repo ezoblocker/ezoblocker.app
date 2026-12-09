@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, United Kingdom (gb)
-# Domains: 48 | Updated: 2026-12-08
+# Domains: 49 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/adult/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -33,6 +33,7 @@ mobile.theparentingemporium.com
 *.playboxstore.co.uk
 *.playforever.co.uk
 *.promopro.co.uk
+*.roomfun.co.uk
 *.saaclothing.com
 *.sexshopsouthampton.co.uk
 *.sexuallifestyle.co.uk

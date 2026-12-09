@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 953,054 | Updated: 2026-12-08
+# Domains: 953,046 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -17475,7 +17475,6 @@
 0.0.0.0 32rosu-casino.org
 0.0.0.0 32rosucasino-ro-net.pages.dev
 0.0.0.0 32rosucasino-ro.net
-0.0.0.0 32rosucasino.com
 0.0.0.0 32rosucasino.com.ro
 0.0.0.0 32rosucasino.net
 0.0.0.0 32rosuromania-casino.com
@@ -31244,12 +31243,10 @@
 0.0.0.0 7abet-gb-net.pages.dev
 0.0.0.0 7abet-poker.pages.dev
 0.0.0.0 7abet-sports.pages.dev
-0.0.0.0 7abetcasino-au.com
 0.0.0.0 7abetcasino-official.co.uk
 0.0.0.0 7abetcasino-official.uk
 0.0.0.0 7abetcasino-officialsite.co.uk
 0.0.0.0 7abetcasino-officialsite.uk
-0.0.0.0 7abetcasino-se.com
 0.0.0.0 7abetcasino.co.uk
 0.0.0.0 7abetcasino.de
 0.0.0.0 7abetcasino.de.com
@@ -127145,7 +127142,6 @@
 0.0.0.0 betnjet.pro
 0.0.0.0 betnjet.radio.fm
 0.0.0.0 betnjet.uk.net
-0.0.0.0 betnjet007.com
 0.0.0.0 betnjet02.com
 0.0.0.0 betnjet1.at
 0.0.0.0 betnjet1.ch
@@ -133345,7 +133341,6 @@
 0.0.0.0 betsat-espana.shop
 0.0.0.0 betsat-giris.net
 0.0.0.0 betsat-girisim.com
-0.0.0.0 betsat-guncel-giris.org
 0.0.0.0 betsat-guncel-girisi-top.pages.dev
 0.0.0.0 betsat-guncel-oyun-top.pages.dev
 0.0.0.0 betsat-mobil-giris-top.pages.dev
@@ -181114,6 +181109,7 @@
 0.0.0.0 canadianonlinecasino.work
 0.0.0.0 canadianonlinecasino.yachts
 0.0.0.0 canadianonlinecasinoca.com
+0.0.0.0 canadianonlinecasinofilter.org
 0.0.0.0 canadianonlinecasinopayouts.com
 0.0.0.0 canadianonlinecasinorealmoney.com
 0.0.0.0 canadianonlinecasinoreviews.ca
@@ -267265,7 +267261,6 @@
 0.0.0.0 coolzino-casino.site
 0.0.0.0 coolzino-casino.win
 0.0.0.0 coolzino-casino.xyz
-0.0.0.0 coolzino-casino2.com
 0.0.0.0 coolzino-casino2ascom.pages.dev
 0.0.0.0 coolzino-casino3-com.pages.dev
 0.0.0.0 coolzino-casino3.com
@@ -272229,7 +272224,6 @@
 0.0.0.0 cristalpokerbe.com
 0.0.0.0 cristalpokerbg-com.pages.dev
 0.0.0.0 cristalpokerbg.com
-0.0.0.0 cristalpokerca.com
 0.0.0.0 cristalpokercanada-com.pages.dev
 0.0.0.0 cristalpokercanada.com
 0.0.0.0 cristalpokercasino.best
@@ -372341,6 +372335,7 @@
 0.0.0.0 greatnorthern-casino.com
 0.0.0.0 greatnortherngrandeprairiecasino.ca
 0.0.0.0 greatonlinecasino.co.uk
+0.0.0.0 greatonlinecasinocanada.com
 0.0.0.0 greatonlinecasinos.co.com
 0.0.0.0 greatplainspoker.club
 0.0.0.0 greatpoker.pages.dev
@@ -436627,7 +436622,6 @@
 0.0.0.0 jojobetnow.com
 0.0.0.0 jojobetpanel.com
 0.0.0.0 jojobetramazanbonusu.vip
-0.0.0.0 jojobett-guncelerisim.vip
 0.0.0.0 jojobetten.com
 0.0.0.0 jojobettrgercekgiris.com
 0.0.0.0 jojobettrresmigiris.com
@@ -495654,8 +495648,6 @@
 0.0.0.0 lizarox.pl
 0.0.0.0 lizaroxcasino-com-e83e9fff.pages.dev
 0.0.0.0 lizaroxcasino-net-bf753588.pages.dev
-0.0.0.0 lizaroxcasino.com
-0.0.0.0 lizaroxcasino.net
 0.0.0.0 lizaroxkasino-de-0dda8092.pages.dev
 0.0.0.0 lizaroxkasino.de
 0.0.0.0 lizaroz-casino.pages.dev
@@ -656449,6 +656441,7 @@
 0.0.0.0 playatlantismegaways.co.uk
 0.0.0.0 playatoffshorebettingapps.com
 0.0.0.0 playatoffshorecasinosites.com
+0.0.0.0 playatonlinecasinoscanada.com
 0.0.0.0 playatrealmoneycasinos.com
 0.0.0.0 playatrealmoneycasinosites.com
 0.0.0.0 playatsweepscasinos.com
@@ -679020,7 +679013,6 @@
 0.0.0.0 princesjackpot9.pages.dev
 0.0.0.0 princespolototo.pages.dev
 0.0.0.0 princess-1000-cuanwin77.pages.dev
-0.0.0.0 princess-casino-de.com
 0.0.0.0 princess-casino-deutschland.com
 0.0.0.0 princess-casino-espana.es
 0.0.0.0 princess-casino-fr-net.pages.dev
@@ -687540,7 +687532,6 @@
 0.0.0.0 quatrocasinotest.pages.dev
 0.0.0.0 quatroocasino.com
 0.0.0.0 quatroscasino.ca
-0.0.0.0 quatroslotsca.com
 0.0.0.0 quattrocasino-shop.pages.dev
 0.0.0.0 quattrocasino.shop
 0.0.0.0 quatvn2.org
@@ -776632,6 +776623,7 @@
 0.0.0.0 slotonline-tri7bet.pages.dev
 0.0.0.0 slotonline-uam.pages.dev
 0.0.0.0 slotonline-unsurtoto.pages.dev
+0.0.0.0 slotonline-vio5000.com
 0.0.0.0 slotonline-wd33.pages.dev
 0.0.0.0 slotonline-zodiakslot.pages.dev
 0.0.0.0 slotonline.baby

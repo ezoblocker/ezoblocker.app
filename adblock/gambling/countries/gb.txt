@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling, United Kingdom (gb)
-! Domains: 100 | Updated: 2026-12-08
+! Domains: 109 | Updated: 2026-12-09
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/countries/gb.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -19,6 +19,8 @@
 ||captaindriver.com^
 ||casino-apps.net^
 ||casino80.com^
+||casinonotongamuknokyc.co^
+||casinosnotongamnokycuk.co^
 ||casinosnotongamuknokyc.co^
 ||casinosuknongamstopgames.co^
 ||casinosuknotongam.co^
@@ -44,6 +46,7 @@
 ||freespinsnogam.net^
 ||glassfrogdigital.uk^
 ||gosportdrivinginstructor.co.uk^
+||holkchip.org.uk^
 ||hozchip.org.uk^
 ||immersionvr.co.uk^
 ||j27accountants.co.uk^
@@ -55,6 +58,7 @@
 ||metalsw.co.uk^
 ||miracle-casinos.com^
 ||monks-crane.co.uk^
+||mounthaven.co.uk^
 ||mvir-cleaning.co.uk^
 ||mvmwindowfilms.co.uk^
 ||myzeo.co.uk^
@@ -66,6 +70,8 @@
 ||nongamestop.ing^
 ||nongamstop-casino.uk^
 ||nongamstopbookmakers.net^
+||nonstopgam.ing^
+||nonstopgambl.ing^
 ||nonstopjungle.co^
 ||normantewfamilyhistory.org.uk^
 ||notongamstopcasinos.co^
@@ -94,9 +100,12 @@
 ||thecottageinnnetley.co.uk^
 ||thetoycentre.co.uk^
 ||thevenuedressingcompany.co.uk^
+||topnonstopgam.ing^
+||topukgambl.ing^
 ||ukgambl.ing^
 ||uknonstopcasino.com^
 ||unlimitedgamstopfree.com^
+||vanango.co.uk^
 ||vavadacasinocz.com^
 ||viewsfromthegods.co.uk^
 ||vistaroofinglincoln.co.uk^

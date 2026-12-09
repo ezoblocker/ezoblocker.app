@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 631 | Updated: 2026-12-08
+# Domains: 646 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -25,6 +25,7 @@
 admin.avalie.pi.gov.br
 agenda.ipece.ce.gov.br
 agespisa.sead.pi.gov.br
+*.akhbarelkoora.com
 *.alkkoora.live
 api.sap.ce.gov.br
 *.ballzaa.com
@@ -48,12 +49,14 @@ browse.tonton.com.my
 *.buffstreamz.fun
 business.sky.at
 *.cakhia-10-link.art
+*.cakhia108.tv
 *.cakhia14.com
 *.cakhia21.tv
 *.cakhia4.org
 *.cakhia5.com
 *.cakhia6tv.tv
 *.cakhiadoday.com
+*.cakhiakx.cc
 *.cakhiatv.bot
 *.cakhiatv.college
 *.cakhiatv.fit
@@ -88,6 +91,7 @@ clare.gaa.ie
 *.crackstreamsmax.site
 *.crackstreamstv.club
 *.crackstreamstv.my
+*.crackstreamstvs.xyz
 *.crackstreamsv.com
 *.crazykoora.online
 *.cricfree.beer
@@ -367,8 +371,10 @@ pirlotv-futbol-en-vivo-directo.apps112.com
 *.rojadirecta.cloud
 *.rojadirecta.com.co
 *.rojadirecta.here
+*.rojadirecta90.org
 *.rojadirectaatv.hair
 *.rojadirectaenhd.run
+*.rojadirectaentv.lol
 *.rojadirectaenvivo.win
 *.rojadirectaenvivohd.net
 *.rojadirectaenvivotv.uno
@@ -379,6 +385,8 @@ pirlotv-futbol-en-vivo-directo.apps112.com
 *.rojadirectago.org
 *.rojadirectagratis.net
 *.rojadirectaliga.me
+*.rojadirectalive.app
+*.rojadirectamax.com
 *.rojadirectaone.org
 *.rojadirectaonline.cc
 *.rojadirectaonline.me
@@ -386,6 +394,7 @@ pirlotv-futbol-en-vivo-directo.apps112.com
 *.rojadirectas.business
 *.rojadirectas.cc
 *.rojadirectas.live
+*.rojadirectas.top
 *.rojadirectas.us
 *.rojadirectatv.asia
 *.rojadirectatv.ceo
@@ -420,12 +429,14 @@ silsigan-toto-saiteu-jip.hogal.co.kr
 *.socolive1.nl
 *.socolive18.com
 *.socolive55.net
+*.socolive55g.com
 *.socolive55y.top
 *.socolive74.tv
 *.socolive75.tv
 *.socoliveb.io
 *.socolivef.cc
 *.socolivei.cc
+*.socoliveo.cc
 *.socolivept.top
 *.socolivet.cv
 *.socolivetv.mov
@@ -436,6 +447,7 @@ silsigan-toto-saiteu-jip.hogal.co.kr
 *.socolivezh.top
 *.socolivezq.tv
 *.socolivezw.tv
+*.socolivezzoo.cc
 sp.supercell.jp
 sport.sky.ch
 *.sport168.app
@@ -463,6 +475,7 @@ start.sportdigital.de
 *.streameast.com.se
 *.streameast.cymru
 *.streameast.gold
+*.streameast.land
 *.streameast.meme
 *.streameast.to
 *.streameast.uno
@@ -531,6 +544,7 @@ t.matec.kr
 *.tarjetarojatv.cam
 *.tarjetarojatv.fun
 *.tarjetarojatv.mobi
+*.tarjetarojatv.skin
 *.tarjetarojatvenvivo.me
 *.tarjetarojatvhd.live
 *.tarjetarojatvhd.me
@@ -553,6 +567,7 @@ tipperary.gaa.ie
 *.totalsporteki.icu
 *.totalsporteki.lol
 *.totalsportekl.is
+*.totalsportekplus.me
 *.totalsportekplus.org
 *.totalsportscentral.com
 *.totalsportsindex.com

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Russia (ru)
-# Domains: 40 | Updated: 2026-12-08
+# Domains: 41 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/ru.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -42,5 +42,6 @@
 0.0.0.0 telegram.botlist.ru
 0.0.0.0 tochka-lubvi.ru
 0.0.0.0 toy31.ru
+0.0.0.0 video-shoper.ru
 0.0.0.0 virtualpos.ru
 0.0.0.0 w-russia.ru

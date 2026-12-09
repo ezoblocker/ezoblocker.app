@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 631 | Updated: 2026-12-08
+# Domains: 646 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -25,6 +25,7 @@
 0.0.0.0 admin.avalie.pi.gov.br
 0.0.0.0 agenda.ipece.ce.gov.br
 0.0.0.0 agespisa.sead.pi.gov.br
+0.0.0.0 akhbarelkoora.com
 0.0.0.0 alkkoora.live
 0.0.0.0 api.sap.ce.gov.br
 0.0.0.0 ballzaa.com
@@ -48,12 +49,14 @@
 0.0.0.0 buffstreamz.fun
 0.0.0.0 business.sky.at
 0.0.0.0 cakhia-10-link.art
+0.0.0.0 cakhia108.tv
 0.0.0.0 cakhia14.com
 0.0.0.0 cakhia21.tv
 0.0.0.0 cakhia4.org
 0.0.0.0 cakhia5.com
 0.0.0.0 cakhia6tv.tv
 0.0.0.0 cakhiadoday.com
+0.0.0.0 cakhiakx.cc
 0.0.0.0 cakhiatv.bot
 0.0.0.0 cakhiatv.college
 0.0.0.0 cakhiatv.fit
@@ -88,6 +91,7 @@
 0.0.0.0 crackstreamsmax.site
 0.0.0.0 crackstreamstv.club
 0.0.0.0 crackstreamstv.my
+0.0.0.0 crackstreamstvs.xyz
 0.0.0.0 crackstreamsv.com
 0.0.0.0 crazykoora.online
 0.0.0.0 cricfree.beer
@@ -367,8 +371,10 @@
 0.0.0.0 rojadirecta.cloud
 0.0.0.0 rojadirecta.com.co
 0.0.0.0 rojadirecta.here
+0.0.0.0 rojadirecta90.org
 0.0.0.0 rojadirectaatv.hair
 0.0.0.0 rojadirectaenhd.run
+0.0.0.0 rojadirectaentv.lol
 0.0.0.0 rojadirectaenvivo.win
 0.0.0.0 rojadirectaenvivohd.net
 0.0.0.0 rojadirectaenvivotv.uno
@@ -379,6 +385,8 @@
 0.0.0.0 rojadirectago.org
 0.0.0.0 rojadirectagratis.net
 0.0.0.0 rojadirectaliga.me
+0.0.0.0 rojadirectalive.app
+0.0.0.0 rojadirectamax.com
 0.0.0.0 rojadirectaone.org
 0.0.0.0 rojadirectaonline.cc
 0.0.0.0 rojadirectaonline.me
@@ -386,6 +394,7 @@
 0.0.0.0 rojadirectas.business
 0.0.0.0 rojadirectas.cc
 0.0.0.0 rojadirectas.live
+0.0.0.0 rojadirectas.top
 0.0.0.0 rojadirectas.us
 0.0.0.0 rojadirectatv.asia
 0.0.0.0 rojadirectatv.ceo
@@ -420,12 +429,14 @@
 0.0.0.0 socolive1.nl
 0.0.0.0 socolive18.com
 0.0.0.0 socolive55.net
+0.0.0.0 socolive55g.com
 0.0.0.0 socolive55y.top
 0.0.0.0 socolive74.tv
 0.0.0.0 socolive75.tv
 0.0.0.0 socoliveb.io
 0.0.0.0 socolivef.cc
 0.0.0.0 socolivei.cc
+0.0.0.0 socoliveo.cc
 0.0.0.0 socolivept.top
 0.0.0.0 socolivet.cv
 0.0.0.0 socolivetv.mov
@@ -436,6 +447,7 @@
 0.0.0.0 socolivezh.top
 0.0.0.0 socolivezq.tv
 0.0.0.0 socolivezw.tv
+0.0.0.0 socolivezzoo.cc
 0.0.0.0 sp.supercell.jp
 0.0.0.0 sport.sky.ch
 0.0.0.0 sport168.app
@@ -463,6 +475,7 @@
 0.0.0.0 streameast.com.se
 0.0.0.0 streameast.cymru
 0.0.0.0 streameast.gold
+0.0.0.0 streameast.land
 0.0.0.0 streameast.meme
 0.0.0.0 streameast.to
 0.0.0.0 streameast.uno
@@ -531,6 +544,7 @@
 0.0.0.0 tarjetarojatv.cam
 0.0.0.0 tarjetarojatv.fun
 0.0.0.0 tarjetarojatv.mobi
+0.0.0.0 tarjetarojatv.skin
 0.0.0.0 tarjetarojatvenvivo.me
 0.0.0.0 tarjetarojatvhd.live
 0.0.0.0 tarjetarojatvhd.me
@@ -553,6 +567,7 @@
 0.0.0.0 totalsporteki.icu
 0.0.0.0 totalsporteki.lol
 0.0.0.0 totalsportekl.is
+0.0.0.0 totalsportekplus.me
 0.0.0.0 totalsportekplus.org
 0.0.0.0 totalsportscentral.com
 0.0.0.0 totalsportsindex.com

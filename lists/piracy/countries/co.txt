@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Colombia (co)
-# Domains: 52 | Updated: 2026-12-08
+# Domains: 54 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/co.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -36,7 +36,9 @@
 *.repelisplus.casa
 *.repelistv.lat
 *.rojadirectaenhd.run
+*.rojadirectaentv.lol
 *.rojadirectafulltv.org
+*.rojadirectalive.app
 *.rojadirectaonline.cc
 *.rojadirectaonline.me
 *.tarjeta-roja.live

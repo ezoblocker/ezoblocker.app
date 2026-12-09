@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, United States (us)
-# Domains: 104 | Updated: 2026-12-08
+# Domains: 107 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -19,6 +19,7 @@
 0.0.0.0 baton-rouge.bonepage.com
 0.0.0.0 bedpage.cc
 0.0.0.0 bedpage.com
+0.0.0.0 binghamton.bonepage.com
 0.0.0.0 bozeman.bonepage.com
 0.0.0.0 california.bonepage.com
 0.0.0.0 callgirlsnearyou.com
@@ -62,6 +63,7 @@
 0.0.0.0 listcrawler.eu
 0.0.0.0 lushhookups.com
 0.0.0.0 lynchburg.bonepage.com
+0.0.0.0 martinsburg.bonepage.com
 0.0.0.0 massachusetts.bonepage.com
 0.0.0.0 miami.bonepage.com
 0.0.0.0 nashville.bonepage.com
@@ -78,6 +80,7 @@
 0.0.0.0 rubmaps.ch
 0.0.0.0 salt-lake-city.bonepage.com
 0.0.0.0 sarasota-bradenton.bonepage.com
+0.0.0.0 seattle-tacoma.bonepage.com
 0.0.0.0 sioux-falls.bonepage.com
 0.0.0.0 slixa.com
 0.0.0.0 springfield.bonepage.com

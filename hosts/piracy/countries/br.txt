@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Brazil (br)
-# Domains: 81 | Updated: 2026-12-08
+# Domains: 84 | Updated: 2026-12-09
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/br.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -54,13 +54,16 @@
 0.0.0.0 redecanais.guru
 0.0.0.0 redecanais.host
 0.0.0.0 redecanais.in
+0.0.0.0 redecanais.is
 0.0.0.0 redecanais.locker
 0.0.0.0 redecanais.red
 0.0.0.0 redecanais.sk
 0.0.0.0 redecanais.solutions
 0.0.0.0 redecanais4k.my
+0.0.0.0 redecanaisby.me
 0.0.0.0 redecanaisby.my
 0.0.0.0 redecanaisfhd.my
+0.0.0.0 redecanaishd.center
 0.0.0.0 redecanaishd.diy
 0.0.0.0 redecanaishd.gay
 0.0.0.0 redecanaishd.help
