@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 51,024 | Updated: 2026-12-10
+! Domains: 51,026 | Updated: 2026-12-10
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -647,7 +647,6 @@
 ||account-independentreseve.pages.dev^
 ||account-itrustcapital-com.pages.dev^
 ||account-lcloud.com^
-||account-login-google.com^
 ||account-login-robin-hood.pages.dev^
 ||account-login-trezrwallet.pages.dev^
 ||account-ndaxx-io.pages.dev^
@@ -4512,6 +4511,7 @@
 ||booking-confirmation179426app.com^
 ||booking-confirmation180826app.com^
 ||booking-confirmation229368app.com^
+||booking-confirmation301481app.online^
 ||booking-confirmation5400912.com^
 ||booking-confirmation541784app.com^
 ||booking-confirmation596647app.com^
@@ -8337,7 +8337,6 @@
 ||data-en-ledgr.pages.dev^
 ||data-fortdavisbnk.pages.dev^
 ||data-live-ledgre.pages.dev^
-||datarockvalnex-engine-com.pages.dev^
 ||datavote-nillion.pages.dev^
 ||datemesssxx21.pages.dev^
 ||daten-29-kleinanzeigen.site^
@@ -36838,6 +36837,7 @@
 ||seo-cartel-lil-00155.cfd^
 ||seo-cartel-lil-00158.cfd^
 ||seo-cartel-lil-00166.bond^
+||seo-cartel-lil-00167.cfd^
 ||seo-cartel-lil-00168.lol^
 ||seo-cartel-lil-00169.bond^
 ||seo-cartel-lil-00171.lol^
@@ -36860,6 +36860,7 @@
 ||seo-cartel-lil-00196.bond^
 ||seo-cartel-lil-00197.cfd^
 ||seo-cartel-lil-00199.bond^
+||seo-cartel-lil-00200.cfd^
 ||seo-cartel-lil-00202.bond^
 ||seo-cartel-lil-00203.cfd^
 ||seo-cartel-lil-00205.bond^
@@ -36867,7 +36868,9 @@
 ||seo-cartel-lil-00210.lol^
 ||seo-cartel-lil-00216.lol^
 ||seo-cartel-lil-00242.cfd^
+||seo-cartel-lil-00243.lol^
 ||seo-cartel-lil-00248.cfd^
+||seo-cartel-lil-00249.lol^
 ||seo-cartel-lil-00250.bond^
 ||seo-exdus-wallet-web.pages.dev^
 ||seo-gemini-login.pages.dev^
@@ -40797,7 +40800,6 @@
 ||support-app-ledge.pages.dev^
 ||support-appie-iphone-id3453.ph^
 ||support-apple-care.pages.dev^
-||support-apple.group^
 ||support-appledgr-learn.pages.dev^
 ||support-appleid-apple-secure-identity.ph^
 ||support-auspost-au.info^

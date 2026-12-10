@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling
-# Domains: 964,575 | Updated: 2026-12-10
+# Domains: 964,567 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -14297,6 +14297,7 @@
 0.0.0.0 22bet-sk.casino
 0.0.0.0 22bet-sk.net
 0.0.0.0 22bet-switzerland.com
+0.0.0.0 22bet.co.ke
 0.0.0.0 22bet.co.tz
 0.0.0.0 22bet.co.zm
 0.0.0.0 22bet.pk
@@ -55053,6 +55054,7 @@
 0.0.0.0 allpharaohslots.com
 0.0.0.0 allpkcasino.com.pk
 0.0.0.0 allpkrcasino.pk
+0.0.0.0 allpkrslots.com
 0.0.0.0 allpkrslots.online
 0.0.0.0 allpkrslots777.net
 0.0.0.0 allpoker-casino.com
@@ -74047,7 +74049,6 @@
 0.0.0.0 apuestasroyal-venezuela.com
 0.0.0.0 apuestasroyal-venezuela.org
 0.0.0.0 apuestasroyal.bet
-0.0.0.0 apuestasroyal.casino
 0.0.0.0 apuestasroyalbet-cl.com
 0.0.0.0 apuestasroyalve.com
 0.0.0.0 apuestasscordoba.com
@@ -251901,6 +251902,7 @@
 0.0.0.0 cat2betcasino.uk.com
 0.0.0.0 cat2casino.shop
 0.0.0.0 cat388-cuan-melinpah.pages.dev
+0.0.0.0 cat480casino.com
 0.0.0.0 cat888-khelo.com
 0.0.0.0 catalincasinomxtest.online
 0.0.0.0 catalog-akse-link-afktoto.pages.dev
@@ -408281,7 +408283,6 @@
 0.0.0.0 immortal-romance-slots.com
 0.0.0.0 immortal-romancepokies-net-3ada4909.pages.dev
 0.0.0.0 immortal-romancepokies.net
-0.0.0.0 immortalpoker.com
 0.0.0.0 immortalromanceslotgame.com
 0.0.0.0 immortalwinscasino-org-uk-2lp.pages.dev
 0.0.0.0 immortalwinscasino-org-uk.pages.dev
@@ -415049,7 +415050,6 @@
 0.0.0.0 instasino-casino.net
 0.0.0.0 instasino-casino.pages.dev
 0.0.0.0 instasino-casino.pl
-0.0.0.0 instasino-casino.xyz
 0.0.0.0 instasino-casinonl.nl
 0.0.0.0 instasino-casinos-nl.nl
 0.0.0.0 instasino-casinos.fr
@@ -434042,7 +434042,6 @@
 0.0.0.0 jettbetcasino-es-com.pages.dev
 0.0.0.0 jettbetcasino-gb.com
 0.0.0.0 jettbetcasino-it.pages.dev
-0.0.0.0 jettbetcasino-uk.com
 0.0.0.0 jettbetcasino.ca
 0.0.0.0 jettbetcasino.click
 0.0.0.0 jettbetcasino.co
@@ -457646,7 +457645,6 @@
 0.0.0.0 katanaspincasinoo.co.uk
 0.0.0.0 katanaspincasinopromocode.com
 0.0.0.0 katanaspincasinos-uk.co.uk
-0.0.0.0 katanaspincasinos.com
 0.0.0.0 katanaspincasinos.uk.com
 0.0.0.0 katanaspincasinosuk.co.uk
 0.0.0.0 katanaspincasinouk.co.uk
@@ -524349,7 +524347,6 @@
 0.0.0.0 mafiaslotlogin-com.pages.dev
 0.0.0.0 mafiaslotlogin.com
 0.0.0.0 mafiaslotonline.com
-0.0.0.0 mafiaslotsca.com
 0.0.0.0 mafiaslotsite.pages.dev
 0.0.0.0 mafiatogel365web.site
 0.0.0.0 mafiatogelh.cfd
@@ -632567,6 +632564,7 @@
 0.0.0.0 panda189-slotextreme.pages.dev
 0.0.0.0 panda189-slotfever.pages.dev
 0.0.0.0 panda1casino.top
+0.0.0.0 panda1win.casino
 0.0.0.0 panda222-paramarta-slot.pages.dev
 0.0.0.0 panda222slotchamp.pages.dev
 0.0.0.0 panda222slotcosmos.pages.dev
@@ -671696,7 +671694,6 @@
 0.0.0.0 pokerboard.info
 0.0.0.0 pokerbola-slot-gacor.pages.dev
 0.0.0.0 pokerbola.app
-0.0.0.0 pokerbola.biz
 0.0.0.0 pokerbola.win
 0.0.0.0 pokerbola88.cc
 0.0.0.0 pokerbola88.com
@@ -672301,7 +672298,6 @@
 0.0.0.0 pokerdewa.biz
 0.0.0.0 pokerdewa.click
 0.0.0.0 pokerdewa.co
-0.0.0.0 pokerdewa.info
 0.0.0.0 pokerdewa.org
 0.0.0.0 pokerdewa.xyz
 0.0.0.0 pokerdewa19.com
@@ -672779,7 +672775,6 @@
 0.0.0.0 pokerdom26.bond
 0.0.0.0 pokerdom27.bond
 0.0.0.0 pokerdom3.bond
-0.0.0.0 pokerdom3223.fun
 0.0.0.0 pokerdom327.top
 0.0.0.0 pokerdom328.fun
 0.0.0.0 pokerdom365amp.ru
@@ -725173,7 +725168,6 @@
 0.0.0.0 rollingslotsat.com
 0.0.0.0 rollingslotsau-com-3143.pages.dev
 0.0.0.0 rollingslotsau-org.pages.dev
-0.0.0.0 rollingslotsau.com
 0.0.0.0 rollingslotsau.net
 0.0.0.0 rollingslotsau.org
 0.0.0.0 rollingslotsaus.com
@@ -803377,7 +803371,6 @@
 0.0.0.0 spelacasino.org
 0.0.0.0 spelacasino.pl
 0.0.0.0 spelacasino.ro
-0.0.0.0 spelacasino.se
 0.0.0.0 spelacasino.tips
 0.0.0.0 spelacasino.win
 0.0.0.0 spelacasinomobilen.com
@@ -912961,7 +912954,6 @@
 0.0.0.0 voodoocasinoonline.com
 0.0.0.0 voodoocasinos-au.com
 0.0.0.0 voodoocasinos.ca
-0.0.0.0 voodoocasinos.com
 0.0.0.0 voodoocasinos.de
 0.0.0.0 voodoocasinose.com
 0.0.0.0 voodoocasinosverige-com.pages.dev
@@ -934405,7 +934397,6 @@
 0.0.0.0 winkeycasino.net
 0.0.0.0 winkicau4dgacor.pages.dev
 0.0.0.0 winking-dom-casino.pages.dev
-0.0.0.0 winkingcasino.com
 0.0.0.0 winkingdom-bingo.pages.dev
 0.0.0.0 winkingdom-bonus-casino.pages.dev
 0.0.0.0 winkingdom-bonus-fr.pages.dev
@@ -962556,6 +962547,7 @@
 0.0.0.0 zooma19113.team
 0.0.0.0 zooma2.casino
 0.0.0.0 zooma2011g.fun
+0.0.0.0 zooma2027.casino
 0.0.0.0 zooma21.online
 0.0.0.0 zooma2111.sbs
 0.0.0.0 zooma22.casino

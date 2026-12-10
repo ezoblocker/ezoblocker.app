@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 51,013 | Updated: 2026-12-10
+# Domains: 51,015 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -647,7 +647,6 @@
 0.0.0.0 account-independentreseve.pages.dev
 0.0.0.0 account-itrustcapital-com.pages.dev
 0.0.0.0 account-lcloud.com
-0.0.0.0 account-login-google.com
 0.0.0.0 account-login-robin-hood.pages.dev
 0.0.0.0 account-login-trezrwallet.pages.dev
 0.0.0.0 account-ndaxx-io.pages.dev
@@ -4510,6 +4509,7 @@
 0.0.0.0 booking-confirmation179426app.com
 0.0.0.0 booking-confirmation180826app.com
 0.0.0.0 booking-confirmation229368app.com
+0.0.0.0 booking-confirmation301481app.online
 0.0.0.0 booking-confirmation5400912.com
 0.0.0.0 booking-confirmation541784app.com
 0.0.0.0 booking-confirmation596647app.com
@@ -8335,7 +8335,6 @@
 0.0.0.0 data-en-ledgr.pages.dev
 0.0.0.0 data-fortdavisbnk.pages.dev
 0.0.0.0 data-live-ledgre.pages.dev
-0.0.0.0 datarockvalnex-engine-com.pages.dev
 0.0.0.0 datavote-nillion.pages.dev
 0.0.0.0 datemesssxx21.pages.dev
 0.0.0.0 daten-29-kleinanzeigen.site
@@ -36830,6 +36829,7 @@
 0.0.0.0 seo-cartel-lil-00155.cfd
 0.0.0.0 seo-cartel-lil-00158.cfd
 0.0.0.0 seo-cartel-lil-00166.bond
+0.0.0.0 seo-cartel-lil-00167.cfd
 0.0.0.0 seo-cartel-lil-00168.lol
 0.0.0.0 seo-cartel-lil-00169.bond
 0.0.0.0 seo-cartel-lil-00171.lol
@@ -36852,6 +36852,7 @@
 0.0.0.0 seo-cartel-lil-00196.bond
 0.0.0.0 seo-cartel-lil-00197.cfd
 0.0.0.0 seo-cartel-lil-00199.bond
+0.0.0.0 seo-cartel-lil-00200.cfd
 0.0.0.0 seo-cartel-lil-00202.bond
 0.0.0.0 seo-cartel-lil-00203.cfd
 0.0.0.0 seo-cartel-lil-00205.bond
@@ -36859,7 +36860,9 @@
 0.0.0.0 seo-cartel-lil-00210.lol
 0.0.0.0 seo-cartel-lil-00216.lol
 0.0.0.0 seo-cartel-lil-00242.cfd
+0.0.0.0 seo-cartel-lil-00243.lol
 0.0.0.0 seo-cartel-lil-00248.cfd
+0.0.0.0 seo-cartel-lil-00249.lol
 0.0.0.0 seo-cartel-lil-00250.bond
 0.0.0.0 seo-exdus-wallet-web.pages.dev
 0.0.0.0 seo-gemini-login.pages.dev
@@ -40786,7 +40789,6 @@
 0.0.0.0 support-app-ledge.pages.dev
 0.0.0.0 support-appie-iphone-id3453.ph
 0.0.0.0 support-apple-care.pages.dev
-0.0.0.0 support-apple.group
 0.0.0.0 support-appledgr-learn.pages.dev
 0.0.0.0 support-appleid-apple-secure-identity.ph
 0.0.0.0 support-auspost-au.info

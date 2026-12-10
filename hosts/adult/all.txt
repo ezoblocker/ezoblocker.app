@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult
-# Domains: 2,940 | Updated: 2026-12-10
+# Domains: 2,939 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1644,7 +1644,6 @@
 0.0.0.0 mysexshop.co.za
 0.0.0.0 mysexshop.eu
 0.0.0.0 mysexshop.pt
-0.0.0.0 mysexstart.com
 0.0.0.0 mysextoys.ru
 0.0.0.0 mysterypleasurebox.com
 0.0.0.0 mystic-store.com
