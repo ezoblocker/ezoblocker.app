@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 962,236 | Updated: 2026-12-09
+# Domains: 962,235 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -172252,7 +172252,6 @@
 0.0.0.0 brasabetv7a1.com
 0.0.0.0 brasabetvip.com
 0.0.0.0 brasabety9lt.life
-0.0.0.0 brasabetzbad.com
 0.0.0.0 brasapixbet.com
 0.0.0.0 brasapixbet.net
 0.0.0.0 brasapokeraula.com.br
@@ -246887,7 +246886,6 @@
 0.0.0.0 casinowon2504.com
 0.0.0.0 casinowon2505.com
 0.0.0.0 casinowon3.pages.dev
-0.0.0.0 casinowon682.com
 0.0.0.0 casinowon751.pages.dev
 0.0.0.0 casinowon795.com
 0.0.0.0 casinowon884.com
@@ -318322,6 +318320,7 @@
 0.0.0.0 eva-kasinos.uno
 0.0.0.0 eva-play-casino.top
 0.0.0.0 eva-topslots.com
+0.0.0.0 eva01casino.com
 0.0.0.0 eva077-casino.pages.dev
 0.0.0.0 eva88bet.com
 0.0.0.0 eva89-slotdiamond.pages.dev

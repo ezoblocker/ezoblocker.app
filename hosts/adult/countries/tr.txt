@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Türkiye (tr)
-# Domains: 793 | Updated: 2026-12-09
+# Domains: 800 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -215,6 +215,7 @@
 0.0.0.0 dahahizli175.live
 0.0.0.0 dahahizli176.live
 0.0.0.0 dahahizli177.live
+0.0.0.0 dahahizli178.live
 0.0.0.0 dame.com
 0.0.0.0 danaporn.best
 0.0.0.0 danaporn1.best
@@ -355,6 +356,8 @@
 0.0.0.0 ifsaizlevakti24.com
 0.0.0.0 ifsaizlevakti25.com
 0.0.0.0 ifsaizlevakti26.com
+0.0.0.0 ifsaizlevakti28.com
+0.0.0.0 ifsaizlevakti29.com
 0.0.0.0 ifsaizlevakti4.com
 0.0.0.0 ifsaizlevakti6.com
 0.0.0.0 ifsakeyfi.com
@@ -370,6 +373,7 @@
 0.0.0.0 ifsatube74.lat
 0.0.0.0 ifsatube79.lat
 0.0.0.0 ifsatube81.lat
+0.0.0.0 ifsatube91.lat
 0.0.0.0 ifsaturk.com
 0.0.0.0 ifsavideolari.com
 0.0.0.0 imeldax31.cfd
@@ -478,6 +482,7 @@
 0.0.0.0 newseskorts.shop
 0.0.0.0 niluferkizlari.site
 0.0.0.0 norvecsohbet.gen.tr
+0.0.0.0 nubevevoba.camprecios.cat
 0.0.0.0 ofilmizle9.cc
 0.0.0.0 onlineedistrict.amtron.in
 0.0.0.0 oscarshop.net
@@ -527,7 +532,6 @@
 0.0.0.0 pornojan2.skin
 0.0.0.0 pornokase17.site
 0.0.0.0 pornokase18.click
-0.0.0.0 pornokase31.cfd
 0.0.0.0 pornolara4.blog
 0.0.0.0 pornolara5.blog
 0.0.0.0 pornoliana1.skin
@@ -647,6 +651,7 @@
 0.0.0.0 turkhub7.lat
 0.0.0.0 turkhub8.lat
 0.0.0.0 turkhub9c.lat
+0.0.0.0 turkhub9d.lat
 0.0.0.0 turkifsa.blog
 0.0.0.0 turkifsa.cc
 0.0.0.0 turkifsa103.com
@@ -664,6 +669,7 @@
 0.0.0.0 turkifsa47.lat
 0.0.0.0 turkifsa50.lat
 0.0.0.0 turkifsa51.lat
+0.0.0.0 turkifsa56.lat
 0.0.0.0 turkifsa7.best
 0.0.0.0 turkifsa93.com
 0.0.0.0 turkifsa98.com
@@ -733,6 +739,7 @@
 0.0.0.0 turkporno74.lat
 0.0.0.0 turkporno75.lat
 0.0.0.0 turkporno77.lat
+0.0.0.0 turkporno79.lat
 0.0.0.0 turktelegramifsalar.com
 0.0.0.0 turkzzers.net
 0.0.0.0 umraniye-escort6.lol

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,517 | Updated: 2026-12-09
+# Domains: 1,524 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -47,6 +47,8 @@
 0.0.0.0 9animepro.com
 0.0.0.0 9animes.casa
 0.0.0.0 9animes.ro
+0.0.0.0 9animetv.co.za
+0.0.0.0 9animetv.or.ke
 0.0.0.0 9animetv.pics
 0.0.0.0 9animetv.vg
 0.0.0.0 9animetvs.pro
@@ -192,6 +194,7 @@
 0.0.0.0 canlifilmizle.com
 0.0.0.0 canlimacizlet.altervista.org
 0.0.0.0 cb01.channel
+0.0.0.0 cb01official.com
 0.0.0.0 cb01official.uno
 0.0.0.0 ccuevana.today
 0.0.0.0 cepi.cb.ce.gov.br
@@ -205,6 +208,7 @@
 0.0.0.0 cima4u.lifestyle
 0.0.0.0 cima4u.works
 0.0.0.0 cimaclub.ct.ws
+0.0.0.0 cimaclub.run
 0.0.0.0 cimaclubb.cam
 0.0.0.0 cimaclubsite.blogspot.com
 0.0.0.0 cine-calidad.mom
@@ -235,6 +239,7 @@
 0.0.0.0 crackstreamsmax.site
 0.0.0.0 crackstreamstv.club
 0.0.0.0 crackstreamstv.my
+0.0.0.0 crackstreamstv.online
 0.0.0.0 crackstreamstvs.xyz
 0.0.0.0 crackstreamsv.com
 0.0.0.0 crazykoora.online
@@ -1129,6 +1134,7 @@
 0.0.0.0 rojadirectas.live
 0.0.0.0 rojadirectas.top
 0.0.0.0 rojadirectas.us
+0.0.0.0 rojadirectas.ws
 0.0.0.0 rojadirectatv.asia
 0.0.0.0 rojadirectatv.ceo
 0.0.0.0 rojadirectatv.city
@@ -1247,6 +1253,7 @@
 0.0.0.0 streameast.wiki
 0.0.0.0 streameast24.online
 0.0.0.0 streameastapp.club
+0.0.0.0 streameastapp.foo
 0.0.0.0 streameastbost.top
 0.0.0.0 streameastfire.co
 0.0.0.0 streameasti.site

@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 52,999 | Updated: 2026-12-09
+! Domains: 52,997 | Updated: 2026-12-10
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -31606,7 +31606,6 @@
 ||msonilne-api-avvs.workers.dev^
 ||msonilne-avvs-api.workers.dev^
 ||mstamskwallet.pages.dev^
-||msteamsbooks.top^
 ||mta-maskk-loginn-us.pages.dev^
 |mta-us-paypal.carollinton.com^
 ||mtamask-ext.pages.dev^
@@ -32425,7 +32424,6 @@
 ||netcoinslogin-io-us.pages.dev^
 ||netcouin-login.pages.dev^
 ||netcxoin-login.pages.dev^
-||netempresasapp.digital^
 ||netempresasatualizacao.online^
 ||netempresaspj.net^
 ||netfilx-clone.pages.dev^
@@ -34746,7 +34744,6 @@
 ||pancakeswap-rpc.pages.dev^
 |pancakeswap.finance-portal-connects-cdn-app.cloud^
 ||pancakeswapfinance.net^
-||pancakeswapfinances.world^
 ||pancakeswapi.pages.dev^
 ||pancakeswaplite.pages.dev^
 ||pancakeswaptoken.pages.dev^
@@ -35084,7 +35081,6 @@
 ||paypalhelponcall.pages.dev^
 ||paypalkasyno-pl.pages.dev^
 ||paypall-support-8e5.pages.dev^
-|paypalpay.nerver.cc^
 ||paypalupdatepassword.pages.dev^
 ||paypalvip.pages.dev^
 ||paypaypay.shop^
@@ -38279,6 +38275,8 @@
 ||seo-cartel-lil-00208.bond^
 ||seo-cartel-lil-00210.lol^
 ||seo-cartel-lil-00216.lol^
+||seo-cartel-lil-00242.cfd^
+||seo-cartel-lil-00248.cfd^
 ||seo-cartel-lil-00250.bond^
 ||seo-exdus-wallet-web.pages.dev^
 ||seo-gemini-login.pages.dev^

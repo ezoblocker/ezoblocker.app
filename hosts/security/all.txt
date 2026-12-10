@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 52,999 | Updated: 2026-12-09
+# Domains: 52,997 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -31606,7 +31606,6 @@
 0.0.0.0 msonilne-api-avvs.workers.dev
 0.0.0.0 msonilne-avvs-api.workers.dev
 0.0.0.0 mstamskwallet.pages.dev
-0.0.0.0 msteamsbooks.top
 0.0.0.0 mta-maskk-loginn-us.pages.dev
 0.0.0.0 mta-us-paypal.carollinton.com
 0.0.0.0 mtamask-ext.pages.dev
@@ -32425,7 +32424,6 @@
 0.0.0.0 netcoinslogin-io-us.pages.dev
 0.0.0.0 netcouin-login.pages.dev
 0.0.0.0 netcxoin-login.pages.dev
-0.0.0.0 netempresasapp.digital
 0.0.0.0 netempresasatualizacao.online
 0.0.0.0 netempresaspj.net
 0.0.0.0 netfilx-clone.pages.dev
@@ -34746,7 +34744,6 @@
 0.0.0.0 pancakeswap-rpc.pages.dev
 0.0.0.0 pancakeswap.finance-portal-connects-cdn-app.cloud
 0.0.0.0 pancakeswapfinance.net
-0.0.0.0 pancakeswapfinances.world
 0.0.0.0 pancakeswapi.pages.dev
 0.0.0.0 pancakeswaplite.pages.dev
 0.0.0.0 pancakeswaptoken.pages.dev
@@ -35084,7 +35081,6 @@
 0.0.0.0 paypalhelponcall.pages.dev
 0.0.0.0 paypalkasyno-pl.pages.dev
 0.0.0.0 paypall-support-8e5.pages.dev
-0.0.0.0 paypalpay.nerver.cc
 0.0.0.0 paypalupdatepassword.pages.dev
 0.0.0.0 paypalvip.pages.dev
 0.0.0.0 paypaypay.shop
@@ -38279,6 +38275,8 @@
 0.0.0.0 seo-cartel-lil-00208.bond
 0.0.0.0 seo-cartel-lil-00210.lol
 0.0.0.0 seo-cartel-lil-00216.lol
+0.0.0.0 seo-cartel-lil-00242.cfd
+0.0.0.0 seo-cartel-lil-00248.cfd
 0.0.0.0 seo-cartel-lil-00250.bond
 0.0.0.0 seo-exdus-wallet-web.pages.dev
 0.0.0.0 seo-gemini-login.pages.dev

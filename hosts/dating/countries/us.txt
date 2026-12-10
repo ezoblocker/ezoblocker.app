@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, United States (us)
-# Domains: 107 | Updated: 2026-12-09
+# Domains: 108 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -77,6 +77,7 @@
 0.0.0.0 randomchat.social
 0.0.0.0 randomvideochat.me
 0.0.0.0 rapidcasualencounters.com
+0.0.0.0 reno-tahoe.bonepage.com
 0.0.0.0 rubmaps.ch
 0.0.0.0 salt-lake-city.bonepage.com
 0.0.0.0 sarasota-bradenton.bonepage.com

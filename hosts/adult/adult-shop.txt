@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, adult shops
-# Domains: 1,246 | Updated: 2026-12-09
+# Domains: 1,249 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/adult-shop.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -256,6 +256,7 @@
 0.0.0.0 e-marilyn.pl
 0.0.0.0 e-sexplanet.gr
 0.0.0.0 easyfarma.it
+0.0.0.0 easypara.com
 0.0.0.0 easytoys.es
 0.0.0.0 easytoys.fr
 0.0.0.0 easytoys.pk
@@ -490,6 +491,7 @@
 0.0.0.0 kirov.fooby.ru
 0.0.0.0 kissers.com.tr
 0.0.0.0 kisskiss.eu
+0.0.0.0 kittyk.com.au
 0.0.0.0 klantcontact.nl
 0.0.0.0 kondomeriet.com
 0.0.0.0 kondomeriet.se
@@ -645,6 +647,7 @@
 0.0.0.0 meibi.mx
 0.0.0.0 meilleurs.fr
 0.0.0.0 meindampfershop.de
+0.0.0.0 mekytoys.online
 0.0.0.0 melojena.com
 0.0.0.0 melopasogoma.com
 0.0.0.0 meraki-shop.de

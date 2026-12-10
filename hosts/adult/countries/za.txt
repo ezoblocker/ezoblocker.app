@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, South Africa (za)
-# Domains: 42 | Updated: 2026-12-09
+# Domains: 43 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/za.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -14,6 +14,7 @@
 0.0.0.0 crunchlabs.com
 0.0.0.0 daydreamerstore.com
 0.0.0.0 deardesire.co.za
+0.0.0.0 easypara.com
 0.0.0.0 edutoyzone.com
 0.0.0.0 el-evolution.com
 0.0.0.0 eroticaintimates.com

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United Kingdom (gb)
-# Domains: 109 | Updated: 2026-12-09
+# Domains: 112 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -19,6 +19,7 @@
 0.0.0.0 captaindriver.com
 0.0.0.0 casino-apps.net
 0.0.0.0 casino80.com
+0.0.0.0 casinonongamnokycuk.co
 0.0.0.0 casinonotongamuknokyc.co
 0.0.0.0 casinosnotongamnokycuk.co
 0.0.0.0 casinosnotongamuknokyc.co
@@ -34,6 +35,7 @@
 0.0.0.0 community54.com
 0.0.0.0 computerdisposals.co.uk
 0.0.0.0 cpath.co.uk
+0.0.0.0 davidpattillo.com
 0.0.0.0 deckingimport.co.uk
 0.0.0.0 dtsa.org.uk
 0.0.0.0 easthopecaravanandcamping.co.uk
@@ -101,6 +103,7 @@
 0.0.0.0 thetoycentre.co.uk
 0.0.0.0 thevenuedressingcompany.co.uk
 0.0.0.0 topnonstopgam.ing
+0.0.0.0 topnostopgam.ing
 0.0.0.0 topukgambl.ing
 0.0.0.0 ukgambl.ing
 0.0.0.0 uknonstopcasino.com

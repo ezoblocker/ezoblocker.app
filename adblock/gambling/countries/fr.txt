@@ -1,11 +1,12 @@
 ! Title: EZOBLOCKER Gambling, France (fr)
-! Domains: 68 | Updated: 2026-12-09
+! Domains: 69 | Updated: 2026-12-10
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/countries/fr.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 ! App: https://ezoblocker.app
 ||1win.run^
 ||1winner-ci.com^
+|affaires-sociales.gouv.cg^
 ||africabet365.net^
 ||african-football.com^
 ||alicelebrigant-dieteticienne.fr^

@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling, Türkiye (tr)
-! Domains: 295 | Updated: 2026-12-09
+! Domains: 297 | Updated: 2026-12-10
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/countries/tr.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -193,6 +193,7 @@
 ||mostbet-resmi.co.com^
 |museum.slavgorod.ru^
 ||mytbonus.com^
+||mytbonusu.com^
 ||mythbonus.com^
 ||mzobonus.com^
 ||mzocbonus.com^
@@ -214,6 +215,7 @@
 ||paribahis.com^
 ||parkbonusu.com^
 ||parsecawards.com^
+||paulo-jose.com^
 ||perabet-giris.net^
 ||perabet1324.com^
 ||perabet99.com^

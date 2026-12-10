@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Ireland (ie)
-# Domains: 36 | Updated: 2026-12-09
+# Domains: 38 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/ie.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -17,6 +17,7 @@
 0.0.0.0 bestiptvireland.store
 0.0.0.0 clare.gaa.ie
 0.0.0.0 crackstreamsmax.site
+0.0.0.0 crackstreamstv.online
 0.0.0.0 firesticktvstream.com
 0.0.0.0 firstrows.net
 0.0.0.0 firstrowsports.be
@@ -35,6 +36,7 @@
 0.0.0.0 sportsstream.us
 0.0.0.0 streamcode.fit
 0.0.0.0 streameast.beauty
+0.0.0.0 streameastapp.foo
 0.0.0.0 streameastxyz.blog
 0.0.0.0 streamsport.ie
 0.0.0.0 tipperary.gaa.ie

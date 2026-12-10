@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 646 | Updated: 2026-12-09
+# Domains: 649 | Updated: 2026-12-10
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -91,6 +91,7 @@
 0.0.0.0 crackstreamsmax.site
 0.0.0.0 crackstreamstv.club
 0.0.0.0 crackstreamstv.my
+0.0.0.0 crackstreamstv.online
 0.0.0.0 crackstreamstvs.xyz
 0.0.0.0 crackstreamsv.com
 0.0.0.0 crazykoora.online
@@ -396,6 +397,7 @@
 0.0.0.0 rojadirectas.live
 0.0.0.0 rojadirectas.top
 0.0.0.0 rojadirectas.us
+0.0.0.0 rojadirectas.ws
 0.0.0.0 rojadirectatv.asia
 0.0.0.0 rojadirectatv.ceo
 0.0.0.0 rojadirectatv.city
@@ -482,6 +484,7 @@
 0.0.0.0 streameast.wiki
 0.0.0.0 streameast24.online
 0.0.0.0 streameastapp.club
+0.0.0.0 streameastapp.foo
 0.0.0.0 streameastbost.top
 0.0.0.0 streameastfire.co
 0.0.0.0 streameasti.site

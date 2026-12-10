@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy
-! Domains: 1,517 | Updated: 2026-12-09
+! Domains: 1,524 | Updated: 2026-12-10
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -47,6 +47,8 @@
 ||9animepro.com^
 ||9animes.casa^
 ||9animes.ro^
+||9animetv.co.za^
+||9animetv.or.ke^
 ||9animetv.pics^
 ||9animetv.vg^
 ||9animetvs.pro^
@@ -192,6 +194,7 @@
 ||canlifilmizle.com^
 ||canlimacizlet.altervista.org^
 ||cb01.channel^
+||cb01official.com^
 ||cb01official.uno^
 ||ccuevana.today^
 |cepi.cb.ce.gov.br^
@@ -205,6 +208,7 @@
 ||cima4u.lifestyle^
 ||cima4u.works^
 |cimaclub.ct.ws^
+||cimaclub.run^
 ||cimaclubb.cam^
 ||cimaclubsite.blogspot.com^
 ||cine-calidad.mom^
@@ -235,6 +239,7 @@
 ||crackstreamsmax.site^
 ||crackstreamstv.club^
 ||crackstreamstv.my^
+||crackstreamstv.online^
 ||crackstreamstvs.xyz^
 ||crackstreamsv.com^
 ||crazykoora.online^
@@ -1129,6 +1134,7 @@
 ||rojadirectas.live^
 ||rojadirectas.top^
 ||rojadirectas.us^
+||rojadirectas.ws^
 ||rojadirectatv.asia^
 ||rojadirectatv.ceo^
 ||rojadirectatv.city^
@@ -1247,6 +1253,7 @@
 ||streameast.wiki^
 ||streameast24.online^
 ||streameastapp.club^
+||streameastapp.foo^
 ||streameastbost.top^
 ||streameastfire.co^
 ||streameasti.site^
