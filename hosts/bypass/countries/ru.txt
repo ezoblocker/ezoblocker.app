@@ -1,0 +1,9 @@
+# Title: EZOBLOCKER Bypass, Russia (ru)
+# Domains: 3 | Updated: 2026-12-10
+# Homepage: https://github.com/ezoblocker/ezoblocker.app
+# Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/bypass/countries/ru.txt
+# License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
+# App: https://ezoblocker.app
+0.0.0.0 hub.zlonov.ru
+0.0.0.0 vpnki.ru
+0.0.0.0 zapret.vercel.app
