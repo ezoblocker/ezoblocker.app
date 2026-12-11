@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Austria (at)
-# Domains: 42 | Updated: 2026-12-10
+# Domains: 46 | Updated: 2026-12-11
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/at.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -8,6 +8,7 @@
 0.0.0.0 affairstorememberonline.com
 0.0.0.0 bestarabiccasinos.co
 0.0.0.0 bluespringchiropractic.com
+0.0.0.0 bostonfilmcritics.org
 0.0.0.0 brownsgeneralstore.com.au
 0.0.0.0 casino-playboom.com
 0.0.0.0 casinobelgique10.com
@@ -34,9 +35,12 @@
 0.0.0.0 kazinobrezlicence.com
 0.0.0.0 liechttraeum.ch
 0.0.0.0 mynecklaze.startupworld.com
+0.0.0.0 ncounter.com
 0.0.0.0 newcasino.ai
 0.0.0.0 nodepositninja.com
 0.0.0.0 norgecasino.com
+0.0.0.0 nwla-archives.org
+0.0.0.0 ocsc.club
 0.0.0.0 onlinespielcasino.de
 0.0.0.0 rcala.com
 0.0.0.0 schwesterseiten.de

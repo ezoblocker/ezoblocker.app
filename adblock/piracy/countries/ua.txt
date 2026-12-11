@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, Ukraine (ua)
-! Domains: 35 | Updated: 2026-12-10
+! Domains: 36 | Updated: 2026-12-11
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/countries/ua.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -30,6 +30,7 @@
 |lordfilm-hd.mirfilm.net^
 ||lordfilm-ru0.cc^
 ||lordfilm.fi^
+||lordfilm26-kino45.lat^
 |m.acestream.net^
 ||seasonvar.net^
 |sportstream365.com.w3snoop.com^

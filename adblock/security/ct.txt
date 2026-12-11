@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security, ct
-! Domains: 51,015 | Updated: 2026-12-10
+! Domains: 51,008 | Updated: 2026-12-11
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4519,11 +4519,7 @@
 ||booking-confirmation89347app.com^
 ||booking-confirmation89447app.com^
 ||booking-confirmation896447app.com^
-||booking-confirmation91210app.com^
 ||booking-confirmation91211app.com^
-||booking-confirmation91212app.com^
-||booking-confirmation91213app.com^
-||booking-confirmation91214app.com^
 ||booking-confirmation91215app.com^
 ||booking-confirmation91216app.com^
 ||booking-confirmation91217app.com^
@@ -5059,7 +5055,6 @@
 ||brige-trezr-cdn.pages.dev^
 ||brige-trezzr-cdn.pages.dev^
 ||brigetrzor-do.pages.dev^
-||brightwaymonvex-soft-com.pages.dev^
 ||brigze-trezord.pages.dev^
 ||brigze-trezorn.pages.dev^
 ||briidge-io-trezor.pages.dev^
@@ -15983,7 +15978,6 @@
 ||grandpashabetgirisleri.net^
 ||grannyrobloxhackspeed.pages.dev^
 ||greenroom-wallet.pages.dev^
-||greenwall-monvex-pro-com.pages.dev^
 ||greenwoodfinlor-ai.com^
 ||grentex-biz-lorqax-1326xfz.pages.dev^
 ||grentex-biz-lorqit-100326.pages.dev^
@@ -35223,7 +35217,6 @@
 ||quantivexapro.pages.dev^
 ||quantum-ai-best.pages.dev^
 ||quantumledgerxsec.com^
-||quantyrex-veltron-app-com.pages.dev^
 ||quantyrexmarkets.pages.dev^
 ||quantyx-vault-bfj.pages.dev^
 ||quantyxor.pages.dev^

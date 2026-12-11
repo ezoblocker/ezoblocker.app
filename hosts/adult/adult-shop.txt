@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, adult shops
-# Domains: 1,249 | Updated: 2026-12-10
+# Domains: 1,251 | Updated: 2026-12-11
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/adult-shop.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -326,6 +326,7 @@
 0.0.0.0 eurobattle.net
 0.0.0.0 eurovisex.com
 0.0.0.0 evit.it
+0.0.0.0 exploreroam.heydiscount.co.uk
 0.0.0.0 extasyshops.ca
 0.0.0.0 fairyloot.com
 0.0.0.0 fantasiesboutique.com
@@ -1142,6 +1143,7 @@
 0.0.0.0 toys-hub.nl
 0.0.0.0 toysatfoys.com
 0.0.0.0 toysecret.it
+0.0.0.0 toyshop.com.au
 0.0.0.0 toyshub.pk
 0.0.0.0 toysinpakistan.pk
 0.0.0.0 toysinpakistani.pk

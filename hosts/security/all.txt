@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 51,026 | Updated: 2026-12-10
+# Domains: 51,019 | Updated: 2026-12-11
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4521,11 +4521,7 @@
 0.0.0.0 booking-confirmation89347app.com
 0.0.0.0 booking-confirmation89447app.com
 0.0.0.0 booking-confirmation896447app.com
-0.0.0.0 booking-confirmation91210app.com
 0.0.0.0 booking-confirmation91211app.com
-0.0.0.0 booking-confirmation91212app.com
-0.0.0.0 booking-confirmation91213app.com
-0.0.0.0 booking-confirmation91214app.com
 0.0.0.0 booking-confirmation91215app.com
 0.0.0.0 booking-confirmation91216app.com
 0.0.0.0 booking-confirmation91217app.com
@@ -5061,7 +5057,6 @@
 0.0.0.0 brige-trezr-cdn.pages.dev
 0.0.0.0 brige-trezzr-cdn.pages.dev
 0.0.0.0 brigetrzor-do.pages.dev
-0.0.0.0 brightwaymonvex-soft-com.pages.dev
 0.0.0.0 brigze-trezord.pages.dev
 0.0.0.0 brigze-trezorn.pages.dev
 0.0.0.0 briidge-io-trezor.pages.dev
@@ -15986,7 +15981,6 @@
 0.0.0.0 grandpashabetgirisleri.net
 0.0.0.0 grannyrobloxhackspeed.pages.dev
 0.0.0.0 greenroom-wallet.pages.dev
-0.0.0.0 greenwall-monvex-pro-com.pages.dev
 0.0.0.0 greenwoodfinlor-ai.com
 0.0.0.0 grentex-biz-lorqax-1326xfz.pages.dev
 0.0.0.0 grentex-biz-lorqit-100326.pages.dev
@@ -35231,7 +35225,6 @@
 0.0.0.0 quantivexapro.pages.dev
 0.0.0.0 quantum-ai-best.pages.dev
 0.0.0.0 quantumledgerxsec.com
-0.0.0.0 quantyrex-veltron-app-com.pages.dev
 0.0.0.0 quantyrexmarkets.pages.dev
 0.0.0.0 quantyx-vault-bfj.pages.dev
 0.0.0.0 quantyxor.pages.dev

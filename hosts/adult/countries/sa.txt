@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Saudi Arabia (sa)
-# Domains: 61 | Updated: 2026-12-10
+# Domains: 60 | Updated: 2026-12-11
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/sa.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -60,7 +60,6 @@
 0.0.0.0 xnxx-arabs.cam
 0.0.0.0 xrxx.live
 0.0.0.0 xua94na-amphtml.dreamkids974.re
-0.0.0.0 xxx-masri.com
 0.0.0.0 zebewy.com
 0.0.0.0 zebzob.net
 0.0.0.0 zebzoub.sex
