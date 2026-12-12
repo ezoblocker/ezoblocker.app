@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 49,178 | Updated: 2026-12-12
+# Domains: 49,179 | Updated: 2026-12-12
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3287,7 +3287,6 @@
 0.0.0.0 banco.bankinter-es.cc
 0.0.0.0 bancochile-glsgroup.com.ph
 0.0.0.0 bancocttsupportsend.duckdns.org
-0.0.0.0 bank-chase-login-secure.online
 0.0.0.0 bank-login-fullz.ru
 0.0.0.0 bank-of-america-contact-assistance.pages.dev
 0.0.0.0 bank-of-america-login.pages.dev
@@ -4950,7 +4949,6 @@
 0.0.0.0 bse-ledgr-en.pages.dev
 0.0.0.0 bsnfhk-whatsapp.hk.cn
 0.0.0.0 bt-brokerslimited.org
-0.0.0.0 btc-790belvario.it
 0.0.0.0 btc-auralitto-385.top
 0.0.0.0 btc-clariva-820.com
 0.0.0.0 btc-clarixon-18-4.site
@@ -6724,7 +6722,6 @@
 0.0.0.0 coinbasee-hub.pages.dev
 0.0.0.0 coinbasee-pro-loginn-auth.pages.dev
 0.0.0.0 coinbasee-pro.pages.dev
-0.0.0.0 coinbasee.org
 0.0.0.0 coinbasee24x7.pages.dev
 0.0.0.0 coinbaseexteension-usa.pages.dev
 0.0.0.0 coinbaseexteension.pages.dev
@@ -7870,7 +7867,6 @@
 0.0.0.0 curvefinancec.com.co
 0.0.0.0 customer-fb-supportadvertising.pages.dev
 0.0.0.0 customerlivedesk.info
-0.0.0.0 customers-paypal-services-de.com
 0.0.0.0 customervoicemicrosoftcom.pages.dev
 0.0.0.0 customervoicemicrosoftcomfilepageverrifypdf.pages.dev
 0.0.0.0 customervoicfilesecaureemicrosoftcomst.pages.dev
@@ -15396,6 +15392,7 @@
 0.0.0.0 govptkk.top
 0.0.0.0 govptnn.cc
 0.0.0.0 govptoo.cc
+0.0.0.0 govptoo.top
 0.0.0.0 govpts.cc
 0.0.0.0 govpttt.top
 0.0.0.0 govptut.top
@@ -15972,7 +15969,6 @@
 0.0.0.0 hashkeyexx.cc
 0.0.0.0 hashpackwallet-en.pages.dev
 0.0.0.0 hashpackwallet-es.pages.dev
-0.0.0.0 hasil-gov-my.shop
 0.0.0.0 haspack-wallt.pages.dev
 0.0.0.0 hausfrauen-sexkontakte-finden.de
 0.0.0.0 havaiasan.shop
@@ -28374,6 +28370,7 @@
 0.0.0.0 mervuni-mpt-qorvani-r3d8ka46.pages.dev
 0.0.0.0 mervuni-mpt-qorvaza-k1d9fa75.pages.dev
 0.0.0.0 mervzuni-mpt-qorvavo-r7x3ka62.pages.dev
+0.0.0.0 mes-operations-credit-mutuel.com
 0.0.0.0 messenger-connect-check-auth-authorize-confirm-validate.ph
 0.0.0.0 messenger-customer-support.ph
 0.0.0.0 messenger-update-verification-pass.ph
@@ -32439,7 +32436,6 @@
 0.0.0.0 pay-palhelp-line.pages.dev
 0.0.0.0 pay-pals-customers-help-centers.pages.dev
 0.0.0.0 pay.cryptomus.com.4758291.link
-0.0.0.0 pay.cryptomus.com.9182736.link
 0.0.0.0 pay.trata-de-personas.org
 0.0.0.0 pay2pal-help-center1800.pages.dev
 0.0.0.0 pay2pal-help-online3.pages.dev
@@ -35237,6 +35233,7 @@
 0.0.0.0 securely-login-trzrwallet.pages.dev
 0.0.0.0 securely-login-uphldfast.pages.dev
 0.0.0.0 securely-trezo--cdn.pages.dev
+0.0.0.0 secureportalhsbcnet.com
 0.0.0.0 securer-ndaax-log-in.pages.dev
 0.0.0.0 secures-trezweb-helped.pages.dev
 0.0.0.0 securetrezo.pages.dev
@@ -35486,6 +35483,7 @@
 0.0.0.0 seo-cartel-lil-00008.cfd
 0.0.0.0 seo-cartel-lil-00012.lol
 0.0.0.0 seo-cartel-lil-00017.cfd
+0.0.0.0 seo-cartel-lil-00024.lol
 0.0.0.0 seo-cartel-lil-00064.bond
 0.0.0.0 seo-cartel-lil-00072.lol
 0.0.0.0 seo-cartel-lil-00080.cfd
@@ -35494,12 +35492,14 @@
 0.0.0.0 seo-cartel-lil-00121.bond
 0.0.0.0 seo-cartel-lil-00122.cfd
 0.0.0.0 seo-cartel-lil-00124.bond
+0.0.0.0 seo-cartel-lil-00128.cfd
 0.0.0.0 seo-cartel-lil-00129.lol
 0.0.0.0 seo-cartel-lil-00133.bond
 0.0.0.0 seo-cartel-lil-00135.lol
 0.0.0.0 seo-cartel-lil-00137.cfd
 0.0.0.0 seo-cartel-lil-00140.cfd
 0.0.0.0 seo-cartel-lil-00147.lol
+0.0.0.0 seo-cartel-lil-00149.cfd
 0.0.0.0 seo-cartel-lil-00155.cfd
 0.0.0.0 seo-cartel-lil-00158.cfd
 0.0.0.0 seo-cartel-lil-00166.bond
@@ -35511,11 +35511,14 @@
 0.0.0.0 seo-cartel-lil-00173.cfd
 0.0.0.0 seo-cartel-lil-00174.lol
 0.0.0.0 seo-cartel-lil-00175.bond
+0.0.0.0 seo-cartel-lil-00176.cfd
 0.0.0.0 seo-cartel-lil-00177.lol
 0.0.0.0 seo-cartel-lil-00178.bond
 0.0.0.0 seo-cartel-lil-00181.bond
 0.0.0.0 seo-cartel-lil-00182.cfd
+0.0.0.0 seo-cartel-lil-00183.lol
 0.0.0.0 seo-cartel-lil-00184.bond
+0.0.0.0 seo-cartel-lil-00185.cfd
 0.0.0.0 seo-cartel-lil-00186.lol
 0.0.0.0 seo-cartel-lil-00187.bond
 0.0.0.0 seo-cartel-lil-00188.cfd
@@ -35536,6 +35539,7 @@
 0.0.0.0 seo-cartel-lil-00216.lol
 0.0.0.0 seo-cartel-lil-00242.cfd
 0.0.0.0 seo-cartel-lil-00243.lol
+0.0.0.0 seo-cartel-lil-00245.cfd
 0.0.0.0 seo-cartel-lil-00248.cfd
 0.0.0.0 seo-cartel-lil-00249.lol
 0.0.0.0 seo-cartel-lil-00250.bond
@@ -36049,7 +36053,6 @@
 0.0.0.0 sol-incinerator-airdrop.pages.dev
 0.0.0.0 sol-incinerator.pages.dev
 0.0.0.0 sol-incinerators.pages.dev
-0.0.0.0 sol.cryptomus.com.9182736.link
 0.0.0.0 solanaconnectdapp.pages.dev
 0.0.0.0 solavex-haven.pages.dev
 0.0.0.0 solaxy-6xl.pages.dev
@@ -40193,7 +40196,6 @@
 0.0.0.0 telegramzc.redirecionar.online
 0.0.0.0 telegran.win
 0.0.0.0 telegrarn.pages.dev
-0.0.0.0 telegrem.uk
 0.0.0.0 telegrgam.pages.dev
 0.0.0.0 telegrmx.pages.dev
 0.0.0.0 telegroxxs.luxe
@@ -40206,6 +40208,7 @@
 0.0.0.0 teleproogr.club
 0.0.0.0 teleproogr.shop
 0.0.0.0 teleproogu.click
+0.0.0.0 teleproogu.club
 0.0.0.0 teleproogu.help
 0.0.0.0 teleproogu.shop
 0.0.0.0 teleroxixw.beer
@@ -40350,7 +40353,6 @@
 0.0.0.0 tevewavix.club
 0.0.0.0 tew-whatsapp.com.cn
 0.0.0.0 texeroxses.ink
-0.0.0.0 texeroxxsy.work
 0.0.0.0 texolura-janorive.pages.dev
 0.0.0.0 text-esl-org-fraud.cfd
 0.0.0.0 tezarr-io-start.pages.dev
@@ -44694,7 +44696,6 @@
 0.0.0.0 tupperware-in-omaggio-per-clienti-esselunga.cfd
 0.0.0.0 turbo-ai-hiberix.pro
 0.0.0.0 turbo-hiberix-ai.live
-0.0.0.0 turbo200-codrix.click
 0.0.0.0 turboaihiberix.com
 0.0.0.0 turizor-suites.pages.dev
 0.0.0.0 turystykagov-pl.pages.dev
