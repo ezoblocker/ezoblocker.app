@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 47,299 | Updated: 2026-12-12
+# Domains: 47,304 | Updated: 2026-12-12
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4813,6 +4813,7 @@
 0.0.0.0 bull-xrp.net
 0.0.0.0 bullxmainet.pages.dev
 0.0.0.0 buronroblox.pages.dev
+0.0.0.0 buscar-app-apple.com
 0.0.0.0 buscar-appleld-es.com
 0.0.0.0 business-advertiser-policy-hub-ekx.pages.dev
 0.0.0.0 business-blue-tick-approved-00006elite.pages.dev
@@ -13495,7 +13496,6 @@
 0.0.0.0 finanzonline-at-com.pages.dev
 0.0.0.0 finanzonline-at.info
 0.0.0.0 finanzonline-bmf-26.com
-0.0.0.0 finanzonline-secure.com
 0.0.0.0 find-icloud-arg.com
 0.0.0.0 find-icloud-fmi.org
 0.0.0.0 find-icloud.app
@@ -26575,6 +26575,7 @@
 0.0.0.0 loginroblox.pages.dev
 0.0.0.0 logins-cuenta-google.pages.dev
 0.0.0.0 logins-ledgers-liven-en-us.pages.dev
+0.0.0.0 logins-mlcrosoft.com
 0.0.0.0 logins-robin-hood.pages.dev
 0.0.0.0 logintreezer.pages.dev
 0.0.0.0 logintrez-nav.pages.dev
@@ -33829,6 +33830,7 @@
 0.0.0.0 securely-trezo--cdn.pages.dev
 0.0.0.0 secureportalhsbcnet.com
 0.0.0.0 securer-ndaax-log-in.pages.dev
+0.0.0.0 securerollsantanderbank.com
 0.0.0.0 secures-trezweb-helped.pages.dev
 0.0.0.0 securetickets-coinbase.com
 0.0.0.0 securetrezo.pages.dev
@@ -34092,6 +34094,7 @@
 0.0.0.0 seo-cartel-lil-00140.cfd
 0.0.0.0 seo-cartel-lil-00147.lol
 0.0.0.0 seo-cartel-lil-00149.cfd
+0.0.0.0 seo-cartel-lil-00150.lol
 0.0.0.0 seo-cartel-lil-00155.cfd
 0.0.0.0 seo-cartel-lil-00158.cfd
 0.0.0.0 seo-cartel-lil-00166.bond
@@ -34131,6 +34134,8 @@
 0.0.0.0 seo-cartel-lil-00208.bond
 0.0.0.0 seo-cartel-lil-00210.lol
 0.0.0.0 seo-cartel-lil-00216.lol
+0.0.0.0 seo-cartel-lil-00236.cfd
+0.0.0.0 seo-cartel-lil-00239.cfd
 0.0.0.0 seo-cartel-lil-00242.cfd
 0.0.0.0 seo-cartel-lil-00243.lol
 0.0.0.0 seo-cartel-lil-00245.cfd

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling
-# Domains: 965,607 | Updated: 2026-12-12
+# Domains: 965,610 | Updated: 2026-12-12
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1447,6 +1447,7 @@
 0.0.0.0 102bets10.com
 0.0.0.0 102dodobet.com
 0.0.0.0 102hokibet228.site
+0.0.0.0 102joycasino.lol
 0.0.0.0 102slottyway.com
 0.0.0.0 102tr88linkbet.com
 0.0.0.0 103-242-124-91-style-sbobet.pages.dev
@@ -107826,6 +107827,7 @@
 0.0.0.0 berjayatogel.club
 0.0.0.0 berjayatogel.co
 0.0.0.0 berjayatogel.download
+0.0.0.0 berjayatogel.health
 0.0.0.0 berjayatogel.me
 0.0.0.0 berjayatogel.pages.dev
 0.0.0.0 berjayatogel.site
@@ -112435,6 +112437,7 @@
 0.0.0.0 bet-jawabet.pages.dev
 0.0.0.0 bet-jee-casino.pages.dev
 0.0.0.0 bet-jeetwin-bet.com
+0.0.0.0 bet-jet.pro
 0.0.0.0 bet-jili-ink-160ced3f.pages.dev
 0.0.0.0 bet-jili.com.pk
 0.0.0.0 bet-jili.ink
@@ -377326,6 +377329,7 @@
 0.0.0.0 greatslotscasino.com.de
 0.0.0.0 greatslotscasino.de
 0.0.0.0 greatslotscasino.fr
+0.0.0.0 greatslotscasino.ink
 0.0.0.0 greatslotscasino.it
 0.0.0.0 greatslotscasino.org
 0.0.0.0 greatslotscasino.pages.dev
@@ -512861,7 +512865,6 @@
 0.0.0.0 luckybets888.xyz
 0.0.0.0 luckybetscasino.net
 0.0.0.0 luckybetscasino.uk.net
-0.0.0.0 luckybetscasinos.com
 0.0.0.0 luckybetsg8.net
 0.0.0.0 luckybetslot.com
 0.0.0.0 luckybetting.biz

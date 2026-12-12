@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security, ct
-! Domains: 47,299 | Updated: 2026-12-12
+! Domains: 47,304 | Updated: 2026-12-12
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4813,6 +4813,7 @@
 ||bull-xrp.net^
 ||bullxmainet.pages.dev^
 ||buronroblox.pages.dev^
+||buscar-app-apple.com^
 ||buscar-appleld-es.com^
 ||business-advertiser-policy-hub-ekx.pages.dev^
 ||business-blue-tick-approved-00006elite.pages.dev^
@@ -13495,7 +13496,6 @@
 ||finanzonline-at-com.pages.dev^
 ||finanzonline-at.info^
 ||finanzonline-bmf-26.com^
-||finanzonline-secure.com^
 ||find-icloud-arg.com^
 ||find-icloud-fmi.org^
 ||find-icloud.app^
@@ -26575,6 +26575,7 @@
 ||loginroblox.pages.dev^
 ||logins-cuenta-google.pages.dev^
 ||logins-ledgers-liven-en-us.pages.dev^
+||logins-mlcrosoft.com^
 ||logins-robin-hood.pages.dev^
 ||logintreezer.pages.dev^
 ||logintrez-nav.pages.dev^
@@ -33829,6 +33830,7 @@
 ||securely-trezo--cdn.pages.dev^
 ||secureportalhsbcnet.com^
 ||securer-ndaax-log-in.pages.dev^
+||securerollsantanderbank.com^
 ||secures-trezweb-helped.pages.dev^
 ||securetickets-coinbase.com^
 ||securetrezo.pages.dev^
@@ -34092,6 +34094,7 @@
 ||seo-cartel-lil-00140.cfd^
 ||seo-cartel-lil-00147.lol^
 ||seo-cartel-lil-00149.cfd^
+||seo-cartel-lil-00150.lol^
 ||seo-cartel-lil-00155.cfd^
 ||seo-cartel-lil-00158.cfd^
 ||seo-cartel-lil-00166.bond^
@@ -34131,6 +34134,8 @@
 ||seo-cartel-lil-00208.bond^
 ||seo-cartel-lil-00210.lol^
 ||seo-cartel-lil-00216.lol^
+||seo-cartel-lil-00236.cfd^
+||seo-cartel-lil-00239.cfd^
 ||seo-cartel-lil-00242.cfd^
 ||seo-cartel-lil-00243.lol^
 ||seo-cartel-lil-00245.cfd^
