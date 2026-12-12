@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Germany (de)
-# Domains: 52 | Updated: 2026-12-11
+# Domains: 53 | Updated: 2026-12-12
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/de.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -21,6 +21,7 @@
 0.0.0.0 genesiscasino.de
 0.0.0.0 hot-tasty.de
 0.0.0.0 hundesalon-bianca.ch
+0.0.0.0 instate.org.uk
 0.0.0.0 johnessyslots.com
 0.0.0.0 lestablesdejeuxfr.ing
 0.0.0.0 m2sport.it

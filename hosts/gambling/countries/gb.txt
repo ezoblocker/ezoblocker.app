@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United Kingdom (gb)
-# Domains: 113 | Updated: 2026-12-11
+# Domains: 121 | Updated: 2026-12-12
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -8,6 +8,7 @@
 0.0.0.0 adabschool.org
 0.0.0.0 allgamestopsites.co
 0.0.0.0 amulette.co.uk
+0.0.0.0 andrewthwaite.org.uk
 0.0.0.0 avenuemanagement.co.uk
 0.0.0.0 bantenna.co.uk
 0.0.0.0 bestgamstopcompare.net
@@ -31,12 +32,14 @@
 0.0.0.0 cheventing.co.uk
 0.0.0.0 cinnamon-lounge.co.uk
 0.0.0.0 clairedouthwaite.co.uk
+0.0.0.0 cliftonathome.co.uk
 0.0.0.0 colden-common-cc.co.uk
 0.0.0.0 community54.com
 0.0.0.0 computerdisposals.co.uk
 0.0.0.0 cpath.co.uk
 0.0.0.0 davidpattillo.com
 0.0.0.0 deckingimport.co.uk
+0.0.0.0 desmes.co.uk
 0.0.0.0 dtsa.org.uk
 0.0.0.0 easthopecaravanandcamping.co.uk
 0.0.0.0 economicsrevision.co.uk
@@ -45,10 +48,13 @@
 0.0.0.0 enzo-aesthetic.co.uk
 0.0.0.0 firkinalehouse.co.uk
 0.0.0.0 flash-film.co.uk
+0.0.0.0 foxandpheasantinn.co.uk
 0.0.0.0 freespinsnogam.net
 0.0.0.0 glassfrogdigital.uk
+0.0.0.0 gorillaerp.co.uk
 0.0.0.0 gosportdrivinginstructor.co.uk
 0.0.0.0 holkchip.org.uk
+0.0.0.0 honkchip.org.uk
 0.0.0.0 hozchip.org.uk
 0.0.0.0 immersionvr.co.uk
 0.0.0.0 j27accountants.co.uk
@@ -77,6 +83,7 @@
 0.0.0.0 nonstopjungle.co
 0.0.0.0 normantewfamilyhistory.org.uk
 0.0.0.0 notongamstopcasinos.co
+0.0.0.0 oadby-chippy.co.uk
 0.0.0.0 onlinecasinonogams.net
 0.0.0.0 opx.co.uk
 0.0.0.0 oxideneutrino.co.uk
@@ -92,6 +99,7 @@
 0.0.0.0 rtscenic.co.uk
 0.0.0.0 shamianatakeaway.co.uk
 0.0.0.0 smartlaw-solicitors.co.uk
+0.0.0.0 somerset-star.org.uk
 0.0.0.0 songwriteronline.co.uk
 0.0.0.0 staidansprimary.co.uk
 0.0.0.0 stardacasinogb.com

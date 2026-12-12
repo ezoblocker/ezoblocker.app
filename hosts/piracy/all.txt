@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,524 | Updated: 2026-12-11
+# Domains: 1,527 | Updated: 2026-12-12
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -187,6 +187,7 @@
 0.0.0.0 cakhiaxb.cc
 0.0.0.0 cakhiaxs.tv
 0.0.0.0 cakhiaxv.cc
+0.0.0.0 cakhiazap.tv
 0.0.0.0 cakhiazbm.tv
 0.0.0.0 cakhiazbp.tv
 0.0.0.0 cakhiazcf.tv
@@ -300,6 +301,7 @@
 0.0.0.0 diziizle2.icu
 0.0.0.0 dizilab.cc
 0.0.0.0 dizilab.to
+0.0.0.0 dizipal155hd.com
 0.0.0.0 dizipaliptv.com.tr
 0.0.0.0 diziyou.info
 0.0.0.0 diziyou.one
@@ -690,6 +692,7 @@
 0.0.0.0 kooora4live.website
 0.0.0.0 kooora4lives.one
 0.0.0.0 koooratv.quest
+0.0.0.0 koora-11.site
 0.0.0.0 koora-live.ink
 0.0.0.0 koora.com
 0.0.0.0 koora4ever.net

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United Kingdom (gb)
-# Domains: 113 | Updated: 2026-12-11
+# Domains: 121 | Updated: 2026-12-12
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -8,6 +8,7 @@
 *.adabschool.org
 *.allgamestopsites.co
 *.amulette.co.uk
+*.andrewthwaite.org.uk
 *.avenuemanagement.co.uk
 *.bantenna.co.uk
 *.bestgamstopcompare.net
@@ -31,12 +32,14 @@
 *.cheventing.co.uk
 *.cinnamon-lounge.co.uk
 *.clairedouthwaite.co.uk
+*.cliftonathome.co.uk
 *.colden-common-cc.co.uk
 *.community54.com
 *.computerdisposals.co.uk
 *.cpath.co.uk
 *.davidpattillo.com
 *.deckingimport.co.uk
+*.desmes.co.uk
 *.dtsa.org.uk
 *.easthopecaravanandcamping.co.uk
 *.economicsrevision.co.uk
@@ -45,10 +48,13 @@ emdads.iphasetech.com
 *.enzo-aesthetic.co.uk
 *.firkinalehouse.co.uk
 *.flash-film.co.uk
+*.foxandpheasantinn.co.uk
 *.freespinsnogam.net
 *.glassfrogdigital.uk
+*.gorillaerp.co.uk
 *.gosportdrivinginstructor.co.uk
 *.holkchip.org.uk
+*.honkchip.org.uk
 *.hozchip.org.uk
 *.immersionvr.co.uk
 *.j27accountants.co.uk
@@ -77,6 +83,7 @@ emdads.iphasetech.com
 *.nonstopjungle.co
 *.normantewfamilyhistory.org.uk
 *.notongamstopcasinos.co
+*.oadby-chippy.co.uk
 *.onlinecasinonogams.net
 *.opx.co.uk
 *.oxideneutrino.co.uk
@@ -92,6 +99,7 @@ platinum.sundayrunningclub.co.uk
 *.rtscenic.co.uk
 *.shamianatakeaway.co.uk
 *.smartlaw-solicitors.co.uk
+*.somerset-star.org.uk
 *.songwriteronline.co.uk
 *.staidansprimary.co.uk
 *.stardacasinogb.com

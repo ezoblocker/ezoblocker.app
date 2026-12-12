@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling, Austria (at)
-! Domains: 46 | Updated: 2026-12-11
+! Domains: 47 | Updated: 2026-12-12
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/countries/at.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,6 +10,7 @@
 ||bluespringchiropractic.com^
 ||bostonfilmcritics.org^
 ||brownsgeneralstore.com.au^
+||burelfc.com^
 ||casino-playboom.com^
 ||casinobelgique10.com^
 ||casinodolfwin.net^
