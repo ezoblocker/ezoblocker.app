@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Türkiye (tr)
-# Domains: 301 | Updated: 2026-12-12
+# Domains: 304 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,6 +10,7 @@
 *.55bonusu.com
 *.73bonus.com
 *.73bonusub.com
+*.73bonusud.com
 *.73bonusum.com
 *.73bonusun.com
 *.73bonusux.com
@@ -103,6 +104,7 @@ antalya-korkuteli.chp.org.tr
 *.bradengates.com
 *.canlibahiskazan.org
 *.canlicasino.im
+carte.lavantpremiere.com
 *.casibom-resmi-mekan.com
 *.casibom-yeniadres.vip
 *.casibomgiriss.vip
@@ -202,6 +204,7 @@ museum.slavgorod.ru
 *.mzobonus.com
 *.mzocbonus.com
 *.mzombonus.com
+*.mzowbonus.com
 *.mzoxbonus.com
 *.nakitbahis.cam
 *.nakitbahis.com

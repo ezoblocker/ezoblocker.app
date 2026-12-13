@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,527 | Updated: 2026-12-12
+# Domains: 1,539 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -223,9 +223,11 @@
 0.0.0.0 compucalitv.lol
 0.0.0.0 compucalitv.tv
 0.0.0.0 coronavirus.natal.rn.gov.br
+0.0.0.0 cpasmieux.is
 0.0.0.0 cpasmieux.lifestyle
 0.0.0.0 cpasmieux.team
 0.0.0.0 crack-streams.st
+0.0.0.0 crackstreammma.xyz
 0.0.0.0 crackstreams.ch
 0.0.0.0 crackstreams.foo
 0.0.0.0 crackstreams.gdn
@@ -301,8 +303,10 @@
 0.0.0.0 diziizle2.icu
 0.0.0.0 dizilab.cc
 0.0.0.0 dizilab.to
-0.0.0.0 dizipal155hd.com
+0.0.0.0 dizipal1833.com
 0.0.0.0 dizipaliptv.com.tr
+0.0.0.0 dizipalorj1.run
+0.0.0.0 dizipalorjinal30.com
 0.0.0.0 diziyou.info
 0.0.0.0 diziyou.one
 0.0.0.0 diziyou.vip
@@ -648,6 +652,7 @@
 0.0.0.0 jobboard.simplifaster.com
 0.0.0.0 jp.videoproc.com
 0.0.0.0 justintv.co
+0.0.0.0 justintvfix1.run
 0.0.0.0 justintvizle735.top
 0.0.0.0 justintvizlesene.com
 0.0.0.0 justintvlink.altervista.org
@@ -694,6 +699,7 @@
 0.0.0.0 koooratv.quest
 0.0.0.0 koora-11.site
 0.0.0.0 koora-live.ink
+0.0.0.0 koora-lives.art
 0.0.0.0 koora.com
 0.0.0.0 koora4ever.net
 0.0.0.0 koora4live.today
@@ -782,6 +788,7 @@
 0.0.0.0 livetv.tv-vlaanderen.be
 0.0.0.0 liveyallashot0.xyz
 0.0.0.0 lk21-layarkaca21.com
+0.0.0.0 lk21-layarkaca21.online
 0.0.0.0 lk21.living
 0.0.0.0 lk21layarkaca21.online
 0.0.0.0 lk21layarkaca21.shop
@@ -833,11 +840,13 @@
 0.0.0.0 mejortorrent.mov
 0.0.0.0 members.cocoleech.com
 0.0.0.0 membros.baixedetudo.net.br
+0.0.0.0 methstreams-v2.lat
 0.0.0.0 methstreams.digital
 0.0.0.0 methstreamstv.bar
 0.0.0.0 meuiptvportugal.com
 0.0.0.0 milwaukie.govbuilt.com
 0.0.0.0 minidiziizle.com
+0.0.0.0 minidiziizle.net
 0.0.0.0 miotv-live-tv-stream.softonic.jp
 0.0.0.0 mirojadirecta.me
 0.0.0.0 mkvcinemaapp.com.in
@@ -1198,10 +1207,12 @@
 0.0.0.0 socolive18.com
 0.0.0.0 socolive55.net
 0.0.0.0 socolive55g.com
+0.0.0.0 socolive55j.com
 0.0.0.0 socolive55y.top
 0.0.0.0 socolive74.tv
 0.0.0.0 socolive75.tv
 0.0.0.0 socoliveb.io
+0.0.0.0 socoliveez.cc
 0.0.0.0 socolivef.cc
 0.0.0.0 socolivei.cc
 0.0.0.0 socoliveo.cc
@@ -1356,6 +1367,7 @@
 0.0.0.0 torrentoyunindir.co
 0.0.0.0 torrenttrackerslist.com
 0.0.0.0 totalsport.fans
+0.0.0.0 totalsportek.center
 0.0.0.0 totalsportek.org.im
 0.0.0.0 totalsportek1.is
 0.0.0.0 totalsportek1.li

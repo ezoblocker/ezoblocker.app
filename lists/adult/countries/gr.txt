@@ -1,11 +1,12 @@
 # Title: EZOBLOCKER Adult, Greece (gr)
-# Domains: 29 | Updated: 2026-12-12
+# Domains: 30 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/adult/countries/gr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 17d14d8snvtl.erpolimyu.blog
 3fxgnz.sariopal.blog
+*.antibf3.com
 *.aphroditi.gr
 *.asexshop.gr
 *.bonadiva.com

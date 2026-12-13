@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Indonesia (id)
-# Domains: 46 | Updated: 2026-12-12
+# Domains: 48 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/id.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -16,6 +16,7 @@
 0.0.0.0 colt.gosignmeup.com
 0.0.0.0 dataportal.ponderful.eu
 0.0.0.0 dewa88resmi.com
+0.0.0.0 freebatteredwomen.org
 0.0.0.0 gspd.gosignmeup.com
 0.0.0.0 idtbarbar.com
 0.0.0.0 idtfavorit.com
@@ -48,5 +49,6 @@
 0.0.0.0 sbobetlogin.onl
 0.0.0.0 smritipatra.com
 0.0.0.0 soap2days.id
+0.0.0.0 surgutpotolok.ru
 0.0.0.0 tintoreriaxandra.es
 0.0.0.0 wallsproductions.com

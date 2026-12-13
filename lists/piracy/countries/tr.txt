@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Türkiye (tr)
-# Domains: 118 | Updated: 2026-12-12
+# Domains: 122 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -23,8 +23,10 @@
 *.diziizle.click
 *.dizilab.cc
 *.dizilab.to
-*.dizipal155hd.com
+*.dizipal1833.com
 *.dizipaliptv.com.tr
+*.dizipalorj1.run
+*.dizipalorjinal30.com
 *.diziyou.info
 *.diziyou.one
 *.diziyou.vip
@@ -65,6 +67,7 @@ hdfilm-izle.website.org
 *.jetfilmizle.now
 *.jetfilmizle.wiki
 *.justintv.co
+*.justintvfix1.run
 *.justintvizle735.top
 *.justintvizlesene.com
 *.justintvlink.altervista.org
@@ -75,6 +78,7 @@ hdfilm-izle.website.org
 *.latestmodapks.com
 *.macizletv.net
 *.minidiziizle.com
+*.minidiziizle.net
 *.mp3indirdur.com.tr
 *.mp3indirdur.pro
 museum.slavgorod.ru

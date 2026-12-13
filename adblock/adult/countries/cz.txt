@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult, Czechia (cz)
-! Domains: 41 | Updated: 2026-12-12
+! Domains: 43 | Updated: 2026-12-13
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/cz.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -20,6 +20,7 @@
 |eshop.prokultura.sk^
 ||eurobattle.net^
 ||europorn.cz^
+||ferador.cz^
 |ge.mobilexh.blog^
 ||hopnato.cz^
 ||intimm.cz^
@@ -41,6 +42,7 @@
 ||sexshop-sex.cz^
 ||sheio.cz^
 ||shopcom.cz^
+||tvproducts.cz^
 |unna.city-map.de^
 ||webac-vibro.com^
 ||willi.cz^

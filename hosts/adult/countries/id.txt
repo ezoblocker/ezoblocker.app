@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Indonesia (id)
-# Domains: 81 | Updated: 2026-12-12
+# Domains: 83 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/id.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -33,7 +33,9 @@
 0.0.0.0 bokeppijat.net
 0.0.0.0 bokepviral.in
 0.0.0.0 botolempangan.berdesa.id
+0.0.0.0 brahi21.space
 0.0.0.0 cacomvese.blog
+0.0.0.0 ceritagila.com
 0.0.0.0 cupxq.gautengenduro.co.za
 0.0.0.0 debordsetdesrives.fr
 0.0.0.0 dicrotin.link

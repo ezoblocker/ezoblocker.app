@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 963,374 | Updated: 2026-12-12
+# Domains: 963,376 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -347345,6 +347345,7 @@
 0.0.0.0 gambivacasino.com.es
 0.0.0.0 gambivacasino.com.pl
 0.0.0.0 gambivacasino.com.se
+0.0.0.0 gambivacasino.ink
 0.0.0.0 gambivacasino.jetzt
 0.0.0.0 gambivacasino.mobi
 0.0.0.0 gambivacasino.net
@@ -417625,7 +417626,6 @@
 0.0.0.0 iseeyou77slot88.pages.dev
 0.0.0.0 isefjordskunstnerne.com
 0.0.0.0 isetan-mitsukoshi-vip.com
-0.0.0.0 isevenbet.com
 0.0.0.0 isforsicepatjitu.pages.dev
 0.0.0.0 isg-buktijp.com
 0.0.0.0 ishimura-aishin.net
@@ -460350,6 +460350,7 @@
 0.0.0.0 kentcasino0511.top
 0.0.0.0 kentcasino1508.click
 0.0.0.0 kentcasino24.ru
+0.0.0.0 kentcasino87.buzz
 0.0.0.0 kentcasino931a.top
 0.0.0.0 kentcasinoamp.ru
 0.0.0.0 kentcasinobonus.pro
@@ -935836,6 +935837,7 @@
 0.0.0.0 winocasinoonline.nl
 0.0.0.0 winocasinos-nl.com
 0.0.0.0 winocasinotipsuk.com
+0.0.0.0 winocasinouk.ink
 0.0.0.0 winocasinouk.uk
 0.0.0.0 winocasinovip.com
 0.0.0.0 winollacasino.de

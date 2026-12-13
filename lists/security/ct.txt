@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 47,304 | Updated: 2026-12-12
+# Domains: 47,306 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -13496,6 +13496,7 @@ feedbackws.icloud.saii-parcel.lol
 *.finanzonline-at-com.pages.dev
 *.finanzonline-at.info
 *.finanzonline-bmf-26.com
+*.finanzonline-secure.com
 *.find-icloud-arg.com
 *.find-icloud-fmi.org
 *.find-icloud.app
@@ -33493,6 +33494,7 @@ sdurskfa.bradesco.support.yearbladeoven.click
 *.secure-blockfy-login.pages.dev
 *.secure-bridgetrzoe.pages.dev
 *.secure-ces-login-io.pages.dev
+*.secure-chasebank.com
 *.secure-coiin-smart-app.pages.dev
 *.secure-coiin-smart-logiin-us-cloud.pages.dev
 *.secure-coin-base.pages.dev

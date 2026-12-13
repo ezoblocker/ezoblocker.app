@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Bypass
-# Domains: 209 | Updated: 2026-12-12
+# Domains: 211 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/bypass/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -202,6 +202,7 @@
 0.0.0.0 www.openjournals.ijaar.org
 0.0.0.0 www.shop.lppa.org
 0.0.0.0 www1.gill-line.com
+0.0.0.0 xinkali.site
 0.0.0.0 yasaksiteleregiris.com
 0.0.0.0 yasaksiteleregiris.org
 0.0.0.0 yozm.wishket.com
@@ -210,6 +211,7 @@
 0.0.0.0 zakazky.eagri.cz
 0.0.0.0 zakazky.muml.cz
 0.0.0.0 zakazky.praha6.cz
+0.0.0.0 zakazky.spravazeleznic.cz
 0.0.0.0 zakazky.usti.cz
 0.0.0.0 zapret.vercel.app
 0.0.0.0 zend2.rwiki.jp
