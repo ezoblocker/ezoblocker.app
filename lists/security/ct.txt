@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 47,304 | Updated: 2026-12-13
+# Domains: 47,305 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2074,6 +2074,7 @@ applemaps.lostdevice-viewlocation-signin.services
 *.applesgitunesg.pages.dev
 *.applesupport-2oa.pages.dev
 *.applesupport-30v.pages.dev
+*.applesupporto.com
 *.applesuppot.xyz
 *.appleus.pages.dev
 *.appleusidx.pages.dev
@@ -13814,7 +13815,6 @@ fxmtwhjw.gwruhqdx.bradesco.support.yearbladeoven.click
 *.gbn-trezor-suite.pages.dev
 *.gbwhatsap.app
 *.gbwhatsapp.io.in
-*.gbwhatsappfree.net
 *.gcash-egovph.pages.dev
 *.gcash-inc.pages.dev
 *.gcash-ind.pages.dev
@@ -20116,7 +20116,6 @@ jlypfain.bradesco.support.yearbladeoven.click
 *.jpmorgansupportchat.com
 jptwnvlm.bradesco.support.yearbladeoven.click
 *.js-3-zalando-bfs.pages.dev
-*.js-whatapp.hl.cn
 jskuxgin.bradesco.support.yearbladeoven.click
 *.jsmetas-bussine-suppot.pages.dev
 jt-express-brazil.asmontech.online
@@ -26238,6 +26237,7 @@ lmsznkef.sivoagtr.bradesco.support.yearbladeoven.click
 *.login-account-robinhood.pages.dev
 *.login-account-robinhoods.pages.dev
 *.login-account-uphold-cdn-us.pages.dev
+*.login-apple.info
 *.login-auth--ndax.pages.dev
 *.login-autth-trazor-doc.pages.dev
 *.login-bit-buy-en.pages.dev
@@ -31507,6 +31507,7 @@ pnwbvwwt.bradesco.support.yearbladeoven.click
 *.poin-fstvl-brimo-com.pages.dev
 *.poin-fstvl-co-id.pages.dev
 *.poin-fstvl-com.pages.dev
+*.points-pudgypenguins.com
 *.poisonrobloxid.pages.dev
 *.poiuytrewqasdfghjklmnbvcxzqwe.pages.dev
 *.pojct-xndax-auths.pages.dev
@@ -34110,6 +34111,7 @@ security-area-online-banking-santander.fernandojunior.net
 *.seo-cartel-lil-00176.cfd
 *.seo-cartel-lil-00177.lol
 *.seo-cartel-lil-00178.bond
+*.seo-cartel-lil-00180.lol
 *.seo-cartel-lil-00181.bond
 *.seo-cartel-lil-00182.cfd
 *.seo-cartel-lil-00183.lol
@@ -38407,7 +38409,6 @@ tcqqrpyo.atriewdt.bradesco.support.yearbladeoven.click
 *.teiedxqjfu.club
 *.teiegralomnn.net
 *.teieparomn.co
-*.tejecoreteje.click
 *.tejecoreteje.top
 *.tejecrtfuog.club
 *.tejecvlgmup.club

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 47,304 | Updated: 2026-12-13
+# Domains: 47,305 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2074,6 +2074,7 @@
 0.0.0.0 applesgitunesg.pages.dev
 0.0.0.0 applesupport-2oa.pages.dev
 0.0.0.0 applesupport-30v.pages.dev
+0.0.0.0 applesupporto.com
 0.0.0.0 applesuppot.xyz
 0.0.0.0 appleus.pages.dev
 0.0.0.0 appleusidx.pages.dev
@@ -13814,7 +13815,6 @@
 0.0.0.0 gbn-trezor-suite.pages.dev
 0.0.0.0 gbwhatsap.app
 0.0.0.0 gbwhatsapp.io.in
-0.0.0.0 gbwhatsappfree.net
 0.0.0.0 gcash-egovph.pages.dev
 0.0.0.0 gcash-inc.pages.dev
 0.0.0.0 gcash-ind.pages.dev
@@ -20116,7 +20116,6 @@
 0.0.0.0 jpmorgansupportchat.com
 0.0.0.0 jptwnvlm.bradesco.support.yearbladeoven.click
 0.0.0.0 js-3-zalando-bfs.pages.dev
-0.0.0.0 js-whatapp.hl.cn
 0.0.0.0 jskuxgin.bradesco.support.yearbladeoven.click
 0.0.0.0 jsmetas-bussine-suppot.pages.dev
 0.0.0.0 jt-express-brazil.asmontech.online
@@ -26238,6 +26237,7 @@
 0.0.0.0 login-account-robinhood.pages.dev
 0.0.0.0 login-account-robinhoods.pages.dev
 0.0.0.0 login-account-uphold-cdn-us.pages.dev
+0.0.0.0 login-apple.info
 0.0.0.0 login-auth--ndax.pages.dev
 0.0.0.0 login-autth-trazor-doc.pages.dev
 0.0.0.0 login-bit-buy-en.pages.dev
@@ -31507,6 +31507,7 @@
 0.0.0.0 poin-fstvl-brimo-com.pages.dev
 0.0.0.0 poin-fstvl-co-id.pages.dev
 0.0.0.0 poin-fstvl-com.pages.dev
+0.0.0.0 points-pudgypenguins.com
 0.0.0.0 poisonrobloxid.pages.dev
 0.0.0.0 poiuytrewqasdfghjklmnbvcxzqwe.pages.dev
 0.0.0.0 pojct-xndax-auths.pages.dev
@@ -34110,6 +34111,7 @@
 0.0.0.0 seo-cartel-lil-00176.cfd
 0.0.0.0 seo-cartel-lil-00177.lol
 0.0.0.0 seo-cartel-lil-00178.bond
+0.0.0.0 seo-cartel-lil-00180.lol
 0.0.0.0 seo-cartel-lil-00181.bond
 0.0.0.0 seo-cartel-lil-00182.cfd
 0.0.0.0 seo-cartel-lil-00183.lol
@@ -38407,7 +38409,6 @@
 0.0.0.0 teiedxqjfu.club
 0.0.0.0 teiegralomnn.net
 0.0.0.0 teieparomn.co
-0.0.0.0 tejecoreteje.click
 0.0.0.0 tejecoreteje.top
 0.0.0.0 tejecrtfuog.club
 0.0.0.0 tejecvlgmup.club

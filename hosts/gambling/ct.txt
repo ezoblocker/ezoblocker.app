@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 963,908 | Updated: 2026-12-13
+# Domains: 963,913 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -12326,7 +12326,10 @@
 0.0.0.0 1xslots26.com
 0.0.0.0 1xslots359.top
 0.0.0.0 1xslots53.top
+0.0.0.0 1xslots652.fun
+0.0.0.0 1xslots672.fun
 0.0.0.0 1xslots677.top
+0.0.0.0 1xslots733.fun
 0.0.0.0 1xslots8896.top
 0.0.0.0 1xslots9216.top
 0.0.0.0 1xslots968.top
@@ -157020,7 +157023,6 @@
 0.0.0.0 blackboxbetswaitlinglist.pages.dev
 0.0.0.0 blackboxcasino.com
 0.0.0.0 blackboxpizzaonline.co.nz
-0.0.0.0 blackcashpoker.community
 0.0.0.0 blackcasinoandtheghost.com
 0.0.0.0 blackcasinos.com
 0.0.0.0 blackchippoker.ru
@@ -190339,6 +190341,7 @@
 0.0.0.0 casino-007.org
 0.0.0.0 casino-007.org.uk
 0.0.0.0 casino-007.uk
+0.0.0.0 casino-01.online
 0.0.0.0 casino-0503qu-buzz.pages.dev
 0.0.0.0 casino-0808tu.top
 0.0.0.0 casino-0xbet-com.pages.dev
@@ -296872,7 +296875,6 @@
 0.0.0.0 divaspincasino.de
 0.0.0.0 divaspincasino.de.com
 0.0.0.0 divaspincasino.digital
-0.0.0.0 divaspincasino.eu
 0.0.0.0 divaspincasino.fi
 0.0.0.0 divaspincasino.games
 0.0.0.0 divaspincasino.hu
@@ -441348,6 +441350,7 @@
 0.0.0.0 jojobetgiris-28g.pages.dev
 0.0.0.0 jojobetgiris.link
 0.0.0.0 jojobetgiris.win
+0.0.0.0 jojobetgiris7.biz
 0.0.0.0 jojobetgiris7.com
 0.0.0.0 jojobetguncel.org
 0.0.0.0 jojobetguncelgiris-blog.pages.dev
@@ -522272,6 +522275,7 @@
 0.0.0.0 madcasino.win
 0.0.0.0 madcasino0.com
 0.0.0.0 madcasino0.fun
+0.0.0.0 madcasino08.buzz
 0.0.0.0 madcasino1.ca
 0.0.0.0 madcasino1.co
 0.0.0.0 madcasino1.de
@@ -672292,6 +672296,7 @@
 0.0.0.0 pokerdom4.bond
 0.0.0.0 pokerdom5.bond
 0.0.0.0 pokerdom50h.lol
+0.0.0.0 pokerdom523.fun
 0.0.0.0 pokerdom6.com
 0.0.0.0 pokerdom638.best
 0.0.0.0 pokerdom7.bond
@@ -732005,6 +732010,7 @@
 0.0.0.0 royalreelscasino1.pages.dev
 0.0.0.0 royalreelscasino2.com
 0.0.0.0 royalreelscasino2026.pages.dev
+0.0.0.0 royalreelscasino21.com
 0.0.0.0 royalreelscasino22.sbs
 0.0.0.0 royalreelscasinoau.click
 0.0.0.0 royalreelscasinoau.eu.com
@@ -826285,7 +826291,6 @@
 0.0.0.0 starcasino-italy-online.pages.dev
 0.0.0.0 starcasino-lv-10326.pages.dev
 0.0.0.0 starcasino-name.pages.dev
-0.0.0.0 starcasino-nederland.com
 0.0.0.0 starcasino-nl-org.pages.dev
 0.0.0.0 starcasino-nl.cc
 0.0.0.0 starcasino-nl.co
