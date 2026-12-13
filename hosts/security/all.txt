@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 47,317 | Updated: 2026-12-13
+# Domains: 47,315 | Updated: 2026-12-13
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4787,7 +4787,6 @@
 0.0.0.0 bse-ledgr-een.pages.dev
 0.0.0.0 bse-ledgr-en.pages.dev
 0.0.0.0 bsnfhk-whatsapp.hk.cn
-0.0.0.0 bt-brokerslimited.org
 0.0.0.0 btc-auralitto-385.top
 0.0.0.0 btc-clariva-820.com
 0.0.0.0 btc-clarixon-18-4.site
@@ -5059,7 +5058,6 @@
 0.0.0.0 business-for-qorenta.pages.dev
 0.0.0.0 business-for-quantivex.pages.dev
 0.0.0.0 business-for-vornexis.pages.dev
-0.0.0.0 business-whatsapp.hk.cn
 0.0.0.0 businessmanagers-helpcenter.pages.dev
 0.0.0.0 bussdownrobloxid.pages.dev
 0.0.0.0 bussiness-center-helppolicy.pages.dev
