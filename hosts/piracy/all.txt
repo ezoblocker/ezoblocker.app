@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,540 | Updated: 2026-12-13
+# Domains: 1,550 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -165,6 +165,7 @@
 0.0.0.0 buffstreams.support
 0.0.0.0 buffstreams24.org
 0.0.0.0 buffstreamsapp.com
+0.0.0.0 buffstreamstv.watch
 0.0.0.0 buffstreamz.fun
 0.0.0.0 business.sky.at
 0.0.0.0 cakhia-10-link.art
@@ -227,6 +228,7 @@
 0.0.0.0 cpasmieux.lifestyle
 0.0.0.0 cpasmieux.team
 0.0.0.0 crack-streams.st
+0.0.0.0 crack-streams.vip
 0.0.0.0 crackstreammma.xyz
 0.0.0.0 crackstreams.ch
 0.0.0.0 crackstreams.foo
@@ -303,10 +305,13 @@
 0.0.0.0 diziizle2.icu
 0.0.0.0 dizilab.cc
 0.0.0.0 dizilab.to
+0.0.0.0 dizipal156hd.com
 0.0.0.0 dizipal1833.com
+0.0.0.0 dizipal2330.com
 0.0.0.0 dizipaliptv.com.tr
 0.0.0.0 dizipalorj1.run
 0.0.0.0 dizipalorjinal30.com
+0.0.0.0 dizipalsov.com
 0.0.0.0 diziyou.info
 0.0.0.0 diziyou.one
 0.0.0.0 diziyou.vip
@@ -886,6 +891,7 @@
 0.0.0.0 muave.hanoifc.com.vn
 0.0.0.0 muayded789.com
 0.0.0.0 multicanaisbr.com
+0.0.0.0 multicanaishd.directory
 0.0.0.0 multicanaishdtv.com.br
 0.0.0.0 museum.slavgorod.ru
 0.0.0.0 mxhomy556.nettoyagereunion.re
@@ -1032,6 +1038,7 @@
 0.0.0.0 pirlotvonoine.site
 0.0.0.0 pirlotvplay.online
 0.0.0.0 pirlotvv.org
+0.0.0.0 pirlotvweb.online
 0.0.0.0 pixpretty.tenorshare.ai
 0.0.0.0 planete-warez.net
 0.0.0.0 player.wholesale-iptv.nl
@@ -1122,6 +1129,7 @@
 0.0.0.0 rojadirecta.cloud
 0.0.0.0 rojadirecta.com.co
 0.0.0.0 rojadirecta.here
+0.0.0.0 rojadirecta.name
 0.0.0.0 rojadirecta90.org
 0.0.0.0 rojadirectaatv.hair
 0.0.0.0 rojadirectaenhd.run
@@ -1151,6 +1159,7 @@
 0.0.0.0 rojadirectatv.asia
 0.0.0.0 rojadirectatv.ceo
 0.0.0.0 rojadirectatv.city
+0.0.0.0 rojadirectatv.direct
 0.0.0.0 rojadirectatv.skin
 0.0.0.0 rojadirectatv.tools
 0.0.0.0 rojadirectatv.win
@@ -1271,6 +1280,7 @@
 0.0.0.0 streameastapp.foo
 0.0.0.0 streameastbost.top
 0.0.0.0 streameastfire.co
+0.0.0.0 streameasthd.watch
 0.0.0.0 streameasti.site
 0.0.0.0 streameastis.cfd
 0.0.0.0 streameastis.live
@@ -1333,6 +1343,7 @@
 0.0.0.0 tarjetarojadirecta.me
 0.0.0.0 tarjetarojadirectatv.me
 0.0.0.0 tarjetarojaenvivo.online
+0.0.0.0 tarjetarojalive.com
 0.0.0.0 tarjetarojaonline.info
 0.0.0.0 tarjetarojaonline.pro
 0.0.0.0 tarjetarojaonlineinfo.site
@@ -1368,7 +1379,6 @@
 0.0.0.0 torrentoyunindir.co
 0.0.0.0 torrenttrackerslist.com
 0.0.0.0 totalsport.fans
-0.0.0.0 totalsportek.center
 0.0.0.0 totalsportek.org.im
 0.0.0.0 totalsportek1.is
 0.0.0.0 totalsportek1.li

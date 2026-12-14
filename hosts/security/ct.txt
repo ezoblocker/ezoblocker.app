@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 47,305 | Updated: 2026-12-13
+# Domains: 47,304 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2514,7 +2514,6 @@
 0.0.0.0 assistenza-spedizione-subito.cc
 0.0.0.0 assistenza-spedizioni-poste.cc
 0.0.0.0 assitance-findmydevices.co
-0.0.0.0 assurance-maladie-reunion.com
 0.0.0.0 assurance-mutuelle-retraite.fr
 0.0.0.0 ast-trezur-io.pages.dev
 0.0.0.0 aster---network--walllt--appp.pages.dev
@@ -3289,7 +3288,6 @@
 0.0.0.0 bbvaarea-cliente.examlspd.pl
 0.0.0.0 bbvanet-bancadigital-actualizacion-usuario-control.pages.dev
 0.0.0.0 bcswap-airdrop-claim.pages.dev
-0.0.0.0 bdfmrz-whatsapp.hk.cn
 0.0.0.0 bdg-teste.tech
 0.0.0.0 bdo-applesupport-deutschebank.com.ph
 0.0.0.0 bdo-customer-service-application-cea74-1009.pages.dev
@@ -7554,6 +7552,7 @@
 0.0.0.0 crispy-telegram.pages.dev
 0.0.0.0 criticalpointsharepoint.pages.dev
 0.0.0.0 crm-itrustcapital-com.pages.dev
+0.0.0.0 crm-trezorsuite.com
 0.0.0.0 crmwhatsapp.pages.dev
 0.0.0.0 crocbincysiconat.pages.dev
 0.0.0.0 crome-trezsurwallet-logiin.pages.dev
@@ -7942,7 +7941,6 @@
 0.0.0.0 depop-support.digital
 0.0.0.0 depop-verif.info
 0.0.0.0 depop-verify-part.com
-0.0.0.0 depop-verifypage0787.shop
 0.0.0.0 depop-verifyseller82938.shop
 0.0.0.0 depop-verifysetting8756.shop
 0.0.0.0 depopself.cfd
@@ -17996,6 +17994,7 @@
 0.0.0.0 icloud-photostream.us
 0.0.0.0 icloud-portal.ph
 0.0.0.0 icloud-privasilocatlon.ph
+0.0.0.0 icloud-protection.com
 0.0.0.0 icloud-search.help
 0.0.0.0 icloud-secure-check.com
 0.0.0.0 icloud-secure-fmi.ph
@@ -30196,7 +30195,6 @@
 0.0.0.0 optharvex-krenthivor.pages.dev
 0.0.0.0 option--xoinbse-walt-extn.pages.dev
 0.0.0.0 optrivon-qentrixa.pages.dev
-0.0.0.0 opucik-whatsapp.hk.cn
 0.0.0.0 opulatrix-italy.top
 0.0.0.0 opulatrix.capital
 0.0.0.0 oqjofutr.atriewdt.bradesco.support.yearbladeoven.click
@@ -31115,6 +31113,7 @@
 0.0.0.0 pay-for-usdt-trc20-000493.pages.dev
 0.0.0.0 pay-for-usdt-trc20-000495.pages.dev
 0.0.0.0 pay-freedommobile.com
+0.0.0.0 pay-now-sg.shop
 0.0.0.0 pay-pal-killtime-it-com.pages.dev
 0.0.0.0 pay-pals-customers-help-centers.pages.dev
 0.0.0.0 pay.cryptomus.com.4758291.link
@@ -34089,6 +34088,7 @@
 0.0.0.0 seo-cartel-lil-00124.bond
 0.0.0.0 seo-cartel-lil-00128.cfd
 0.0.0.0 seo-cartel-lil-00129.lol
+0.0.0.0 seo-cartel-lil-00131.cfd
 0.0.0.0 seo-cartel-lil-00133.bond
 0.0.0.0 seo-cartel-lil-00135.lol
 0.0.0.0 seo-cartel-lil-00137.cfd
@@ -34125,6 +34125,7 @@
 0.0.0.0 seo-cartel-lil-00191.cfd
 0.0.0.0 seo-cartel-lil-00193.bond
 0.0.0.0 seo-cartel-lil-00194.cfd
+0.0.0.0 seo-cartel-lil-00195.lol
 0.0.0.0 seo-cartel-lil-00196.bond
 0.0.0.0 seo-cartel-lil-00197.cfd
 0.0.0.0 seo-cartel-lil-00199.bond
@@ -34133,6 +34134,7 @@
 0.0.0.0 seo-cartel-lil-00202.bond
 0.0.0.0 seo-cartel-lil-00203.cfd
 0.0.0.0 seo-cartel-lil-00205.bond
+0.0.0.0 seo-cartel-lil-00207.lol
 0.0.0.0 seo-cartel-lil-00208.bond
 0.0.0.0 seo-cartel-lil-00210.lol
 0.0.0.0 seo-cartel-lil-00216.lol
@@ -34818,7 +34820,6 @@
 0.0.0.0 spotifymusic.tiendaprime.xyz
 0.0.0.0 spotifyofmovies-hdq.pages.dev
 0.0.0.0 spotifyopina-674.pages.dev
-0.0.0.0 spotifyypremium.com
 0.0.0.0 spusjlje.atriewdt.bradesco.support.yearbladeoven.click
 0.0.0.0 spx38k-cointelegraph.com
 0.0.0.0 sq-coinelogin.pages.dev
@@ -44173,7 +44174,6 @@
 0.0.0.0 utoronto-glsgroup.ph
 0.0.0.0 utrez-strt.pages.dev
 0.0.0.0 uupholdd-login.pages.dev
-0.0.0.0 uvwidq-whatsapp.hk.cn
 0.0.0.0 uwurobloxid.pages.dev
 0.0.0.0 uwwhejkhweyudosnshdjskexncvoiys2.pages.dev
 0.0.0.0 uwwhejkhweyudosnshdjskexncvoiysu03.pages.dev
@@ -44314,6 +44314,7 @@
 0.0.0.0 verification-paiement.duckdns.org
 0.0.0.0 verification-paypal-deutschland.net
 0.0.0.0 verificationpage-seller.click
+0.0.0.0 verificationpage.life
 0.0.0.0 verificatlon-my-booking33628.com
 0.0.0.0 verified-secure-docusign-com-sessionaspx038997388-e9owe98e.pages.dev
 0.0.0.0 verifiyaccount.pages.dev
@@ -47109,7 +47110,6 @@
 0.0.0.0 yuk-bisa-google-bawa-naik.pages.dev
 0.0.0.0 yukon-gold-nz.org
 0.0.0.0 yukon-gold.co.uk
-0.0.0.0 yukongold-ca.org
 0.0.0.0 yukongold-play.ca
 0.0.0.0 yukongoldontario.ca
 0.0.0.0 yuno-whatapt.hl.cn
@@ -47190,7 +47190,6 @@
 0.0.0.0 zfkmxfzc.bradesco.support.yearbladeoven.click
 0.0.0.0 zgiydnqz.bradesco.support.yearbladeoven.click
 0.0.0.0 zh-hkweb-whatsapp.com
-0.0.0.0 zh-int-hash3fc-qq.com.cn
 0.0.0.0 zh-int-hash3fc.com.cn
 0.0.0.0 zhaevorintrade.net
 0.0.0.0 zhbitget-cnn.com.cn

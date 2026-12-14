@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, South Africa (za)
-# Domains: 67 | Updated: 2026-12-13
+# Domains: 66 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/za.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -66,7 +66,6 @@ staging.elkford.ca
 *.supersportbet.com
 *.supersportschools.com
 *.torrenttrackerslist.com
-*.totalsportek.center
 *.totalsportscentral.com
 *.v2-sportsurge.buzz
 *.vegasportsnetwork.com

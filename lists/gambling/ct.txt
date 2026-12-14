@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 963,913 | Updated: 2026-12-13
+# Domains: 963,931 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -117235,7 +117235,6 @@
 *.betasus636.com
 *.betasus638.com
 *.betasus646.com
-*.betasus735.com
 *.betasusa-giris.icu
 *.betasusadres.com
 *.betasusbahis.com
@@ -154578,6 +154577,10 @@
 *.bitstarz1.nl
 *.bitstarz58.de
 *.bitstarz58.one
+*.bitstarz659.fun
+*.bitstarz872.fun
+*.bitstarz923.fun
+*.bitstarz954.fun
 *.bitstarzapp-my-ae7c781d.pages.dev
 *.bitstarzat-at-abc91290.pages.dev
 *.bitstarzat.at
@@ -423607,6 +423610,7 @@
 *.jackpotraiderbet.uk
 *.jackpotraidercasino-casino-gb.pages.dev
 *.jackpotraidercasino-gb.co.uk
+*.jackpotraidercasino-online.co.uk
 *.jackpotraidercasino-org-uk.pages.dev
 *.jackpotraidercasino-org.pages.dev
 *.jackpotraidercasino-uk-4311.pages.dev
@@ -453973,6 +453977,8 @@
 *.kamipokernew.pages.dev
 *.kamipokernow.pages.dev
 *.kamipokerpriaidaman.pages.dev
+*.kamipokerspace.biz
+*.kamipokerspace.vip
 *.kamipokerwin.xyz
 *.kamis-lotmu3.world
 *.kamislot-resmi-jackpot.pages.dev
@@ -472678,6 +472684,7 @@
 *.kongcasino.com.gr
 *.kongcasino.com.pl
 *.kongcasino.cz
+*.kongcasino.de
 *.kongcasino.es
 *.kongcasino.fi
 *.kongcasino.gr.com
@@ -602763,6 +602770,7 @@
 *.noverifycasino-monster.pages.dev
 *.noverifycasino-nz.com
 *.noverifycasino-top.pages.dev
+*.noverifycasino.monster
 *.noverifyukcasinos.com
 *.novi-casino-u-hrvatskoj-com.pages.dev
 *.novi-online-casino-hrvatska-com.pages.dev
@@ -672299,6 +672307,7 @@
 *.pokerdom523.fun
 *.pokerdom6.com
 *.pokerdom638.best
+*.pokerdom686.fun
 *.pokerdom7.bond
 *.pokerdom7.site
 *.pokerdom77.kz
@@ -672308,10 +672317,16 @@
 *.pokerdom78.kz
 *.pokerdom786.casino
 *.pokerdom8.bond
+*.pokerdom862.fun
+*.pokerdom864.fun
 *.pokerdom888.site
+*.pokerdom893.fun
 *.pokerdom9.best
 *.pokerdom9.bond
 *.pokerdom913.click
+*.pokerdom913.fun
+*.pokerdom986.fun
+*.pokerdom990.fun
 *.pokerdom99rtp.online
 *.pokerdoma-14.com
 *.pokerdoma-gold.beauty
@@ -687870,6 +687885,7 @@
 *.promocodemelbet.com
 *.promocodemostbet.com
 *.promocodeph.win
+*.promocoderainbet.com
 *.promocodes-vavada.com
 *.promocodevavada.org
 *.promocodevavada.top
@@ -862558,6 +862574,7 @@
 *.top10casinobest.ru
 *.top10casinobr.com
 *.top10casinochoices.co.uk
+*.top10casinocom.com
 *.top10casinoempt.com
 *.top10casinoempt.org
 *.top10casinoenligne.be
@@ -923975,6 +923992,7 @@
 *.whiskywinscasino.com
 *.whitby.eu.com
 *.white-hart-casino.co.uk
+*.white-hart-casino.org.uk
 *.white-label-casino-platform.com
 *.white-label-casino.net
 *.white-label-casinos.com

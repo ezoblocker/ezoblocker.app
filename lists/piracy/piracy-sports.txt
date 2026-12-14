@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 659 | Updated: 2026-12-13
+# Domains: 665 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -46,6 +46,7 @@ browse.tonton.com.my
 *.buffstreams.support
 *.buffstreams24.org
 *.buffstreamsapp.com
+*.buffstreamstv.watch
 *.buffstreamz.fun
 business.sky.at
 *.cakhia-10-link.art
@@ -78,6 +79,7 @@ cepi.cb.ce.gov.br
 cityofsurrey.perfectmind.com
 clare.gaa.ie
 *.crack-streams.st
+*.crack-streams.vip
 *.crackstreammma.xyz
 *.crackstreams.ch
 *.crackstreams.foo
@@ -371,6 +373,7 @@ pirlotv-futbol-en-vivo-directo.apps112.com
 *.pirlotvonoine.site
 *.pirlotvplay.online
 *.pirlotvv.org
+*.pirlotvweb.online
 *.premierleague.com
 *.promethstreams.cc
 *.quicksportstv.com
@@ -379,6 +382,7 @@ pirlotv-futbol-en-vivo-directo.apps112.com
 *.rojadirecta.cloud
 *.rojadirecta.com.co
 *.rojadirecta.here
+*.rojadirecta.name
 *.rojadirecta90.org
 *.rojadirectaatv.hair
 *.rojadirectaenhd.run
@@ -408,6 +412,7 @@ pirlotv-futbol-en-vivo-directo.apps112.com
 *.rojadirectatv.asia
 *.rojadirectatv.ceo
 *.rojadirectatv.city
+*.rojadirectatv.direct
 *.rojadirectatv.skin
 *.rojadirectatv.tools
 *.rojadirectatv.win
@@ -496,6 +501,7 @@ start.sportdigital.de
 *.streameastapp.foo
 *.streameastbost.top
 *.streameastfire.co
+*.streameasthd.watch
 *.streameasti.site
 *.streameastis.cfd
 *.streameastis.live
@@ -549,6 +555,7 @@ t.matec.kr
 *.tarjetarojadirecta.me
 *.tarjetarojadirectatv.me
 *.tarjetarojaenvivo.online
+*.tarjetarojalive.com
 *.tarjetarojaonline.info
 *.tarjetarojaonline.pro
 *.tarjetarojaonlineinfo.site
@@ -568,7 +575,6 @@ t.matec.kr
 tipperary.gaa.ie
 *.today-yalla-shoot.com
 *.totalsport.fans
-*.totalsportek.center
 *.totalsportek.org.im
 *.totalsportek1.is
 *.totalsportek1.li

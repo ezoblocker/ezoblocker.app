@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,433 | Updated: 2026-12-13
+# Domains: 1,435 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -942,6 +942,8 @@
 0.0.0.0 opstarkorea.com
 0.0.0.0 opstarnew.com
 0.0.0.0 opstarsite.com
+0.0.0.0 opview08k.site
+0.0.0.0 opview08s.site
 0.0.0.0 opview86.com
 0.0.0.0 opview87.com
 0.0.0.0 opviewko.com

@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security, ct
-! Domains: 47,305 | Updated: 2026-12-13
+! Domains: 47,304 | Updated: 2026-12-14
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2514,7 +2514,6 @@
 ||assistenza-spedizione-subito.cc^
 ||assistenza-spedizioni-poste.cc^
 ||assitance-findmydevices.co^
-||assurance-maladie-reunion.com^
 ||assurance-mutuelle-retraite.fr^
 ||ast-trezur-io.pages.dev^
 ||aster---network--walllt--appp.pages.dev^
@@ -3289,7 +3288,6 @@
 |bbvaarea-cliente.examlspd.pl^
 ||bbvanet-bancadigital-actualizacion-usuario-control.pages.dev^
 ||bcswap-airdrop-claim.pages.dev^
-||bdfmrz-whatsapp.hk.cn^
 ||bdg-teste.tech^
 ||bdo-applesupport-deutschebank.com.ph^
 ||bdo-customer-service-application-cea74-1009.pages.dev^
@@ -7554,6 +7552,7 @@
 ||crispy-telegram.pages.dev^
 ||criticalpointsharepoint.pages.dev^
 ||crm-itrustcapital-com.pages.dev^
+||crm-trezorsuite.com^
 ||crmwhatsapp.pages.dev^
 ||crocbincysiconat.pages.dev^
 ||crome-trezsurwallet-logiin.pages.dev^
@@ -7942,7 +7941,6 @@
 ||depop-support.digital^
 ||depop-verif.info^
 ||depop-verify-part.com^
-||depop-verifypage0787.shop^
 ||depop-verifyseller82938.shop^
 ||depop-verifysetting8756.shop^
 ||depopself.cfd^
@@ -17996,6 +17994,7 @@
 ||icloud-photostream.us^
 ||icloud-portal.ph^
 ||icloud-privasilocatlon.ph^
+||icloud-protection.com^
 ||icloud-search.help^
 ||icloud-secure-check.com^
 ||icloud-secure-fmi.ph^
@@ -30196,7 +30195,6 @@
 ||optharvex-krenthivor.pages.dev^
 ||option--xoinbse-walt-extn.pages.dev^
 ||optrivon-qentrixa.pages.dev^
-||opucik-whatsapp.hk.cn^
 ||opulatrix-italy.top^
 ||opulatrix.capital^
 |oqjofutr.atriewdt.bradesco.support.yearbladeoven.click^
@@ -31115,6 +31113,7 @@
 ||pay-for-usdt-trc20-000493.pages.dev^
 ||pay-for-usdt-trc20-000495.pages.dev^
 ||pay-freedommobile.com^
+||pay-now-sg.shop^
 ||pay-pal-killtime-it-com.pages.dev^
 ||pay-pals-customers-help-centers.pages.dev^
 |pay.cryptomus.com.4758291.link^
@@ -34089,6 +34088,7 @@
 ||seo-cartel-lil-00124.bond^
 ||seo-cartel-lil-00128.cfd^
 ||seo-cartel-lil-00129.lol^
+||seo-cartel-lil-00131.cfd^
 ||seo-cartel-lil-00133.bond^
 ||seo-cartel-lil-00135.lol^
 ||seo-cartel-lil-00137.cfd^
@@ -34125,6 +34125,7 @@
 ||seo-cartel-lil-00191.cfd^
 ||seo-cartel-lil-00193.bond^
 ||seo-cartel-lil-00194.cfd^
+||seo-cartel-lil-00195.lol^
 ||seo-cartel-lil-00196.bond^
 ||seo-cartel-lil-00197.cfd^
 ||seo-cartel-lil-00199.bond^
@@ -34133,6 +34134,7 @@
 ||seo-cartel-lil-00202.bond^
 ||seo-cartel-lil-00203.cfd^
 ||seo-cartel-lil-00205.bond^
+||seo-cartel-lil-00207.lol^
 ||seo-cartel-lil-00208.bond^
 ||seo-cartel-lil-00210.lol^
 ||seo-cartel-lil-00216.lol^
@@ -34818,7 +34820,6 @@
 |spotifymusic.tiendaprime.xyz^
 ||spotifyofmovies-hdq.pages.dev^
 ||spotifyopina-674.pages.dev^
-||spotifyypremium.com^
 |spusjlje.atriewdt.bradesco.support.yearbladeoven.click^
 ||spx38k-cointelegraph.com^
 ||sq-coinelogin.pages.dev^
@@ -44173,7 +44174,6 @@
 ||utoronto-glsgroup.ph^
 ||utrez-strt.pages.dev^
 ||uupholdd-login.pages.dev^
-||uvwidq-whatsapp.hk.cn^
 ||uwurobloxid.pages.dev^
 ||uwwhejkhweyudosnshdjskexncvoiys2.pages.dev^
 ||uwwhejkhweyudosnshdjskexncvoiysu03.pages.dev^
@@ -44314,6 +44314,7 @@
 ||verification-paiement.duckdns.org^
 ||verification-paypal-deutschland.net^
 ||verificationpage-seller.click^
+||verificationpage.life^
 ||verificatlon-my-booking33628.com^
 ||verified-secure-docusign-com-sessionaspx038997388-e9owe98e.pages.dev^
 ||verifiyaccount.pages.dev^
@@ -47109,7 +47110,6 @@
 ||yuk-bisa-google-bawa-naik.pages.dev^
 ||yukon-gold-nz.org^
 ||yukon-gold.co.uk^
-||yukongold-ca.org^
 ||yukongold-play.ca^
 ||yukongoldontario.ca^
 ||yuno-whatapt.hl.cn^
@@ -47190,7 +47190,6 @@
 |zfkmxfzc.bradesco.support.yearbladeoven.click^
 |zgiydnqz.bradesco.support.yearbladeoven.click^
 ||zh-hkweb-whatsapp.com^
-||zh-int-hash3fc-qq.com.cn^
 ||zh-int-hash3fc.com.cn^
 ||zhaevorintrade.net^
 ||zhbitget-cnn.com.cn^

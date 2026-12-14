@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 963,913 | Updated: 2026-12-13
+# Domains: 963,931 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -117235,7 +117235,6 @@
 0.0.0.0 betasus636.com
 0.0.0.0 betasus638.com
 0.0.0.0 betasus646.com
-0.0.0.0 betasus735.com
 0.0.0.0 betasusa-giris.icu
 0.0.0.0 betasusadres.com
 0.0.0.0 betasusbahis.com
@@ -154578,6 +154577,10 @@
 0.0.0.0 bitstarz1.nl
 0.0.0.0 bitstarz58.de
 0.0.0.0 bitstarz58.one
+0.0.0.0 bitstarz659.fun
+0.0.0.0 bitstarz872.fun
+0.0.0.0 bitstarz923.fun
+0.0.0.0 bitstarz954.fun
 0.0.0.0 bitstarzapp-my-ae7c781d.pages.dev
 0.0.0.0 bitstarzat-at-abc91290.pages.dev
 0.0.0.0 bitstarzat.at
@@ -423607,6 +423610,7 @@
 0.0.0.0 jackpotraiderbet.uk
 0.0.0.0 jackpotraidercasino-casino-gb.pages.dev
 0.0.0.0 jackpotraidercasino-gb.co.uk
+0.0.0.0 jackpotraidercasino-online.co.uk
 0.0.0.0 jackpotraidercasino-org-uk.pages.dev
 0.0.0.0 jackpotraidercasino-org.pages.dev
 0.0.0.0 jackpotraidercasino-uk-4311.pages.dev
@@ -453973,6 +453977,8 @@
 0.0.0.0 kamipokernew.pages.dev
 0.0.0.0 kamipokernow.pages.dev
 0.0.0.0 kamipokerpriaidaman.pages.dev
+0.0.0.0 kamipokerspace.biz
+0.0.0.0 kamipokerspace.vip
 0.0.0.0 kamipokerwin.xyz
 0.0.0.0 kamis-lotmu3.world
 0.0.0.0 kamislot-resmi-jackpot.pages.dev
@@ -472678,6 +472684,7 @@
 0.0.0.0 kongcasino.com.gr
 0.0.0.0 kongcasino.com.pl
 0.0.0.0 kongcasino.cz
+0.0.0.0 kongcasino.de
 0.0.0.0 kongcasino.es
 0.0.0.0 kongcasino.fi
 0.0.0.0 kongcasino.gr.com
@@ -602763,6 +602770,7 @@
 0.0.0.0 noverifycasino-monster.pages.dev
 0.0.0.0 noverifycasino-nz.com
 0.0.0.0 noverifycasino-top.pages.dev
+0.0.0.0 noverifycasino.monster
 0.0.0.0 noverifyukcasinos.com
 0.0.0.0 novi-casino-u-hrvatskoj-com.pages.dev
 0.0.0.0 novi-online-casino-hrvatska-com.pages.dev
@@ -672299,6 +672307,7 @@
 0.0.0.0 pokerdom523.fun
 0.0.0.0 pokerdom6.com
 0.0.0.0 pokerdom638.best
+0.0.0.0 pokerdom686.fun
 0.0.0.0 pokerdom7.bond
 0.0.0.0 pokerdom7.site
 0.0.0.0 pokerdom77.kz
@@ -672308,10 +672317,16 @@
 0.0.0.0 pokerdom78.kz
 0.0.0.0 pokerdom786.casino
 0.0.0.0 pokerdom8.bond
+0.0.0.0 pokerdom862.fun
+0.0.0.0 pokerdom864.fun
 0.0.0.0 pokerdom888.site
+0.0.0.0 pokerdom893.fun
 0.0.0.0 pokerdom9.best
 0.0.0.0 pokerdom9.bond
 0.0.0.0 pokerdom913.click
+0.0.0.0 pokerdom913.fun
+0.0.0.0 pokerdom986.fun
+0.0.0.0 pokerdom990.fun
 0.0.0.0 pokerdom99rtp.online
 0.0.0.0 pokerdoma-14.com
 0.0.0.0 pokerdoma-gold.beauty
@@ -687870,6 +687885,7 @@
 0.0.0.0 promocodemelbet.com
 0.0.0.0 promocodemostbet.com
 0.0.0.0 promocodeph.win
+0.0.0.0 promocoderainbet.com
 0.0.0.0 promocodes-vavada.com
 0.0.0.0 promocodevavada.org
 0.0.0.0 promocodevavada.top
@@ -862558,6 +862574,7 @@
 0.0.0.0 top10casinobest.ru
 0.0.0.0 top10casinobr.com
 0.0.0.0 top10casinochoices.co.uk
+0.0.0.0 top10casinocom.com
 0.0.0.0 top10casinoempt.com
 0.0.0.0 top10casinoempt.org
 0.0.0.0 top10casinoenligne.be
@@ -923975,6 +923992,7 @@
 0.0.0.0 whiskywinscasino.com
 0.0.0.0 whitby.eu.com
 0.0.0.0 white-hart-casino.co.uk
+0.0.0.0 white-hart-casino.org.uk
 0.0.0.0 white-label-casino-platform.com
 0.0.0.0 white-label-casino.net
 0.0.0.0 white-label-casinos.com

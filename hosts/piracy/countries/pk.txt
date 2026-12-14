@@ -1,11 +1,12 @@
 # Title: EZOBLOCKER Piracy, PK (pk)
-# Domains: 31 | Updated: 2026-12-13
+# Domains: 32 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/pk.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 0.0.0.0 9xmovies.here
 0.0.0.0 9xmovies.watch
+0.0.0.0 crack-streams.vip
 0.0.0.0 cricstream.mom
 0.0.0.0 dnsrepo.noc.org
 0.0.0.0 filmywap.poker
