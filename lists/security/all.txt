@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 47,315 | Updated: 2026-12-14
+# Domains: 47,314 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -591,6 +591,7 @@ acceso.bankinter-es.cc
 *.account-independent-reserve-web.pages.dev
 *.account-independentreseve.pages.dev
 *.account-lcloud.com
+*.account-login-google.com
 *.account-login-robin-hood.pages.dev
 *.account-login-trezrwallet.pages.dev
 *.account-ndaxx-io.pages.dev
@@ -9270,7 +9271,6 @@ downlaod-qwckbooksviewr.empovwer.com
 *.dox-legreli-ve-wallet.pages.dev
 *.doxc-ledgerlog.pages.dev
 *.doxs-uphold-wallet.pages.dev
-*.dpluxb-whatsapp.hk.cn
 *.dpm-google.pages.dev
 *.dr-marten-poc.pages.dev
 *.dragoncity888.live
@@ -13750,7 +13750,6 @@ fuckicloudpasswords.realtvop.top
 *.future-ai-cloud-insight.pages.dev
 *.future-banking-system-solution.pages.dev
 *.fwlink-msonline-docusign-secure.workers.dev
-*.fwrbin-whatsapp.hk.cn
 *.fws-whatsapp.com.cn
 fxkcdtco.bradesco.support.yearbladeoven.click
 fxmtwhjw.gwruhqdx.bradesco.support.yearbladeoven.click
@@ -20028,7 +20027,6 @@ jiraevxp.bradesco.support.yearbladeoven.click
 *.jkb-whatsapp.com.cn
 *.jkhfgdfsdfdhgjfhkgjkfhjg.pages.dev
 *.jkloiuytresw2qaq1234rft5678uhgfdszxcvbnhgfdsasdfghjnmkiuyg.pages.dev
-*.jkpxdf-whatsapp.hk.cn
 *.jljl3cashph.com
 *.jls-whats-app.com.cn
 jlypfain.bradesco.support.yearbladeoven.click
@@ -27180,6 +27178,7 @@ mcxzqmzs.bradesco.support.yearbladeoven.click
 *.mervuni-mpt-qorvani-r3d8ka46.pages.dev
 *.mervuni-mpt-qorvaza-k1d9fa75.pages.dev
 *.mervzuni-mpt-qorvavo-r7x3ka62.pages.dev
+*.mes-operations-credit-mutuel.com
 *.messenger-connect-check-auth-authorize-confirm-validate.ph
 *.messenger-update-verification-pass.ph
 *.messenger-verification-alert-login.ph
@@ -28873,7 +28872,6 @@ netflix.verificar-datos-factura.com
 *.netflixcassino-com-123285.pages.dev
 *.netflixclone-8dq.pages.dev
 *.netflixclone.pages.dev
-*.netflixcore.com
 netflixcosta.movinet.top
 netflixcredit.sweepstakealert.info
 *.netflixe-helpline-tollfree.pages.dev
@@ -32514,6 +32512,7 @@ qantas-stgus-etr.pelesys.com
 *.qelvani-mpt-farzumo-c6x4me92.pages.dev
 *.qelvani-mpt-zelquro-a7d1ka82.pages.dev
 *.qelvani-mpt-zurqaro-h8x5ka73.pages.dev
+*.qelvantix-vex-it.click
 *.qelvantix-vex-it.online
 *.qelvar-core.pages.dev
 *.qemlani-kxt-farvori-a9x6dk32.pages.dev

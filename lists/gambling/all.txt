@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling
-# Domains: 966,200 | Updated: 2026-12-14
+# Domains: 966,201 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -874489,6 +874489,7 @@ tickets.cricket.co.za
 *.trjetbahis.net
 *.trjojobet.com
 *.trjojobetgiris.com
+*.trjojobetguncel.com
 *.trjokerbet.com
 *.trkalebet.com
 *.trkavbet.info
