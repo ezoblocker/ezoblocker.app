@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers
-# Domains: 780 | Updated: 2026-12-14
+# Domains: 781 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/trackers/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -447,6 +447,7 @@
 0.0.0.0 savvytrack.nl
 0.0.0.0 sc.omtrdc.net
 0.0.0.0 screentr.com
+0.0.0.0 script2.mfilterit.org
 0.0.0.0 scripts.affiliatefuture.com
 0.0.0.0 sdk.kairosfire.com
 0.0.0.0 sdkconfig.thinkingltv.com

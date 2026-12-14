@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult, Vietnam (vn)
-! Domains: 185 | Updated: 2026-12-14
+! Domains: 192 | Updated: 2026-12-14
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/vn.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -29,6 +29,7 @@
 ||cliphotviet.pics^
 ||cliphotvn.net^
 ||cliphotvn.uk^
+||cliphotvn69.net^
 ||cliphotvnn.fun^
 ||cliphotvnz.beauty^
 ||cliphotvnz.cyou^
@@ -50,6 +51,7 @@
 ||gaicavetv.com^
 ||gunshop.vn^
 ||hangngon.blog^
+||haysex.wtf^
 ||heo3x.pro^
 ||hihisex.tv^
 ||htvc.com.vn^
@@ -75,6 +77,7 @@
 ||mupvn.co.uk^
 ||nam18.vn^
 ||nuhoangkhoaicam.vn^
+||phaixemsex1.online^
 ||phe69.forum^
 ||phe69.guru^
 ||phe69.link^
@@ -93,14 +96,17 @@
 ||phimsexhaylu.com^
 ||phimsexhaynon.com^
 ||phimsexhayvip99.com^
+||phimsexhayx.blog^
 ||phimsexhayx.lol^
 ||phimsexhayxinh.com^
 ||phimsexhayxxvl.com^
 ||phimsexhayz.app^
 ||phimsexhayz.net^
 ||phimsexkhongche.co.uk^
+||phimsexme.com^
 ||phimsexmy.click^
 ||phimsextapthe.net^
+||phimsexviet128.com^
 ||phimsexvietbj.com^
 ||phimsexvietnhat.com^
 ||phimsexvietsubx.blog^
@@ -157,6 +163,7 @@
 ||shoptinhai.org^
 ||shoptraitim.com^
 ||shopvochong24h.com^
+||sieusex.net^
 ||sieuthinguoilon.com^
 ||smstore.vn^
 ||snapshop.vn^

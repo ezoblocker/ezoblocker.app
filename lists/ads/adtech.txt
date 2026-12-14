@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, adtech
-# Domains: 320 | Updated: 2026-12-14
+# Domains: 322 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/ads/adtech.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -118,6 +118,7 @@
 *.cdn.liftoffintl-creatives.io
 *.cdn.madisondsp.com
 *.cdn.om-meta.com
+*.cdn.panxo-sys.com
 *.cdn.r-adimg.com
 *.cdn.rmcbfmadtech.com
 *.cdn.rvty.net
@@ -294,6 +295,7 @@
 *.thedigitaleffect.com
 *.tmbid.com
 *.tmsrv.net
+*.tmvidsrv.com
 *.tpadx.com
 *.tqe36.flx10.com
 *.tr.monetrix.me

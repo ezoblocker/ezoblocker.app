@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,550 | Updated: 2026-12-14
+# Domains: 1,549 | Updated: 2026-12-14
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -310,7 +310,6 @@
 0.0.0.0 dizipal2330.com
 0.0.0.0 dizipaliptv.com.tr
 0.0.0.0 dizipalorj1.run
-0.0.0.0 dizipalorjinal30.com
 0.0.0.0 dizipalsov.com
 0.0.0.0 diziyou.info
 0.0.0.0 diziyou.one
@@ -540,6 +539,7 @@
 0.0.0.0 guardaserie.foo
 0.0.0.0 guardoseries.autos
 0.0.0.0 guest.ovgorskiy.ru
+0.0.0.0 guncel-adresleriniz-tek.com
 0.0.0.0 gwy.contdocagi.blog
 0.0.0.0 hanime-v4.pages.dev
 0.0.0.0 happymod.to
@@ -1198,7 +1198,6 @@
 0.0.0.0 shinden.eu
 0.0.0.0 shinden.pl
 0.0.0.0 show.sky.ch
-0.0.0.0 showboxmovie.pages.dev
 0.0.0.0 sia.aracati.ce.gov.br
 0.0.0.0 siamsport.co.th
 0.0.0.0 siat.maceio.al.gov.br
