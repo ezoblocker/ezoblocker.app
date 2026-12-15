@@ -1,18 +1,16 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,565 | Updated: 2026-12-15
+# Domains: 1,556 | Updated: 2026-12-15
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 *.0gomovies.one
 0jb7na1ub3-amphtml.sear.lu
-*.10123movies.com
 *.123moviehb.com
 *.123moviehub.net
 *.123movieputlockers.com
 *.123moviesflix.me
 *.123moviesto.cv
-*.123moviesurls.com
 *.123putlockers.me
 *.1337x.com.im
 *.1kuttymovies.pro
@@ -308,11 +306,8 @@ directory.acci.gr
 *.diziizle2.icu
 *.dizilab.cc
 *.dizilab.to
-*.dizipal156hd.com
-*.dizipal1833.com
 *.dizipal2330.com
 *.dizipaliptv.com.tr
-*.dizipalorj1.run
 *.dizipalsov.com
 *.diziyou.info
 *.diziyou.one
@@ -814,7 +809,6 @@ llsflwjo.riverpeak.lat
 lordfilm-hd.mirfilm.net
 *.lordfilm-ru0.cc
 *.lordfilm.fi
-*.lordfilm26-kino45.lat
 *.lordfilms.pub
 *.lordfilms.pw
 *.luffyindex.pages.dev
@@ -901,8 +895,6 @@ mooreok.govbuilt.com
 muave.hanoifc.com.vn
 *.muayded789.com
 *.multicanaisbr.com
-*.multicanaishd.company
-*.multicanaishd.directory
 *.multicanaishdtv.com.br
 museum.slavgorod.ru
 mxhomy556.nettoyagereunion.re
@@ -1450,7 +1442,6 @@ vendas.falenet.com.br
 video.fanstream.jp
 video.mediaio.net
 video.tunefab.jp
-*.videos123movies.com
 viet.jajag.me
 *.vipbox1.com
 *.vipbox2.com

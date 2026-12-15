@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, Türkiye (tr)
-! Domains: 124 | Updated: 2026-12-15
+! Domains: 121 | Updated: 2026-12-15
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/countries/tr.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -23,11 +23,8 @@
 ||diziizle.click^
 ||dizilab.cc^
 ||dizilab.to^
-||dizipal156hd.com^
-||dizipal1833.com^
 ||dizipal2330.com^
 ||dizipaliptv.com.tr^
-||dizipalorj1.run^
 ||dizipalsov.com^
 ||diziyou.info^
 ||diziyou.one^
