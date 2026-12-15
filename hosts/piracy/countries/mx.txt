@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Mexico (mx)
-# Domains: 93 | Updated: 2026-12-14
+# Domains: 94 | Updated: 2026-12-15
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/mx.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -11,6 +11,7 @@
 0.0.0.0 futbolibre.club
 0.0.0.0 futbollibreenvivo.net
 0.0.0.0 futbollibrefullhd.org
+0.0.0.0 futbollibresya.pe
 0.0.0.0 futbollibretvplus.com
 0.0.0.0 gnula.asia
 0.0.0.0 gnula.autos

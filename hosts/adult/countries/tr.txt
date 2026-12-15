@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Türkiye (tr)
-# Domains: 896 | Updated: 2026-12-14
+# Domains: 897 | Updated: 2026-12-15
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -455,6 +455,7 @@
 0.0.0.0 istanbulrealescort.com
 0.0.0.0 istanbulseksshop.com
 0.0.0.0 isvicresohbet.gen.tr
+0.0.0.0 italyanfilmler10.cc
 0.0.0.0 itspron.quest
 0.0.0.0 izleotub.sbs
 0.0.0.0 izmirescort.info

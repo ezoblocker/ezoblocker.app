@@ -1,10 +1,11 @@
 ! Title: EZOBLOCKER Adult, Sweden (se)
-! Domains: 32 | Updated: 2026-12-14
+! Domains: 34 | Updated: 2026-12-15
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/se.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 ! App: https://ezoblocker.app
 |06cdz.daitadso.blog^
+|6sc5gqg.ilalatba.blog^
 ||afroditebutiken.se^
 |agec6n43redns.nenetorir.blog^
 ||amorina.se^
@@ -15,6 +16,7 @@
 ||chambersoflove.se^
 |da0qw.parahimi.blog^
 ||desirel.se^
+|ejeqtvg5.zasitive.blog^
 ||erotikbutiken.se^
 ||erotikguiden.nu^
 |h6vg30bo.eratdipu.blog^

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 665 | Updated: 2026-12-14
+# Domains: 676 | Updated: 2026-12-15
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -101,6 +101,7 @@
 0.0.0.0 crazykoora.online
 0.0.0.0 cricfree.beer
 0.0.0.0 crichd.lol
+0.0.0.0 crichd.sbs
 0.0.0.0 cricketworld.com
 0.0.0.0 cricstream.mom
 0.0.0.0 crictime.com
@@ -140,11 +141,13 @@
 0.0.0.0 footybite.dev
 0.0.0.0 footybite.football
 0.0.0.0 footybite.forum
+0.0.0.0 footybite.gd
 0.0.0.0 footybite.gold
 0.0.0.0 footybite.im
 0.0.0.0 footybite.live
 0.0.0.0 footybite.skin
 0.0.0.0 footybite.soccer
+0.0.0.0 footybite.support
 0.0.0.0 footybite.to
 0.0.0.0 footybite.vg
 0.0.0.0 footybite1.li
@@ -173,6 +176,7 @@
 0.0.0.0 futbollibreenvivo.net
 0.0.0.0 futbollibrefullhd.org
 0.0.0.0 futbollibreplay.org
+0.0.0.0 futbollibresya.pe
 0.0.0.0 futbollibretvgol.org
 0.0.0.0 futbollibretvhd.co
 0.0.0.0 futbollibretvplus.com
@@ -291,6 +295,7 @@
 0.0.0.0 livehdkooratv.live
 0.0.0.0 livekoora.com
 0.0.0.0 livekoora.today
+0.0.0.0 livekooray.com
 0.0.0.0 livescore.co.kr
 0.0.0.0 livescore.in
 0.0.0.0 livesport.com
@@ -320,6 +325,8 @@
 0.0.0.0 mlbbite.plus
 0.0.0.0 muave.hanoifc.com.vn
 0.0.0.0 muayded789.com
+0.0.0.0 multicanaishd.company
+0.0.0.0 multicanaishd.directory
 0.0.0.0 multicanaishdtv.com.br
 0.0.0.0 mysportsurge.fit
 0.0.0.0 mystreameast.fun
@@ -402,6 +409,7 @@
 0.0.0.0 rojadirectaone.org
 0.0.0.0 rojadirectaonline.cc
 0.0.0.0 rojadirectaonline.me
+0.0.0.0 rojadirectapy.online
 0.0.0.0 rojadirectarv.club
 0.0.0.0 rojadirectas.business
 0.0.0.0 rojadirectas.cc
@@ -656,8 +664,11 @@
 0.0.0.0 xoilacxxm.cc
 0.0.0.0 xoilaczcd.tv
 0.0.0.0 yalla-live.gg
+0.0.0.0 yalla-server.site
+0.0.0.0 yalla.host
 0.0.0.0 yalla1shoot.club
 0.0.0.0 yalla365.co
+0.0.0.0 yalla7.site
 0.0.0.0 yallah-shooot.top
 0.0.0.0 yallakora.cam
 0.0.0.0 yallakora.com

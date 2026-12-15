@@ -1,10 +1,11 @@
 # Title: EZOBLOCKER Piracy, Spain (es)
-# Domains: 61 | Updated: 2026-12-14
+# Domains: 65 | Updated: 2026-12-15
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/es.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 *.acestreamid.com
+*.agnula.lat
 *.animeflv.ba
 *.animeflv.gr
 *.animeflv.or.at
@@ -32,6 +33,7 @@
 *.gnula.living
 *.gnula.skin
 *.gnulahd.best
+*.gnulahd.live
 *.grantorrent.foo
 *.grantorrent.fyi
 *.hdfull.company
@@ -44,6 +46,7 @@
 *.pelisplus.garden
 *.pelisplus.living
 *.pelisplus.one
+*.pelisplus10.lat
 *.pelisplus4k.online
 *.pelispluses.cam
 *.pelisplush.net
@@ -64,4 +67,5 @@
 *.repelisplus.company
 *.repeliss.live
 *.repelistv.cam
+*.rojadirectapy.online
 siat.maceio.al.gov.br
