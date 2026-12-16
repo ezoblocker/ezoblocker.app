@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Türkiye (tr)
-# Domains: 898 | Updated: 2026-12-16
+# Domains: 899 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -814,6 +814,7 @@
 0.0.0.0 turkifsatube37.xyz
 0.0.0.0 turkifsatube41.xyz
 0.0.0.0 turkifsatube42.xyz
+0.0.0.0 turkifsatube44.xyz
 0.0.0.0 turkifsazone.sbs
 0.0.0.0 turkisherotica.com
 0.0.0.0 turkopurnasakin-14.online

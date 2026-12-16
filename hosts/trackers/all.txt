@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers
-# Domains: 781 | Updated: 2026-12-16
+# Domains: 783 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/trackers/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -168,6 +168,7 @@
 0.0.0.0 cname.trackgo.io
 0.0.0.0 cname.truemetrics.eu
 0.0.0.0 cnci.tech
+0.0.0.0 co.piqo.app
 0.0.0.0 collect-eu-fy2014.myhomescreen.tv
 0.0.0.0 collect-us-fy2014.myhomescreen.tv
 0.0.0.0 collect.saas.castbox.fm
@@ -322,6 +323,7 @@
 0.0.0.0 out.seline.com
 0.0.0.0 p.factual.com
 0.0.0.0 package.leadjourney.io
+0.0.0.0 pdw-adf.userreport.com
 0.0.0.0 perpys-stats.exe.xyz
 0.0.0.0 personalization-prod.smartcasttv.com
 0.0.0.0 phgeulerian.t2omedia.com

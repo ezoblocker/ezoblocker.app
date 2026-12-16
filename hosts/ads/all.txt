@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 583 | Updated: 2026-12-16
+# Domains: 585 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -257,6 +257,8 @@
 0.0.0.0 doubleclick.net
 0.0.0.0 dsp.brainx.tech
 0.0.0.0 dsp.rcoreads.com
+0.0.0.0 e164130.playdigo.live
+0.0.0.0 e238249.playdigo.live
 0.0.0.0 east-api.harion-ma.com
 0.0.0.0 east-backend.mycodemedia.com
 0.0.0.0 east-node.verben.com

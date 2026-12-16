@@ -1,10 +1,9 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,585 | Updated: 2026-12-16
+# Domains: 1,582 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
-0.0.0.0 0123movies9.lol
 0.0.0.0 0gomovies.one
 0.0.0.0 0jb7na1ub3-amphtml.sear.lu
 0.0.0.0 123moviehb.com
@@ -313,9 +312,7 @@
 0.0.0.0 diziizle2.icu
 0.0.0.0 dizilab.cc
 0.0.0.0 dizilab.to
-0.0.0.0 dizipal2330.com
 0.0.0.0 dizipaliptv.com.tr
-0.0.0.0 dizipalsov.com
 0.0.0.0 diziyou.info
 0.0.0.0 diziyou.one
 0.0.0.0 diziyou.vip

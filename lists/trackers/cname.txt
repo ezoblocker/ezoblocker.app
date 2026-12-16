@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers, cname
-# Domains: 195 | Updated: 2026-12-16
+# Domains: 196 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/trackers/cname.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -52,6 +52,7 @@
 *.cname.trackgo.io
 *.cname.truemetrics.eu
 *.cnci.tech
+*.co.piqo.app
 *.compooonents.com
 *.connect.bonicbd.com
 *.corewell-health-domain.oursprivacy.com

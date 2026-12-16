@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult
-! Domains: 3,101 | Updated: 2026-12-16
+! Domains: 3,102 | Updated: 2026-12-16
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1887,7 +1887,6 @@
 ||phimnong.net^
 ||phimsexaz.net^
 ||phimsexdep.org^
-||phimsexhay.club^
 ||phimsexhay.us^
 ||phimsexhay789.com^
 ||phimsexhaybj.com^
@@ -1908,6 +1907,7 @@
 ||phimsexmy.click^
 ||phimsexngon.pro^
 ||phimsextapthe.net^
+||phimsexthu.com^
 ||phimsexviet128.com^
 ||phimsexvietbj.com^
 ||phimsexvietnhat.com^
@@ -2783,6 +2783,7 @@
 ||turkifsatube37.xyz^
 ||turkifsatube41.xyz^
 ||turkifsatube42.xyz^
+||turkifsatube44.xyz^
 ||turkifsazone.sbs^
 ||turkisherotica.com^
 ||turkopurnasakin-14.online^

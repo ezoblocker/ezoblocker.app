@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult
-# Domains: 3,101 | Updated: 2026-12-16
+# Domains: 3,102 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1887,7 +1887,6 @@
 0.0.0.0 phimnong.net
 0.0.0.0 phimsexaz.net
 0.0.0.0 phimsexdep.org
-0.0.0.0 phimsexhay.club
 0.0.0.0 phimsexhay.us
 0.0.0.0 phimsexhay789.com
 0.0.0.0 phimsexhaybj.com
@@ -1908,6 +1907,7 @@
 0.0.0.0 phimsexmy.click
 0.0.0.0 phimsexngon.pro
 0.0.0.0 phimsextapthe.net
+0.0.0.0 phimsexthu.com
 0.0.0.0 phimsexviet128.com
 0.0.0.0 phimsexvietbj.com
 0.0.0.0 phimsexvietnhat.com
@@ -2783,6 +2783,7 @@
 0.0.0.0 turkifsatube37.xyz
 0.0.0.0 turkifsatube41.xyz
 0.0.0.0 turkifsatube42.xyz
+0.0.0.0 turkifsatube44.xyz
 0.0.0.0 turkifsazone.sbs
 0.0.0.0 turkisherotica.com
 0.0.0.0 turkopurnasakin-14.online
