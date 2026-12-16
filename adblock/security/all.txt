@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 40,775 | Updated: 2026-12-16
+! Domains: 40,790 | Updated: 2026-12-16
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -537,6 +537,7 @@
 ||accounts-coinsbase-pro.pages.dev^
 ||accounts-google-1cj.pages.dev^
 ||accounts-live-legre.pages.dev^
+||accounts-migrations-binance.com^
 ||accountt-uphuld-loggin.pages.dev^
 |accountupdate.amazon.syhbkr.ph^
 ||accunt-logiin-robonhud.pages.dev^
@@ -2773,7 +2774,6 @@
 ||bankofamerican.pages.dev^
 ||bankofamericaverification.duckdns.org^
 ||bankwesthelp.com^
-||bankwestlogin.com^
 ||bannedwhatsapp.pages.dev^
 ||banorexi-lufomira.pages.dev^
 ||banquemisr-glsgroup.com.ph^
@@ -6644,6 +6644,7 @@
 ||daftar-fstvlbrimo.pages.dev^
 ||dagupdtsubdom.pages.dev^
 ||daisyrobloxid.pages.dev^
+||damlwhatsappweb.com^
 ||damon-bucks-free-robux.pages.dev^
 ||damonbux-robux.pages.dev^
 ||damorita-lenovari.pages.dev^
@@ -13361,6 +13362,7 @@
 ||hashdefymonero.pages.dev^
 ||hashkeyexx.cc^
 ||hashpackwallet-en.pages.dev^
+||hasil-gov-my.shop^
 ||hausfrauen-sexkontakte-finden.de^
 ||havaiasan.shop^
 ||havaiasna.shop^
@@ -15906,6 +15908,7 @@
 ||ingbankdogrulama.ph^
 ||ingbankunlocked.ph^
 ||ingdirect-consultas-soporte.com^
+||ingdirect-portal-inicio.com^
 ||initialize-ledgr-en.pages.dev^
 ||initiate-trezor.pages.dev^
 ||inn-trezrsuite.pages.dev^
@@ -17269,6 +17272,7 @@
 ||jkb-whatsapp.com.cn^
 ||jkhfgdfsdfdhgjfhkgjkfhjg.pages.dev^
 ||jkloiuytresw2qaq1234rft5678uhgfdszxcvbnhgfdsasdfghjnmkiuyg.pages.dev^
+||jkpxdf-whatsapp.hk.cn^
 ||jljl3cashph.com^
 ||jls-whats-app.com.cn^
 ||jmbkfys9-teiegarm.pages.dev^
@@ -17348,6 +17352,7 @@
 ||jtexpress-cx.top^
 ||jtexpress-isq.top^
 ||jtexpress-po.top^
+||jtexpress-sge.top^
 ||jtexpress-tb.top^
 ||jtexpress-tj.top^
 ||jtexpress-xn.top^
@@ -22420,6 +22425,7 @@
 |lloyds.support-uk.online^
 ||lmnbvcxzaqwertyuijhgvfdcsmnbvbv.pages.dev^
 ||lmr-whatsapp.com.cn^
+||lmrzfh-whatsapp.hk.cn^
 ||ln-ldger-down.pages.dev^
 ||ln-ldgrcom-strt.pages.dev^
 ||lnfo-dienstleistungen-elster.site^
@@ -23161,6 +23167,7 @@
 |m-us-paypal.ozcapnrg.com^
 |m-us-paypal.tatapowertradingcompany.net^
 |m-us-paypal.womenintransit.us^
+||m-whatapp-chat.com.cn^
 ||m-worldlibertyfinancial.pages.dev^
 ||m0krqmxw-teiegarm.pages.dev^
 ||m1cros0ft.pages.dev^
@@ -23421,6 +23428,7 @@
 ||mercadon.website^
 ||mercadona-vqrnma.rest^
 ||mercadona.pages.dev^
+||mercadonacapitalai.com^
 ||merge-blockdag-network.pages.dev^
 ||merge-blockdagnetwork.pages.dev^
 ||mergeblockdag-network.pages.dev^
@@ -23432,6 +23440,7 @@
 ||mervuni-mpt-qorvani-r3d8ka46.pages.dev^
 ||mervuni-mpt-qorvaza-k1d9fa75.pages.dev^
 ||mervzuni-mpt-qorvavo-r7x3ka62.pages.dev^
+||mes-operations-credit-mutuel.com^
 ||messenger-connect-check-auth-authorize-confirm-validate.ph^
 ||messenger-update-verification-pass.ph^
 ||messenger-verification-alert-login.ph^
@@ -23996,7 +24005,6 @@
 ||meu-chat-openai.pages.dev^
 ||mewhatsapp.pages.dev^
 ||mewwalletfix.pages.dev^
-||mexcpro.store^
 ||mexil-vonor-biz-haral-tovin-nd12kt12.pages.dev^
 ||mexil-voron-biz-lenax-sadir-nd11kt12.pages.dev^
 ||mexiro-meta-quantok-business-28126.pages.dev^
@@ -24210,6 +24218,7 @@
 ||ms-sharepolnt78788787.pages.dev^
 ||mscf-avvs-onilnee.workers.dev^
 ||msg-web-whatsapp.com^
+||msg-whatapps-web.com.cn^
 ||msonilne-api-avvs.workers.dev^
 ||msonilne-avvs-api.workers.dev^
 ||mstamskwallet.pages.dev^
@@ -24844,6 +24853,7 @@
 ||netcoinslogin-io-us.pages.dev^
 ||netcouin-login.pages.dev^
 ||netcxoin-login.pages.dev^
+||netempresarial.net^
 ||netempresasatualizacao.online^
 ||netempresaspj.net^
 ||netfilx-invoice.com^
@@ -26898,6 +26908,7 @@
 ||paypaypay.shop^
 ||payppay-panel.pages.dev^
 ||paytoll-due.help^
+||pcmlwhatsappweb.com^
 ||pcrvtgy8qxywebwrnbsf.pages.dev^
 ||pdf-robinhodlogin.pages.dev^
 ||peages-trezr-suits.pages.dev^
@@ -28791,6 +28802,7 @@
 |santanderbanco.de-groene-opera.be^
 ||santanderbusinesschat.com^
 ||santanderinvest.live^
+||santanderinvest.vip^
 ||saq-coinss-web.pages.dev^
 ||sarah-restricted-deal-pact-elite.pages.dev^
 ||sarahwhatsappdate.pages.dev^
@@ -29695,6 +29707,7 @@
 ||shadowrock1111.workers.dev^
 ||shadowrocket.boats^
 ||shadowrocketbot.com^
+||shakepaytranscript.com^
 ||share-helps-ledgr.pages.dev^
 ||share-point-documents-pdf-3d1-2cflash-3d0-2ctiff-3d0-2cweb.pages.dev^
 ||share-polnt907980789775867762375448634.pages.dev^
@@ -32842,6 +32855,7 @@
 ||support-paypal.pages.dev^
 ||support-phantomwallet.pages.dev^
 ||support-rabbyy-wallet-app.pages.dev^
+||support-rnypaymentvault.com^
 ||support-robin-hood-en.pages.dev^
 ||support-robin-hood.pages.dev^
 ||support-robin-hooden.pages.dev^
@@ -33364,6 +33378,7 @@
 ||telegramxx2.pages.dev^
 |telegramzc.redirecionar.online^
 ||telegrarn.pages.dev^
+||telegrem.uk^
 ||telegrgam.pages.dev^
 ||telegroxxs.luxe^
 ||telegrrram.com^
@@ -33373,7 +33388,6 @@
 ||telenor-mne-jxsul.icu^
 ||teleproogr.click^
 ||teleproogr.club^
-||teleproogr.shop^
 ||teleproogu.click^
 ||teleproogu.club^
 ||teleproogu.help^
@@ -38881,6 +38895,7 @@
 ||was-whziuapp.com^
 ||watch-jupiter-dex.pages.dev^
 ||watch-suiwallet-extension.pages.dev^
+||waterstoraqetanksinc.com^
 ||watsap.my^
 ||watsapp-601-100xx.pages.dev^
 ||watsapp-601-104xx.pages.dev^
@@ -39434,6 +39449,7 @@
 ||web3-live-wallet.pages.dev^
 ||web3-multichainconnect-dapps-listing.pages.dev^
 ||web3-smartchainfix.pages.dev^
+||web3-support-binance.com^
 ||web3-walet-exoddus.pages.dev^
 ||web3-wallet-exodus.pages.dev^
 ||web3-wallt-exds-io.pages.dev^
@@ -40690,7 +40706,6 @@
 ||zhifeiji-bl0.pages.dev^
 ||zhifeiji-j.com.cn^
 ||zian-whatsapp.com.cn^
-||zifeiji-apps.com.cn^
 ||zimra-kemvi-biz-lento-korxo-sp21ct3.pages.dev^
 ||zimra-zarxo-biz-lento-kemvi-sp21ct3.pages.dev^
 ||zio-start.pages.dev^

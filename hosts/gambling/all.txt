@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling
-# Domains: 966,539 | Updated: 2026-12-16
+# Domains: 966,567 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -102743,10 +102743,14 @@
 0.0.0.0 bcgamecasinobd-com-9525f28b.pages.dev
 0.0.0.0 bcgamecasinobd.com
 0.0.0.0 bcgamecasinocode.com
+0.0.0.0 bcgamecasinofable.icu
+0.0.0.0 bcgamecasinofoxglade.bond
 0.0.0.0 bcgamecasinofr.shop
 0.0.0.0 bcgamecasinohub.com
 0.0.0.0 bcgamecasinoin.com
 0.0.0.0 bcgamecasinojunction.com
+0.0.0.0 bcgamecasinonectar.bond
+0.0.0.0 bcgamecasinoopalharbor.bond
 0.0.0.0 bcgamecasinopl.com
 0.0.0.0 bcgamecasinoplace.com
 0.0.0.0 bcgamecasinopoint.com
@@ -111245,7 +111249,6 @@
 0.0.0.0 bestonlinecasinojackpot.net
 0.0.0.0 bestonlinecasinolab.com
 0.0.0.0 bestonlinecasinolistcanada.com
-0.0.0.0 bestonlinecasinoluxembourg.com
 0.0.0.0 bestonlinecasinomalaysia.net
 0.0.0.0 bestonlinecasinomanitoba.com
 0.0.0.0 bestonlinecasinomi.com
@@ -127333,6 +127336,7 @@
 0.0.0.0 betmatch-de.net
 0.0.0.0 betmatch-de.pages.dev
 0.0.0.0 betmatch-deu.de
+0.0.0.0 betmatch-deutschland.com
 0.0.0.0 betmatch-es-20453.pages.dev
 0.0.0.0 betmatch-fr-33962.pages.dev
 0.0.0.0 betmatch-gr.pages.dev
@@ -130093,7 +130097,6 @@
 0.0.0.0 betonred-australia-net.pages.dev
 0.0.0.0 betonred-australia.com
 0.0.0.0 betonred-australia.net
-0.0.0.0 betonred-australia.online
 0.0.0.0 betonred-australia.org
 0.0.0.0 betonred-australiaonline-com-2e5bf998.pages.dev
 0.0.0.0 betonred-avis-fr.pages.dev
@@ -133384,7 +133387,6 @@
 0.0.0.0 betportal-casino-nl-2f5a13d7.pages.dev
 0.0.0.0 betportal-casino-uk-92e80b13.pages.dev
 0.0.0.0 betportal-casino.com
-0.0.0.0 betportal-casino.de
 0.0.0.0 betportal-casino.es
 0.0.0.0 betportal-casino.eu
 0.0.0.0 betportal-casinos.nl
@@ -133404,7 +133406,6 @@
 0.0.0.0 betportalcasino-uk-com-a6acc520.pages.dev
 0.0.0.0 betportalcasino.co.nl
 0.0.0.0 betportalcasino.de
-0.0.0.0 betportalcasino.fr
 0.0.0.0 betportalcasino.gb.net
 0.0.0.0 betportalcasino.pl
 0.0.0.0 betportalcasino.uk.com
@@ -169441,6 +169442,7 @@
 0.0.0.0 boomzbet-nl-e660be0d.pages.dev
 0.0.0.0 boomzbet.ing
 0.0.0.0 boomzbet.pages.dev
+0.0.0.0 boomzbets.co.uk
 0.0.0.0 boomzino-1.de
 0.0.0.0 boomzino-12.pages.dev
 0.0.0.0 boomzino-22.pages.dev
@@ -185646,6 +185648,7 @@
 0.0.0.0 captaincooks-casinouk.com
 0.0.0.0 captaincooks-kazino.com
 0.0.0.0 captaincookscasino-at.eu.com
+0.0.0.0 captaincookscasino-ca.com
 0.0.0.0 captaincookscasino-ca.net
 0.0.0.0 captaincookscasino-canada.com
 0.0.0.0 captaincookscasino-com-se-18675-dhu.pages.dev
@@ -234528,6 +234531,7 @@
 0.0.0.0 casinopromoaus.com
 0.0.0.0 casinopromoaus.pages.dev
 0.0.0.0 casinopromocije.com
+0.0.0.0 casinopromocijehr.com
 0.0.0.0 casinopromocode.bg
 0.0.0.0 casinopromocode.info
 0.0.0.0 casinopromocode.net
@@ -236501,6 +236505,8 @@
 0.0.0.0 casinoroyal.vin
 0.0.0.0 casinoroyal.vu
 0.0.0.0 casinoroyal123.com
+0.0.0.0 casinoroyal1542.cam
+0.0.0.0 casinoroyal2.com
 0.0.0.0 casinoroyal24.com
 0.0.0.0 casinoroyal300.pages.dev
 0.0.0.0 casinoroyal7.co
@@ -278629,6 +278635,7 @@
 0.0.0.0 cryptocasinoguides.com
 0.0.0.0 cryptocasinoguideuk.com
 0.0.0.0 cryptocasinohouse.com
+0.0.0.0 cryptocasinohr.com
 0.0.0.0 cryptocasinohub.co.com
 0.0.0.0 cryptocasinohub.eu.com
 0.0.0.0 cryptocasinohub.gr.com
@@ -278759,6 +278766,7 @@
 0.0.0.0 cryptocasinosingapore.org
 0.0.0.0 cryptocasinosite.com
 0.0.0.0 cryptocasinosites.org.uk
+0.0.0.0 cryptocasinosk.com
 0.0.0.0 cryptocasinoskorea.com
 0.0.0.0 cryptocasinoslist.io
 0.0.0.0 cryptocasinosnl.nl
@@ -354068,6 +354076,7 @@
 0.0.0.0 ganobet-adres.com
 0.0.0.0 ganobet-casino-com-264.pages.dev
 0.0.0.0 ganobet-demo.pages.dev
+0.0.0.0 ganobet-giris-yap.com
 0.0.0.0 ganobet-gunceliz.icu
 0.0.0.0 ganobet-resmi-giris.icu
 0.0.0.0 ganobet-tr.top
@@ -375692,6 +375701,7 @@
 0.0.0.0 grandpashabet.tv
 0.0.0.0 grandpashabet.vu
 0.0.0.0 grandpashabet.wine
+0.0.0.0 grandpashabet09094.com
 0.0.0.0 grandpashabet1.net
 0.0.0.0 grandpashabet1301.info
 0.0.0.0 grandpashabet2026.top
@@ -381703,6 +381713,7 @@
 0.0.0.0 h25casinoonline.org
 0.0.0.0 h25thai-slot.com
 0.0.0.0 h2bet-aposta.com
+0.0.0.0 h2bet-br-bet.com
 0.0.0.0 h2bet-br-org.pages.dev
 0.0.0.0 h2bet-m.com
 0.0.0.0 h2bet-vip.com
@@ -396149,6 +396160,7 @@
 0.0.0.0 holiganbetapp.com
 0.0.0.0 holiganbetappp.com
 0.0.0.0 holiganbetcasino-tr.click
+0.0.0.0 holiganbetcasino.ing
 0.0.0.0 holiganbetegiris.com
 0.0.0.0 holiganbetgiris.bet
 0.0.0.0 holiganbetgiris.me
@@ -420204,6 +420216,7 @@
 0.0.0.0 itcasinotrustli.xyz
 0.0.0.0 itcasinoverde-com.pages.dev
 0.0.0.0 itcasinoverde.com
+0.0.0.0 itcasinovip.com
 0.0.0.0 itcbet.net
 0.0.0.0 itcbet.online
 0.0.0.0 itcbet.org
@@ -442585,8 +442598,11 @@
 0.0.0.0 jojobet-girisadresi.co
 0.0.0.0 jojobet-girisleri.tech
 0.0.0.0 jojobet-giriss.com
+0.0.0.0 jojobet-girx.com
 0.0.0.0 jojobet-hizligir-tr.online
+0.0.0.0 jojobet-jojobet.com
 0.0.0.0 jojobet-lisansli-girisiniz-com.pages.dev
+0.0.0.0 jojobet-main.com
 0.0.0.0 jojobet-mobiles-girisleri.co
 0.0.0.0 jojobet-official.com
 0.0.0.0 jojobet-orijinal-adres.com
@@ -453505,6 +453521,7 @@
 0.0.0.0 k9wincasino.com
 0.0.0.0 k9wincasino.de
 0.0.0.0 k9wincasino.net
+0.0.0.0 k9wincasino.top
 0.0.0.0 k9wincasino.uk
 0.0.0.0 k9wincasinobet.com
 0.0.0.0 k9wincasinom.com
@@ -480028,6 +480045,7 @@
 0.0.0.0 kz-olymp-casino.top
 0.0.0.0 kz-olymp-casino.win
 0.0.0.0 kz-olymp-casino.world
+0.0.0.0 kz-olympcasino.net
 0.0.0.0 kz-pin-up-casino.pages.dev
 0.0.0.0 kz-pinco.cc
 0.0.0.0 kz-pinco.com
@@ -481575,6 +481593,7 @@
 0.0.0.0 laksana-shio-togel.pages.dev
 0.0.0.0 laksana189slot.com
 0.0.0.0 laksanaslot.com
+0.0.0.0 lakshmislots.co.in
 0.0.0.0 laksyajilid2-zorototo.pages.dev
 0.0.0.0 laku-toto-gacor.pages.dev
 0.0.0.0 laku-toto.pages.dev
@@ -608610,6 +608629,7 @@
 0.0.0.0 nvgame-bonuses.de
 0.0.0.0 nvgamescasino.com
 0.0.0.0 nviceland-casino.pages.dev
+0.0.0.0 nvidiacasino.best
 0.0.0.0 nvkasino-bet.de
 0.0.0.0 nvkasinos.com
 0.0.0.0 nvkasyno-pl-org-1240.pages.dev
@@ -609607,6 +609627,7 @@
 0.0.0.0 nzrippercasino-com.pages.dev
 0.0.0.0 nzrippercasino.com
 0.0.0.0 nzskycitycasino.com
+0.0.0.0 nzspin-casino.com
 0.0.0.0 nztopcasinos.com
 0.0.0.0 nzwildzcasino.com
 0.0.0.0 nzxtcam-elitjp.pages.dev
@@ -620631,6 +620652,7 @@
 0.0.0.0 onlinecasino-bonus-gr.pages.dev
 0.0.0.0 onlinecasino-bonus.at
 0.0.0.0 onlinecasino-bonus.gr
+0.0.0.0 onlinecasino-bonus.net
 0.0.0.0 onlinecasino-bonusbe.com
 0.0.0.0 onlinecasino-bonuscanada-ca.pages.dev
 0.0.0.0 onlinecasino-bonuscanada.ca
@@ -628404,6 +628426,7 @@
 0.0.0.0 otocasino.to
 0.0.0.0 otocasinogiris.com
 0.0.0.0 otocasinogiris.org
+0.0.0.0 otocasinogirisi.com
 0.0.0.0 otomasi-asaautomatizacion-slot-lions.pages.dev
 0.0.0.0 otonetyah-imbazeus.pages.dev
 0.0.0.0 otonombetgirisyap.com
@@ -663481,6 +663504,7 @@
 0.0.0.0 platinumplay7.ca
 0.0.0.0 platinumplay9951.com
 0.0.0.0 platinumplayaus.com
+0.0.0.0 platinumplaycasino-ca.com
 0.0.0.0 platinumplaycasino-cl.com
 0.0.0.0 platinumplaycasino-new-zealand.com
 0.0.0.0 platinumplaycasino-nz.com
@@ -761167,6 +761191,7 @@
 0.0.0.0 silveroakcasino-at.at
 0.0.0.0 silveroakcasino-at.com
 0.0.0.0 silveroakcasino-at.eu.com
+0.0.0.0 silveroakcasino-ca.com
 0.0.0.0 silveroakcasino-click.pages.dev
 0.0.0.0 silveroakcasino-es.com
 0.0.0.0 silveroakcasino-fr.com
@@ -820032,6 +820057,7 @@
 0.0.0.0 spinstationcasino.org
 0.0.0.0 spinstationcasino.uk
 0.0.0.0 spinstein--casino.it
+0.0.0.0 spinstein-casino.ch
 0.0.0.0 spinstein-casino.com
 0.0.0.0 spinstein-casino.cz
 0.0.0.0 spinstein-casino.net
@@ -827692,6 +827718,7 @@
 0.0.0.0 stakecasinorussia.ru
 0.0.0.0 stakecasinos-ca.com
 0.0.0.0 stakecasinos-de-com.pages.dev
+0.0.0.0 stakecasinos-online.com
 0.0.0.0 stakecasinos-pl.com
 0.0.0.0 stakecasinos-poker.pages.dev
 0.0.0.0 stakecasinos.com.pl
@@ -830438,6 +830465,7 @@
 0.0.0.0 staycasinoreview.link
 0.0.0.0 staycasinos-au.net
 0.0.0.0 staycasinos-aud-com.pages.dev
+0.0.0.0 staycasinos-ca.com
 0.0.0.0 staycasinos-ch.com
 0.0.0.0 staycasinos.io
 0.0.0.0 staycasinosau.com
@@ -832095,7 +832123,6 @@
 0.0.0.0 subetting.com
 0.0.0.0 sublimecasino.com
 0.0.0.0 submarino-de-arquimedes-experimentos-caseros.pages.dev
-0.0.0.0 subpoker.com
 0.0.0.0 subsidi-slot-panen-uang-nonstop-forza99slotcom.pages.dev
 0.0.0.0 subsidi-slot-panen-uang-nonstop-joinbet77org.pages.dev
 0.0.0.0 subsidi-slot-panen-uang-nonstop-parlay100net.pages.dev
@@ -960135,6 +960162,7 @@
 0.0.0.0 ze-slots.co.uk
 0.0.0.0 ze-slots.uk
 0.0.0.0 ze-zeus-slot.com
+0.0.0.0 ze77casino.top
 0.0.0.0 zealcasinoreviews.co.uk
 0.0.0.0 zeancasino.org
 0.0.0.0 zebet-casino-com.pages.dev

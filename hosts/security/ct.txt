@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 40,763 | Updated: 2026-12-16
+# Domains: 40,778 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -537,6 +537,7 @@
 0.0.0.0 accounts-coinsbase-pro.pages.dev
 0.0.0.0 accounts-google-1cj.pages.dev
 0.0.0.0 accounts-live-legre.pages.dev
+0.0.0.0 accounts-migrations-binance.com
 0.0.0.0 accountt-uphuld-loggin.pages.dev
 0.0.0.0 accountupdate.amazon.syhbkr.ph
 0.0.0.0 accunt-logiin-robonhud.pages.dev
@@ -2772,7 +2773,6 @@
 0.0.0.0 bankofamerican.pages.dev
 0.0.0.0 bankofamericaverification.duckdns.org
 0.0.0.0 bankwesthelp.com
-0.0.0.0 bankwestlogin.com
 0.0.0.0 bannedwhatsapp.pages.dev
 0.0.0.0 banorexi-lufomira.pages.dev
 0.0.0.0 banquemisr-glsgroup.com.ph
@@ -6642,6 +6642,7 @@
 0.0.0.0 daftar-fstvlbrimo.pages.dev
 0.0.0.0 dagupdtsubdom.pages.dev
 0.0.0.0 daisyrobloxid.pages.dev
+0.0.0.0 damlwhatsappweb.com
 0.0.0.0 damon-bucks-free-robux.pages.dev
 0.0.0.0 damonbux-robux.pages.dev
 0.0.0.0 damorita-lenovari.pages.dev
@@ -13357,6 +13358,7 @@
 0.0.0.0 hashdefymonero.pages.dev
 0.0.0.0 hashkeyexx.cc
 0.0.0.0 hashpackwallet-en.pages.dev
+0.0.0.0 hasil-gov-my.shop
 0.0.0.0 hausfrauen-sexkontakte-finden.de
 0.0.0.0 havaiasan.shop
 0.0.0.0 havaiasna.shop
@@ -15901,6 +15903,7 @@
 0.0.0.0 ingbankdogrulama.ph
 0.0.0.0 ingbankunlocked.ph
 0.0.0.0 ingdirect-consultas-soporte.com
+0.0.0.0 ingdirect-portal-inicio.com
 0.0.0.0 initialize-ledgr-en.pages.dev
 0.0.0.0 initiate-trezor.pages.dev
 0.0.0.0 inn-trezrsuite.pages.dev
@@ -17263,6 +17266,7 @@
 0.0.0.0 jkb-whatsapp.com.cn
 0.0.0.0 jkhfgdfsdfdhgjfhkgjkfhjg.pages.dev
 0.0.0.0 jkloiuytresw2qaq1234rft5678uhgfdszxcvbnhgfdsasdfghjnmkiuyg.pages.dev
+0.0.0.0 jkpxdf-whatsapp.hk.cn
 0.0.0.0 jljl3cashph.com
 0.0.0.0 jls-whats-app.com.cn
 0.0.0.0 jmbkfys9-teiegarm.pages.dev
@@ -17342,6 +17346,7 @@
 0.0.0.0 jtexpress-cx.top
 0.0.0.0 jtexpress-isq.top
 0.0.0.0 jtexpress-po.top
+0.0.0.0 jtexpress-sge.top
 0.0.0.0 jtexpress-tb.top
 0.0.0.0 jtexpress-tj.top
 0.0.0.0 jtexpress-xn.top
@@ -22413,6 +22418,7 @@
 0.0.0.0 lloyds.support-uk.online
 0.0.0.0 lmnbvcxzaqwertyuijhgvfdcsmnbvbv.pages.dev
 0.0.0.0 lmr-whatsapp.com.cn
+0.0.0.0 lmrzfh-whatsapp.hk.cn
 0.0.0.0 ln-ldger-down.pages.dev
 0.0.0.0 ln-ldgrcom-strt.pages.dev
 0.0.0.0 lnfo-dienstleistungen-elster.site
@@ -23154,6 +23160,7 @@
 0.0.0.0 m-us-paypal.ozcapnrg.com
 0.0.0.0 m-us-paypal.tatapowertradingcompany.net
 0.0.0.0 m-us-paypal.womenintransit.us
+0.0.0.0 m-whatapp-chat.com.cn
 0.0.0.0 m-worldlibertyfinancial.pages.dev
 0.0.0.0 m0krqmxw-teiegarm.pages.dev
 0.0.0.0 m1cros0ft.pages.dev
@@ -23414,6 +23421,7 @@
 0.0.0.0 mercadon.website
 0.0.0.0 mercadona-vqrnma.rest
 0.0.0.0 mercadona.pages.dev
+0.0.0.0 mercadonacapitalai.com
 0.0.0.0 merge-blockdag-network.pages.dev
 0.0.0.0 merge-blockdagnetwork.pages.dev
 0.0.0.0 mergeblockdag-network.pages.dev
@@ -23425,6 +23433,7 @@
 0.0.0.0 mervuni-mpt-qorvani-r3d8ka46.pages.dev
 0.0.0.0 mervuni-mpt-qorvaza-k1d9fa75.pages.dev
 0.0.0.0 mervzuni-mpt-qorvavo-r7x3ka62.pages.dev
+0.0.0.0 mes-operations-credit-mutuel.com
 0.0.0.0 messenger-connect-check-auth-authorize-confirm-validate.ph
 0.0.0.0 messenger-update-verification-pass.ph
 0.0.0.0 messenger-verification-alert-login.ph
@@ -23989,7 +23998,6 @@
 0.0.0.0 meu-chat-openai.pages.dev
 0.0.0.0 mewhatsapp.pages.dev
 0.0.0.0 mewwalletfix.pages.dev
-0.0.0.0 mexcpro.store
 0.0.0.0 mexil-vonor-biz-haral-tovin-nd12kt12.pages.dev
 0.0.0.0 mexil-voron-biz-lenax-sadir-nd11kt12.pages.dev
 0.0.0.0 mexiro-meta-quantok-business-28126.pages.dev
@@ -24203,6 +24211,7 @@
 0.0.0.0 ms-sharepolnt78788787.pages.dev
 0.0.0.0 mscf-avvs-onilnee.workers.dev
 0.0.0.0 msg-web-whatsapp.com
+0.0.0.0 msg-whatapps-web.com.cn
 0.0.0.0 msonilne-api-avvs.workers.dev
 0.0.0.0 msonilne-avvs-api.workers.dev
 0.0.0.0 mstamskwallet.pages.dev
@@ -24837,6 +24846,7 @@
 0.0.0.0 netcoinslogin-io-us.pages.dev
 0.0.0.0 netcouin-login.pages.dev
 0.0.0.0 netcxoin-login.pages.dev
+0.0.0.0 netempresarial.net
 0.0.0.0 netempresasatualizacao.online
 0.0.0.0 netempresaspj.net
 0.0.0.0 netfilx-invoice.com
@@ -26890,6 +26900,7 @@
 0.0.0.0 paypaypay.shop
 0.0.0.0 payppay-panel.pages.dev
 0.0.0.0 paytoll-due.help
+0.0.0.0 pcmlwhatsappweb.com
 0.0.0.0 pcrvtgy8qxywebwrnbsf.pages.dev
 0.0.0.0 pdf-robinhodlogin.pages.dev
 0.0.0.0 peages-trezr-suits.pages.dev
@@ -28782,6 +28793,7 @@
 0.0.0.0 santanderbanco.de-groene-opera.be
 0.0.0.0 santanderbusinesschat.com
 0.0.0.0 santanderinvest.live
+0.0.0.0 santanderinvest.vip
 0.0.0.0 saq-coinss-web.pages.dev
 0.0.0.0 sarah-restricted-deal-pact-elite.pages.dev
 0.0.0.0 sarahwhatsappdate.pages.dev
@@ -29686,6 +29698,7 @@
 0.0.0.0 shadowrock1111.workers.dev
 0.0.0.0 shadowrocket.boats
 0.0.0.0 shadowrocketbot.com
+0.0.0.0 shakepaytranscript.com
 0.0.0.0 share-helps-ledgr.pages.dev
 0.0.0.0 share-point-documents-pdf-3d1-2cflash-3d0-2ctiff-3d0-2cweb.pages.dev
 0.0.0.0 share-polnt907980789775867762375448634.pages.dev
@@ -32830,6 +32843,7 @@
 0.0.0.0 support-paypal.pages.dev
 0.0.0.0 support-phantomwallet.pages.dev
 0.0.0.0 support-rabbyy-wallet-app.pages.dev
+0.0.0.0 support-rnypaymentvault.com
 0.0.0.0 support-robin-hood-en.pages.dev
 0.0.0.0 support-robin-hood.pages.dev
 0.0.0.0 support-robin-hooden.pages.dev
@@ -33352,6 +33366,7 @@
 0.0.0.0 telegramxx2.pages.dev
 0.0.0.0 telegramzc.redirecionar.online
 0.0.0.0 telegrarn.pages.dev
+0.0.0.0 telegrem.uk
 0.0.0.0 telegrgam.pages.dev
 0.0.0.0 telegroxxs.luxe
 0.0.0.0 telegrrram.com
@@ -33361,7 +33376,6 @@
 0.0.0.0 telenor-mne-jxsul.icu
 0.0.0.0 teleproogr.click
 0.0.0.0 teleproogr.club
-0.0.0.0 teleproogr.shop
 0.0.0.0 teleproogu.click
 0.0.0.0 teleproogu.club
 0.0.0.0 teleproogu.help
@@ -38869,6 +38883,7 @@
 0.0.0.0 was-whziuapp.com
 0.0.0.0 watch-jupiter-dex.pages.dev
 0.0.0.0 watch-suiwallet-extension.pages.dev
+0.0.0.0 waterstoraqetanksinc.com
 0.0.0.0 watsap.my
 0.0.0.0 watsapp-601-100xx.pages.dev
 0.0.0.0 watsapp-601-104xx.pages.dev
@@ -39422,6 +39437,7 @@
 0.0.0.0 web3-live-wallet.pages.dev
 0.0.0.0 web3-multichainconnect-dapps-listing.pages.dev
 0.0.0.0 web3-smartchainfix.pages.dev
+0.0.0.0 web3-support-binance.com
 0.0.0.0 web3-walet-exoddus.pages.dev
 0.0.0.0 web3-wallet-exodus.pages.dev
 0.0.0.0 web3-wallt-exds-io.pages.dev
@@ -40678,7 +40694,6 @@
 0.0.0.0 zhifeiji-bl0.pages.dev
 0.0.0.0 zhifeiji-j.com.cn
 0.0.0.0 zian-whatsapp.com.cn
-0.0.0.0 zifeiji-apps.com.cn
 0.0.0.0 zimra-kemvi-biz-lento-korxo-sp21ct3.pages.dev
 0.0.0.0 zimra-zarxo-biz-lento-kemvi-sp21ct3.pages.dev
 0.0.0.0 zio-start.pages.dev
