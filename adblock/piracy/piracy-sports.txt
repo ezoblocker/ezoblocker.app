@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, illegal sports streams
-! Domains: 674 | Updated: 2026-12-16
+! Domains: 696 | Updated: 2026-12-16
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/piracy-sports.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -38,6 +38,7 @@
 ||bongdatv.me^
 |british.milarch.org^
 |browse.tonton.com.my^
+||buff-streams.site^
 ||buffstreams-live.me^
 ||buffstreams-live.online^
 ||buffstreams-live.xyz^
@@ -46,12 +47,14 @@
 ||buffstreams.support^
 ||buffstreams24.org^
 ||buffstreamsapp.com^
+||buffstreamstv.net^
 ||buffstreamstv.watch^
 ||buffstreamz.fun^
 |business.sky.at^
 ||cakhia-10-link.art^
 ||cakhia108.tv^
 ||cakhia14.com^
+||cakhia20.monster^
 ||cakhia21.tv^
 ||cakhia4.org^
 ||cakhia5.com^
@@ -61,6 +64,7 @@
 ||cakhiatv.bot^
 ||cakhiatv.college^
 ||cakhiatv.fit^
+||cakhiatv.limited^
 ||cakhiatv.money^
 ||cakhiatvc.group^
 ||cakhiatvhh.tv^
@@ -74,6 +78,7 @@
 ||cakhiazbp.tv^
 ||cakhiazcf.tv^
 ||cakhiazcw.tv^
+||cakhiazja.cc^
 ||canlimacizlet.altervista.org^
 |cepi.cb.ce.gov.br^
 |cityofsurrey.perfectmind.com^
@@ -96,6 +101,7 @@
 ||crackstreamstv.club^
 ||crackstreamstv.my^
 ||crackstreamstv.online^
+||crackstreamstvs.online^
 ||crackstreamstvs.xyz^
 ||crackstreamsv.com^
 ||crazykoora.online^
@@ -318,6 +324,7 @@
 ||macizletv.net^
 |matches.arriyadiyah.com^
 ||mecze24.pl^
+||meth-streams.pro^
 ||methstreams-v2.lat^
 ||methstreams.digital^
 ||methstreamstv.bar^
@@ -388,8 +395,10 @@
 ||rojadirecta.com.co^
 ||rojadirecta.here^
 ||rojadirecta.name^
+||rojadirecta1.online^
 ||rojadirecta90.org^
 ||rojadirectaatv.hair^
+||rojadirectabr.live^
 ||rojadirectaenhd.run^
 ||rojadirectaentv.lol^
 ||rojadirectaenvivo.win^
@@ -419,6 +428,7 @@
 ||rojadirectatv.ceo^
 ||rojadirectatv.city^
 ||rojadirectatv.direct^
+||rojadirectatv.name^
 ||rojadirectatv.skin^
 ||rojadirectatv.tools^
 ||rojadirectatv.win^
@@ -451,16 +461,21 @@
 ||socolive55.net^
 ||socolive55g.com^
 ||socolive55j.com^
+||socolive55p.com^
 ||socolive55y.top^
 ||socolive74.tv^
 ||socolive75.tv^
+||socolive8386.cc^
+||socolive88xd.cc^
 ||socoliveb.io^
+||socoliveer.cc^
 ||socoliveez.cc^
 ||socolivef.cc^
 ||socolivei.cc^
 ||socoliveo.cc^
 ||socolivept.top^
 ||socolivet.cv^
+||socolivetv.living^
 ||socolivetv.mov^
 ||socolivetvz.top^
 ||socolivev.co^
@@ -513,6 +528,7 @@
 ||streameastis.live^
 ||streameastl.live^
 ||streameastmirror.com^
+||streameastmlb.xyz^
 ||streameastonline.com^
 ||streameastpro.pro^
 ||streameasts.live^
@@ -563,11 +579,13 @@
 ||tarjetarojaenvivo.online^
 ||tarjetarojalive.com^
 ||tarjetarojaonline.info^
+||tarjetarojaonline.online^
 ||tarjetarojaonline.pro^
 ||tarjetarojaonlineinfo.site^
 ||tarjetarojatv.boats^
 ||tarjetarojatv.cam^
 ||tarjetarojatv.fun^
+||tarjetarojatv.hair^
 ||tarjetarojatv.mobi^
 ||tarjetarojatv.skin^
 ||tarjetarojatvenvivo.me^
@@ -582,6 +600,7 @@
 ||today-yalla-shoot.com^
 ||totalsport.fans^
 ||totalsportek.org.im^
+||totalsportek.team^
 ||totalsportek1.is^
 ||totalsportek1.li^
 ||totalsportek1.online^
@@ -623,9 +642,12 @@
 ||vipleague.stream^
 ||viprow.pro^
 |watch.onesoccer.ca^
+||watchnflstream.site^
 |welcome.blasttv.ph^
 |www.mae.gov.bi^
 |www.smc.panevezys.lm.lt^
+||xoilac-linkbongda.vip^
+||xoilac-tructiepbongda.ac^
 ||xoilac-tv1.org^
 ||xoilac1.help^
 ||xoilac3.cc^

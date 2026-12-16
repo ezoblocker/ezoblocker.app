@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Türkiye (tr)
-# Domains: 305 | Updated: 2026-12-16
+# Domains: 308 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -11,6 +11,7 @@
 0.0.0.0 73bonus.com
 0.0.0.0 73bonusub.com
 0.0.0.0 73bonusud.com
+0.0.0.0 73bonusuf.com
 0.0.0.0 73bonusum.com
 0.0.0.0 73bonusun.com
 0.0.0.0 73bonusux.com
@@ -160,6 +161,7 @@
 0.0.0.0 kralbetgunceltr.com
 0.0.0.0 kumarbazsitesi.com
 0.0.0.0 kurubonus.com
+0.0.0.0 lambonusu.com
 0.0.0.0 learningfoundations.com
 0.0.0.0 legacy.dillonheraldonline.com
 0.0.0.0 lordcasino.com.tr
@@ -204,6 +206,7 @@
 0.0.0.0 mythbonus.com
 0.0.0.0 mzobonus.com
 0.0.0.0 mzocbonus.com
+0.0.0.0 mzoebonus.com
 0.0.0.0 mzombonus.com
 0.0.0.0 mzowbonus.com
 0.0.0.0 mzoxbonus.com

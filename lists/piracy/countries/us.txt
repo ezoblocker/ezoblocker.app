@@ -1,9 +1,10 @@
 # Title: EZOBLOCKER Piracy, United States (us)
-# Domains: 51 | Updated: 2026-12-16
+# Domains: 54 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
+*.0123movies9.lol
 *.123movieputlockers.com
 *.123putlockers.me
 9anime.apk.cafe
@@ -23,6 +24,7 @@ blueassist.bluecard.com.ec
 *.crackstreams.mobile
 *.crackstreams.onl
 *.crackstreams1.cx
+*.crackstreamstvs.online
 *.crackstreamstvs.xyz
 *.crackstreamsv.com
 drecov.pandaoffice.com
@@ -55,3 +57,4 @@ somosgalapagos.padf.org
 utoot.mediaflare.fun
 *.viprow.pro
 *.warez-bb.website
+*.watchnflstream.site

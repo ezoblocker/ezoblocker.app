@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Brazil (br)
-# Domains: 84 | Updated: 2026-12-16
+# Domains: 88 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/br.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -44,6 +44,7 @@
 0.0.0.0 pirlotv.shop
 0.0.0.0 pobreflixhd.fit
 0.0.0.0 pobreflixmovie.my
+0.0.0.0 pobreflixseriesgratis.forum
 0.0.0.0 pobreflixtvfree.click
 0.0.0.0 pobreflixtvfree.lol
 0.0.0.0 portaleducacional.unisanta.br
@@ -51,6 +52,8 @@
 0.0.0.0 rbdflix.com
 0.0.0.0 redecanais.company
 0.0.0.0 redecanais.deals
+0.0.0.0 redecanais.download
+0.0.0.0 redecanais.ge
 0.0.0.0 redecanais.guru
 0.0.0.0 redecanais.host
 0.0.0.0 redecanais.in
@@ -60,6 +63,7 @@
 0.0.0.0 redecanais.sk
 0.0.0.0 redecanais.solutions
 0.0.0.0 redecanais4k.my
+0.0.0.0 redecanaisbr1.com
 0.0.0.0 redecanaisby.me
 0.0.0.0 redecanaisby.my
 0.0.0.0 redecanaisfhd.my

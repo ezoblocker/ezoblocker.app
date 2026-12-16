@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, United States (us)
-# Domains: 108 | Updated: 2026-12-16
+# Domains: 113 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -12,6 +12,7 @@
 0.0.0.0 adultlook.com
 0.0.0.0 adultsearch.co.za
 0.0.0.0 adultsearch.com
+0.0.0.0 asheville.bonepage.com
 0.0.0.0 ashleymadison.com
 0.0.0.0 auth.adultforce.com
 0.0.0.0 backpage.cam
@@ -44,6 +45,8 @@
 0.0.0.0 helena.bonepage.com
 0.0.0.0 hickory-lenoir.bonepage.com
 0.0.0.0 hillsboro-il.virtalog.ru
+0.0.0.0 hookup-nationwide.com
+0.0.0.0 hookup-radar.com
 0.0.0.0 hookupfluent.com
 0.0.0.0 hookupivo.com
 0.0.0.0 hookupmaven.com
@@ -52,6 +55,7 @@
 0.0.0.0 hookupsamericaedge.com
 0.0.0.0 hookupsstateszone.com
 0.0.0.0 hookuptrace.com
+0.0.0.0 hudson-valley.bonepage.com
 0.0.0.0 humboldt-county.bonepage.com
 0.0.0.0 jackson-tn.bonepage.com
 0.0.0.0 jacksonville.bonepage.com
@@ -74,6 +78,7 @@
 0.0.0.0 pointcasualencounters.com
 0.0.0.0 portland-me.bonepage.com
 0.0.0.0 providence.bonepage.com
+0.0.0.0 pueblo.bonepage.com
 0.0.0.0 randomchat.social
 0.0.0.0 randomvideochat.me
 0.0.0.0 rapidcasualencounters.com

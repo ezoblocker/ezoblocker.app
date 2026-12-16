@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Vietnam (vn)
-# Domains: 131 | Updated: 2026-12-16
+# Domains: 141 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -22,6 +22,7 @@
 *.cakhia-10-link.art
 *.cakhia108.tv
 *.cakhia14.com
+*.cakhia20.monster
 *.cakhia21.tv
 *.cakhia4.org
 *.cakhia5.com
@@ -31,6 +32,7 @@
 *.cakhiatv.bot
 *.cakhiatv.college
 *.cakhiatv.fit
+*.cakhiatv.limited
 *.cakhiatv.money
 *.cakhiatvc.group
 *.cakhiatvhh.tv
@@ -44,6 +46,7 @@
 *.cakhiazbp.tv
 *.cakhiazcf.tv
 *.cakhiazcw.tv
+*.cakhiazja.cc
 edu.gebbs.com
 jobboard.simplifaster.com
 *.lichphimmoi.com
@@ -74,16 +77,21 @@ phutu.forumvi.com
 *.socolive55.net
 *.socolive55g.com
 *.socolive55j.com
+*.socolive55p.com
 *.socolive55y.top
 *.socolive74.tv
 *.socolive75.tv
+*.socolive8386.cc
+*.socolive88xd.cc
 *.socoliveb.io
+*.socoliveer.cc
 *.socoliveez.cc
 *.socolivef.cc
 *.socolivei.cc
 *.socoliveo.cc
 *.socolivept.top
 *.socolivet.cv
+*.socolivetv.living
 *.socolivetv.mov
 *.socolivetvz.top
 *.socolivev.co
@@ -100,6 +108,8 @@ trace.icheck.vn
 *.ttbd-socolive.pro
 *.ttbd-socolive.wiki
 *.tvhayx.org
+*.xoilac-linkbongda.vip
+*.xoilac-tructiepbongda.ac
 *.xoilac-tv1.org
 *.xoilac1.help
 *.xoilac3.cc

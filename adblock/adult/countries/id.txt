@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult, Indonesia (id)
-! Domains: 83 | Updated: 2026-12-16
+! Domains: 84 | Updated: 2026-12-16
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/id.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -83,6 +83,7 @@
 ||skandalindo.com.de^
 ||tantex.vip^
 |uimzxt.drapichrusty.pl^
+||vbokepindo.com^
 ||videobokep.live^
 ||viralkan.lol^
 ||w2rsolutions.com^

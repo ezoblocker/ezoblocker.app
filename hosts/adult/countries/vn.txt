@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Vietnam (vn)
-# Domains: 194 | Updated: 2026-12-16
+# Domains: 196 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -58,6 +58,7 @@
 0.0.0.0 i.clipviet.blog
 0.0.0.0 javcen.net
 0.0.0.0 javchat.blog
+0.0.0.0 javhdvn.top
 0.0.0.0 javnhatban.net
 0.0.0.0 javnhe.tv
 0.0.0.0 javsuong.blog
@@ -140,6 +141,7 @@
 0.0.0.0 sexsuong.blog
 0.0.0.0 sexthich.blog
 0.0.0.0 sextop1vn.click
+0.0.0.0 sextop1vn.live
 0.0.0.0 sextopnet.com
 0.0.0.0 sextoyeu.com
 0.0.0.0 sextoyin.com

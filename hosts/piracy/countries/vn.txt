@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Vietnam (vn)
-# Domains: 131 | Updated: 2026-12-16
+# Domains: 141 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -22,6 +22,7 @@
 0.0.0.0 cakhia-10-link.art
 0.0.0.0 cakhia108.tv
 0.0.0.0 cakhia14.com
+0.0.0.0 cakhia20.monster
 0.0.0.0 cakhia21.tv
 0.0.0.0 cakhia4.org
 0.0.0.0 cakhia5.com
@@ -31,6 +32,7 @@
 0.0.0.0 cakhiatv.bot
 0.0.0.0 cakhiatv.college
 0.0.0.0 cakhiatv.fit
+0.0.0.0 cakhiatv.limited
 0.0.0.0 cakhiatv.money
 0.0.0.0 cakhiatvc.group
 0.0.0.0 cakhiatvhh.tv
@@ -44,6 +46,7 @@
 0.0.0.0 cakhiazbp.tv
 0.0.0.0 cakhiazcf.tv
 0.0.0.0 cakhiazcw.tv
+0.0.0.0 cakhiazja.cc
 0.0.0.0 edu.gebbs.com
 0.0.0.0 jobboard.simplifaster.com
 0.0.0.0 lichphimmoi.com
@@ -74,16 +77,21 @@
 0.0.0.0 socolive55.net
 0.0.0.0 socolive55g.com
 0.0.0.0 socolive55j.com
+0.0.0.0 socolive55p.com
 0.0.0.0 socolive55y.top
 0.0.0.0 socolive74.tv
 0.0.0.0 socolive75.tv
+0.0.0.0 socolive8386.cc
+0.0.0.0 socolive88xd.cc
 0.0.0.0 socoliveb.io
+0.0.0.0 socoliveer.cc
 0.0.0.0 socoliveez.cc
 0.0.0.0 socolivef.cc
 0.0.0.0 socolivei.cc
 0.0.0.0 socoliveo.cc
 0.0.0.0 socolivept.top
 0.0.0.0 socolivet.cv
+0.0.0.0 socolivetv.living
 0.0.0.0 socolivetv.mov
 0.0.0.0 socolivetvz.top
 0.0.0.0 socolivev.co
@@ -100,6 +108,8 @@
 0.0.0.0 ttbd-socolive.pro
 0.0.0.0 ttbd-socolive.wiki
 0.0.0.0 tvhayx.org
+0.0.0.0 xoilac-linkbongda.vip
+0.0.0.0 xoilac-tructiepbongda.ac
 0.0.0.0 xoilac-tv1.org
 0.0.0.0 xoilac1.help
 0.0.0.0 xoilac3.cc

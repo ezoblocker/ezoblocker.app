@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 674 | Updated: 2026-12-16
+# Domains: 696 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -38,6 +38,7 @@
 0.0.0.0 bongdatv.me
 0.0.0.0 british.milarch.org
 0.0.0.0 browse.tonton.com.my
+0.0.0.0 buff-streams.site
 0.0.0.0 buffstreams-live.me
 0.0.0.0 buffstreams-live.online
 0.0.0.0 buffstreams-live.xyz
@@ -46,12 +47,14 @@
 0.0.0.0 buffstreams.support
 0.0.0.0 buffstreams24.org
 0.0.0.0 buffstreamsapp.com
+0.0.0.0 buffstreamstv.net
 0.0.0.0 buffstreamstv.watch
 0.0.0.0 buffstreamz.fun
 0.0.0.0 business.sky.at
 0.0.0.0 cakhia-10-link.art
 0.0.0.0 cakhia108.tv
 0.0.0.0 cakhia14.com
+0.0.0.0 cakhia20.monster
 0.0.0.0 cakhia21.tv
 0.0.0.0 cakhia4.org
 0.0.0.0 cakhia5.com
@@ -61,6 +64,7 @@
 0.0.0.0 cakhiatv.bot
 0.0.0.0 cakhiatv.college
 0.0.0.0 cakhiatv.fit
+0.0.0.0 cakhiatv.limited
 0.0.0.0 cakhiatv.money
 0.0.0.0 cakhiatvc.group
 0.0.0.0 cakhiatvhh.tv
@@ -74,6 +78,7 @@
 0.0.0.0 cakhiazbp.tv
 0.0.0.0 cakhiazcf.tv
 0.0.0.0 cakhiazcw.tv
+0.0.0.0 cakhiazja.cc
 0.0.0.0 canlimacizlet.altervista.org
 0.0.0.0 cepi.cb.ce.gov.br
 0.0.0.0 cityofsurrey.perfectmind.com
@@ -96,6 +101,7 @@
 0.0.0.0 crackstreamstv.club
 0.0.0.0 crackstreamstv.my
 0.0.0.0 crackstreamstv.online
+0.0.0.0 crackstreamstvs.online
 0.0.0.0 crackstreamstvs.xyz
 0.0.0.0 crackstreamsv.com
 0.0.0.0 crazykoora.online
@@ -318,6 +324,7 @@
 0.0.0.0 macizletv.net
 0.0.0.0 matches.arriyadiyah.com
 0.0.0.0 mecze24.pl
+0.0.0.0 meth-streams.pro
 0.0.0.0 methstreams-v2.lat
 0.0.0.0 methstreams.digital
 0.0.0.0 methstreamstv.bar
@@ -388,8 +395,10 @@
 0.0.0.0 rojadirecta.com.co
 0.0.0.0 rojadirecta.here
 0.0.0.0 rojadirecta.name
+0.0.0.0 rojadirecta1.online
 0.0.0.0 rojadirecta90.org
 0.0.0.0 rojadirectaatv.hair
+0.0.0.0 rojadirectabr.live
 0.0.0.0 rojadirectaenhd.run
 0.0.0.0 rojadirectaentv.lol
 0.0.0.0 rojadirectaenvivo.win
@@ -419,6 +428,7 @@
 0.0.0.0 rojadirectatv.ceo
 0.0.0.0 rojadirectatv.city
 0.0.0.0 rojadirectatv.direct
+0.0.0.0 rojadirectatv.name
 0.0.0.0 rojadirectatv.skin
 0.0.0.0 rojadirectatv.tools
 0.0.0.0 rojadirectatv.win
@@ -451,16 +461,21 @@
 0.0.0.0 socolive55.net
 0.0.0.0 socolive55g.com
 0.0.0.0 socolive55j.com
+0.0.0.0 socolive55p.com
 0.0.0.0 socolive55y.top
 0.0.0.0 socolive74.tv
 0.0.0.0 socolive75.tv
+0.0.0.0 socolive8386.cc
+0.0.0.0 socolive88xd.cc
 0.0.0.0 socoliveb.io
+0.0.0.0 socoliveer.cc
 0.0.0.0 socoliveez.cc
 0.0.0.0 socolivef.cc
 0.0.0.0 socolivei.cc
 0.0.0.0 socoliveo.cc
 0.0.0.0 socolivept.top
 0.0.0.0 socolivet.cv
+0.0.0.0 socolivetv.living
 0.0.0.0 socolivetv.mov
 0.0.0.0 socolivetvz.top
 0.0.0.0 socolivev.co
@@ -513,6 +528,7 @@
 0.0.0.0 streameastis.live
 0.0.0.0 streameastl.live
 0.0.0.0 streameastmirror.com
+0.0.0.0 streameastmlb.xyz
 0.0.0.0 streameastonline.com
 0.0.0.0 streameastpro.pro
 0.0.0.0 streameasts.live
@@ -563,11 +579,13 @@
 0.0.0.0 tarjetarojaenvivo.online
 0.0.0.0 tarjetarojalive.com
 0.0.0.0 tarjetarojaonline.info
+0.0.0.0 tarjetarojaonline.online
 0.0.0.0 tarjetarojaonline.pro
 0.0.0.0 tarjetarojaonlineinfo.site
 0.0.0.0 tarjetarojatv.boats
 0.0.0.0 tarjetarojatv.cam
 0.0.0.0 tarjetarojatv.fun
+0.0.0.0 tarjetarojatv.hair
 0.0.0.0 tarjetarojatv.mobi
 0.0.0.0 tarjetarojatv.skin
 0.0.0.0 tarjetarojatvenvivo.me
@@ -582,6 +600,7 @@
 0.0.0.0 today-yalla-shoot.com
 0.0.0.0 totalsport.fans
 0.0.0.0 totalsportek.org.im
+0.0.0.0 totalsportek.team
 0.0.0.0 totalsportek1.is
 0.0.0.0 totalsportek1.li
 0.0.0.0 totalsportek1.online
@@ -623,9 +642,12 @@
 0.0.0.0 vipleague.stream
 0.0.0.0 viprow.pro
 0.0.0.0 watch.onesoccer.ca
+0.0.0.0 watchnflstream.site
 0.0.0.0 welcome.blasttv.ph
 0.0.0.0 www.mae.gov.bi
 0.0.0.0 www.smc.panevezys.lm.lt
+0.0.0.0 xoilac-linkbongda.vip
+0.0.0.0 xoilac-tructiepbongda.ac
 0.0.0.0 xoilac-tv1.org
 0.0.0.0 xoilac1.help
 0.0.0.0 xoilac3.cc

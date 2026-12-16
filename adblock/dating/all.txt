@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Dating
-! Domains: 1,435 | Updated: 2026-12-16
+! Domains: 1,440 | Updated: 2026-12-16
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/dating/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -55,6 +55,7 @@
 |argentina.zonacitas.com^
 |arges.abcescorte.com^
 |arkansas.bonepage.com^
+|asheville.bonepage.com^
 ||ashleymadison.com^
 ||asiandating.com^
 ||askaichat.app^
@@ -606,6 +607,8 @@
 ||honeychat.app^
 ||honeychat.bot^
 ||hongkongcupid.com^
+||hookup-nationwide.com^
+||hookup-radar.com^
 ||hookupburst.com^
 ||hookupchase.com^
 ||hookupclique.com^
@@ -629,6 +632,7 @@
 ||hotescortnearme.com^
 ||hotgirlsescortsmallorca.com^
 |hub.xcanto.com^
+|hudson-valley.bonepage.com^
 |humboldt-county.bonepage.com^
 |i.streetgirls69.com^
 |iasi.abcescorte.com^
@@ -1034,6 +1038,7 @@
 |pub15xd6wt.thomisdeva.blog^
 ||publi24.ro^
 |puebla.seductoras.mx^
+|pueblo.bonepage.com^
 |puk.oobben.com^
 ||punternet.com^
 ||pussy-laufhaus.at^

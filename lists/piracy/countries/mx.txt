@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Mexico (mx)
-# Domains: 94 | Updated: 2026-12-16
+# Domains: 98 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/mx.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -23,6 +23,7 @@
 *.gnula.surf
 *.gnula.xin
 *.gnulahd.casa
+*.gnulahd.my
 *.gnulahd.space
 *.gnulahd.watch
 *.gnulahd.ws
@@ -31,6 +32,7 @@
 *.iptvlatinoamerica.us
 *.iptvmexico.cloud
 *.iptvmexico.us
+megabuscador.somoslumo.com.ar
 *.mejortorrent.cc
 *.mejortorrent.eu
 *.mejortorrent.mov
@@ -51,8 +53,10 @@
 *.rojadirecta.cloud
 *.rojadirecta.here
 *.rojadirecta.name
+*.rojadirecta1.online
 *.rojadirecta90.org
 *.rojadirectaatv.hair
+*.rojadirectabr.live
 *.rojadirectaenvivo.win
 *.rojadirectaenvivohd.net
 *.rojadirectaenvivotv.uno

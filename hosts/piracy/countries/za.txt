@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, South Africa (za)
-# Domains: 66 | Updated: 2026-12-16
+# Domains: 70 | Updated: 2026-12-16
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/za.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -13,8 +13,10 @@
 0.0.0.0 animeflv.one
 0.0.0.0 bestfreestreaming.org
 0.0.0.0 beststreameast.cfd
+0.0.0.0 buff-streams.site
 0.0.0.0 buffstreams.support
 0.0.0.0 buffstreams24.org
+0.0.0.0 buffstreamstv.net
 0.0.0.0 buffstreamz.fun
 0.0.0.0 crackstreammma.xyz
 0.0.0.0 crackstreams.mx
@@ -45,6 +47,7 @@
 0.0.0.0 mangadex.net
 0.0.0.0 mangadex.one
 0.0.0.0 mangadex.org.uk
+0.0.0.0 meth-streams.pro
 0.0.0.0 methstreams-v2.lat
 0.0.0.0 mooreok.govbuilt.com
 0.0.0.0 mysportsurge.fit
@@ -61,6 +64,7 @@
 0.0.0.0 streameastapp.club
 0.0.0.0 streameastfire.co
 0.0.0.0 streameastmirror.com
+0.0.0.0 streameastmlb.xyz
 0.0.0.0 streameasttop.com
 0.0.0.0 streameastv2.buzz
 0.0.0.0 supersportbet.com
