@@ -6,7 +6,7 @@
 
 [Website](https://ezoblocker.app) · [Google Play](https://play.google.com/store/apps/details?id=com.mrs.blckr) · [App Store](https://apps.apple.com/app/id6816853206) (coming soon)
 
-`1,015,108` domains · updated 2026-12-15 · refreshed every 6 hours
+`1,015,108` domains · updated 2026-12-16 · refreshed every 6 hours
 
 </div>
 
