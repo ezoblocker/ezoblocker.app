@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security, ct
-! Domains: 38,989 | Updated: 2026-12-16
+! Domains: 38,988 | Updated: 2026-12-17
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3212,6 +3212,7 @@
 ||binance-signup-guide.pages.dev^
 ||binance-site.hl.cn^
 ||binance-site.pages.dev^
+||binance-store.com.cn^
 ||binance-support-frozen.pages.dev^
 ||binance-tron.com^
 ||binance-wallet-verify.pages.dev^
@@ -3585,7 +3586,6 @@
 ||booking-reservation-confirmation-id-8159691.com^
 ||booking-verify-usa.com^
 ||booklng-gudtr.com^
-||booklng-reserve.com^
 ||booklngf-stayscheks.com^
 ||booklngverifus.com^
 ||boqii-tiktok-proposal.pages.dev^
@@ -4317,6 +4317,7 @@
 ||ca-freedom-mobile5g.net^
 ||caaaalllmeee452.pages.dev^
 ||cache-bank-class-gear.pages.dev^
+||cadastrosbradesco.com^
 ||cadastrosnetempresas.digital^
 ||caixa-expresso-online.pages.dev^
 ||cakrawala-hadiah-digital-permata777.pages.dev^
@@ -7645,7 +7646,6 @@
 ||drone-metaq.site^
 ||dronex-kralink.pages.dev^
 ||drontex-biz-lorqit-1326xfz.pages.dev^
-||drop-hyperliquid.xyz^
 ||drop-rabby-wallet.pages.dev^
 ||drop-suitt-treoz-io.pages.dev^
 ||drop-trezo-start.pages.dev^
@@ -14950,6 +14950,7 @@
 ||immediat-start-trezor.pages.dev^
 ||immediate-bienestar-com.pages.dev^
 ||immediate-bienestar.site^
+||immediate-edge-es.click^
 ||immediate-edge-es.site^
 ||immediate-edge-hr.live^
 ||immediate-edge-italy.top^
@@ -16713,7 +16714,6 @@
 ||kevoniraf-lupimatro.pages.dev^
 ||kexkra27.vip^
 ||kexkra75.vip^
-||kexkra78.vip^
 ||kexkra79.vip^
 ||kexkra81.vip^
 ||kexkra82.vip^
@@ -31896,7 +31896,6 @@
 ||tejegxjdlo.work^
 ||tejegxnyrbt.fit^
 ||tejegxnyrbt.ink^
-||tejegzloav.work^
 ||tejeintegrat.click^
 ||tejejmnsycv.wiki^
 ||tejejuxlkj.skin^
@@ -35600,6 +35599,7 @@
 ||uix-ndax-login.pages.dev^
 ||ulezmxbhr71r3prmjb1d.pages.dev^
 ||ult-trezor-io-start.pages.dev^
+||ultra-whatsappo.hl.cn^
 ||ultravexarion-vault.pages.dev^
 ||ultravexen-haven.pages.dev^
 ||ultravexen-vault.pages.dev^
@@ -38514,7 +38514,6 @@
 ||wvs-whriuapp.com^
 ||wvs-whuiapp.com^
 ||wvs-whziuapp.com^
-||wvvw-ledgar-com.live^
 ||wvw-binace.com^
 ||wvw-binace.us^
 ||wvw-icloud-find.ph^

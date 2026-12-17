@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 38,989 | Updated: 2026-12-16
+# Domains: 38,988 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3212,6 +3212,7 @@
 0.0.0.0 binance-signup-guide.pages.dev
 0.0.0.0 binance-site.hl.cn
 0.0.0.0 binance-site.pages.dev
+0.0.0.0 binance-store.com.cn
 0.0.0.0 binance-support-frozen.pages.dev
 0.0.0.0 binance-tron.com
 0.0.0.0 binance-wallet-verify.pages.dev
@@ -3585,7 +3586,6 @@
 0.0.0.0 booking-reservation-confirmation-id-8159691.com
 0.0.0.0 booking-verify-usa.com
 0.0.0.0 booklng-gudtr.com
-0.0.0.0 booklng-reserve.com
 0.0.0.0 booklngf-stayscheks.com
 0.0.0.0 booklngverifus.com
 0.0.0.0 boqii-tiktok-proposal.pages.dev
@@ -4317,6 +4317,7 @@
 0.0.0.0 ca-freedom-mobile5g.net
 0.0.0.0 caaaalllmeee452.pages.dev
 0.0.0.0 cache-bank-class-gear.pages.dev
+0.0.0.0 cadastrosbradesco.com
 0.0.0.0 cadastrosnetempresas.digital
 0.0.0.0 caixa-expresso-online.pages.dev
 0.0.0.0 cakrawala-hadiah-digital-permata777.pages.dev
@@ -7645,7 +7646,6 @@
 0.0.0.0 drone-metaq.site
 0.0.0.0 dronex-kralink.pages.dev
 0.0.0.0 drontex-biz-lorqit-1326xfz.pages.dev
-0.0.0.0 drop-hyperliquid.xyz
 0.0.0.0 drop-rabby-wallet.pages.dev
 0.0.0.0 drop-suitt-treoz-io.pages.dev
 0.0.0.0 drop-trezo-start.pages.dev
@@ -14950,6 +14950,7 @@
 0.0.0.0 immediat-start-trezor.pages.dev
 0.0.0.0 immediate-bienestar-com.pages.dev
 0.0.0.0 immediate-bienestar.site
+0.0.0.0 immediate-edge-es.click
 0.0.0.0 immediate-edge-es.site
 0.0.0.0 immediate-edge-hr.live
 0.0.0.0 immediate-edge-italy.top
@@ -16713,7 +16714,6 @@
 0.0.0.0 kevoniraf-lupimatro.pages.dev
 0.0.0.0 kexkra27.vip
 0.0.0.0 kexkra75.vip
-0.0.0.0 kexkra78.vip
 0.0.0.0 kexkra79.vip
 0.0.0.0 kexkra81.vip
 0.0.0.0 kexkra82.vip
@@ -31896,7 +31896,6 @@
 0.0.0.0 tejegxjdlo.work
 0.0.0.0 tejegxnyrbt.fit
 0.0.0.0 tejegxnyrbt.ink
-0.0.0.0 tejegzloav.work
 0.0.0.0 tejeintegrat.click
 0.0.0.0 tejejmnsycv.wiki
 0.0.0.0 tejejuxlkj.skin
@@ -35600,6 +35599,7 @@
 0.0.0.0 uix-ndax-login.pages.dev
 0.0.0.0 ulezmxbhr71r3prmjb1d.pages.dev
 0.0.0.0 ult-trezor-io-start.pages.dev
+0.0.0.0 ultra-whatsappo.hl.cn
 0.0.0.0 ultravexarion-vault.pages.dev
 0.0.0.0 ultravexen-haven.pages.dev
 0.0.0.0 ultravexen-vault.pages.dev
@@ -38514,7 +38514,6 @@
 0.0.0.0 wvs-whriuapp.com
 0.0.0.0 wvs-whuiapp.com
 0.0.0.0 wvs-whziuapp.com
-0.0.0.0 wvvw-ledgar-com.live
 0.0.0.0 wvw-binace.com
 0.0.0.0 wvw-binace.us
 0.0.0.0 wvw-icloud-find.ph
