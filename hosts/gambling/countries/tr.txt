@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Türkiye (tr)
-# Domains: 308 | Updated: 2026-12-17
+# Domains: 309 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -12,6 +12,7 @@
 0.0.0.0 73bonusub.com
 0.0.0.0 73bonusud.com
 0.0.0.0 73bonusuf.com
+0.0.0.0 73bonusuh.com
 0.0.0.0 73bonusum.com
 0.0.0.0 73bonusun.com
 0.0.0.0 73bonusux.com

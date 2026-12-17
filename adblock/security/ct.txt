@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security, ct
-! Domains: 38,988 | Updated: 2026-12-17
+! Domains: 38,993 | Updated: 2026-12-17
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1732,6 +1732,7 @@
 ||applekriclouda.pages.dev^
 |applemaps.lostdevice-viewlocation-signin.services^
 ||applesecurebalance.pages.dev^
+||applesecurity.live^
 ||applesecurity.pages.dev^
 ||appleservice-af1cd994dfcb9286c394d142687ff5a0af1cd994dfcb9.pages.dev^
 ||applesgitunesg.pages.dev^
@@ -25938,6 +25939,7 @@
 ||pip-whatapp.hl.cn^
 ||pivaro-meta-qantir-business-28126.pages.dev^
 ||pizza-tomate-de.pages.dev^
+||pjbradescoatendimento.com^
 ||pjc-whatsapp.com.cn^
 ||pjlska-bitradex.top^
 ||pk-dostawa649307inpost.cyou^
@@ -27411,6 +27413,7 @@
 ||rsrvasid-botuqqe701.com^
 ||rsrvasid-botuqqe761.com^
 ||rsvspintviationcontouswitchs.cc^
+||rt-apss-whatapp.com.cn^
 ||rtewadsfgfhguoytrew4wetrytuyiukhgf2kuytrdfgchfgjuyft2.pages.dev^
 ||rtgyhuji.pages.dev^
 ||rubby-wallet-feq.pages.dev^
@@ -31976,6 +31979,7 @@
 ||teleyprosm.help^
 ||teleyproxs.club^
 ||teleyproxs.help^
+||teleyprpxs.club^
 ||telgramdatingsex.pages.dev^
 |tellephant-upgrade.tlphnt.co^
 ||telmexa-kxt-zorvani-a3x8dw45.pages.dev^
@@ -38437,6 +38441,7 @@
 ||windows-security-new.pages.dev^
 ||windows-security.pages.dev^
 ||windowsdefender-5gd.pages.dev^
+||wio-whatapp.com.cn^
 ||wise-bank.xyz^
 ||with-me-whatsapp.pages.dev^
 ||withdraw-uniswapv4.pages.dev^

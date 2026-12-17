@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United Kingdom (gb)
-# Domains: 123 | Updated: 2026-12-17
+# Domains: 131 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,6 +10,7 @@
 0.0.0.0 amulette.co.uk
 0.0.0.0 andrewthwaite.org.uk
 0.0.0.0 avenuemanagement.co.uk
+0.0.0.0 bamptonlakedistrict.org.uk
 0.0.0.0 bantenna.co.uk
 0.0.0.0 bestgamstopcompare.net
 0.0.0.0 betrating.org
@@ -23,6 +24,7 @@
 0.0.0.0 casino80.com
 0.0.0.0 casinonongamnokycuk.co
 0.0.0.0 casinonotongamuknokyc.co
+0.0.0.0 casinosnotongamnokyc.co
 0.0.0.0 casinosnotongamnokycuk.co
 0.0.0.0 casinosnotongamuknokyc.co
 0.0.0.0 casinosuknongamstopgames.co
@@ -42,6 +44,7 @@
 0.0.0.0 davidpattillo.com
 0.0.0.0 deckingimport.co.uk
 0.0.0.0 desmes.co.uk
+0.0.0.0 dramatherapy.org.uk
 0.0.0.0 dtsa.org.uk
 0.0.0.0 easthopecaravanandcamping.co.uk
 0.0.0.0 economicsrevision.co.uk
@@ -51,6 +54,7 @@
 0.0.0.0 firkinalehouse.co.uk
 0.0.0.0 flash-film.co.uk
 0.0.0.0 foxandpheasantinn.co.uk
+0.0.0.0 foxinnbarrington.com
 0.0.0.0 freespinsnogam.net
 0.0.0.0 glassfrogdigital.uk
 0.0.0.0 gorillaerp.co.uk
@@ -59,6 +63,7 @@
 0.0.0.0 honkchip.org.uk
 0.0.0.0 hozchip.org.uk
 0.0.0.0 immersionvr.co.uk
+0.0.0.0 inkoo.co.uk
 0.0.0.0 j27accountants.co.uk
 0.0.0.0 joebangles.co.uk
 0.0.0.0 lolfoundation.co.uk
@@ -68,6 +73,7 @@
 0.0.0.0 metalsw.co.uk
 0.0.0.0 miracle-casinos.com
 0.0.0.0 monks-crane.co.uk
+0.0.0.0 morpeth-asc.org.uk
 0.0.0.0 mounthaven.co.uk
 0.0.0.0 mvir-cleaning.co.uk
 0.0.0.0 mvmwindowfilms.co.uk
@@ -110,7 +116,9 @@
 0.0.0.0 stone-tilers-bath.co.uk
 0.0.0.0 suffolkheritagedirect.org.uk
 0.0.0.0 sussexsquash.org.uk
+0.0.0.0 thailandrehabguide.co.uk
 0.0.0.0 thecottageinnnetley.co.uk
+0.0.0.0 thelifestyleshow.co.uk
 0.0.0.0 thetoycentre.co.uk
 0.0.0.0 thevenuedressingcompany.co.uk
 0.0.0.0 topnonstopgam.ing

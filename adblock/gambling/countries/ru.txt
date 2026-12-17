@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling, Russia (ru)
-! Domains: 22 | Updated: 2026-12-17
+! Domains: 23 | Updated: 2026-12-17
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/countries/ru.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -26,3 +26,4 @@
 ||usiko.ru^
 ||xn--24-1lcx.xn--p1ai^
 ||xn--80aicbxujsm.xn--p1ai^
+||xn--h1ajv2b.xn--p1ai^

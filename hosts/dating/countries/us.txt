@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, United States (us)
-# Domains: 113 | Updated: 2026-12-17
+# Domains: 115 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -14,6 +14,7 @@
 0.0.0.0 adultsearch.com
 0.0.0.0 asheville.bonepage.com
 0.0.0.0 ashleymadison.com
+0.0.0.0 augusta.bonepage.com
 0.0.0.0 auth.adultforce.com
 0.0.0.0 backpage.cam
 0.0.0.0 backpagegals.com
@@ -37,6 +38,7 @@
 0.0.0.0 escortlistingsnearme.com
 0.0.0.0 fargo-moorhead.bonepage.com
 0.0.0.0 fargo.myescort.network
+0.0.0.0 fayetteville-ar.bonepage.com
 0.0.0.0 flarecasualencounters.com
 0.0.0.0 ft-myers-sw-florida.bonepage.com
 0.0.0.0 fundmysugarbaby.com

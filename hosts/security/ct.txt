@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 38,988 | Updated: 2026-12-17
+# Domains: 38,993 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1732,6 +1732,7 @@
 0.0.0.0 applekriclouda.pages.dev
 0.0.0.0 applemaps.lostdevice-viewlocation-signin.services
 0.0.0.0 applesecurebalance.pages.dev
+0.0.0.0 applesecurity.live
 0.0.0.0 applesecurity.pages.dev
 0.0.0.0 appleservice-af1cd994dfcb9286c394d142687ff5a0af1cd994dfcb9.pages.dev
 0.0.0.0 applesgitunesg.pages.dev
@@ -25938,6 +25939,7 @@
 0.0.0.0 pip-whatapp.hl.cn
 0.0.0.0 pivaro-meta-qantir-business-28126.pages.dev
 0.0.0.0 pizza-tomate-de.pages.dev
+0.0.0.0 pjbradescoatendimento.com
 0.0.0.0 pjc-whatsapp.com.cn
 0.0.0.0 pjlska-bitradex.top
 0.0.0.0 pk-dostawa649307inpost.cyou
@@ -27411,6 +27413,7 @@
 0.0.0.0 rsrvasid-botuqqe701.com
 0.0.0.0 rsrvasid-botuqqe761.com
 0.0.0.0 rsvspintviationcontouswitchs.cc
+0.0.0.0 rt-apss-whatapp.com.cn
 0.0.0.0 rtewadsfgfhguoytrew4wetrytuyiukhgf2kuytrdfgchfgjuyft2.pages.dev
 0.0.0.0 rtgyhuji.pages.dev
 0.0.0.0 rubby-wallet-feq.pages.dev
@@ -31976,6 +31979,7 @@
 0.0.0.0 teleyprosm.help
 0.0.0.0 teleyproxs.club
 0.0.0.0 teleyproxs.help
+0.0.0.0 teleyprpxs.club
 0.0.0.0 telgramdatingsex.pages.dev
 0.0.0.0 tellephant-upgrade.tlphnt.co
 0.0.0.0 telmexa-kxt-zorvani-a3x8dw45.pages.dev
@@ -38437,6 +38441,7 @@
 0.0.0.0 windows-security-new.pages.dev
 0.0.0.0 windows-security.pages.dev
 0.0.0.0 windowsdefender-5gd.pages.dev
+0.0.0.0 wio-whatapp.com.cn
 0.0.0.0 wise-bank.xyz
 0.0.0.0 with-me-whatsapp.pages.dev
 0.0.0.0 withdraw-uniswapv4.pages.dev

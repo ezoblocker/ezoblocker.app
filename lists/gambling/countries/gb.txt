@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United Kingdom (gb)
-# Domains: 123 | Updated: 2026-12-17
+# Domains: 131 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,6 +10,7 @@
 *.amulette.co.uk
 *.andrewthwaite.org.uk
 *.avenuemanagement.co.uk
+*.bamptonlakedistrict.org.uk
 *.bantenna.co.uk
 *.bestgamstopcompare.net
 *.betrating.org
@@ -23,6 +24,7 @@
 *.casino80.com
 *.casinonongamnokycuk.co
 *.casinonotongamuknokyc.co
+*.casinosnotongamnokyc.co
 *.casinosnotongamnokycuk.co
 *.casinosnotongamuknokyc.co
 *.casinosuknongamstopgames.co
@@ -42,6 +44,7 @@
 *.davidpattillo.com
 *.deckingimport.co.uk
 *.desmes.co.uk
+*.dramatherapy.org.uk
 *.dtsa.org.uk
 *.easthopecaravanandcamping.co.uk
 *.economicsrevision.co.uk
@@ -51,6 +54,7 @@ emdads.iphasetech.com
 *.firkinalehouse.co.uk
 *.flash-film.co.uk
 *.foxandpheasantinn.co.uk
+*.foxinnbarrington.com
 *.freespinsnogam.net
 *.glassfrogdigital.uk
 *.gorillaerp.co.uk
@@ -59,6 +63,7 @@ emdads.iphasetech.com
 *.honkchip.org.uk
 *.hozchip.org.uk
 *.immersionvr.co.uk
+*.inkoo.co.uk
 *.j27accountants.co.uk
 *.joebangles.co.uk
 *.lolfoundation.co.uk
@@ -68,6 +73,7 @@ emdads.iphasetech.com
 *.metalsw.co.uk
 *.miracle-casinos.com
 *.monks-crane.co.uk
+*.morpeth-asc.org.uk
 *.mounthaven.co.uk
 *.mvir-cleaning.co.uk
 *.mvmwindowfilms.co.uk
@@ -110,7 +116,9 @@ platinum.sundayrunningclub.co.uk
 *.stone-tilers-bath.co.uk
 *.suffolkheritagedirect.org.uk
 *.sussexsquash.org.uk
+*.thailandrehabguide.co.uk
 *.thecottageinnnetley.co.uk
+*.thelifestyleshow.co.uk
 *.thetoycentre.co.uk
 *.thevenuedressingcompany.co.uk
 *.topnonstopgam.ing

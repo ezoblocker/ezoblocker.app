@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 696 | Updated: 2026-12-17
+# Domains: 701 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -327,6 +327,7 @@ matches.arriyadiyah.com
 *.meth-streams.pro
 *.methstreams-v2.lat
 *.methstreams.digital
+*.methstreamslive.online
 *.methstreamstv.bar
 *.mirojadirecta.me
 *.mlbbite.plus
@@ -403,6 +404,7 @@ pirlotv-futbol-en-vivo-directo.apps112.com
 *.rojadirectaentv.lol
 *.rojadirectaenvivo.win
 *.rojadirectaenvivohd.net
+*.rojadirectaenvivohd.online
 *.rojadirectaenvivotv.uno
 *.rojadirectaes.app
 *.rojadirectaes.cloud
@@ -456,6 +458,7 @@ sid.sejus.df.gov.br
 silsigan-toto-saiteu-jip.hogal.co.kr
 *.socolive-bd-tv.art
 *.socolive-tv.quest
+*.socolive.video
 *.socolive1.nl
 *.socolive18.com
 *.socolive55.net
@@ -567,6 +570,7 @@ t.matec.kr
 *.taraftarium24turkiyetv.net
 *.tarjeta-roja.live
 *.tarjetaroja-tv.me
+*.tarjetaroja-tv.online
 *.tarjetaroja.love
 *.tarjetaroja.ltd
 *.tarjetaroja.mba
@@ -656,6 +660,7 @@ www.smc.panevezys.lm.lt
 *.xoilac365xe.cc
 *.xoilac5.top
 *.xoilac86xe.cc
+*.xoilac8x.ac
 *.xoilaclivettbdad.tv
 *.xoilaclivettbds.tv
 *.xoilaclivettbdu.tv

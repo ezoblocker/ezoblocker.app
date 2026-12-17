@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy
-! Domains: 1,582 | Updated: 2026-12-17
+! Domains: 1,590 | Updated: 2026-12-17
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -45,6 +45,7 @@
 ||9animepro.com^
 ||9animes.casa^
 ||9animes.ro^
+||9animeto.vip^
 ||9animetv.co.za^
 ||9animetv.or.ke^
 ||9animetv.pics^
@@ -216,6 +217,7 @@
 |cimaclub.ct.ws^
 ||cimaclub.run^
 ||cimaclubb.cam^
+||cimaclubs.live^
 ||cimaclubsite.blogspot.com^
 ||cine-calidad.mom^
 ||cinecalidad.company^
@@ -858,6 +860,7 @@
 ||meth-streams.pro^
 ||methstreams-v2.lat^
 ||methstreams.digital^
+||methstreamslive.online^
 ||methstreamstv.bar^
 ||meuiptvportugal.com^
 |milwaukie.govbuilt.com^
@@ -1153,6 +1156,7 @@
 ||rojadirectaentv.lol^
 ||rojadirectaenvivo.win^
 ||rojadirectaenvivohd.net^
+||rojadirectaenvivohd.online^
 ||rojadirectaenvivotv.uno^
 ||rojadirectaes.app^
 ||rojadirectaes.cloud^
@@ -1231,6 +1235,7 @@
 ||soap2daytv.me^
 ||socolive-bd-tv.art^
 ||socolive-tv.quest^
+||socolive.video^
 ||socolive1.nl^
 ||socolive18.com^
 ||socolive55.net^
@@ -1357,6 +1362,7 @@
 ||taraftarium24turkiyetv.net^
 ||tarjeta-roja.live^
 ||tarjetaroja-tv.me^
+||tarjetaroja-tv.online^
 ||tarjetaroja.love^
 ||tarjetaroja.ltd^
 ||tarjetaroja.mba^
@@ -1462,6 +1468,7 @@
 |vegamovies.gt.tc^
 ||vegasportsnetwork.com^
 |vendas.falenet.com.br^
+||ver-pelisplus.com^
 |video.fanstream.jp^
 |video.mediaio.net^
 |video.tunefab.jp^
@@ -1534,6 +1541,7 @@
 ||xoilac365xe.cc^
 ||xoilac5.top^
 ||xoilac86xe.cc^
+||xoilac8x.ac^
 ||xoilaclivettbdad.tv^
 ||xoilaclivettbds.tv^
 ||xoilaclivettbdu.tv^

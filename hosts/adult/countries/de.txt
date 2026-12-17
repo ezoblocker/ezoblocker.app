@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Germany (de)
-# Domains: 73 | Updated: 2026-12-17
+# Domains: 75 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/de.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -30,12 +30,14 @@
 0.0.0.0 germanxxx.vip
 0.0.0.0 gorgeous-berlin.de
 0.0.0.0 gutscheine.at
+0.0.0.0 hwdesignshop.com
 0.0.0.0 intiemcomfort.nl
 0.0.0.0 jungfrauplus.de
 0.0.0.0 jungfrauplus.gutscheine7.de
 0.0.0.0 laetitia.ch
 0.0.0.0 lilith-toys.com
 0.0.0.0 livecamcheck.com
+0.0.0.0 lives.net
 0.0.0.0 loveandvibes.de
 0.0.0.0 lux-agency.com
 0.0.0.0 mallux.de

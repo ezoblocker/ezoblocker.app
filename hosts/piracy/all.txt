@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,582 | Updated: 2026-12-17
+# Domains: 1,590 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -45,6 +45,7 @@
 0.0.0.0 9animepro.com
 0.0.0.0 9animes.casa
 0.0.0.0 9animes.ro
+0.0.0.0 9animeto.vip
 0.0.0.0 9animetv.co.za
 0.0.0.0 9animetv.or.ke
 0.0.0.0 9animetv.pics
@@ -216,6 +217,7 @@
 0.0.0.0 cimaclub.ct.ws
 0.0.0.0 cimaclub.run
 0.0.0.0 cimaclubb.cam
+0.0.0.0 cimaclubs.live
 0.0.0.0 cimaclubsite.blogspot.com
 0.0.0.0 cine-calidad.mom
 0.0.0.0 cinecalidad.company
@@ -858,6 +860,7 @@
 0.0.0.0 meth-streams.pro
 0.0.0.0 methstreams-v2.lat
 0.0.0.0 methstreams.digital
+0.0.0.0 methstreamslive.online
 0.0.0.0 methstreamstv.bar
 0.0.0.0 meuiptvportugal.com
 0.0.0.0 milwaukie.govbuilt.com
@@ -1153,6 +1156,7 @@
 0.0.0.0 rojadirectaentv.lol
 0.0.0.0 rojadirectaenvivo.win
 0.0.0.0 rojadirectaenvivohd.net
+0.0.0.0 rojadirectaenvivohd.online
 0.0.0.0 rojadirectaenvivotv.uno
 0.0.0.0 rojadirectaes.app
 0.0.0.0 rojadirectaes.cloud
@@ -1231,6 +1235,7 @@
 0.0.0.0 soap2daytv.me
 0.0.0.0 socolive-bd-tv.art
 0.0.0.0 socolive-tv.quest
+0.0.0.0 socolive.video
 0.0.0.0 socolive1.nl
 0.0.0.0 socolive18.com
 0.0.0.0 socolive55.net
@@ -1357,6 +1362,7 @@
 0.0.0.0 taraftarium24turkiyetv.net
 0.0.0.0 tarjeta-roja.live
 0.0.0.0 tarjetaroja-tv.me
+0.0.0.0 tarjetaroja-tv.online
 0.0.0.0 tarjetaroja.love
 0.0.0.0 tarjetaroja.ltd
 0.0.0.0 tarjetaroja.mba
@@ -1462,6 +1468,7 @@
 0.0.0.0 vegamovies.gt.tc
 0.0.0.0 vegasportsnetwork.com
 0.0.0.0 vendas.falenet.com.br
+0.0.0.0 ver-pelisplus.com
 0.0.0.0 video.fanstream.jp
 0.0.0.0 video.mediaio.net
 0.0.0.0 video.tunefab.jp
@@ -1534,6 +1541,7 @@
 0.0.0.0 xoilac365xe.cc
 0.0.0.0 xoilac5.top
 0.0.0.0 xoilac86xe.cc
+0.0.0.0 xoilac8x.ac
 0.0.0.0 xoilaclivettbdad.tv
 0.0.0.0 xoilaclivettbds.tv
 0.0.0.0 xoilaclivettbdu.tv

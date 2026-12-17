@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United States (us)
-# Domains: 32 | Updated: 2026-12-17
+# Domains: 33 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -28,6 +28,7 @@
 0.0.0.0 pleasantridgebb.com
 0.0.0.0 pot-stocks.com
 0.0.0.0 primeradx.com
+0.0.0.0 rearviewcamerareviews.com
 0.0.0.0 reddogcasino.ec
 0.0.0.0 reddogcasinose.com
 0.0.0.0 sklargroup.com

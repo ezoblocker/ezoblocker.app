@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 964,491 | Updated: 2026-12-17
+# Domains: 964,495 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -148329,6 +148329,7 @@
 0.0.0.0 bigdumbask-ramuan88-slot-mahjong.pages.dev
 0.0.0.0 bigerwinbet.com
 0.0.0.0 bigfatbet.de
+0.0.0.0 bigfish-casino.com
 0.0.0.0 bigfish-casino.jp
 0.0.0.0 bigfish-casino.org
 0.0.0.0 bigfish-casino.se
@@ -331841,6 +331842,7 @@
 0.0.0.0 fixbet-giris.net
 0.0.0.0 fixbet-giris.org
 0.0.0.0 fixbet-girisadresi.icu
+0.0.0.0 fixbet-gunceladres.icu
 0.0.0.0 fixbet-guvenliadres.icu
 0.0.0.0 fixbet-qirislers1.icu
 0.0.0.0 fixbet-tr.net
@@ -441626,6 +441628,7 @@
 0.0.0.0 jojobetbra.com.br
 0.0.0.0 jojobetbrand.com
 0.0.0.0 jojobetci.vip
+0.0.0.0 jojobetde.online
 0.0.0.0 jojobete-girisi.cam
 0.0.0.0 jojobete-kayitlar.com
 0.0.0.0 jojobete-qiris.icu
@@ -536204,6 +536207,7 @@
 0.0.0.0 matbetcasino-ca.pages.dev
 0.0.0.0 matbetcasino.de
 0.0.0.0 matbetcasino.pl
+0.0.0.0 matbetde.online
 0.0.0.0 matbetgiris.org
 0.0.0.0 matbetpro.com
 0.0.0.0 matbets.net
@@ -639230,6 +639234,7 @@
 0.0.0.0 paypal-casino.io
 0.0.0.0 paypalcasino-sbs.pages.dev
 0.0.0.0 paypalcasino.casino
+0.0.0.0 paypalcasino.cl
 0.0.0.0 paypalcasino.it.com
 0.0.0.0 paypalcasino.sbs
 0.0.0.0 paypalcasino.site
@@ -683161,7 +683166,6 @@
 0.0.0.0 ppoliwingiris.com
 0.0.0.0 ppp5slot.com
 0.0.0.0 ppp71.ru
-0.0.0.0 pppanalo.com
 0.0.0.0 pppbetsy.com
 0.0.0.0 pppoker-ai.com
 0.0.0.0 pppoker-am.pages.dev

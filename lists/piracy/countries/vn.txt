@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Vietnam (vn)
-# Domains: 141 | Updated: 2026-12-17
+# Domains: 143 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -72,6 +72,7 @@ phimmoi.doraflixvn.com
 phutu.forumvi.com
 *.socolive-bd-tv.art
 *.socolive-tv.quest
+*.socolive.video
 *.socolive1.nl
 *.socolive18.com
 *.socolive55.net
@@ -118,6 +119,7 @@ trace.icheck.vn
 *.xoilac365xe.cc
 *.xoilac5.top
 *.xoilac86xe.cc
+*.xoilac8x.ac
 *.xoilaclivettbdad.tv
 *.xoilaclivettbds.tv
 *.xoilaclivettbdu.tv

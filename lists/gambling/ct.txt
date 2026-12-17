@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 964,491 | Updated: 2026-12-17
+# Domains: 964,495 | Updated: 2026-12-17
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -148329,6 +148329,7 @@
 *.bigdumbask-ramuan88-slot-mahjong.pages.dev
 *.bigerwinbet.com
 *.bigfatbet.de
+*.bigfish-casino.com
 *.bigfish-casino.jp
 *.bigfish-casino.org
 *.bigfish-casino.se
@@ -331841,6 +331842,7 @@
 *.fixbet-giris.net
 *.fixbet-giris.org
 *.fixbet-girisadresi.icu
+*.fixbet-gunceladres.icu
 *.fixbet-guvenliadres.icu
 *.fixbet-qirislers1.icu
 *.fixbet-tr.net
@@ -441626,6 +441628,7 @@
 *.jojobetbra.com.br
 *.jojobetbrand.com
 *.jojobetci.vip
+*.jojobetde.online
 *.jojobete-girisi.cam
 *.jojobete-kayitlar.com
 *.jojobete-qiris.icu
@@ -536204,6 +536207,7 @@
 *.matbetcasino-ca.pages.dev
 *.matbetcasino.de
 *.matbetcasino.pl
+*.matbetde.online
 *.matbetgiris.org
 *.matbetpro.com
 *.matbets.net
@@ -639230,6 +639234,7 @@
 *.paypal-casino.io
 *.paypalcasino-sbs.pages.dev
 *.paypalcasino.casino
+*.paypalcasino.cl
 *.paypalcasino.it.com
 *.paypalcasino.sbs
 *.paypalcasino.site
@@ -683161,7 +683166,6 @@
 *.ppoliwingiris.com
 *.ppp5slot.com
 *.ppp71.ru
-*.pppanalo.com
 *.pppbetsy.com
 *.pppoker-ai.com
 *.pppoker-am.pages.dev
