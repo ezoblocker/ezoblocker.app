@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, France (fr)
-# Domains: 73 | Updated: 2026-12-18
+# Domains: 74 | Updated: 2026-12-18
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/fr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -52,6 +52,7 @@
 0.0.0.0 lucky8.com
 0.0.0.0 madpdirect.fr
 0.0.0.0 magicredcasino.io
+0.0.0.0 mainlymanitoba.com
 0.0.0.0 midasluckcasinofr.shop
 0.0.0.0 mila-home.com
 0.0.0.0 mostbetcasinohubuk.com

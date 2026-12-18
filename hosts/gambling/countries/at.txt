@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Austria (at)
-# Domains: 48 | Updated: 2026-12-18
+# Domains: 49 | Updated: 2026-12-18
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/at.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -50,5 +50,6 @@
 0.0.0.0 teamdov-americanapparel.net
 0.0.0.0 testcasino.at
 0.0.0.0 vulkanvegas.de
+0.0.0.0 wiseguysappleton.com
 0.0.0.0 xn--tierheim-schningen-o3b.de
 0.0.0.0 xn--utlndskacasino-7hb.se

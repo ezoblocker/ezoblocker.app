@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 964,661 | Updated: 2026-12-18
+# Domains: 964,663 | Updated: 2026-12-18
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -194519,6 +194519,7 @@
 0.0.0.0 casino-emu.com
 0.0.0.0 casino-emu.net
 0.0.0.0 casino-emu.org
+0.0.0.0 casino-en-1win.site
 0.0.0.0 casino-en-argentina.com
 0.0.0.0 casino-en-casa.cl
 0.0.0.0 casino-en-chile-online.com
@@ -232143,7 +232144,6 @@
 0.0.0.0 casinoparadise8-org.pages.dev
 0.0.0.0 casinoparadise8.de
 0.0.0.0 casinoparadise8.net
-0.0.0.0 casinoparadise8.org
 0.0.0.0 casinoparadiseuk.com
 0.0.0.0 casinoparaeventos.com
 0.0.0.0 casinoparagon.net
@@ -326921,6 +326921,7 @@
 0.0.0.0 fatbets.io
 0.0.0.0 fatbets.it
 0.0.0.0 fatbets.org
+0.0.0.0 fatbets.org.uk
 0.0.0.0 fatbetscasino-co-uk-2bab5eda.pages.dev
 0.0.0.0 fatbetscasino.com
 0.0.0.0 fatbetscasino.de
@@ -374921,6 +374922,7 @@
 0.0.0.0 grandpashabett9032.com
 0.0.0.0 grandpashabett9039.com
 0.0.0.0 grandpashabett9040.com
+0.0.0.0 grandpashabett9098.com
 0.0.0.0 grandpashabettingadres2025.net
 0.0.0.0 grandpashabettingkayit.com
 0.0.0.0 grandpashabettinglink.com
@@ -457695,6 +457697,7 @@
 0.0.0.0 katanaspincasinouk.com
 0.0.0.0 katanaspincasinouk.uk
 0.0.0.0 katanaspins-casino.uk.com
+0.0.0.0 katanaspins-casinos.uk
 0.0.0.0 katanaspins-uk-com.pages.dev
 0.0.0.0 katanaspins-uk.com
 0.0.0.0 katanaspinscasino-uk-7tm.pages.dev
@@ -460733,7 +460736,6 @@
 0.0.0.0 kent-casino-ols.top
 0.0.0.0 kent-casino-omg.top
 0.0.0.0 kent-casino-omg1.top
-0.0.0.0 kent-casino-omg9.top
 0.0.0.0 kent-casino-onlain-e.top
 0.0.0.0 kent-casino-onlain-q.top
 0.0.0.0 kent-casino-onlain-w.top
@@ -460800,7 +460802,6 @@
 0.0.0.0 kent-casino-xxx.top
 0.0.0.0 kent-casino-xxx1.top
 0.0.0.0 kent-casino-xxx5.top
-0.0.0.0 kent-casino-xxx6.top
 0.0.0.0 kent-casino.bond
 0.0.0.0 kent-casino.cfd
 0.0.0.0 kent-casino.click
@@ -568048,6 +568049,7 @@
 0.0.0.0 mostbet-official.co.in
 0.0.0.0 mostbet-official.com
 0.0.0.0 mostbet-official.one
+0.0.0.0 mostbet-official.report
 0.0.0.0 mostbet-official.run
 0.0.0.0 mostbet-official.site
 0.0.0.0 mostbet-official.us.org
@@ -699794,6 +699796,7 @@
 0.0.0.0 rainbetcasinoaustralia.net
 0.0.0.0 rainbetcasinoca.com
 0.0.0.0 rainbetcasinoch.com
+0.0.0.0 rainbetcasinocl.com
 0.0.0.0 rainbetcasinocz.com
 0.0.0.0 rainbetcasinofi.com
 0.0.0.0 rainbetcasinofr-com.pages.dev
@@ -799176,7 +799179,6 @@
 0.0.0.0 snaicasino.de
 0.0.0.0 snaicasino.ro
 0.0.0.0 snaicasino1-com.pages.dev
-0.0.0.0 snaicasino1.com
 0.0.0.0 snaicasinoit-com-0ac0d9b6.pages.dev
 0.0.0.0 snaicasinoit.com
 0.0.0.0 snaicasinoitalia.com

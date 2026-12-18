@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 37,139 | Updated: 2026-12-18
+# Domains: 37,130 | Updated: 2026-12-18
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2506,7 +2506,6 @@ autodiscover.kraftoon-reward.zones-event.com
 *.awn-whatsppa.com
 *.aws-legor-livedesk.pages.dev
 *.aws-oauth-docusign-safelnfo.workers.dev
-aws-signin-website-assets.s3.cloud.auth-security-verify.com
 aws.login.annazon.one
 aws.login.sign-in-core.one
 *.axeledgrwork.pages.dev
@@ -2533,7 +2532,6 @@ aws.login.sign-in-core.one
 *.b-er-whatsapp.com.cn
 *.b-i-whatsapp.com.cn
 *.b-nd-pparibas-ia-click.pages.dev
-b.stats.paypal.auth-security-verify.com
 *.b14d-67ae-colnbase-listings.pages.dev
 *.b845-coinbase-listing-solana.pages.dev
 *.baabywhats4pp.pages.dev
@@ -2862,6 +2860,7 @@ bet-up-sports-sign-bonus-344.hamdah.shop
 *.betcio-adresi2026.com
 *.betflikautotruewallet3.pro
 *.betflixtruewallet888b.pro
+*.betgarantimobilgiris.mobi
 *.betray-whatsapp.com.cn
 *.betteroffalonerobloxid.pages.dev
 *.betvisitornet-hadiah-langsung.pages.dev
@@ -3176,6 +3175,7 @@ bet-up-sports-sign-bonus-344.hamdah.shop
 *.bitcoinwalletverificationsystem.pages.dev
 *.bitcoinwealthsimplified.com
 *.bitfinexch.com
+*.bitflyery.com
 *.bitget-appeal.pages.dev
 *.bitget-c2v.pages.dev
 *.bitget-cdn.pages.dev
@@ -4133,8 +4133,6 @@ bitpie.com.download.biepie.info
 *.c-oinsquarelogiapps.pages.dev
 *.c-op-whatsapp.com.cn
 *.c-q-whatsapp.com.cn
-c.paypal.auth-security-verify.com
-c6.paypal.auth-security-verify.com
 *.ca-freedom-mobile5g.net
 *.caaaalllmeee452.pages.dev
 *.cache-bank-class-gear.pages.dev
@@ -5116,6 +5114,7 @@ codemonclercn2023-dev.veganslab.xyz
 *.coinbase-mission-control.pages.dev
 *.coinbase-net.pages.dev
 *.coinbase-okex.cn
+*.coinbase-okex.com.cn
 *.coinbase-ouyi.cn
 *.coinbase-portal.pages.dev
 *.coinbase-prime-extension.pages.dev
@@ -5557,7 +5556,6 @@ codemonclercn2023-dev.veganslab.xyz
 *.com-trzer-strt.pages.dev
 *.com-us-ldgr-strt.pages.dev
 *.com-us-ledgerr-strt.pages.dev
-*.com-verlfication.help
 *.com-view-start-trezr--io.pages.dev
 *.com-wallet.support
 *.com-wallettrefor-auth.pages.dev
@@ -12823,7 +12821,6 @@ group-private-free.join-tr-4p1.com
 *.hme-ndaax-io.pages.dev
 *.hmetrezoriostart.pages.dev
 *.hn-whatapp.com.cn
-hnd.stats.paypal.auth-security-verify.com
 *.ho-me--ldger-io.pages.dev
 *.ho-me-trezr-enng.pages.dev
 *.hoasf9a723rqwfhafasfasf8623894qjfjas.pages.dev
@@ -16109,6 +16106,7 @@ kraftoon-reward.zones-event.com
 *.krakens-login.pages.dev
 *.krakenslogin.pages.dev
 *.krakenz-click.pages.dev
+*.krakexhub.vip
 *.krakexna.vip
 *.krakken-en-us-web.pages.dev
 *.krakken-help-us-oauth.pages.dev
@@ -17057,6 +17055,7 @@ layanan-shopee.official-pusatcaree.biz.id
 *.leager-live-wallet.pages.dev
 *.leajore-dekstop.pages.dev
 *.leajore-live-auth.pages.dev
+*.leap-whatapp.hl.cn
 *.lear-ledgercomstart.pages.dev
 *.lear-n-en-ledgr.pages.dev
 *.learn---walltt---uphldd.pages.dev
@@ -19845,7 +19844,6 @@ layanan-shopee.official-pusatcaree.biz.id
 *.link-zksync.pages.dev
 *.linkedin-corp.pages.dev
 *.linkedin-redirect-1ac.pages.dev
-linkedin.auth-security-verify.com
 linkedin.com-verification.link
 *.linkedinmain.pages.dev
 *.linkedinrentusagency.pages.dev
@@ -24482,7 +24480,6 @@ paypal-payout.newtongreen.com
 *.paypal-verify.pages.dev
 *.paypal-webview.pages.dev
 *.paypal-y60nt4dd2bmae9w.pages.dev
-paypal.auth-security-verify.com
 *.paypalcancelportal.pages.dev
 *.paypalkasyno-pl.pages.dev
 *.paypalupdatepassword.pages.dev
@@ -24718,7 +24715,6 @@ pinnacletrg.uso2webzoomus.meeting-connection-updating.com
 *.plan-kucoin-en.pages.dev
 *.platform-suiite-en.pages.dev
 *.platform-suit-trezor.pages.dev
-platform.linkedin.auth-security-verify.com
 *.platformconnectdappys.pages.dev
 *.platformverifydata-inc2025-ledger.pages.dev
 *.plavin31-1xorla.pages.dev
@@ -25822,7 +25818,6 @@ qantas-stgus-etr.pelesys.com
 *.rervix-biz-torvex-1626.pages.dev
 *.resecure-apple.com
 *.reservcheckinbooking.com
-*.resetbank-west.com
 *.resetyahooemail.pages.dev
 *.resilier-assurance-maladie.ch
 *.resolve-complaints-29051309.pages.dev
@@ -30133,7 +30128,6 @@ support.iphone.internetfreebug.win
 *.t-s-whats-app.hl.cn
 *.t-trezosuiteus.pages.dev
 *.t-z-whatsapp.com.cn
-t.paypal.auth-security-verify.com
 *.t1whatsappsex.pages.dev
 *.t2332traz0r75xvc.pages.dev
 *.t26s64kq-appleid.pages.dev
@@ -35024,7 +35018,6 @@ usw2-us-paypal.prosperityprivateinvestments.org
 *.vg-99-bhs-links.xyz
 *.vhsghsdhdjhhdghsdghdhdfhfd.pages.dev
 *.viasgph.icu
-*.viaverde-fatura.com
 *.vibemusicrobloxid.pages.dev
 *.viettel-sqvmlaes.rest
 *.viettel-synergy.io.vn
@@ -36760,7 +36753,6 @@ www.icloud.saii-parcel.lol
 www.icloud2.saii-parcel.lol
 www.jazzcash-rs3500-cash.fast-claim.website
 www.kraftoon-reward.zones-event.com
-www.linkedin.auth-security-verify.com
 www.microsotfonline.cloud-auths.com
 www.mobile-appleid-icloud.phjhhlfz.test-web-app-analytics.comamazon-jp-verify-login.com.ph
 www.moonpay.dragonpayy.online
@@ -36768,7 +36760,6 @@ www.netfixservice-payment.sbsalsa.com
 www.opay-50k-cash-transfer.fast-claim.website
 www.pantherplus.gtvapps.shop
 www.paypal-env.getstaylo.com
-www.paypal.auth-security-verify.com
 www.secure-chase.trustgatefin.online
 www.securite-microsoft.edsemballage.fr
 www.security-area-online-banking-santander.fernandojunior.net

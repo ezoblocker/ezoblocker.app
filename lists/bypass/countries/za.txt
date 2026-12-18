@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Bypass, South Africa (za)
-# Domains: 10 | Updated: 2026-12-18
+# Domains: 11 | Updated: 2026-12-18
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/bypass/countries/za.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -9,6 +9,7 @@ eservices.joburg.org.za
 *.freevpn.edu.pl
 learn.totem-project.org
 mirror.dkm.cz
+mirror.freedif.org
 nvtgonp.riverplanet.site
 old.babybjorn.com.hk
 staging.elkford.ca

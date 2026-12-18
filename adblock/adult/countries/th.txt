@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult, Thailand (th)
-! Domains: 63 | Updated: 2026-12-18
+! Domains: 64 | Updated: 2026-12-18
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/th.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -39,6 +39,7 @@
 ||xn--2-pyfole4d.net^
 ||xn--3-5wf2fsbxbq.com^
 ||xn--4-2xff1bwxa1dya8m.com^
+||xn--4-5wf2fsbxbq.com^
 ||xn--42c8b7b3an5j.com^
 ||xn--5-2xf6abcy3a4fvg.com^
 ||xn--5-7wf9a3c4b3bt8f0cya.com^

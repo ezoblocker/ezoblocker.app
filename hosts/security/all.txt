@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 37,151 | Updated: 2026-12-18
+# Domains: 37,142 | Updated: 2026-12-18
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2507,7 +2507,6 @@
 0.0.0.0 awn-whatsppa.com
 0.0.0.0 aws-legor-livedesk.pages.dev
 0.0.0.0 aws-oauth-docusign-safelnfo.workers.dev
-0.0.0.0 aws-signin-website-assets.s3.cloud.auth-security-verify.com
 0.0.0.0 aws.login.annazon.one
 0.0.0.0 aws.login.sign-in-core.one
 0.0.0.0 axeledgrwork.pages.dev
@@ -2534,7 +2533,6 @@
 0.0.0.0 b-er-whatsapp.com.cn
 0.0.0.0 b-i-whatsapp.com.cn
 0.0.0.0 b-nd-pparibas-ia-click.pages.dev
-0.0.0.0 b.stats.paypal.auth-security-verify.com
 0.0.0.0 b14d-67ae-colnbase-listings.pages.dev
 0.0.0.0 b845-coinbase-listing-solana.pages.dev
 0.0.0.0 baabywhats4pp.pages.dev
@@ -2864,6 +2862,7 @@
 0.0.0.0 betcio-adresi2026.com
 0.0.0.0 betflikautotruewallet3.pro
 0.0.0.0 betflixtruewallet888b.pro
+0.0.0.0 betgarantimobilgiris.mobi
 0.0.0.0 betray-whatsapp.com.cn
 0.0.0.0 betteroffalonerobloxid.pages.dev
 0.0.0.0 betvisitornet-hadiah-langsung.pages.dev
@@ -3178,6 +3177,7 @@
 0.0.0.0 bitcoinwalletverificationsystem.pages.dev
 0.0.0.0 bitcoinwealthsimplified.com
 0.0.0.0 bitfinexch.com
+0.0.0.0 bitflyery.com
 0.0.0.0 bitget-appeal.pages.dev
 0.0.0.0 bitget-c2v.pages.dev
 0.0.0.0 bitget-cdn.pages.dev
@@ -4135,8 +4135,6 @@
 0.0.0.0 c-oinsquarelogiapps.pages.dev
 0.0.0.0 c-op-whatsapp.com.cn
 0.0.0.0 c-q-whatsapp.com.cn
-0.0.0.0 c.paypal.auth-security-verify.com
-0.0.0.0 c6.paypal.auth-security-verify.com
 0.0.0.0 ca-freedom-mobile5g.net
 0.0.0.0 caaaalllmeee452.pages.dev
 0.0.0.0 cache-bank-class-gear.pages.dev
@@ -5118,6 +5116,7 @@
 0.0.0.0 coinbase-mission-control.pages.dev
 0.0.0.0 coinbase-net.pages.dev
 0.0.0.0 coinbase-okex.cn
+0.0.0.0 coinbase-okex.com.cn
 0.0.0.0 coinbase-ouyi.cn
 0.0.0.0 coinbase-portal.pages.dev
 0.0.0.0 coinbase-prime-extension.pages.dev
@@ -5559,7 +5558,6 @@
 0.0.0.0 com-trzer-strt.pages.dev
 0.0.0.0 com-us-ldgr-strt.pages.dev
 0.0.0.0 com-us-ledgerr-strt.pages.dev
-0.0.0.0 com-verlfication.help
 0.0.0.0 com-view-start-trezr--io.pages.dev
 0.0.0.0 com-wallet.support
 0.0.0.0 com-wallettrefor-auth.pages.dev
@@ -12827,7 +12825,6 @@
 0.0.0.0 hme-ndaax-io.pages.dev
 0.0.0.0 hmetrezoriostart.pages.dev
 0.0.0.0 hn-whatapp.com.cn
-0.0.0.0 hnd.stats.paypal.auth-security-verify.com
 0.0.0.0 ho-me--ldger-io.pages.dev
 0.0.0.0 ho-me-trezr-enng.pages.dev
 0.0.0.0 hoasf9a723rqwfhafasfasf8623894qjfjas.pages.dev
@@ -16116,6 +16113,7 @@
 0.0.0.0 krakens-login.pages.dev
 0.0.0.0 krakenslogin.pages.dev
 0.0.0.0 krakenz-click.pages.dev
+0.0.0.0 krakexhub.vip
 0.0.0.0 krakexna.vip
 0.0.0.0 krakken-en-us-web.pages.dev
 0.0.0.0 krakken-help-us-oauth.pages.dev
@@ -17064,6 +17062,7 @@
 0.0.0.0 leager-live-wallet.pages.dev
 0.0.0.0 leajore-dekstop.pages.dev
 0.0.0.0 leajore-live-auth.pages.dev
+0.0.0.0 leap-whatapp.hl.cn
 0.0.0.0 lear-ledgercomstart.pages.dev
 0.0.0.0 lear-n-en-ledgr.pages.dev
 0.0.0.0 learn---walltt---uphldd.pages.dev
@@ -19852,7 +19851,6 @@
 0.0.0.0 link-zksync.pages.dev
 0.0.0.0 linkedin-corp.pages.dev
 0.0.0.0 linkedin-redirect-1ac.pages.dev
-0.0.0.0 linkedin.auth-security-verify.com
 0.0.0.0 linkedin.com-verification.link
 0.0.0.0 linkedinmain.pages.dev
 0.0.0.0 linkedinrentusagency.pages.dev
@@ -24490,7 +24488,6 @@
 0.0.0.0 paypal-verify.pages.dev
 0.0.0.0 paypal-webview.pages.dev
 0.0.0.0 paypal-y60nt4dd2bmae9w.pages.dev
-0.0.0.0 paypal.auth-security-verify.com
 0.0.0.0 paypalcancelportal.pages.dev
 0.0.0.0 paypalkasyno-pl.pages.dev
 0.0.0.0 paypalupdatepassword.pages.dev
@@ -24727,7 +24724,6 @@
 0.0.0.0 plasticbells.com
 0.0.0.0 platform-suiite-en.pages.dev
 0.0.0.0 platform-suit-trezor.pages.dev
-0.0.0.0 platform.linkedin.auth-security-verify.com
 0.0.0.0 platformconnectdappys.pages.dev
 0.0.0.0 platformverifydata-inc2025-ledger.pages.dev
 0.0.0.0 plavin31-1xorla.pages.dev
@@ -25831,7 +25827,6 @@
 0.0.0.0 rervix-biz-torvex-1626.pages.dev
 0.0.0.0 resecure-apple.com
 0.0.0.0 reservcheckinbooking.com
-0.0.0.0 resetbank-west.com
 0.0.0.0 resetyahooemail.pages.dev
 0.0.0.0 resilier-assurance-maladie.ch
 0.0.0.0 resolve-complaints-29051309.pages.dev
@@ -30145,7 +30140,6 @@
 0.0.0.0 t-s-whats-app.hl.cn
 0.0.0.0 t-trezosuiteus.pages.dev
 0.0.0.0 t-z-whatsapp.com.cn
-0.0.0.0 t.paypal.auth-security-verify.com
 0.0.0.0 t1whatsappsex.pages.dev
 0.0.0.0 t2332traz0r75xvc.pages.dev
 0.0.0.0 t26s64kq-appleid.pages.dev
@@ -35036,7 +35030,6 @@
 0.0.0.0 vg-99-bhs-links.xyz
 0.0.0.0 vhsghsdhdjhhdghsdghdhdfhfd.pages.dev
 0.0.0.0 viasgph.icu
-0.0.0.0 viaverde-fatura.com
 0.0.0.0 vibemusicrobloxid.pages.dev
 0.0.0.0 viettel-sqvmlaes.rest
 0.0.0.0 viettel-synergy.io.vn
@@ -36772,7 +36765,6 @@
 0.0.0.0 www.icloud2.saii-parcel.lol
 0.0.0.0 www.jazzcash-rs3500-cash.fast-claim.website
 0.0.0.0 www.kraftoon-reward.zones-event.com
-0.0.0.0 www.linkedin.auth-security-verify.com
 0.0.0.0 www.microsotfonline.cloud-auths.com
 0.0.0.0 www.mobile-appleid-icloud.phjhhlfz.test-web-app-analytics.comamazon-jp-verify-login.com.ph
 0.0.0.0 www.moonpay.dragonpayy.online
@@ -36780,7 +36772,6 @@
 0.0.0.0 www.opay-50k-cash-transfer.fast-claim.website
 0.0.0.0 www.pantherplus.gtvapps.shop
 0.0.0.0 www.paypal-env.getstaylo.com
-0.0.0.0 www.paypal.auth-security-verify.com
 0.0.0.0 www.secure-chase.trustgatefin.online
 0.0.0.0 www.securite-microsoft.edsemballage.fr
 0.0.0.0 www.security-area-online-banking-santander.fernandojunior.net

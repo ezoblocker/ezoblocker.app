@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Bypass
-# Domains: 211 | Updated: 2026-12-18
+# Domains: 212 | Updated: 2026-12-18
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/bypass/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -84,6 +84,7 @@ lifestyle.assist-all.co.jp
 m.3smedi.co.kr
 maturita.cermat.cz
 mirror.dkm.cz
+mirror.freedif.org
 mjlb.praxis-book.de
 *.momoproxy.com
 msk.ezak.cz
