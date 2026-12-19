@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Türkiye (tr)
-# Domains: 312 | Updated: 2026-12-19
+# Domains: 315 | Updated: 2026-12-19
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -13,6 +13,7 @@
 0.0.0.0 73bonusud.com
 0.0.0.0 73bonusuf.com
 0.0.0.0 73bonusuh.com
+0.0.0.0 73bonusul.com
 0.0.0.0 73bonusum.com
 0.0.0.0 73bonusun.com
 0.0.0.0 73bonusux.com
@@ -151,6 +152,7 @@
 0.0.0.0 holiganbetapp.com
 0.0.0.0 hollingwood.org
 0.0.0.0 hosgeldinizbonusa.com
+0.0.0.0 hosgeldinizbonuscu.com
 0.0.0.0 hrdadeschools.net
 0.0.0.0 ikasbet.net
 0.0.0.0 imajbet.com
@@ -211,6 +213,7 @@
 0.0.0.0 mzobonus.com
 0.0.0.0 mzocbonus.com
 0.0.0.0 mzoebonus.com
+0.0.0.0 mzohbonus.com
 0.0.0.0 mzombonus.com
 0.0.0.0 mzowbonus.com
 0.0.0.0 mzoxbonus.com

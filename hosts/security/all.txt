@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 35,375 | Updated: 2026-12-19
+# Domains: 35,331 | Updated: 2026-12-19
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4268,7 +4268,6 @@
 0.0.0.0 cinnect-ledger-live-log-in.pages.dev
 0.0.0.0 cioud-api-online.workers.dev
 0.0.0.0 cioudmlo.com
-0.0.0.0 ciro-whatapt.hl.cn
 0.0.0.0 citrea-rpc.pages.dev
 0.0.0.0 city-santander.pages.dev
 0.0.0.0 cjknroblox.pages.dev
@@ -4954,6 +4953,7 @@
 0.0.0.0 coinbasedispute.pages.dev
 0.0.0.0 coinbasee-auths-logine.pages.dev
 0.0.0.0 coinbasee-en.pages.dev
+0.0.0.0 coinbasee.org
 0.0.0.0 coinbaseextension-install.pages.dev
 0.0.0.0 coinbaseextension-io.pages.dev
 0.0.0.0 coinbasefaq.com
@@ -5818,7 +5818,6 @@
 0.0.0.0 daftar-fstvlbrimo.pages.dev
 0.0.0.0 dagupdtsubdom.pages.dev
 0.0.0.0 daisyrobloxid.pages.dev
-0.0.0.0 damlwhatsappweb.com
 0.0.0.0 damonbux-robux.pages.dev
 0.0.0.0 damorita-lenovari.pages.dev
 0.0.0.0 dan4gratis-ambil-konfirmasi-danverifikasi.pages.dev
@@ -7121,7 +7120,6 @@
 0.0.0.0 edgee-ledgrcom-start-en.pages.dev
 0.0.0.0 edgerloginportal.pages.dev
 0.0.0.0 edgr-com-start-temp-en.pages.dev
-0.0.0.0 edocsentvitesforu.com
 0.0.0.0 edsfasf4353.pages.dev
 0.0.0.0 ee-ledgr-desktop-ie.pages.dev
 0.0.0.0 ee-phantom-walle.pages.dev
@@ -10970,7 +10968,6 @@
 0.0.0.0 give-extension-coin.pages.dev
 0.0.0.0 give-trezrlogin.pages.dev
 0.0.0.0 giveaway-klaim-dana-id.pages.dev
-0.0.0.0 givo-whatapt.hl.cn
 0.0.0.0 gjfgjtj.pages.dev
 0.0.0.0 glamazonover50.com
 0.0.0.0 glaro1-2phexor.pages.dev
@@ -11198,7 +11195,6 @@
 0.0.0.0 gos-uslugi-info.online
 0.0.0.0 got-rabby-wallet.pages.dev
 0.0.0.0 gouletbriere-portail-6ol.pages.dev
-0.0.0.0 gov-zcbi.shop
 0.0.0.0 governance-center-policy-auditing-operations.pages.dev
 0.0.0.0 governance-center-policy-testing-operations.pages.dev
 0.0.0.0 governance-firelightfi.icu
@@ -12132,39 +12128,13 @@
 0.0.0.0 hilton-login-microsite.pages.dev
 0.0.0.0 hiltra-qivon-biz-zovrek-filon-sp8ct12.pages.dev
 0.0.0.0 hime-ledgr-dwlod-live.pages.dev
-0.0.0.0 hiro-whatapt.hl.cn
 0.0.0.0 hitechebank.com
 0.0.0.0 hitiktokseller.com
 0.0.0.0 hizlica-gecis-ykleme.lol
 0.0.0.0 hjasbdkjhasbdasd.pages.dev
 0.0.0.0 hjhjhj7778.vip
 0.0.0.0 hk-whatapps.com.cn
-0.0.0.0 hk-whatsaspp-cmp.hk.cn
-0.0.0.0 hk-whatsaspp-dnj.hk.cn
-0.0.0.0 hk-whatsaspp-dsz.hk.cn
-0.0.0.0 hk-whatsaspp-fcu.hk.cn
 0.0.0.0 hk-whatsaspp-fyl.hk.cn
-0.0.0.0 hk-whatsaspp-gaz.hk.cn
-0.0.0.0 hk-whatsaspp-gpt.hk.cn
-0.0.0.0 hk-whatsaspp-hlv.hk.cn
-0.0.0.0 hk-whatsaspp-jaz.hk.cn
-0.0.0.0 hk-whatsaspp-kbx.hk.cn
-0.0.0.0 hk-whatsaspp-ksv.hk.cn
-0.0.0.0 hk-whatsaspp-mew.hk.cn
-0.0.0.0 hk-whatsaspp-mzp.hk.cn
-0.0.0.0 hk-whatsaspp-nbr.hk.cn
-0.0.0.0 hk-whatsaspp-pdf.hk.cn
-0.0.0.0 hk-whatsaspp-qec.hk.cn
-0.0.0.0 hk-whatsaspp-rly.hk.cn
-0.0.0.0 hk-whatsaspp-rtg.hk.cn
-0.0.0.0 hk-whatsaspp-snk.hk.cn
-0.0.0.0 hk-whatsaspp-tbw.hk.cn
-0.0.0.0 hk-whatsaspp-uvx.hk.cn
-0.0.0.0 hk-whatsaspp-vhc.hk.cn
-0.0.0.0 hk-whatsaspp-wak.hk.cn
-0.0.0.0 hk-whatsaspp-xgn.hk.cn
-0.0.0.0 hk-whatsaspp-yfd.hk.cn
-0.0.0.0 hk-whatsaspp-zsu.hk.cn
 0.0.0.0 hk2026-whatsapp.co
 0.0.0.0 hkim-whatapp.hl.cn
 0.0.0.0 hkseek-whatapp.com.cn
@@ -14858,7 +14828,6 @@
 0.0.0.0 jaxomirav-velunarte.pages.dev
 0.0.0.0 jayxstore.site
 0.0.0.0 jegustbestattungen.de
-0.0.0.0 jellycatbrazil.com
 0.0.0.0 jellycatoutelt.com
 0.0.0.0 jellycatr.shop
 0.0.0.0 jellycats-canada.com
@@ -19870,14 +19839,11 @@
 0.0.0.0 lokalna-ofera952389.shop
 0.0.0.0 lokalna-ofera99946492.shop
 0.0.0.0 lokalna-ofeta02042.shop
-0.0.0.0 lokalna-ofeta091.sbs
 0.0.0.0 lokalna-ofeta32222.sbs
-0.0.0.0 lokalna-ofeta664.sbs
 0.0.0.0 lokalna-ofeta962793.shop
 0.0.0.0 lokalne-762561-oferta.shop
 0.0.0.0 lokalne-ofeta418724.shop
 0.0.0.0 lokalne-ofeta4523525.shop
-0.0.0.0 lokalne-ofeta67325793.shop
 0.0.0.0 lokalne-ofety5906.click
 0.0.0.0 lokalne-ofety8.sbs
 0.0.0.0 lokalne-ofety9637.click
@@ -19923,7 +19889,6 @@
 0.0.0.0 lum-whatapp.com.cn
 0.0.0.0 lumexa.icu
 0.0.0.0 luminexacces.com
-0.0.0.0 lumo-whatapt.hl.cn
 0.0.0.0 lunarexi-vinopura.pages.dev
 0.0.0.0 lunmo-xerpa-biz20-klyna-vorix-sp7ct12.pages.dev
 0.0.0.0 lunox-draxil-29n11.pages.dev
@@ -20173,7 +20138,6 @@
 0.0.0.0 medibank-glsgroup.com.ph
 0.0.0.0 medicare-part-d-drug-plans-xyo.cyou
 0.0.0.0 medium-trezor-auth.pages.dev
-0.0.0.0 meet-googlc-app.live
 0.0.0.0 meet-google-com.cc
 0.0.0.0 meet-google3859855.pages.dev
 0.0.0.0 meine-deutsche-bank-treuhand.de
@@ -22549,7 +22513,6 @@
 0.0.0.0 org-suiterezors.pages.dev
 0.0.0.0 org-trezsuite.pages.dev
 0.0.0.0 org-trxrsuiite.pages.dev
-0.0.0.0 org-vfv.cc
 0.0.0.0 orinix.tech
 0.0.0.0 orlen-cz-lxqdt.icu
 0.0.0.0 orveniquin.com
@@ -23411,7 +23374,6 @@
 0.0.0.0 phntom-doce.pages.dev
 0.0.0.0 phntoms-en.pages.dev
 0.0.0.0 phntoms-us.pages.dev
-0.0.0.0 phone-whatapp.hl.cn
 0.0.0.0 phorterendowale.live
 0.0.0.0 photo-tan.info
 0.0.0.0 phototan-login.info
@@ -23452,7 +23414,6 @@
 0.0.0.0 pl-oferta1929283884.shop
 0.0.0.0 pl-oferta769438742.shop
 0.0.0.0 pl-oferta853654898.cfd
-0.0.0.0 pl-oferta9435-ipad-pro-13-m4-wifi-cellular-2tb.sbs
 0.0.0.0 pl-oferta983283.sbs
 0.0.0.0 pl-oferta983892.sbs
 0.0.0.0 pl-oferta98434.shop
@@ -24295,7 +24256,6 @@
 0.0.0.0 qevor-lonex-biz-siral-homix-nd10kt12.pages.dev
 0.0.0.0 qfj-whats-app.com.cn
 0.0.0.0 qfs-ledgervault.com
-0.0.0.0 qiro-whatapt.hl.cn
 0.0.0.0 qj-google-down-ldy.pages.dev
 0.0.0.0 qoenbes-pro-login.pages.dev
 0.0.0.0 qoinbase-extension-port.pages.dev
@@ -24423,7 +24383,6 @@
 0.0.0.0 ravvix-lentok-biz17-selkor-haspor-sp18ct12.pages.dev
 0.0.0.0 raxen-lamiv-biz-tivro-xeram-nd10kt12.pages.dev
 0.0.0.0 raxivo-biz-quantel-21126.pages.dev
-0.0.0.0 raxo-whatapt.hl.cn
 0.0.0.0 raydium-solana-dex.pages.dev
 0.0.0.0 raydium-solana.pages.dev
 0.0.0.0 raydium-space.pages.dev
@@ -24472,6 +24431,7 @@
 0.0.0.0 redirect-cloud-adobe-420a-9506-54dc5088bb30.pages.dev
 0.0.0.0 reeloadn.pages.dev
 0.0.0.0 refphototan.dpdns.org
+0.0.0.0 refund-blockdag.network
 0.0.0.0 reg-soniclabscom.pages.dev
 0.0.0.0 regain-scotiaca61.xyz
 0.0.0.0 register-fstvlbrimo0.pages.dev
@@ -28617,7 +28577,6 @@
 0.0.0.0 sync-officialcentrelink-service.icu
 0.0.0.0 sync-onlinecentrelink-service.icu
 0.0.0.0 sync-web-whatsapp.com
-0.0.0.0 sync-whapp.com.cn
 0.0.0.0 syncledger.pages.dev
 0.0.0.0 syncledger.tech
 0.0.0.0 syncledgerlive.pages.dev
@@ -28956,7 +28915,6 @@
 0.0.0.0 teletlnexs.shop
 0.0.0.0 teletlnexs.yoga
 0.0.0.0 teletlnlxs.beer
-0.0.0.0 teletlnlxs.bond
 0.0.0.0 teletlnlxs.help
 0.0.0.0 telexleade.luxe
 0.0.0.0 telexleade.yoga
@@ -32337,7 +32295,6 @@
 0.0.0.0 ulvorith.com
 0.0.0.0 umbralyth-haven.pages.dev
 0.0.0.0 umg-phntom.pages.dev
-0.0.0.0 umio-whatapt.hl.cn
 0.0.0.0 un-coinsquare-login.pages.dev
 0.0.0.0 un-ldger-co.pages.dev
 0.0.0.0 un-ldger-start.pages.dev
@@ -35308,7 +35265,6 @@
 0.0.0.0 zimra-zarxo-biz-lento-kemvi-sp21ct3.pages.dev
 0.0.0.0 zio-start.pages.dev
 0.0.0.0 ziraa-app.website
-0.0.0.0 zivo-whatapt.hl.cn
 0.0.0.0 zivtor-mentex-biz-jardon-vilrex-sp14ct12.pages.dev
 0.0.0.0 zksync-15b.pages.dev
 0.0.0.0 zksync-5h8.pages.dev

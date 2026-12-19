@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling
-# Domains: 967,473 | Updated: 2026-12-19
+# Domains: 967,489 | Updated: 2026-12-19
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1221,6 +1221,7 @@
 0.0.0.0 10054jojobet.com
 0.0.0.0 10056bets10.com
 0.0.0.0 10057bets10.com
+0.0.0.0 10058bets10.com
 0.0.0.0 1008-royal-reels-casino-australia-site.pages.dev
 0.0.0.0 1008-royal-reels-pandaoshop-com.pages.dev
 0.0.0.0 1009-the-pokies-casino-site.pages.dev
@@ -28957,6 +28958,7 @@
 0.0.0.0 73bonusud.com
 0.0.0.0 73bonusuf.com
 0.0.0.0 73bonusuh.com
+0.0.0.0 73bonusul.com
 0.0.0.0 73bonusum.com
 0.0.0.0 73bonusun.com
 0.0.0.0 73bonusux.com
@@ -68742,6 +68744,7 @@
 0.0.0.0 anotapoker.com.br
 0.0.0.0 anotherblackjacksite.com
 0.0.0.0 anothercasinochannel.com
+0.0.0.0 anotherhorizon.org
 0.0.0.0 anotherroute.co.uk
 0.0.0.0 anotherslotssite.com
 0.0.0.0 anouketemile.de
@@ -77316,6 +77319,7 @@
 0.0.0.0 arsip-unik-aktual-maxbet3net.pages.dev
 0.0.0.0 arsip99-slotworldx.pages.dev
 0.0.0.0 arsitek-alessandrodottiarchitetto-it-yumetoto-slot777-max.pages.dev
+0.0.0.0 arslingua.co.uk
 0.0.0.0 arslotku.com
 0.0.0.0 arslotoffcl.site
 0.0.0.0 arslotomania.com
@@ -90932,6 +90936,7 @@
 0.0.0.0 bahisbom162.com
 0.0.0.0 bahisbom164.com
 0.0.0.0 bahisbom169.com
+0.0.0.0 bahisbom171.com
 0.0.0.0 bahisbomba.com
 0.0.0.0 bahisbomcasino.com
 0.0.0.0 bahisbomgiris.org
@@ -135595,6 +135600,7 @@
 0.0.0.0 betsat1862.com
 0.0.0.0 betsat1863.com
 0.0.0.0 betsat1864.com
+0.0.0.0 betsat1865.com
 0.0.0.0 betsat9.com
 0.0.0.0 betsat99.pages.dev
 0.0.0.0 betsatadres.com
@@ -147132,7 +147138,6 @@
 0.0.0.0 bibubettv20.live
 0.0.0.0 bibubettvzirvestr.pages.dev
 0.0.0.0 biccasino-com.pages.dev
-0.0.0.0 biccasino.com
 0.0.0.0 bicholoterias.com.br
 0.0.0.0 bichomaniaoficial.com
 0.0.0.0 bichon-caniche-yorkshire.be
@@ -181282,6 +181287,7 @@
 0.0.0.0 bydcasino83.com
 0.0.0.0 bydcasino87.com
 0.0.0.0 bydcasino89.com
+0.0.0.0 bydcasino90.com
 0.0.0.0 bydcasinobonus.com
 0.0.0.0 bydcasinogir.xyz
 0.0.0.0 bydcasinogiris.com
@@ -188971,6 +188977,7 @@
 0.0.0.0 cashwin1117.com
 0.0.0.0 cashwin1119.com
 0.0.0.0 cashwin1121.com
+0.0.0.0 cashwin1123.com
 0.0.0.0 cashwin1201.com
 0.0.0.0 cashwin1221.com
 0.0.0.0 cashwin22.ru
@@ -223523,7 +223530,6 @@
 0.0.0.0 casinoiwild.pt
 0.0.0.0 casinoiwild.ro
 0.0.0.0 casinoiwild.uk
-0.0.0.0 casinoiwild1.com
 0.0.0.0 casinoiwildch-com-d26dba2d.pages.dev
 0.0.0.0 casinoiwildch.com
 0.0.0.0 casinoiwinfortune.com
@@ -230449,7 +230455,6 @@
 0.0.0.0 casinonine.win
 0.0.0.0 casinonine9.com
 0.0.0.0 casinonine9.net
-0.0.0.0 casinonine9.org
 0.0.0.0 casinoninecasino-d89.pages.dev
 0.0.0.0 casinoninecasino-uk.pages.dev
 0.0.0.0 casinoninecasino.pages.dev
@@ -235016,7 +235021,6 @@
 0.0.0.0 casinoqueen.co.uk
 0.0.0.0 casinoqueen.com
 0.0.0.0 casinoqueen.org
-0.0.0.0 casinoqueen1.com
 0.0.0.0 casinoqueenguide.com
 0.0.0.0 casinoqueenit.com
 0.0.0.0 casinoqueenmarquette.com
@@ -240972,6 +240976,7 @@
 0.0.0.0 casinosnotongamestop.org
 0.0.0.0 casinosnotongamnokyc.co
 0.0.0.0 casinosnotongamnokycuk.co
+0.0.0.0 casinosnotongamnonuk.co
 0.0.0.0 casinosnotongamstop-cfd.pages.dev
 0.0.0.0 casinosnotongamstop.cfd
 0.0.0.0 casinosnotongamstop.com.de
@@ -263851,6 +263856,7 @@
 0.0.0.0 cldoradobet.com
 0.0.0.0 cldoradobetapp.cl
 0.0.0.0 clean-npdc-pisangbet.pages.dev
+0.0.0.0 clean-streak.com
 0.0.0.0 clean-up-the-beachca-live-casino.pages.dev
 0.0.0.0 clean-wins-casino-uk-efb9fde3.pages.dev
 0.0.0.0 clean-wins-casino.co.uk
@@ -274403,6 +274409,7 @@
 0.0.0.0 cratosroyalbet1520.com
 0.0.0.0 cratosroyalbet1523.com
 0.0.0.0 cratosroyalbet1524.com
+0.0.0.0 cratosroyalbet1526.com
 0.0.0.0 cratosroyalbet1720.com
 0.0.0.0 cratosroyalbet2026.help
 0.0.0.0 cratosroyalbet2507.com
@@ -340344,6 +340351,7 @@
 0.0.0.0 freewinpot.com
 0.0.0.0 freewins.co.uk
 0.0.0.0 freewins.org
+0.0.0.0 freewisdoms.com
 0.0.0.0 freezedrycompany.cz
 0.0.0.0 freezefire.nl
 0.0.0.0 freezeoutpoker.com
@@ -393990,6 +393998,7 @@
 0.0.0.0 hoewinnenmetblackjack.nl
 0.0.0.0 hoffmannco.dk
 0.0.0.0 hoffslot.vip
+0.0.0.0 hofkchip.org.uk
 0.0.0.0 hoforspoker.se
 0.0.0.0 hog-france.fr
 0.0.0.0 hogarsanroque-indratogel.pages.dev
@@ -398723,6 +398732,7 @@
 0.0.0.0 hosgeldindenemebonusu.net
 0.0.0.0 hosgeldindenemebonusu.org
 0.0.0.0 hosgeldinizbonusa.com
+0.0.0.0 hosgeldinizbonuscu.com
 0.0.0.0 hospital-dapurtoto.pages.dev
 0.0.0.0 hospital-israel.ru
 0.0.0.0 hospital-mvd.kz
@@ -399541,7 +399551,6 @@
 0.0.0.0 hottotoslot.com
 0.0.0.0 hottunaslot.com
 0.0.0.0 hotvegascasinom.com
-0.0.0.0 hotvideoslots.com
 0.0.0.0 hotvirtualcasino.com
 0.0.0.0 hotwd44org-judidomino.pages.dev
 0.0.0.0 hotwifetara.com
@@ -413871,7 +413880,6 @@
 0.0.0.0 infinitycasinogreece-com.pages.dev
 0.0.0.0 infinitycasinogreece.com
 0.0.0.0 infinitycasinoit-com.pages.dev
-0.0.0.0 infinitycasinoit.com
 0.0.0.0 infinitycasinoitalia-com.pages.dev
 0.0.0.0 infinitycasinoitalia.com
 0.0.0.0 infinitycasinolatvia-com.pages.dev
@@ -456815,6 +456823,7 @@
 0.0.0.0 kapowcasinohubdk.com
 0.0.0.0 kapowcasinoonline-com.pages.dev
 0.0.0.0 kapowwcasino.com
+0.0.0.0 kapstokdesign.nl
 0.0.0.0 kapsul-slot-catatan-eksplorasi-op666net.pages.dev
 0.0.0.0 kapsul-slot-pilihan-editorial-baduthokinet.pages.dev
 0.0.0.0 kapsul-slot-referensi-terkurasi-penjara889org.pages.dev
@@ -550244,6 +550253,7 @@
 0.0.0.0 mejorslotbetfair.com
 0.0.0.0 mejorslotbetfair.net
 0.0.0.0 mejortragaperras.com
+0.0.0.0 mekan-oto-bonus.com
 0.0.0.0 mekanbahis649.com
 0.0.0.0 mekanik-game-naga-emas-inibet555.pages.dev
 0.0.0.0 mekanik-jackpot-slot-mototo.pages.dev
@@ -582003,6 +582013,7 @@
 0.0.0.0 mzobonus.com
 0.0.0.0 mzocbonus.com
 0.0.0.0 mzoebonus.com
+0.0.0.0 mzohbonus.com
 0.0.0.0 mzombonus.com
 0.0.0.0 mzowbonus.com
 0.0.0.0 mzoxbonus.com
@@ -600783,6 +600794,7 @@
 0.0.0.0 nokyccryptocasinosau.uk.com
 0.0.0.0 nokyckazino.gr
 0.0.0.0 nokyckazino.top
+0.0.0.0 nokycnongamcasino.net
 0.0.0.0 nokyconlinecasinos-australia.co.com
 0.0.0.0 nokyconlinecasinos.it.com
 0.0.0.0 nokyconlinecasinosaustralia.eu.com
@@ -621408,7 +621420,6 @@
 0.0.0.0 onlinecasino-review.co.uk
 0.0.0.0 onlinecasino-review.gr
 0.0.0.0 onlinecasino-review.net
-0.0.0.0 onlinecasino-revolut.cz
 0.0.0.0 onlinecasino-roulette.com
 0.0.0.0 onlinecasino-royal.de
 0.0.0.0 onlinecasino-site.co.uk
@@ -630804,6 +630815,7 @@
 0.0.0.0 pa-maumere-jackpot.pages.dev
 0.0.0.0 pa-rantau-publikasi-rajatogel.pages.dev
 0.0.0.0 pa-talu-slot-gacor.pages.dev
+0.0.0.0 pa.playsugarhouse.com
 0.0.0.0 paakfoodstuff-jualtoto.pages.dev
 0.0.0.0 paartyspinz.com
 0.0.0.0 paatetteh-pesiarbet.pages.dev
@@ -715646,7 +715658,6 @@
 0.0.0.0 revolut-kasyno-com-39bac1.pages.dev
 0.0.0.0 revolut-kasyno.com
 0.0.0.0 revolutcasino-nederland.nl
-0.0.0.0 revolutcasino-online.cz
 0.0.0.0 revolutcasino.nl
 0.0.0.0 revolutcasino.nz
 0.0.0.0 revolutcasino.online
@@ -734604,6 +734615,7 @@
 0.0.0.0 royalreels18au.com
 0.0.0.0 royalreels18casino.com
 0.0.0.0 royalreels18casino.us.com
+0.0.0.0 royalreels18casinos.net
 0.0.0.0 royalreels18casinos.world
 0.0.0.0 royalreels18login.com
 0.0.0.0 royalreels19-au.com
@@ -805434,6 +805446,7 @@
 0.0.0.0 spb-poker-club.ru
 0.0.0.0 spb-waktogel.pages.dev
 0.0.0.0 spb-yoktogel.pages.dev
+0.0.0.0 spbcf.com
 0.0.0.0 spbet-br-org.pages.dev
 0.0.0.0 spbet-brazil.com
 0.0.0.0 spbet-brl.com
@@ -866957,6 +866970,7 @@
 0.0.0.0 topcasinos.com.ua
 0.0.0.0 topcasinos.live
 0.0.0.0 topcasinos.lv
+0.0.0.0 topcasinos.mx
 0.0.0.0 topcasinos.org.uk
 0.0.0.0 topcasinos.pro
 0.0.0.0 topcasinos.pt
@@ -922116,6 +922130,7 @@
 0.0.0.0 warnercasino89.com
 0.0.0.0 warnercasino90.com
 0.0.0.0 warnercasino91.com
+0.0.0.0 warnercasino92.com
 0.0.0.0 warnercasinogir.org
 0.0.0.0 warnercasinogiris.com
 0.0.0.0 warnercasinogiris.net
@@ -922450,6 +922465,7 @@
 0.0.0.0 warungts77casino.pages.dev
 0.0.0.0 warungwin-best-lucky.pages.dev
 0.0.0.0 warungwisataparlay.pages.dev
+0.0.0.0 warwickasoc.co.uk
 0.0.0.0 was.orangebeauty.com
 0.0.0.0 wasabikht.hu
 0.0.0.0 wasafi-bet-tz.com
@@ -928464,7 +928480,6 @@
 0.0.0.0 wildcasinofrance.com
 0.0.0.0 wildcasinofreespins.com
 0.0.0.0 wildcasinohub.com
-0.0.0.0 wildcasinoit.com
 0.0.0.0 wildcasinoitaly-com.pages.dev
 0.0.0.0 wildcasinoitaly.com
 0.0.0.0 wildcasinojunction.com
@@ -946028,6 +946043,7 @@
 0.0.0.0 winzobet111.com
 0.0.0.0 winzobet112.com
 0.0.0.0 winzobet113.com
+0.0.0.0 winzobet114.com
 0.0.0.0 winzocasino.com
 0.0.0.0 winzocasinobd.biz
 0.0.0.0 winzonawinslots8.icu

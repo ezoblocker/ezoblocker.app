@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United Kingdom (gb)
-# Domains: 134 | Updated: 2026-12-19
+# Domains: 140 | Updated: 2026-12-19
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -9,6 +9,8 @@
 0.0.0.0 allgamestopsites.co
 0.0.0.0 amulette.co.uk
 0.0.0.0 andrewthwaite.org.uk
+0.0.0.0 anotherhorizon.org
+0.0.0.0 arslingua.co.uk
 0.0.0.0 avenuemanagement.co.uk
 0.0.0.0 bamptonlakedistrict.org.uk
 0.0.0.0 bantenna.co.uk
@@ -27,6 +29,7 @@
 0.0.0.0 casinonotongamuknokyc.co
 0.0.0.0 casinosnotongamnokyc.co
 0.0.0.0 casinosnotongamnokycuk.co
+0.0.0.0 casinosnotongamnonuk.co
 0.0.0.0 casinosnotongamuknokyc.co
 0.0.0.0 casinosuknongamstopgames.co
 0.0.0.0 casinosuknotongam.co
@@ -61,6 +64,7 @@
 0.0.0.0 glassfrogdigital.uk
 0.0.0.0 gorillaerp.co.uk
 0.0.0.0 gosportdrivinginstructor.co.uk
+0.0.0.0 hofkchip.org.uk
 0.0.0.0 holkchip.org.uk
 0.0.0.0 honkchip.org.uk
 0.0.0.0 hozchip.org.uk
@@ -84,6 +88,7 @@
 0.0.0.0 newgamstopgames.org
 0.0.0.0 newhansongrangeholidays.co.uk
 0.0.0.0 nodepositoffers.co.uk
+0.0.0.0 nokycnongamcasino.net
 0.0.0.0 non-gamstopcasinos.net
 0.0.0.0 nongamestop.ing
 0.0.0.0 nongamstop-casino.uk
@@ -134,6 +139,7 @@
 0.0.0.0 viewsfromthegods.co.uk
 0.0.0.0 vistaroofinglincoln.co.uk
 0.0.0.0 waneyedgecitylumber.co.uk
+0.0.0.0 warwickasoc.co.uk
 0.0.0.0 weatherguardrbsltd.co.uk
 0.0.0.0 webecome.co.uk
 0.0.0.0 worldclassarena.org

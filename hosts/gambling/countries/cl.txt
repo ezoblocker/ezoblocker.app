@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Chile (cl)
-# Domains: 33 | Updated: 2026-12-19
+# Domains: 34 | Updated: 2026-12-19
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/cl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -36,4 +36,5 @@
 0.0.0.0 tequisquia-pantravel.com
 0.0.0.0 thebsafe.org
 0.0.0.0 tommypickles.cl
+0.0.0.0 topcasinos.mx
 0.0.0.0 zonadeazar.com

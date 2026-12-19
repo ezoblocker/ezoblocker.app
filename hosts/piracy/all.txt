@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,591 | Updated: 2026-12-19
+# Domains: 1,598 | Updated: 2026-12-19
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -126,6 +126,7 @@
 0.0.0.0 b9good.co
 0.0.0.0 b9good.org
 0.0.0.0 ballzaa.com
+0.0.0.0 banthangtvxoilac.tv
 0.0.0.0 baskino.digital
 0.0.0.0 baskino.fm
 0.0.0.0 baskino.inc
@@ -315,6 +316,8 @@
 0.0.0.0 diziizle2.icu
 0.0.0.0 dizilab.cc
 0.0.0.0 dizilab.to
+0.0.0.0 dizipal158hd.com
+0.0.0.0 dizipal1836.com
 0.0.0.0 dizipaliptv.com.tr
 0.0.0.0 diziyou.info
 0.0.0.0 diziyou.one
@@ -479,6 +482,7 @@
 0.0.0.0 futbollibretvhd.co
 0.0.0.0 futbollibretvplus.com
 0.0.0.0 futbollibreyape.com
+0.0.0.0 futbolmx.mobi
 0.0.0.0 futbolyconsolas.es
 0.0.0.0 futebolplayhd.net
 0.0.0.0 futemax.at
@@ -720,6 +724,7 @@
 0.0.0.0 koora.com
 0.0.0.0 koora4ever.net
 0.0.0.0 koora4live.today
+0.0.0.0 koora4livee.live
 0.0.0.0 koora4stream.site
 0.0.0.0 koora4u.club
 0.0.0.0 koora4uyt.blogspot.com
@@ -1307,6 +1312,7 @@
 0.0.0.0 streameast24.online
 0.0.0.0 streameastapp.club
 0.0.0.0 streameastapp.foo
+0.0.0.0 streameastapp.watch
 0.0.0.0 streameastbost.top
 0.0.0.0 streameastfire.co
 0.0.0.0 streameasthd.watch
@@ -1532,6 +1538,7 @@
 0.0.0.0 www.tosho3704.tokyo-bousai.or.jp
 0.0.0.0 www1.gill-line.com
 0.0.0.0 www2.gema.org
+0.0.0.0 xoilac-1.bid
 0.0.0.0 xoilac-linkbongda.vip
 0.0.0.0 xoilac-tructiepbongda.ac
 0.0.0.0 xoilac-tv1.org

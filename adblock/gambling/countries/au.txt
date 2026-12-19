@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling, Australia (au)
-! Domains: 70 | Updated: 2026-12-19
+! Domains: 72 | Updated: 2026-12-19
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/countries/au.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -29,6 +29,7 @@
 ||fairgocasinoreviews.com^
 ||fingerlakeswineantransport.com^
 ||florabarnyc.com^
+||freewisdoms.com^
 ||genomicscases.net^
 ||greenpathorganics.com^
 ||greenwingaudio.com^
@@ -63,6 +64,7 @@
 |repton.seen4trading.com^
 ||rich-casino.biz^
 ||rodolfos.com.au^
+||royalreels18casinos.net^
 ||sfpark.org^
 ||sistersite.com^
 ||slots-of-vegas.com^

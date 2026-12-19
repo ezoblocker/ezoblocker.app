@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,443 | Updated: 2026-12-19
+# Domains: 1,445 | Updated: 2026-12-19
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -555,6 +555,7 @@
 0.0.0.0 geveze.org
 0.0.0.0 gevezesohbet.chat
 0.0.0.0 gevezesohbet.com
+0.0.0.0 gevezesohbeti.com
 0.0.0.0 gevezeyeri.com
 0.0.0.0 ghaziabad.cherrygirls.net
 0.0.0.0 giant-stoixima-apg.aestheticon.gr
@@ -1420,6 +1421,7 @@
 0.0.0.0 www.ogloszenia.nowy-sacz.pl
 0.0.0.0 www.sa.locanto.asia
 0.0.0.0 www1.daysnavi.info
+0.0.0.0 xescort.ch
 0.0.0.0 xn----34565-9300ah52c8i5a4tlhzd8z3bgen.mamap.co.kr
 0.0.0.0 xn--escort-kbenhavn-dub.dk
 0.0.0.0 xxx-prostitutki.com

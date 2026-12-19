@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 701 | Updated: 2026-12-19
+# Domains: 706 | Updated: 2026-12-19
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -29,6 +29,7 @@
 0.0.0.0 alkkoora.live
 0.0.0.0 api.sap.ce.gov.br
 0.0.0.0 ballzaa.com
+0.0.0.0 banthangtvxoilac.tv
 0.0.0.0 beinsports.satellite-tv.tv
 0.0.0.0 bestfreestreaming.org
 0.0.0.0 beststreameast.cfd
@@ -187,6 +188,7 @@
 0.0.0.0 futbollibretvhd.co
 0.0.0.0 futbollibretvplus.com
 0.0.0.0 futbollibreyape.com
+0.0.0.0 futbolmx.mobi
 0.0.0.0 futbolyconsolas.es
 0.0.0.0 futemax.at
 0.0.0.0 futemax.gay
@@ -250,6 +252,7 @@
 0.0.0.0 koora.com
 0.0.0.0 koora4ever.net
 0.0.0.0 koora4live.today
+0.0.0.0 koora4livee.live
 0.0.0.0 koora4stream.site
 0.0.0.0 koora4u.club
 0.0.0.0 koora4uyt.blogspot.com
@@ -523,6 +526,7 @@
 0.0.0.0 streameast24.online
 0.0.0.0 streameastapp.club
 0.0.0.0 streameastapp.foo
+0.0.0.0 streameastapp.watch
 0.0.0.0 streameastbost.top
 0.0.0.0 streameastfire.co
 0.0.0.0 streameasthd.watch
@@ -650,6 +654,7 @@
 0.0.0.0 welcome.blasttv.ph
 0.0.0.0 www.mae.gov.bi
 0.0.0.0 www.smc.panevezys.lm.lt
+0.0.0.0 xoilac-1.bid
 0.0.0.0 xoilac-linkbongda.vip
 0.0.0.0 xoilac-tructiepbongda.ac
 0.0.0.0 xoilac-tv1.org

@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 35,375 | Updated: 2026-12-19
+! Domains: 35,331 | Updated: 2026-12-19
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4268,7 +4268,6 @@
 ||cinnect-ledger-live-log-in.pages.dev^
 ||cioud-api-online.workers.dev^
 ||cioudmlo.com^
-||ciro-whatapt.hl.cn^
 ||citrea-rpc.pages.dev^
 ||city-santander.pages.dev^
 ||cjknroblox.pages.dev^
@@ -4954,6 +4953,7 @@
 ||coinbasedispute.pages.dev^
 ||coinbasee-auths-logine.pages.dev^
 ||coinbasee-en.pages.dev^
+||coinbasee.org^
 ||coinbaseextension-install.pages.dev^
 ||coinbaseextension-io.pages.dev^
 ||coinbasefaq.com^
@@ -5818,7 +5818,6 @@
 ||daftar-fstvlbrimo.pages.dev^
 ||dagupdtsubdom.pages.dev^
 ||daisyrobloxid.pages.dev^
-||damlwhatsappweb.com^
 ||damonbux-robux.pages.dev^
 ||damorita-lenovari.pages.dev^
 ||dan4gratis-ambil-konfirmasi-danverifikasi.pages.dev^
@@ -7121,7 +7120,6 @@
 ||edgee-ledgrcom-start-en.pages.dev^
 ||edgerloginportal.pages.dev^
 ||edgr-com-start-temp-en.pages.dev^
-||edocsentvitesforu.com^
 ||edsfasf4353.pages.dev^
 ||ee-ledgr-desktop-ie.pages.dev^
 ||ee-phantom-walle.pages.dev^
@@ -10970,7 +10968,6 @@
 ||give-extension-coin.pages.dev^
 ||give-trezrlogin.pages.dev^
 ||giveaway-klaim-dana-id.pages.dev^
-||givo-whatapt.hl.cn^
 ||gjfgjtj.pages.dev^
 ||glamazonover50.com^
 ||glaro1-2phexor.pages.dev^
@@ -11198,7 +11195,6 @@
 ||gos-uslugi-info.online^
 ||got-rabby-wallet.pages.dev^
 ||gouletbriere-portail-6ol.pages.dev^
-||gov-zcbi.shop^
 ||governance-center-policy-auditing-operations.pages.dev^
 ||governance-center-policy-testing-operations.pages.dev^
 ||governance-firelightfi.icu^
@@ -12132,39 +12128,13 @@
 ||hilton-login-microsite.pages.dev^
 ||hiltra-qivon-biz-zovrek-filon-sp8ct12.pages.dev^
 ||hime-ledgr-dwlod-live.pages.dev^
-||hiro-whatapt.hl.cn^
 ||hitechebank.com^
 ||hitiktokseller.com^
 ||hizlica-gecis-ykleme.lol^
 ||hjasbdkjhasbdasd.pages.dev^
 ||hjhjhj7778.vip^
 ||hk-whatapps.com.cn^
-||hk-whatsaspp-cmp.hk.cn^
-||hk-whatsaspp-dnj.hk.cn^
-||hk-whatsaspp-dsz.hk.cn^
-||hk-whatsaspp-fcu.hk.cn^
 ||hk-whatsaspp-fyl.hk.cn^
-||hk-whatsaspp-gaz.hk.cn^
-||hk-whatsaspp-gpt.hk.cn^
-||hk-whatsaspp-hlv.hk.cn^
-||hk-whatsaspp-jaz.hk.cn^
-||hk-whatsaspp-kbx.hk.cn^
-||hk-whatsaspp-ksv.hk.cn^
-||hk-whatsaspp-mew.hk.cn^
-||hk-whatsaspp-mzp.hk.cn^
-||hk-whatsaspp-nbr.hk.cn^
-||hk-whatsaspp-pdf.hk.cn^
-||hk-whatsaspp-qec.hk.cn^
-||hk-whatsaspp-rly.hk.cn^
-||hk-whatsaspp-rtg.hk.cn^
-||hk-whatsaspp-snk.hk.cn^
-||hk-whatsaspp-tbw.hk.cn^
-||hk-whatsaspp-uvx.hk.cn^
-||hk-whatsaspp-vhc.hk.cn^
-||hk-whatsaspp-wak.hk.cn^
-||hk-whatsaspp-xgn.hk.cn^
-||hk-whatsaspp-yfd.hk.cn^
-||hk-whatsaspp-zsu.hk.cn^
 ||hk2026-whatsapp.co^
 ||hkim-whatapp.hl.cn^
 ||hkseek-whatapp.com.cn^
@@ -14858,7 +14828,6 @@
 ||jaxomirav-velunarte.pages.dev^
 ||jayxstore.site^
 ||jegustbestattungen.de^
-||jellycatbrazil.com^
 ||jellycatoutelt.com^
 ||jellycatr.shop^
 ||jellycats-canada.com^
@@ -19870,14 +19839,11 @@
 ||lokalna-ofera952389.shop^
 ||lokalna-ofera99946492.shop^
 ||lokalna-ofeta02042.shop^
-||lokalna-ofeta091.sbs^
 ||lokalna-ofeta32222.sbs^
-||lokalna-ofeta664.sbs^
 ||lokalna-ofeta962793.shop^
 ||lokalne-762561-oferta.shop^
 ||lokalne-ofeta418724.shop^
 ||lokalne-ofeta4523525.shop^
-||lokalne-ofeta67325793.shop^
 ||lokalne-ofety5906.click^
 ||lokalne-ofety8.sbs^
 ||lokalne-ofety9637.click^
@@ -19923,7 +19889,6 @@
 ||lum-whatapp.com.cn^
 ||lumexa.icu^
 ||luminexacces.com^
-||lumo-whatapt.hl.cn^
 ||lunarexi-vinopura.pages.dev^
 ||lunmo-xerpa-biz20-klyna-vorix-sp7ct12.pages.dev^
 ||lunox-draxil-29n11.pages.dev^
@@ -20173,7 +20138,6 @@
 ||medibank-glsgroup.com.ph^
 ||medicare-part-d-drug-plans-xyo.cyou^
 ||medium-trezor-auth.pages.dev^
-||meet-googlc-app.live^
 ||meet-google-com.cc^
 ||meet-google3859855.pages.dev^
 ||meine-deutsche-bank-treuhand.de^
@@ -22549,7 +22513,6 @@
 ||org-suiterezors.pages.dev^
 ||org-trezsuite.pages.dev^
 ||org-trxrsuiite.pages.dev^
-||org-vfv.cc^
 ||orinix.tech^
 ||orlen-cz-lxqdt.icu^
 ||orveniquin.com^
@@ -23411,7 +23374,6 @@
 ||phntom-doce.pages.dev^
 ||phntoms-en.pages.dev^
 ||phntoms-us.pages.dev^
-||phone-whatapp.hl.cn^
 ||phorterendowale.live^
 ||photo-tan.info^
 ||phototan-login.info^
@@ -23452,7 +23414,6 @@
 ||pl-oferta1929283884.shop^
 ||pl-oferta769438742.shop^
 ||pl-oferta853654898.cfd^
-||pl-oferta9435-ipad-pro-13-m4-wifi-cellular-2tb.sbs^
 ||pl-oferta983283.sbs^
 ||pl-oferta983892.sbs^
 ||pl-oferta98434.shop^
@@ -24295,7 +24256,6 @@
 ||qevor-lonex-biz-siral-homix-nd10kt12.pages.dev^
 ||qfj-whats-app.com.cn^
 ||qfs-ledgervault.com^
-||qiro-whatapt.hl.cn^
 ||qj-google-down-ldy.pages.dev^
 ||qoenbes-pro-login.pages.dev^
 ||qoinbase-extension-port.pages.dev^
@@ -24423,7 +24383,6 @@
 ||ravvix-lentok-biz17-selkor-haspor-sp18ct12.pages.dev^
 ||raxen-lamiv-biz-tivro-xeram-nd10kt12.pages.dev^
 ||raxivo-biz-quantel-21126.pages.dev^
-||raxo-whatapt.hl.cn^
 ||raydium-solana-dex.pages.dev^
 ||raydium-solana.pages.dev^
 ||raydium-space.pages.dev^
@@ -24472,6 +24431,7 @@
 ||redirect-cloud-adobe-420a-9506-54dc5088bb30.pages.dev^
 ||reeloadn.pages.dev^
 ||refphototan.dpdns.org^
+||refund-blockdag.network^
 ||reg-soniclabscom.pages.dev^
 ||regain-scotiaca61.xyz^
 ||register-fstvlbrimo0.pages.dev^
@@ -28617,7 +28577,6 @@
 ||sync-officialcentrelink-service.icu^
 ||sync-onlinecentrelink-service.icu^
 ||sync-web-whatsapp.com^
-||sync-whapp.com.cn^
 ||syncledger.pages.dev^
 ||syncledger.tech^
 ||syncledgerlive.pages.dev^
@@ -28956,7 +28915,6 @@
 ||teletlnexs.shop^
 ||teletlnexs.yoga^
 ||teletlnlxs.beer^
-||teletlnlxs.bond^
 ||teletlnlxs.help^
 ||telexleade.luxe^
 ||telexleade.yoga^
@@ -32337,7 +32295,6 @@
 ||ulvorith.com^
 ||umbralyth-haven.pages.dev^
 ||umg-phntom.pages.dev^
-||umio-whatapt.hl.cn^
 ||un-coinsquare-login.pages.dev^
 ||un-ldger-co.pages.dev^
 ||un-ldger-start.pages.dev^
@@ -35308,7 +35265,6 @@
 ||zimra-zarxo-biz-lento-kemvi-sp21ct3.pages.dev^
 ||zio-start.pages.dev^
 ||ziraa-app.website^
-||zivo-whatapt.hl.cn^
 ||zivtor-mentex-biz-jardon-vilrex-sp14ct12.pages.dev^
 ||zksync-15b.pages.dev^
 ||zksync-5h8.pages.dev^

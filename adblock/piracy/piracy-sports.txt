@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, illegal sports streams
-! Domains: 701 | Updated: 2026-12-19
+! Domains: 706 | Updated: 2026-12-19
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/piracy-sports.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -29,6 +29,7 @@
 ||alkkoora.live^
 |api.sap.ce.gov.br^
 ||ballzaa.com^
+||banthangtvxoilac.tv^
 |beinsports.satellite-tv.tv^
 ||bestfreestreaming.org^
 ||beststreameast.cfd^
@@ -187,6 +188,7 @@
 ||futbollibretvhd.co^
 ||futbollibretvplus.com^
 ||futbollibreyape.com^
+||futbolmx.mobi^
 ||futbolyconsolas.es^
 ||futemax.at^
 ||futemax.gay^
@@ -250,6 +252,7 @@
 ||koora.com^
 ||koora4ever.net^
 ||koora4live.today^
+||koora4livee.live^
 ||koora4stream.site^
 ||koora4u.club^
 ||koora4uyt.blogspot.com^
@@ -523,6 +526,7 @@
 ||streameast24.online^
 ||streameastapp.club^
 ||streameastapp.foo^
+||streameastapp.watch^
 ||streameastbost.top^
 ||streameastfire.co^
 ||streameasthd.watch^
@@ -650,6 +654,7 @@
 |welcome.blasttv.ph^
 |www.mae.gov.bi^
 |www.smc.panevezys.lm.lt^
+||xoilac-1.bid^
 ||xoilac-linkbongda.vip^
 ||xoilac-tructiepbongda.ac^
 ||xoilac-tv1.org^
