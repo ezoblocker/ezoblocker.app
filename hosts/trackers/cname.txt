@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers, cname
-# Domains: 196 | Updated: 2026-12-19
+# Domains: 197 | Updated: 2026-12-19
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/trackers/cname.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -126,6 +126,7 @@
 0.0.0.0 sanoma-sst.fi
 0.0.0.0 savvytrack.nl
 0.0.0.0 sc.omtrdc.net
+0.0.0.0 schalt-walt.de
 0.0.0.0 sgtm-13449c-77.woolytrack.org
 0.0.0.0 sgtm-b6fa72-4.woolytrack.org
 0.0.0.0 sgtm-czdpyf-yv.woolytrack.org
