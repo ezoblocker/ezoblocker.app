@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 32,740 | Updated: 2026-12-19
+# Domains: 32,742 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3007,7 +3007,6 @@
 0.0.0.0 block-filogin--io.pages.dev
 0.0.0.0 block-filogin.pages.dev
 0.0.0.0 blockchain-fb-supplychain.com
-0.0.0.0 blockchain-support.center
 0.0.0.0 blockchain-transaction.help
 0.0.0.0 blockchainsrecovery.pages.dev
 0.0.0.0 blockchainverification.pages.dev
@@ -4585,6 +4584,7 @@
 0.0.0.0 coinbase-restores.pages.dev
 0.0.0.0 coinbase-restricted.pages.dev
 0.0.0.0 coinbase-reward.com
+0.0.0.0 coinbase-security-department.com
 0.0.0.0 coinbase-signin.pages.dev
 0.0.0.0 coinbase-sing-en.pages.dev
 0.0.0.0 coinbase-sso.pages.dev
@@ -5020,7 +5020,6 @@
 0.0.0.0 confirmation-advanced-reser76428556.com
 0.0.0.0 confirmation-advanced-reser91530842.com
 0.0.0.0 confirmation-advanced-reserv-f836282836.com
-0.0.0.0 confirmation-coinbase.com
 0.0.0.0 confirmverifysupport-manageraccount-reviewcontentnows.pages.dev
 0.0.0.0 confirmvinted.pages.dev
 0.0.0.0 conflrmatlon-id209.com
@@ -19070,10 +19069,13 @@
 0.0.0.0 microsoft-security-367380987846.pages.dev
 0.0.0.0 microsoft-service-error-2112.pages.dev
 0.0.0.0 microsoft-sharepoint4543464633.pages.dev
+0.0.0.0 microsoft-teams-online.com
+0.0.0.0 microsoft-teams-web.com
 0.0.0.0 microsoft-teamsportal.pages.dev
 0.0.0.0 microsoft-verify-identity-183748494875899474.pages.dev
 0.0.0.0 microsoft-verifyonedrivefolder.pages.dev
 0.0.0.0 microsoft-website-clone.pages.dev
+0.0.0.0 microsoft-webteams.com
 0.0.0.0 microsoftencryption.pages.dev
 0.0.0.0 microsoftn.com
 0.0.0.0 microsofts-onenote9373.workers.dev
@@ -26674,6 +26676,7 @@
 0.0.0.0 tejegtncvur.click
 0.0.0.0 tejegtncvur.fit
 0.0.0.0 tejegtncvur.work
+0.0.0.0 tejegtphnb.club
 0.0.0.0 tejegtvyamq.fit
 0.0.0.0 tejegtvyamq.ink
 0.0.0.0 tejegtvyamq.work
@@ -27039,7 +27042,6 @@
 0.0.0.0 tiktokstoretha.com
 0.0.0.0 tiktokteste.pages.dev
 0.0.0.0 tiktookshop.com
-0.0.0.0 tilangkejaksaan-goa.com
 0.0.0.0 timber-sky-beacon-signal-core.pages.dev
 0.0.0.0 timocom-info.com
 0.0.0.0 timocom.ink

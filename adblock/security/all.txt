@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 32,752 | Updated: 2026-12-19
+! Domains: 32,754 | Updated: 2026-12-20
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3009,7 +3009,6 @@
 ||block-filogin--io.pages.dev^
 ||block-filogin.pages.dev^
 ||blockchain-fb-supplychain.com^
-||blockchain-support.center^
 ||blockchain-transaction.help^
 ||blockchainsrecovery.pages.dev^
 ||blockchainverification.pages.dev^
@@ -4587,6 +4586,7 @@
 ||coinbase-restores.pages.dev^
 ||coinbase-restricted.pages.dev^
 ||coinbase-reward.com^
+||coinbase-security-department.com^
 ||coinbase-signin.pages.dev^
 ||coinbase-sing-en.pages.dev^
 ||coinbase-sso.pages.dev^
@@ -5022,7 +5022,6 @@
 ||confirmation-advanced-reser76428556.com^
 ||confirmation-advanced-reser91530842.com^
 ||confirmation-advanced-reserv-f836282836.com^
-||confirmation-coinbase.com^
 ||confirmverifysupport-manageraccount-reviewcontentnows.pages.dev^
 ||confirmvinted.pages.dev^
 ||conflrmatlon-id209.com^
@@ -19077,10 +19076,13 @@
 ||microsoft-security-367380987846.pages.dev^
 ||microsoft-service-error-2112.pages.dev^
 ||microsoft-sharepoint4543464633.pages.dev^
+||microsoft-teams-online.com^
+||microsoft-teams-web.com^
 ||microsoft-teamsportal.pages.dev^
 ||microsoft-verify-identity-183748494875899474.pages.dev^
 ||microsoft-verifyonedrivefolder.pages.dev^
 ||microsoft-website-clone.pages.dev^
+||microsoft-webteams.com^
 ||microsoftencryption.pages.dev^
 ||microsoftn.com^
 ||microsofts-onenote9373.workers.dev^
@@ -26686,6 +26688,7 @@
 ||tejegtncvur.click^
 ||tejegtncvur.fit^
 ||tejegtncvur.work^
+||tejegtphnb.club^
 ||tejegtvyamq.fit^
 ||tejegtvyamq.ink^
 ||tejegtvyamq.work^
@@ -27051,7 +27054,6 @@
 ||tiktokstoretha.com^
 ||tiktokteste.pages.dev^
 ||tiktookshop.com^
-||tilangkejaksaan-goa.com^
 ||timber-sky-beacon-signal-core.pages.dev^
 ||timocom-info.com^
 ||timocom.ink^
