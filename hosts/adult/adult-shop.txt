@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, adult shops
-# Domains: 1,278 | Updated: 2026-12-20
+# Domains: 1,277 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/adult-shop.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -64,7 +64,6 @@
 0.0.0.0 amorstores.myshopify.com
 0.0.0.0 amsterdamsexshop.ro
 0.0.0.0 amurchik.ua
-0.0.0.0 andrey72.ru
 0.0.0.0 andshebang.com
 0.0.0.0 ankaraerotikshop.info
 0.0.0.0 ankarasexshop.net
