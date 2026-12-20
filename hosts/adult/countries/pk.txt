@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, PK (pk)
-# Domains: 71 | Updated: 2026-12-20
+# Domains: 73 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/pk.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -62,10 +62,12 @@
 0.0.0.0 stopi.pk
 0.0.0.0 tamilsex.diy
 0.0.0.0 tdxflix.org.im
+0.0.0.0 toyinpakistann.pk
 0.0.0.0 toypakistan.pk
 0.0.0.0 toyshub.pk
 0.0.0.0 toysinpakistan.pk
 0.0.0.0 toysinpakistani.pk
+0.0.0.0 toyswale.pk
 0.0.0.0 toyzpakistan.com
 0.0.0.0 uncutprime.org
 0.0.0.0 vibrator.pk

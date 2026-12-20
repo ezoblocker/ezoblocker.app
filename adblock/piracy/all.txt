@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy
-! Domains: 1,598 | Updated: 2026-12-20
+! Domains: 1,618 | Updated: 2026-12-20
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -112,6 +112,7 @@
 |api.sap.ce.gov.br^
 ||apkdayi.com^
 |app.plastiks.io^
+||arabickoora.info^
 ||arabseed.college^
 ||arabseed.in^
 ||arabseed.name^
@@ -230,6 +231,7 @@
 ||comprariptv.com^
 ||compucalitv.lol^
 ||compucalitv.tv^
+|contracts.dxw.com^
 |coronavirus.natal.rn.gov.br^
 ||cpasmieux.is^
 ||cpasmieux.lifestyle^
@@ -271,6 +273,7 @@
 ||cuevana3ai.top^
 ||cuevana3c.net^
 ||cuevana3go.vip^
+||cuevana3m.lat^
 ||cuevana3o.lat^
 ||cuevana3t.biz^
 ||cuevana3t.lat^
@@ -318,6 +321,7 @@
 ||dizilab.to^
 ||dizipal158hd.com^
 ||dizipal1836.com^
+||dizipal2333.com^
 ||dizipaliptv.com.tr^
 ||diziyou.info^
 ||diziyou.one^
@@ -420,6 +424,7 @@
 ||flixmovie.xyz^
 ||fmoviee.app^
 ||fmoviesto.uk^
+||fmoviestotv.com^
 ||fmoviezs.top^
 ||fmyflixer.com^
 ||footballbet.gr^
@@ -441,6 +446,7 @@
 ||footybite.vg^
 ||footybite1.li^
 ||footybite1.live^
+||footybite1.st^
 ||footybite1.xyz^
 ||footybite2.live^
 ||footybite25.my^
@@ -448,6 +454,7 @@
 ||footybitel.is^
 ||footybites.biz^
 ||footybites.click^
+||footybitetv.my^
 ||freeshot.ch^
 ||freeshot.it^
 ||freesport.com^
@@ -645,6 +652,7 @@
 ||isaimini.beauty^
 ||isaimini.doctor^
 ||isaimini.eat^
+||isaimini.gold^
 ||isaimini.here^
 ||isaimini.men^
 ||isaimini.poker^
@@ -748,10 +756,12 @@
 ||kora4live.surf^
 ||koralive.pics^
 ||koraliveivo.com^
+||koraonline.mom^
 ||koraonline.quest^
 ||korefilmizle.vip^
 ||kuttymovies.ai.in^
 ||kuttymovies.im^
+||kuttymovies.video^
 ||kuttymovies.vip^
 ||kuttymovies.win^
 |l111oqg-amphtml.propolonia.be^
@@ -868,6 +878,7 @@
 ||methstreams.digital^
 ||methstreamslive.online^
 ||methstreamstv.bar^
+||methstreamstv.run^
 ||meuiptvportugal.com^
 |milwaukie.govbuilt.com^
 ||minidiziizle.com^
@@ -897,6 +908,7 @@
 ||movierulz.casa^
 ||movierulz.center^
 ||movierulzpk.pro^
+||moviesda.name^
 ||moviesda.plus^
 ||moviesda.stream^
 ||moviesflix.com.im^
@@ -1095,6 +1107,7 @@
 |rebahinfilm.myr.id^
 ||rebahingg.com^
 ||rebahinxxi3.mom^
+||redditfootybite.xyz^
 ||redecanais.company^
 ||redecanais.deals^
 ||redecanais.download^
@@ -1292,23 +1305,27 @@
 ||sportstream.us^
 |sportstream365.com.w3snoop.com^
 ||sportstribal.tv^
+||sportsurge1.st^
 ||sportsurges.st^
 |spotify-mod-apk.en.filerox.com^
 |staging.elkford.ca^
 |start.sportdigital.de^
 ||streamcode.fit^
 ||streameast-live.lol^
+||streameast-news.site^
 ||streameast-tv.my^
 ||streameast-xyz.live^
 ||streameast.beauty^
 ||streameast.com.se^
 ||streameast.cymru^
 ||streameast.gold^
+||streameast.how^
 ||streameast.land^
 ||streameast.meme^
 ||streameast.to^
 ||streameast.uno^
 ||streameast.wiki^
+||streameast1.st^
 ||streameast24.online^
 ||streameastapp.club^
 ||streameastapp.foo^
@@ -1423,6 +1440,7 @@
 ||totalsportek1.is^
 ||totalsportek1.li^
 ||totalsportek1.online^
+||totalsportek1.st^
 ||totalsporteke.online^
 ||totalsportekhd.live^
 ||totalsporteki.biz^
@@ -1457,6 +1475,7 @@
 ||tvmon1.com^
 ||tvmon33.com^
 ||tvmons.org^
+||tvrojadirectaonline.me^
 ||tvsiir.co^
 ||uaserials.me^
 ||uaserials.my^
@@ -1470,6 +1489,7 @@
 ||usenet1.de^
 ||usenetreviewz.com^
 |utoot.mediaflare.fun^
+||v2-buffstreams.my^
 ||v2-sportsurge.buzz^
 |v5.animelib.org^
 |vegamovies.gt.tc^

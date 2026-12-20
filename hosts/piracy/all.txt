@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,598 | Updated: 2026-12-20
+# Domains: 1,618 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -112,6 +112,7 @@
 0.0.0.0 api.sap.ce.gov.br
 0.0.0.0 apkdayi.com
 0.0.0.0 app.plastiks.io
+0.0.0.0 arabickoora.info
 0.0.0.0 arabseed.college
 0.0.0.0 arabseed.in
 0.0.0.0 arabseed.name
@@ -230,6 +231,7 @@
 0.0.0.0 comprariptv.com
 0.0.0.0 compucalitv.lol
 0.0.0.0 compucalitv.tv
+0.0.0.0 contracts.dxw.com
 0.0.0.0 coronavirus.natal.rn.gov.br
 0.0.0.0 cpasmieux.is
 0.0.0.0 cpasmieux.lifestyle
@@ -271,6 +273,7 @@
 0.0.0.0 cuevana3ai.top
 0.0.0.0 cuevana3c.net
 0.0.0.0 cuevana3go.vip
+0.0.0.0 cuevana3m.lat
 0.0.0.0 cuevana3o.lat
 0.0.0.0 cuevana3t.biz
 0.0.0.0 cuevana3t.lat
@@ -318,6 +321,7 @@
 0.0.0.0 dizilab.to
 0.0.0.0 dizipal158hd.com
 0.0.0.0 dizipal1836.com
+0.0.0.0 dizipal2333.com
 0.0.0.0 dizipaliptv.com.tr
 0.0.0.0 diziyou.info
 0.0.0.0 diziyou.one
@@ -420,6 +424,7 @@
 0.0.0.0 flixmovie.xyz
 0.0.0.0 fmoviee.app
 0.0.0.0 fmoviesto.uk
+0.0.0.0 fmoviestotv.com
 0.0.0.0 fmoviezs.top
 0.0.0.0 fmyflixer.com
 0.0.0.0 footballbet.gr
@@ -441,6 +446,7 @@
 0.0.0.0 footybite.vg
 0.0.0.0 footybite1.li
 0.0.0.0 footybite1.live
+0.0.0.0 footybite1.st
 0.0.0.0 footybite1.xyz
 0.0.0.0 footybite2.live
 0.0.0.0 footybite25.my
@@ -448,6 +454,7 @@
 0.0.0.0 footybitel.is
 0.0.0.0 footybites.biz
 0.0.0.0 footybites.click
+0.0.0.0 footybitetv.my
 0.0.0.0 freeshot.ch
 0.0.0.0 freeshot.it
 0.0.0.0 freesport.com
@@ -645,6 +652,7 @@
 0.0.0.0 isaimini.beauty
 0.0.0.0 isaimini.doctor
 0.0.0.0 isaimini.eat
+0.0.0.0 isaimini.gold
 0.0.0.0 isaimini.here
 0.0.0.0 isaimini.men
 0.0.0.0 isaimini.poker
@@ -748,10 +756,12 @@
 0.0.0.0 kora4live.surf
 0.0.0.0 koralive.pics
 0.0.0.0 koraliveivo.com
+0.0.0.0 koraonline.mom
 0.0.0.0 koraonline.quest
 0.0.0.0 korefilmizle.vip
 0.0.0.0 kuttymovies.ai.in
 0.0.0.0 kuttymovies.im
+0.0.0.0 kuttymovies.video
 0.0.0.0 kuttymovies.vip
 0.0.0.0 kuttymovies.win
 0.0.0.0 l111oqg-amphtml.propolonia.be
@@ -868,6 +878,7 @@
 0.0.0.0 methstreams.digital
 0.0.0.0 methstreamslive.online
 0.0.0.0 methstreamstv.bar
+0.0.0.0 methstreamstv.run
 0.0.0.0 meuiptvportugal.com
 0.0.0.0 milwaukie.govbuilt.com
 0.0.0.0 minidiziizle.com
@@ -897,6 +908,7 @@
 0.0.0.0 movierulz.casa
 0.0.0.0 movierulz.center
 0.0.0.0 movierulzpk.pro
+0.0.0.0 moviesda.name
 0.0.0.0 moviesda.plus
 0.0.0.0 moviesda.stream
 0.0.0.0 moviesflix.com.im
@@ -1095,6 +1107,7 @@
 0.0.0.0 rebahinfilm.myr.id
 0.0.0.0 rebahingg.com
 0.0.0.0 rebahinxxi3.mom
+0.0.0.0 redditfootybite.xyz
 0.0.0.0 redecanais.company
 0.0.0.0 redecanais.deals
 0.0.0.0 redecanais.download
@@ -1292,23 +1305,27 @@
 0.0.0.0 sportstream.us
 0.0.0.0 sportstream365.com.w3snoop.com
 0.0.0.0 sportstribal.tv
+0.0.0.0 sportsurge1.st
 0.0.0.0 sportsurges.st
 0.0.0.0 spotify-mod-apk.en.filerox.com
 0.0.0.0 staging.elkford.ca
 0.0.0.0 start.sportdigital.de
 0.0.0.0 streamcode.fit
 0.0.0.0 streameast-live.lol
+0.0.0.0 streameast-news.site
 0.0.0.0 streameast-tv.my
 0.0.0.0 streameast-xyz.live
 0.0.0.0 streameast.beauty
 0.0.0.0 streameast.com.se
 0.0.0.0 streameast.cymru
 0.0.0.0 streameast.gold
+0.0.0.0 streameast.how
 0.0.0.0 streameast.land
 0.0.0.0 streameast.meme
 0.0.0.0 streameast.to
 0.0.0.0 streameast.uno
 0.0.0.0 streameast.wiki
+0.0.0.0 streameast1.st
 0.0.0.0 streameast24.online
 0.0.0.0 streameastapp.club
 0.0.0.0 streameastapp.foo
@@ -1423,6 +1440,7 @@
 0.0.0.0 totalsportek1.is
 0.0.0.0 totalsportek1.li
 0.0.0.0 totalsportek1.online
+0.0.0.0 totalsportek1.st
 0.0.0.0 totalsporteke.online
 0.0.0.0 totalsportekhd.live
 0.0.0.0 totalsporteki.biz
@@ -1457,6 +1475,7 @@
 0.0.0.0 tvmon1.com
 0.0.0.0 tvmon33.com
 0.0.0.0 tvmons.org
+0.0.0.0 tvrojadirectaonline.me
 0.0.0.0 tvsiir.co
 0.0.0.0 uaserials.me
 0.0.0.0 uaserials.my
@@ -1470,6 +1489,7 @@
 0.0.0.0 usenet1.de
 0.0.0.0 usenetreviewz.com
 0.0.0.0 utoot.mediaflare.fun
+0.0.0.0 v2-buffstreams.my
 0.0.0.0 v2-sportsurge.buzz
 0.0.0.0 v5.animelib.org
 0.0.0.0 vegamovies.gt.tc

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 32,742 | Updated: 2026-12-20
+# Domains: 32,737 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2386,7 +2386,6 @@
 0.0.0.0 bayareafreefi.com
 0.0.0.0 baykar-platform-pro.pages.dev
 0.0.0.0 baykar-platformu-pro.pages.dev
-0.0.0.0 bbva-advanced.com
 0.0.0.0 bbva-czv.pages.dev
 0.0.0.0 bbva-mx.pages.dev
 0.0.0.0 bbvanet-bancadigital-actualizacion-usuario-control.pages.dev
@@ -6608,6 +6607,7 @@
 0.0.0.0 edgee-ledgrcom-start-en.pages.dev
 0.0.0.0 edgerloginportal.pages.dev
 0.0.0.0 edgr-com-start-temp-en.pages.dev
+0.0.0.0 edocsentvitesforu.com
 0.0.0.0 edsfasf4353.pages.dev
 0.0.0.0 ee-ledgr-desktop-ie.pages.dev
 0.0.0.0 ee-phantom-walle.pages.dev
@@ -13875,7 +13875,6 @@
 0.0.0.0 klyra2-2lunor.pages.dev
 0.0.0.0 klyra2-2qorin.pages.dev
 0.0.0.0 klyvontar-oblixarion.pages.dev
-0.0.0.0 klyvorade.com
 0.0.0.0 kmpnybrd1o1.org
 0.0.0.0 know-ldrrcom-strt.pages.dev
 0.0.0.0 know-ledgr-wallet.pages.dev
@@ -21258,7 +21257,6 @@
 0.0.0.0 pasfasfasfasfasfas.pages.dev
 0.0.0.0 password-ledgr-login.pages.dev
 0.0.0.0 patientflnance.pages.dev
-0.0.0.0 pavo-whatapt.hl.cn
 0.0.0.0 pawaczzkazlot24.sbs
 0.0.0.0 pawbabydoge.pages.dev
 0.0.0.0 paxaro-biz-pelqir-29126.pages.dev
@@ -21614,7 +21612,6 @@
 0.0.0.0 pkw-whatsapp.com.cn
 0.0.0.0 pl-oferta1282392.sbs
 0.0.0.0 pl-oferta15429-ipad-pro-m2-256gb-wifi-cellular.cfd
-0.0.0.0 pl-oferta1929283884.shop
 0.0.0.0 pl-oferta769438742.shop
 0.0.0.0 pl-oferta853654898.cfd
 0.0.0.0 pl-oferta983283.sbs
@@ -21936,7 +21933,6 @@
 0.0.0.0 poshmarkpaid.com
 0.0.0.0 poshmarkproceed.icu
 0.0.0.0 poshmarks-usa.com
-0.0.0.0 poshmarksupport.click
 0.0.0.0 poshmarkverifyme.com
 0.0.0.0 poshmarkvf.com
 0.0.0.0 poshmarkvrffly.cfd
@@ -26770,7 +26766,6 @@
 0.0.0.0 telegramxforsexx18.pages.dev
 0.0.0.0 telegramzc.redirecionar.online
 0.0.0.0 telegrarn.pages.dev
-0.0.0.0 telegrem.uk
 0.0.0.0 telegrgam.pages.dev
 0.0.0.0 telegroxxs.luxe
 0.0.0.0 telegrupsxx.pages.dev

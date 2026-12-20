@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,447 | Updated: 2026-12-20
+# Domains: 1,450 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -520,7 +520,9 @@
 0.0.0.0 gaigoi3.vc
 0.0.0.0 gaigoi4.vc
 0.0.0.0 gaigoi5.vc
+0.0.0.0 gaigoi6.vc
 0.0.0.0 gaigoihaiphong.xyz
+0.0.0.0 gaigoihanoi.site
 0.0.0.0 gaigoihanoivip2.vncns.com
 0.0.0.0 gaigoihanoivip7.vncns.com
 0.0.0.0 gaigoihanoivip9.vncns.com
@@ -537,6 +539,7 @@
 0.0.0.0 gaito18.fit
 0.0.0.0 gaito20.fit
 0.0.0.0 gaito26.fit
+0.0.0.0 gaito34.fit
 0.0.0.0 galati.abcescorte.com
 0.0.0.0 galati.escortela.net
 0.0.0.0 gama-cazino.store

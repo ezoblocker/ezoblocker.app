@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Bypass
-# Domains: 212 | Updated: 2026-12-20
+# Domains: 211 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/bypass/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -13,7 +13,6 @@
 0.0.0.0 agriculture.gouv.ne
 0.0.0.0 anisopstal.rora-desszertmuhely.hu
 0.0.0.0 app.cyberyozh.com
-0.0.0.0 aproxy.com
 0.0.0.0 apt.izzysoft.de
 0.0.0.0 banovano.space
 0.0.0.0 bbs.clashhub.net
@@ -46,7 +45,6 @@
 0.0.0.0 free-vpn-unblock-proxy-turbovpn.en.softmany.com
 0.0.0.0 freegate-release.github.io
 0.0.0.0 freegate.ee
-0.0.0.0 freeproxy.win
 0.0.0.0 freevpn.edu.pl
 0.0.0.0 freevpn.pk
 0.0.0.0 gdjj.handyunduhrenwelt.de
@@ -120,6 +118,7 @@
 0.0.0.0 proxyviet.org
 0.0.0.0 psiphon-pro.en.softmany.com
 0.0.0.0 psiphon.alsindibad.com
+0.0.0.0 psiphon.androidapks.com
 0.0.0.0 psiphon.ar.softmany.com
 0.0.0.0 psiphon.com
 0.0.0.0 psiphon.en.softmany.com
@@ -178,9 +177,9 @@
 0.0.0.0 unblockedgames66.gitlab.io
 0.0.0.0 unblockedgames88.gitlab.io
 0.0.0.0 unblockgamegplus.github.io
-0.0.0.0 unblockvideos.com
 0.0.0.0 unblockyoutube.enic.pk
 0.0.0.0 unblockyoutube.video
+0.0.0.0 urban-vpn.ar.softmany.com
 0.0.0.0 v2ray-macos-arm64-v8a.zip
 0.0.0.0 versilama.budaya-indonesia.org
 0.0.0.0 vip-proxy-server-ff-1.modapkgood.com

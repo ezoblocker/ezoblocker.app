@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, South Africa (za)
-# Domains: 70 | Updated: 2026-12-20
+# Domains: 79 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/za.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -26,10 +26,13 @@ animeflv.chatovod.com
 *.daddylive.pk
 *.djmattdaddy.com
 *.fmoviee.app
+*.fmoviestotv.com
 *.fmoviezs.top
 *.footybite.dev
 *.footybite.soccer
 *.footybite.vg
+*.footybite1.st
+*.footybitetv.my
 *.freesport.com
 *.freesportscap.com
 *.gomovieshd.today
@@ -49,17 +52,21 @@ livetv.tv-vlaanderen.be
 *.mangadex.org.uk
 *.meth-streams.pro
 *.methstreams-v2.lat
+*.methstreamstv.run
 mooreok.govbuilt.com
 *.mysportsurge.fit
 *.primewire-offcial.cyou
 *.primewire.gy
 *.primewires.org
 *.projectfreetv-official.lol
+*.redditfootybite.xyz
 *.soap2day4.me
 *.soap2dayhd.cc
 *.soap2days.ac
+*.sportsurge1.st
 *.sportsurges.st
 staging.elkford.ca
+*.streameast.how
 *.streameast.uno
 *.streameastapp.club
 *.streameastfire.co
@@ -70,7 +77,9 @@ staging.elkford.ca
 *.supersportbet.com
 *.supersportschools.com
 *.torrenttrackerslist.com
+*.totalsportek1.st
 *.totalsportscentral.com
+*.v2-buffstreams.my
 *.v2-sportsurge.buzz
 *.vegasportsnetwork.com
 *.www-mangadex.org

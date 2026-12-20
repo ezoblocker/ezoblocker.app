@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, Egypt (eg)
-! Domains: 50 | Updated: 2026-12-20
+! Domains: 52 | Updated: 2026-12-20
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/countries/eg.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7,6 +7,7 @@
 ||akhbarelkoora.com^
 ||alkkoora.live^
 ||anime4up.bond^
+||arabickoora.info^
 ||arabseed.in^
 ||arabseed.name^
 ||arabseed.show^
@@ -44,6 +45,7 @@
 |kora-star.misrlinks.com^
 ||kora4live.surf^
 ||koralive.pics^
+||koraonline.mom^
 ||koraonline.quest^
 |l111oqg-amphtml.propolonia.be^
 |l1z0d4rsucr-stylesheet.nettoyagereunion.re^

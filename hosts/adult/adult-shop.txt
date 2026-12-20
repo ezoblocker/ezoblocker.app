@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, adult shops
-# Domains: 1,275 | Updated: 2026-12-20
+# Domains: 1,278 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/adult-shop.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -736,6 +736,7 @@
 0.0.0.0 nooitmeersaai.nl
 0.0.0.0 nordfriesland.city-map.de
 0.0.0.0 noroz.pk
+0.0.0.0 nothosaur.co.kr
 0.0.0.0 notino.be
 0.0.0.0 novitalingerie.com.br
 0.0.0.0 ntlingerie.com
@@ -1156,6 +1157,7 @@
 0.0.0.0 toy-versand.com
 0.0.0.0 toy31.ru
 0.0.0.0 toy4joy.ro
+0.0.0.0 toyinpakistann.pk
 0.0.0.0 toykingdom.com.ph
 0.0.0.0 toynk.com
 0.0.0.0 toypakistan.pk
@@ -1167,6 +1169,7 @@
 0.0.0.0 toysinpakistan.pk
 0.0.0.0 toysinpakistani.pk
 0.0.0.0 toysrus.co.th
+0.0.0.0 toyswale.pk
 0.0.0.0 toytastisch.de
 0.0.0.0 toyzpakistan.com
 0.0.0.0 tracysdog.com

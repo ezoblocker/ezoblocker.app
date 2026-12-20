@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 706 | Updated: 2026-12-20
+# Domains: 720 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -28,6 +28,7 @@
 0.0.0.0 akhbarelkoora.com
 0.0.0.0 alkkoora.live
 0.0.0.0 api.sap.ce.gov.br
+0.0.0.0 arabickoora.info
 0.0.0.0 ballzaa.com
 0.0.0.0 banthangtvxoilac.tv
 0.0.0.0 beinsports.satellite-tv.tv
@@ -84,6 +85,7 @@
 0.0.0.0 cepi.cb.ce.gov.br
 0.0.0.0 cityofsurrey.perfectmind.com
 0.0.0.0 clare.gaa.ie
+0.0.0.0 contracts.dxw.com
 0.0.0.0 crack-streams.st
 0.0.0.0 crack-streams.vip
 0.0.0.0 crackstreammma.xyz
@@ -159,6 +161,7 @@
 0.0.0.0 footybite.vg
 0.0.0.0 footybite1.li
 0.0.0.0 footybite1.live
+0.0.0.0 footybite1.st
 0.0.0.0 footybite1.xyz
 0.0.0.0 footybite2.live
 0.0.0.0 footybite25.my
@@ -166,6 +169,7 @@
 0.0.0.0 footybitel.is
 0.0.0.0 footybites.biz
 0.0.0.0 footybites.click
+0.0.0.0 footybitetv.my
 0.0.0.0 freeshot.ch
 0.0.0.0 freeshot.it
 0.0.0.0 freesport.com
@@ -276,6 +280,7 @@
 0.0.0.0 kora4live.surf
 0.0.0.0 koralive.pics
 0.0.0.0 koraliveivo.com
+0.0.0.0 koraonline.mom
 0.0.0.0 koraonline.quest
 0.0.0.0 librefutbol.vip
 0.0.0.0 librefutbolapk.com
@@ -332,6 +337,7 @@
 0.0.0.0 methstreams.digital
 0.0.0.0 methstreamslive.online
 0.0.0.0 methstreamstv.bar
+0.0.0.0 methstreamstv.run
 0.0.0.0 mirojadirecta.me
 0.0.0.0 mlbbite.plus
 0.0.0.0 muave.hanoifc.com.vn
@@ -393,6 +399,7 @@
 0.0.0.0 premierleague.com
 0.0.0.0 promethstreams.cc
 0.0.0.0 quicksportstv.com
+0.0.0.0 redditfootybite.xyz
 0.0.0.0 rojadirect.best
 0.0.0.0 rojadirecta.cash
 0.0.0.0 rojadirecta.cloud
@@ -507,22 +514,26 @@
 0.0.0.0 sportstream.us
 0.0.0.0 sportstream365.com.w3snoop.com
 0.0.0.0 sportstribal.tv
+0.0.0.0 sportsurge1.st
 0.0.0.0 sportsurges.st
 0.0.0.0 staging.elkford.ca
 0.0.0.0 start.sportdigital.de
 0.0.0.0 streamcode.fit
 0.0.0.0 streameast-live.lol
+0.0.0.0 streameast-news.site
 0.0.0.0 streameast-tv.my
 0.0.0.0 streameast-xyz.live
 0.0.0.0 streameast.beauty
 0.0.0.0 streameast.com.se
 0.0.0.0 streameast.cymru
 0.0.0.0 streameast.gold
+0.0.0.0 streameast.how
 0.0.0.0 streameast.land
 0.0.0.0 streameast.meme
 0.0.0.0 streameast.to
 0.0.0.0 streameast.uno
 0.0.0.0 streameast.wiki
+0.0.0.0 streameast1.st
 0.0.0.0 streameast24.online
 0.0.0.0 streameastapp.club
 0.0.0.0 streameastapp.foo
@@ -612,6 +623,7 @@
 0.0.0.0 totalsportek1.is
 0.0.0.0 totalsportek1.li
 0.0.0.0 totalsportek1.online
+0.0.0.0 totalsportek1.st
 0.0.0.0 totalsporteke.online
 0.0.0.0 totalsportekhd.live
 0.0.0.0 totalsporteki.biz
@@ -635,8 +647,10 @@
 0.0.0.0 tv.kleague.com
 0.0.0.0 tv.makeevka.com
 0.0.0.0 tv.sfl.ch
+0.0.0.0 tvrojadirectaonline.me
 0.0.0.0 tvsiir.co
 0.0.0.0 uimzxt.drapichrusty.pl
+0.0.0.0 v2-buffstreams.my
 0.0.0.0 v2-sportsurge.buzz
 0.0.0.0 vegasportsnetwork.com
 0.0.0.0 vendas.falenet.com.br

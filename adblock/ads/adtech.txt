@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Ads, adtech
-! Domains: 322 | Updated: 2026-12-20
+! Domains: 308 | Updated: 2026-12-20
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/ads/adtech.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -16,7 +16,6 @@
 ||adcentricagency.com^
 ||adcentricsolutions.com^
 ||adctrl.com^
-||adloader.aidemsrv.com^
 ||adplugg.io^
 ||ads-cdn-3p.digitalturbine.com^
 ||ads-cdn.digitalturbine.com^
@@ -25,7 +24,6 @@
 ||ads.innovativeadserver.com^
 ||ads.metroparent.com^
 ||ads.pulsedsp.com^
-||ads.purelocalmedia.de^
 ||ads.surveymachine.io^
 ||ads.use.madsense.io^
 ||ads2.innovativeadserver.com^
@@ -65,7 +63,6 @@
 ||arteabee.com^
 ||asrv205.com^
 ||assets.aryel.io^
-||assets.dataseat.com^
 ||audi-on.com^
 ||aupsrv.com^
 ||authorizedbuyers.boomplay.com^
@@ -105,7 +102,6 @@
 ||bonesrv.com^
 ||bonzai.mobi^
 ||carbonrmp.com^
-||castoola.tv^
 ||cdn-dco-creatives.kinessoint.com^
 ||cdn-stg.r-adimg.com^
 ||cdn.ad-lib.io^
@@ -118,7 +114,6 @@
 ||cdn.liftoffintl-creatives.io^
 ||cdn.madisondsp.com^
 ||cdn.om-meta.com^
-||cdn.panxo-sys.com^
 ||cdn.r-adimg.com^
 ||cdn.rmcbfmadtech.com^
 ||cdn.rvty.net^
@@ -129,7 +124,6 @@
 ||cgnl.io^
 ||clickhubs.com^
 ||cloud-cdn.co^
-||cloud.aderserve.com^
 ||cloud.adjust-digital.com^
 ||cmm.poppin.com^
 ||coadvertise.cubecdn.net^
@@ -147,7 +141,6 @@
 ||creative.shareit-ecom.com^
 ||creatives.metroparent.com^
 ||ctech.works^
-||d3sv.net^
 ||da.ironsads.com^
 ||dartmotif.net^
 ||def-service.com^
@@ -170,11 +163,9 @@
 ||gexperiments3.com^
 ||gexperiments4.com^
 ||gmediation.com^
-||growone.sg^
 ||grxchange.gr^
 ||gtarget.info^
 ||hcurvecdn.com^
-||hermes.aidemsrv.com^
 ||hubdsp.com^
 ||hueserver.com^
 ||hyj.mobi^
@@ -190,7 +181,6 @@
 ||jsrdn.com^
 ||kaminoretail.io^
 ||kbnt.com^
-||kntxy.com^
 ||kubico-adhosting.com^
 ||kubico-advertisement.com^
 ||lacunads.ushareit.com^
@@ -249,7 +239,6 @@
 ||raaslab.tech^
 ||rcdn.kervinteractive.com^
 ||resources.playablefactory.app^
-||revive.sonares.org^
 ||revjet.com^
 ||rtb.buy-ad.com^
 ||rtb.buzz^
@@ -261,7 +250,6 @@
 ||sdk.algotoro.com^
 ||semseoymas.com^
 ||semseoymas.net^
-||serve.aderserve.com^
 ||servedbyivo.com^
 ||servicesadmedia.io^
 ||sniperimg4.com^
@@ -287,7 +275,6 @@
 ||streamads.exiber.com^
 ||svas.skoiy.xyz^
 ||t.adctv.com^
-||tag.score-media.de^
 ||tag.wearevyde.com^
 ||tags.stailamedia.com^
 ||tangooserver.com^
@@ -299,7 +286,6 @@
 ||tpadx.com^
 ||tqe36.flx10.com^
 ||tr.monetrix.me^
-||tracking.highvibes.media^
 ||trkio.co^
 ||trtm.io^
 ||u1.creativesbylugh.com^

@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security, ct
-! Domains: 32,742 | Updated: 2026-12-20
+! Domains: 32,737 | Updated: 2026-12-20
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2386,7 +2386,6 @@
 ||bayareafreefi.com^
 ||baykar-platform-pro.pages.dev^
 ||baykar-platformu-pro.pages.dev^
-||bbva-advanced.com^
 ||bbva-czv.pages.dev^
 ||bbva-mx.pages.dev^
 ||bbvanet-bancadigital-actualizacion-usuario-control.pages.dev^
@@ -6608,6 +6607,7 @@
 ||edgee-ledgrcom-start-en.pages.dev^
 ||edgerloginportal.pages.dev^
 ||edgr-com-start-temp-en.pages.dev^
+||edocsentvitesforu.com^
 ||edsfasf4353.pages.dev^
 ||ee-ledgr-desktop-ie.pages.dev^
 ||ee-phantom-walle.pages.dev^
@@ -13875,7 +13875,6 @@
 ||klyra2-2lunor.pages.dev^
 ||klyra2-2qorin.pages.dev^
 ||klyvontar-oblixarion.pages.dev^
-||klyvorade.com^
 ||kmpnybrd1o1.org^
 ||know-ldrrcom-strt.pages.dev^
 ||know-ledgr-wallet.pages.dev^
@@ -21258,7 +21257,6 @@
 ||pasfasfasfasfasfas.pages.dev^
 ||password-ledgr-login.pages.dev^
 ||patientflnance.pages.dev^
-||pavo-whatapt.hl.cn^
 ||pawaczzkazlot24.sbs^
 ||pawbabydoge.pages.dev^
 ||paxaro-biz-pelqir-29126.pages.dev^
@@ -21614,7 +21612,6 @@
 ||pkw-whatsapp.com.cn^
 ||pl-oferta1282392.sbs^
 ||pl-oferta15429-ipad-pro-m2-256gb-wifi-cellular.cfd^
-||pl-oferta1929283884.shop^
 ||pl-oferta769438742.shop^
 ||pl-oferta853654898.cfd^
 ||pl-oferta983283.sbs^
@@ -21936,7 +21933,6 @@
 ||poshmarkpaid.com^
 ||poshmarkproceed.icu^
 ||poshmarks-usa.com^
-||poshmarksupport.click^
 ||poshmarkverifyme.com^
 ||poshmarkvf.com^
 ||poshmarkvrffly.cfd^
@@ -26770,7 +26766,6 @@
 ||telegramxforsexx18.pages.dev^
 |telegramzc.redirecionar.online^
 ||telegrarn.pages.dev^
-||telegrem.uk^
 ||telegrgam.pages.dev^
 ||telegroxxs.luxe^
 ||telegrupsxx.pages.dev^

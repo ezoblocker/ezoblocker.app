@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Bypass
-# Domains: 212 | Updated: 2026-12-20
+# Domains: 211 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/domains/bypass/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -13,7 +13,6 @@ adguard.com
 agriculture.gouv.ne
 anisopstal.rora-desszertmuhely.hu
 app.cyberyozh.com
-aproxy.com
 apt.izzysoft.de
 banovano.space
 bbs.clashhub.net
@@ -46,7 +45,6 @@ free-proxy-list.net
 free-vpn-unblock-proxy-turbovpn.en.softmany.com
 freegate-release.github.io
 freegate.ee
-freeproxy.win
 freevpn.edu.pl
 freevpn.pk
 gdjj.handyunduhrenwelt.de
@@ -120,6 +118,7 @@ proxyviet.net
 proxyviet.org
 psiphon-pro.en.softmany.com
 psiphon.alsindibad.com
+psiphon.androidapks.com
 psiphon.ar.softmany.com
 psiphon.com
 psiphon.en.softmany.com
@@ -178,9 +177,9 @@ unblockd.info
 unblockedgames66.gitlab.io
 unblockedgames88.gitlab.io
 unblockgamegplus.github.io
-unblockvideos.com
 unblockyoutube.enic.pk
 unblockyoutube.video
+urban-vpn.ar.softmany.com
 v2ray-macos-arm64-v8a.zip
 versilama.budaya-indonesia.org
 vip-proxy-server-ff-1.modapkgood.com

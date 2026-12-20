@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 965,458 | Updated: 2026-12-20
+# Domains: 965,457 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -52380,7 +52380,6 @@
 0.0.0.0 alawin.co.uk
 0.0.0.0 alawin.com.de
 0.0.0.0 alawin.cz
-0.0.0.0 alawin.de
 0.0.0.0 alawin.de.com
 0.0.0.0 alawin.es
 0.0.0.0 alawin.fr

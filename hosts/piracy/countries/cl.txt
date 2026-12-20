@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Chile (cl)
-# Domains: 28 | Updated: 2026-12-20
+# Domains: 30 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/cl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7,6 +7,7 @@
 0.0.0.0 cuevana2o.lat
 0.0.0.0 cuevana3.boo
 0.0.0.0 cuevana3c.net
+0.0.0.0 cuevana3m.lat
 0.0.0.0 cuevana3t.biz
 0.0.0.0 cuevanaserie.pro
 0.0.0.0 deportes.cartagena.es
@@ -30,5 +31,6 @@
 0.0.0.0 rojadirectatvonline.nl
 0.0.0.0 rojadirectavivo.org
 0.0.0.0 tarjetarojatvonline.info
+0.0.0.0 tvrojadirectaonline.me
 0.0.0.0 ww1.animefenix.vip
 0.0.0.0 ww1.pelis24.blog

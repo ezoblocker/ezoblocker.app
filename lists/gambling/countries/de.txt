@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Germany (de)
-# Domains: 54 | Updated: 2026-12-20
+# Domains: 55 | Updated: 2026-12-20
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/gambling/countries/de.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -49,6 +49,7 @@ online.nlb.de
 *.spinangaechtgeld.de
 *.spinangit.com
 *.sportwettentippstennis.com
+*.techforce19.uk
 *.topcasinobewertungen.de
 *.vegasplussecurity.com
 *.vetscene.de
