@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling
-# Domains: 843,379 | Updated: 2026-12-21
+# Domains: 843,394 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -110720,6 +110720,7 @@
 0.0.0.0 betify-fr1.com
 0.0.0.0 betify-fra.app
 0.0.0.0 betify-fra.com
+0.0.0.0 betify-fra.paris
 0.0.0.0 betify-francais.fr
 0.0.0.0 betify-francas.com
 0.0.0.0 betify-france-casino-com.pages.dev
@@ -147398,6 +147399,7 @@
 0.0.0.0 bonus321net-apk-slot.pages.dev
 0.0.0.0 bonus333slotquantumx.pages.dev
 0.0.0.0 bonus388-maxwindisini.pages.dev
+0.0.0.0 bonus4casino.fr
 0.0.0.0 bonus4casino.net
 0.0.0.0 bonus4gamble.com
 0.0.0.0 bonus555net-apk-slot.pages.dev
@@ -169896,6 +169898,7 @@
 0.0.0.0 casino-77.pages.dev
 0.0.0.0 casino-77.uk
 0.0.0.0 casino-770-11.pages.dev
+0.0.0.0 casino-770-fr.fr
 0.0.0.0 casino-770-fr.site
 0.0.0.0 casino-770-fra-com-d8d302e1-d4e.pages.dev
 0.0.0.0 casino-770-france-org-f27caa1d.pages.dev
@@ -171838,6 +171841,7 @@
 0.0.0.0 casino-classic-login-ca.pages.dev
 0.0.0.0 casino-classic-net.pages.dev
 0.0.0.0 casino-classic-org-uk-56250.pages.dev
+0.0.0.0 casino-classic.fr
 0.0.0.0 casino-classic.it
 0.0.0.0 casino-classic.net
 0.0.0.0 casino-classic.or.at
@@ -172029,6 +172033,7 @@
 0.0.0.0 casino-cosmobet.co.uk
 0.0.0.0 casino-cosmobet.com
 0.0.0.0 casino-cosmobet.com.ua
+0.0.0.0 casino-cosmobet.fr
 0.0.0.0 casino-cosmobet.in.ua
 0.0.0.0 casino-cosmobet.kyiv.ua
 0.0.0.0 casino-cosmobet.org.ua
@@ -183945,6 +183950,7 @@
 0.0.0.0 casinoasbonusal.com
 0.0.0.0 casinoasch-de.com
 0.0.0.0 casinoasch.net
+0.0.0.0 casinoasia.org
 0.0.0.0 casinoasia.site
 0.0.0.0 casinoasino.de
 0.0.0.0 casinoasino.net
@@ -244683,6 +244689,7 @@
 0.0.0.0 danielcasino.co.uk
 0.0.0.0 danielcasino.es
 0.0.0.0 danielcasino.eu
+0.0.0.0 danielcasino.fr
 0.0.0.0 danielcasino.nl
 0.0.0.0 danielcasino.pt
 0.0.0.0 danielcasino.uk
@@ -300536,6 +300543,7 @@
 0.0.0.0 gambom-online-casino.com
 0.0.0.0 gambrik-casino.co.uk
 0.0.0.0 gambrik-casino.de
+0.0.0.0 gambrik-casino.fr
 0.0.0.0 gambrik-casino.nl
 0.0.0.0 gambulls-casino-no-com.pages.dev
 0.0.0.0 gambulls-casino-no.com
@@ -322966,6 +322974,7 @@
 0.0.0.0 grandpashabetl.net
 0.0.0.0 grandpashabetlink.com
 0.0.0.0 grandpashabetonline.com
+0.0.0.0 grandpashabets9097.com
 0.0.0.0 grandpashabetsitesigiris.pages.dev
 0.0.0.0 grandpashabett9030.com
 0.0.0.0 grandpashabett9032.com
@@ -457901,6 +457910,7 @@
 0.0.0.0 magicalspincasino.casino
 0.0.0.0 magicalspincasino.co
 0.0.0.0 magicalspincasino.de
+0.0.0.0 magicalspincasino.fr
 0.0.0.0 magicalspincasino.info
 0.0.0.0 magicalspincasino1.com
 0.0.0.0 magicalspincasinoavis.com
@@ -488484,6 +488494,7 @@
 0.0.0.0 mino-casino-es.eu
 0.0.0.0 mino-casino-eu-54c6a83a.pages.dev
 0.0.0.0 mino-casino-fr.fr
+0.0.0.0 mino-casino-france.fr
 0.0.0.0 mino-casino-it.bz.it
 0.0.0.0 mino-casino-it.co.it
 0.0.0.0 mino-casino-it.it
@@ -488541,6 +488552,7 @@
 0.0.0.0 minocasino-es.com.es
 0.0.0.0 minocasino-espanol.com
 0.0.0.0 minocasino-eu-44884.pages.dev
+0.0.0.0 minocasino-fr.fr
 0.0.0.0 minocasino-france.fr
 0.0.0.0 minocasino-gr-org.pages.dev
 0.0.0.0 minocasino-guru.pages.dev
@@ -577610,6 +577622,7 @@
 0.0.0.0 planet7-casino.co.com
 0.0.0.0 planet7-casino.co.uk
 0.0.0.0 planet7-casino.de
+0.0.0.0 planet7-casino.fr
 0.0.0.0 planet7-casino.info
 0.0.0.0 planet7-casino.it.com
 0.0.0.0 planet7-casino.pe
@@ -709147,6 +709160,7 @@
 0.0.0.0 spingalaxycasino-at.at
 0.0.0.0 spingalaxycasino-at.com
 0.0.0.0 spingalaxycasino-at.eu.com
+0.0.0.0 spingalaxycasino-ca.com
 0.0.0.0 spingalaxycasino-nz.com
 0.0.0.0 spingalaxycasino-nz.top
 0.0.0.0 spingalaxycasino.at
@@ -778352,6 +778366,7 @@
 0.0.0.0 vavada-casino.warszawa.pl
 0.0.0.0 vavada-casino.win
 0.0.0.0 vavada-casino033-1.one
+0.0.0.0 vavada-casino0712p.buzz
 0.0.0.0 vavada-casino1.cfd
 0.0.0.0 vavada-casino1.club
 0.0.0.0 vavada-casino11.top

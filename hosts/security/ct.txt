@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 30,296 | Updated: 2026-12-21
+# Domains: 30,298 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -437,7 +437,6 @@
 0.0.0.0 aces-ledger-lives.pages.dev
 0.0.0.0 acess-com-strt-faq-ldgr.pages.dev
 0.0.0.0 acess-ldgr-log-live.pages.dev
-0.0.0.0 acesso-netemprrsasativar.click
 0.0.0.0 acesso-segurostoreplay-googleplay.com
 0.0.0.0 acessoscorporativobradesco.digital
 0.0.0.0 acount-robin-hood-loggin-us.pages.dev
@@ -620,7 +619,6 @@
 0.0.0.0 akbank-tr.info
 0.0.0.0 akbank-tr.live
 0.0.0.0 akbank-tr.pro
-0.0.0.0 akbank-trkiye.top
 0.0.0.0 akilfinlore-pro.com
 0.0.0.0 aktifbank.siberfarkindalik.net
 0.0.0.0 aktivasi-akun-shopee-i.pages.dev
@@ -2607,7 +2605,6 @@
 0.0.0.0 billiejeanroblox.pages.dev
 0.0.0.0 binace.pages.dev
 0.0.0.0 binance-airdrop-2p2.pages.dev
-0.0.0.0 binance-cat.top
 0.0.0.0 binance-cn.net.cn
 0.0.0.0 binance-cn.org.cn
 0.0.0.0 binance-com.ac.cn
@@ -6161,6 +6158,7 @@
 0.0.0.0 elytrix-haven.pages.dev
 0.0.0.0 elyxa1-2qorin.pages.dev
 0.0.0.0 em-bitbuy-en.pages.dev
+0.0.0.0 email-esl-org.cfd
 0.0.0.0 email-new-session-outlook-com-veryfing-031125hqi-successfu.pages.dev
 0.0.0.0 email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev
 0.0.0.0 email-secured-esl-org.sbs
@@ -8752,6 +8750,8 @@
 0.0.0.0 freedommobile-billing.com
 0.0.0.0 freedommobile-payments.com
 0.0.0.0 freeethereumho992.pages.dev
+0.0.0.0 freefire-max2.shop
+0.0.0.0 freefire-max3.shop
 0.0.0.0 freeiphone.pages.dev
 0.0.0.0 freeminecrafthost.com
 0.0.0.0 freerobux2025.pages.dev
@@ -10362,6 +10362,7 @@
 0.0.0.0 high-phantomwallet-cdn.pages.dev
 0.0.0.0 hihna-sociedad-orquestra-cabo.pages.dev
 0.0.0.0 hilaw-softmid-intioh-admform-baquexola9981.pages.dev
+0.0.0.0 hilfswerk-deutsch-item.live
 0.0.0.0 hilton-login-microsite.pages.dev
 0.0.0.0 hiltra-qivon-biz-zovrek-filon-sp8ct12.pages.dev
 0.0.0.0 hime-ledgr-dwlod-live.pages.dev
@@ -12749,6 +12750,7 @@
 0.0.0.0 kdv-w-hatsapp.hl.cn
 0.0.0.0 keep-ledgr-download.pages.dev
 0.0.0.0 keep-tzr-logn.pages.dev
+0.0.0.0 keepmy-icloud.com
 0.0.0.0 kelddigitholm-app.com
 0.0.0.0 kelddigitholm-fi.live
 0.0.0.0 kelp-dao-io.pages.dev
@@ -21636,6 +21638,7 @@
 0.0.0.0 secure-www-robinhud.pages.dev
 0.0.0.0 secure-your-vvallet-now.pages.dev
 0.0.0.0 secure3-account-appleid-apple-locked.ph
+0.0.0.0 secureaccount-robinhood.com
 0.0.0.0 secureairwallex.com
 0.0.0.0 securechaseauth-sms.pages.dev
 0.0.0.0 secured-upzeld-us-access-wellets.pages.dev
@@ -24795,7 +24798,6 @@
 0.0.0.0 teletlnexs.shop
 0.0.0.0 teletlnexs.yoga
 0.0.0.0 teletlnlxs.beer
-0.0.0.0 teletlnlxs.help
 0.0.0.0 telexleade.luxe
 0.0.0.0 telexleade.shop
 0.0.0.0 telexleade.yoga
@@ -28859,7 +28861,6 @@
 0.0.0.0 walleth-ledger--sso.pages.dev
 0.0.0.0 walletlogin-trezor-io.pages.dev
 0.0.0.0 walletphantom-us.pages.dev
-0.0.0.0 walletrecoverexchangew3binance.live
 0.0.0.0 wallets-exxo-ds.pages.dev
 0.0.0.0 walletsuppot.pages.dev
 0.0.0.0 wallett-phentom.wasmer.app
@@ -29781,6 +29782,7 @@
 0.0.0.0 whatsappu.cc
 0.0.0.0 whatsappuhah69.pages.dev
 0.0.0.0 whatsappverify.pages.dev
+0.0.0.0 whatsappwebchina.com
 0.0.0.0 whatsappx3babyana.pages.dev
 0.0.0.0 whatsappxx69.pages.dev
 0.0.0.0 whatsdappi.com

@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security, ct
-! Domains: 30,296 | Updated: 2026-12-21
+! Domains: 30,298 | Updated: 2026-12-21
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -437,7 +437,6 @@
 ||aces-ledger-lives.pages.dev^
 ||acess-com-strt-faq-ldgr.pages.dev^
 ||acess-ldgr-log-live.pages.dev^
-||acesso-netemprrsasativar.click^
 ||acesso-segurostoreplay-googleplay.com^
 ||acessoscorporativobradesco.digital^
 ||acount-robin-hood-loggin-us.pages.dev^
@@ -620,7 +619,6 @@
 ||akbank-tr.info^
 ||akbank-tr.live^
 ||akbank-tr.pro^
-||akbank-trkiye.top^
 ||akilfinlore-pro.com^
 |aktifbank.siberfarkindalik.net^
 ||aktivasi-akun-shopee-i.pages.dev^
@@ -2607,7 +2605,6 @@
 ||billiejeanroblox.pages.dev^
 ||binace.pages.dev^
 ||binance-airdrop-2p2.pages.dev^
-||binance-cat.top^
 ||binance-cn.net.cn^
 ||binance-cn.org.cn^
 ||binance-com.ac.cn^
@@ -6161,6 +6158,7 @@
 ||elytrix-haven.pages.dev^
 ||elyxa1-2qorin.pages.dev^
 ||em-bitbuy-en.pages.dev^
+||email-esl-org.cfd^
 ||email-new-session-outlook-com-veryfing-031125hqi-successfu.pages.dev^
 ||email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev^
 ||email-secured-esl-org.sbs^
@@ -8752,6 +8750,8 @@
 ||freedommobile-billing.com^
 ||freedommobile-payments.com^
 ||freeethereumho992.pages.dev^
+||freefire-max2.shop^
+||freefire-max3.shop^
 ||freeiphone.pages.dev^
 ||freeminecrafthost.com^
 ||freerobux2025.pages.dev^
@@ -10362,6 +10362,7 @@
 ||high-phantomwallet-cdn.pages.dev^
 ||hihna-sociedad-orquestra-cabo.pages.dev^
 ||hilaw-softmid-intioh-admform-baquexola9981.pages.dev^
+||hilfswerk-deutsch-item.live^
 ||hilton-login-microsite.pages.dev^
 ||hiltra-qivon-biz-zovrek-filon-sp8ct12.pages.dev^
 ||hime-ledgr-dwlod-live.pages.dev^
@@ -12749,6 +12750,7 @@
 ||kdv-w-hatsapp.hl.cn^
 ||keep-ledgr-download.pages.dev^
 ||keep-tzr-logn.pages.dev^
+||keepmy-icloud.com^
 ||kelddigitholm-app.com^
 ||kelddigitholm-fi.live^
 ||kelp-dao-io.pages.dev^
@@ -21636,6 +21638,7 @@
 ||secure-www-robinhud.pages.dev^
 ||secure-your-vvallet-now.pages.dev^
 ||secure3-account-appleid-apple-locked.ph^
+||secureaccount-robinhood.com^
 ||secureairwallex.com^
 ||securechaseauth-sms.pages.dev^
 ||secured-upzeld-us-access-wellets.pages.dev^
@@ -24795,7 +24798,6 @@
 ||teletlnexs.shop^
 ||teletlnexs.yoga^
 ||teletlnlxs.beer^
-||teletlnlxs.help^
 ||telexleade.luxe^
 ||telexleade.shop^
 ||telexleade.yoga^
@@ -28859,7 +28861,6 @@
 ||walleth-ledger--sso.pages.dev^
 ||walletlogin-trezor-io.pages.dev^
 ||walletphantom-us.pages.dev^
-||walletrecoverexchangew3binance.live^
 ||wallets-exxo-ds.pages.dev^
 ||walletsuppot.pages.dev^
 ||wallett-phentom.wasmer.app^
@@ -29781,6 +29782,7 @@
 ||whatsappu.cc^
 ||whatsappuhah69.pages.dev^
 ||whatsappverify.pages.dev^
+||whatsappwebchina.com^
 ||whatsappx3babyana.pages.dev^
 ||whatsappxx69.pages.dev^
 ||whatsdappi.com^

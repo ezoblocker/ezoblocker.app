@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, adult shops
-# Domains: 1,107 | Updated: 2026-12-21
+# Domains: 1,108 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/adult-shop.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -717,6 +717,7 @@
 0.0.0.0 playforever.co.uk
 0.0.0.0 pleasist.com
 0.0.0.0 pleasurecart.in
+0.0.0.0 pleasurechest.com.au
 0.0.0.0 pleasurechestphilly.com
 0.0.0.0 pleasureeroticshop.se
 0.0.0.0 pleasuregummies.com
