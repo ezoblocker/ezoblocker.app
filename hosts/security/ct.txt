@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 30,298 | Updated: 2026-12-21
+# Domains: 30,301 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2605,6 +2605,7 @@
 0.0.0.0 billiejeanroblox.pages.dev
 0.0.0.0 binace.pages.dev
 0.0.0.0 binance-airdrop-2p2.pages.dev
+0.0.0.0 binance-cat.top
 0.0.0.0 binance-cn.net.cn
 0.0.0.0 binance-cn.org.cn
 0.0.0.0 binance-com.ac.cn
@@ -3237,6 +3238,7 @@
 0.0.0.0 bruvonixai-it.live
 0.0.0.0 brynnexute.pro
 0.0.0.0 bscscan-0x680d3113caf77b61b510f332d5ef4cf5b41a761dwrdehub.pages.dev
+0.0.0.0 btc-790belvario.it
 0.0.0.0 btc-auralitto-385.top
 0.0.0.0 btc-clariva-820.com
 0.0.0.0 btc-clarixon-18-4.site
@@ -6159,6 +6161,7 @@
 0.0.0.0 elyxa1-2qorin.pages.dev
 0.0.0.0 em-bitbuy-en.pages.dev
 0.0.0.0 email-esl-org.cfd
+0.0.0.0 email-esl-org.sbs
 0.0.0.0 email-new-session-outlook-com-veryfing-031125hqi-successfu.pages.dev
 0.0.0.0 email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev
 0.0.0.0 email-secured-esl-org.sbs
@@ -12750,7 +12753,6 @@
 0.0.0.0 kdv-w-hatsapp.hl.cn
 0.0.0.0 keep-ledgr-download.pages.dev
 0.0.0.0 keep-tzr-logn.pages.dev
-0.0.0.0 keepmy-icloud.com
 0.0.0.0 kelddigitholm-app.com
 0.0.0.0 kelddigitholm-fi.live
 0.0.0.0 kelp-dao-io.pages.dev
@@ -21638,7 +21640,6 @@
 0.0.0.0 secure-www-robinhud.pages.dev
 0.0.0.0 secure-your-vvallet-now.pages.dev
 0.0.0.0 secure3-account-appleid-apple-locked.ph
-0.0.0.0 secureaccount-robinhood.com
 0.0.0.0 secureairwallex.com
 0.0.0.0 securechaseauth-sms.pages.dev
 0.0.0.0 secured-upzeld-us-access-wellets.pages.dev
@@ -28861,6 +28862,7 @@
 0.0.0.0 walleth-ledger--sso.pages.dev
 0.0.0.0 walletlogin-trezor-io.pages.dev
 0.0.0.0 walletphantom-us.pages.dev
+0.0.0.0 walletrecoverexchangew3binance.live
 0.0.0.0 wallets-exxo-ds.pages.dev
 0.0.0.0 walletsuppot.pages.dev
 0.0.0.0 wallett-phentom.wasmer.app
@@ -29252,6 +29254,7 @@
 0.0.0.0 web-upholdlogin.pages.dev
 0.0.0.0 web-us-com-start-ledger.pages.dev
 0.0.0.0 web-us-ledgre.pages.dev
+0.0.0.0 web-version-whatsapp.com
 0.0.0.0 web-wallet-trezor.pages.dev
 0.0.0.0 web-wallet-trezrio.pages.dev
 0.0.0.0 web-walletfix.pages.dev

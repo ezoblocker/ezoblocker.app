@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling
-# Domains: 843,394 | Updated: 2026-12-21
+# Domains: 843,395 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -98242,7 +98242,6 @@
 0.0.0.0 beste-buitenlandse-casinos.com
 0.0.0.0 beste-casino-apps.nl
 0.0.0.0 beste-casino-belgie.com
-0.0.0.0 beste-casino-bonus.com
 0.0.0.0 beste-casino-bonus.de
 0.0.0.0 beste-casino-buitenland.nl
 0.0.0.0 beste-casino-ohne-5-sekunden.de
@@ -186449,6 +186448,7 @@
 0.0.0.0 casinobrainy.pages.dev
 0.0.0.0 casinobrand.net
 0.0.0.0 casinobrands.org
+0.0.0.0 casinobrango-ca.com
 0.0.0.0 casinobrango-canada-com.pages.dev
 0.0.0.0 casinobrango-canada.com
 0.0.0.0 casinobrango-canada.pages.dev
@@ -201849,7 +201849,6 @@
 0.0.0.0 casinoplus.wine
 0.0.0.0 casinoplus.ws
 0.0.0.0 casinoplus15cashback.click
-0.0.0.0 casinoplus262.com
 0.0.0.0 casinoplus4.top
 0.0.0.0 casinoplus77.com
 0.0.0.0 casinoplus88.net
@@ -211937,7 +211936,6 @@
 0.0.0.0 casinowalletguide.com
 0.0.0.0 casinowanabet-es-1dc9a3.pages.dev
 0.0.0.0 casinowanted.com
-0.0.0.0 casinowar.online
 0.0.0.0 casinoward.com
 0.0.0.0 casinoware.com
 0.0.0.0 casinoware.net
@@ -227105,6 +227103,7 @@
 0.0.0.0 clubnika-casino17.online
 0.0.0.0 clubnika-casinobest.top
 0.0.0.0 clubnika-casinoeuphoria.lol
+0.0.0.0 clubnika-casinosa.buzz
 0.0.0.0 clubnika-cazinos.xyz
 0.0.0.0 clubnika-clbnik.top
 0.0.0.0 clubnika-fly.com
@@ -495319,6 +495318,7 @@
 0.0.0.0 mostbet-free-spins.cz
 0.0.0.0 mostbet-free.com
 0.0.0.0 mostbet-free.org
+0.0.0.0 mostbet-freebet-app.com
 0.0.0.0 mostbet-freebet.ac.nz
 0.0.0.0 mostbet-freespins.com
 0.0.0.0 mostbet-fu.online
@@ -571821,7 +571821,9 @@
 0.0.0.0 pincocasino206.fun
 0.0.0.0 pincocasino207.fun
 0.0.0.0 pincocasino214.fun
+0.0.0.0 pincocasino232.fun
 0.0.0.0 pincocasino240.lol
+0.0.0.0 pincocasino243.fun
 0.0.0.0 pincocasino366.buzz
 0.0.0.0 pincocasino521.buzz
 0.0.0.0 pincocasino653.team
@@ -727287,7 +727289,6 @@
 0.0.0.0 sunwin-c1-t1-sunwin-kids.pages.dev
 0.0.0.0 sunwin-c1-t2-imajbet11.pages.dev
 0.0.0.0 sunwin-c2-phonehorn.pages.dev
-0.0.0.0 sunwin-casino.com
 0.0.0.0 sunwin-club.com
 0.0.0.0 sunwin-jit.com
 0.0.0.0 sunwin-one.net

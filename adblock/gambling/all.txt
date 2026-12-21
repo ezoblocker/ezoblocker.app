@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling
-! Domains: 843,394 | Updated: 2026-12-21
+! Domains: 843,395 | Updated: 2026-12-21
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -98242,7 +98242,6 @@
 ||beste-buitenlandse-casinos.com^
 ||beste-casino-apps.nl^
 ||beste-casino-belgie.com^
-||beste-casino-bonus.com^
 ||beste-casino-bonus.de^
 ||beste-casino-buitenland.nl^
 ||beste-casino-ohne-5-sekunden.de^
@@ -186449,6 +186448,7 @@
 ||casinobrainy.pages.dev^
 ||casinobrand.net^
 ||casinobrands.org^
+||casinobrango-ca.com^
 ||casinobrango-canada-com.pages.dev^
 ||casinobrango-canada.com^
 ||casinobrango-canada.pages.dev^
@@ -201849,7 +201849,6 @@
 ||casinoplus.wine^
 ||casinoplus.ws^
 ||casinoplus15cashback.click^
-||casinoplus262.com^
 ||casinoplus4.top^
 ||casinoplus77.com^
 ||casinoplus88.net^
@@ -211937,7 +211936,6 @@
 ||casinowalletguide.com^
 ||casinowanabet-es-1dc9a3.pages.dev^
 ||casinowanted.com^
-||casinowar.online^
 ||casinoward.com^
 ||casinoware.com^
 ||casinoware.net^
@@ -227105,6 +227103,7 @@
 ||clubnika-casino17.online^
 ||clubnika-casinobest.top^
 ||clubnika-casinoeuphoria.lol^
+||clubnika-casinosa.buzz^
 ||clubnika-cazinos.xyz^
 ||clubnika-clbnik.top^
 ||clubnika-fly.com^
@@ -495319,6 +495318,7 @@
 ||mostbet-free-spins.cz^
 ||mostbet-free.com^
 ||mostbet-free.org^
+||mostbet-freebet-app.com^
 ||mostbet-freebet.ac.nz^
 ||mostbet-freespins.com^
 ||mostbet-fu.online^
@@ -571821,7 +571821,9 @@
 ||pincocasino206.fun^
 ||pincocasino207.fun^
 ||pincocasino214.fun^
+||pincocasino232.fun^
 ||pincocasino240.lol^
+||pincocasino243.fun^
 ||pincocasino366.buzz^
 ||pincocasino521.buzz^
 ||pincocasino653.team^
@@ -727287,7 +727289,6 @@
 ||sunwin-c1-t1-sunwin-kids.pages.dev^
 ||sunwin-c1-t2-imajbet11.pages.dev^
 ||sunwin-c2-phonehorn.pages.dev^
-||sunwin-casino.com^
 ||sunwin-club.com^
 ||sunwin-jit.com^
 ||sunwin-one.net^
