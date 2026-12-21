@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Switzerland (ch)
-# Domains: 63 | Updated: 2026-12-21
+# Domains: 59 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/ch.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -14,7 +14,6 @@
 0.0.0.0 cchic-style.com
 0.0.0.0 cchic.ch
 0.0.0.0 cdn.siegessaeule.de
-0.0.0.0 club-echangiste.eu
 0.0.0.0 clubsaint-tropez.ch
 0.0.0.0 eisen-herz.ch
 0.0.0.0 eisenherz.ch
@@ -34,7 +33,6 @@
 0.0.0.0 joyn.ch
 0.0.0.0 kqgij.lecparera.blog
 0.0.0.0 lady-mary.ch
-0.0.0.0 laetitia.ch
 0.0.0.0 liberatorshop.eu
 0.0.0.0 loveiu.ch
 0.0.0.0 lovers.rs
@@ -47,8 +45,6 @@
 0.0.0.0 orionversand.ch
 0.0.0.0 persoenlich.com
 0.0.0.0 petitfute.de
-0.0.0.0 play-with-me.ch
-0.0.0.0 porno-movies.ch
 0.0.0.0 prelovedcharlies.com
 0.0.0.0 prinz-eisenherz.buchkatalog.de
 0.0.0.0 pub1ssfun.planventabar.blog

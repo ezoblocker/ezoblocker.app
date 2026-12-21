@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Chile (cl)
-# Domains: 30 | Updated: 2026-12-21
+# Domains: 32 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/cl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -25,11 +25,13 @@
 0.0.0.0 pirlotvhd.asia
 0.0.0.0 pirlotvhd.shop
 0.0.0.0 pirlotvhq.me
+0.0.0.0 repelis-plus.forum
 0.0.0.0 rojadirecta.com.co
 0.0.0.0 rojadirectas.cc
 0.0.0.0 rojadirectas.us
 0.0.0.0 rojadirectatvonline.nl
 0.0.0.0 rojadirectavivo.org
+0.0.0.0 tarjetarojatv.gold
 0.0.0.0 tarjetarojatvonline.info
 0.0.0.0 tvrojadirectaonline.me
 0.0.0.0 ww1.animefenix.vip

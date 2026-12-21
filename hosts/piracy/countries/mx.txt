@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Mexico (mx)
-# Domains: 100 | Updated: 2026-12-21
+# Domains: 102 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/mx.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -8,6 +8,7 @@
 0.0.0.0 cuevanaa1.pro
 0.0.0.0 cuevanatv.vip
 0.0.0.0 cuevanavideo.me
+0.0.0.0 enrojadirecta.org
 0.0.0.0 futbolibre.club
 0.0.0.0 futbollibreenvivo.net
 0.0.0.0 futbollibrefullhd.org
@@ -81,6 +82,7 @@
 0.0.0.0 rojadirectatv.skin
 0.0.0.0 rojadirectatv.tools
 0.0.0.0 rojadirectatv.win
+0.0.0.0 rojadirectatv1.org
 0.0.0.0 rojadirectatvgo.net
 0.0.0.0 rojadirectatvhd.lat
 0.0.0.0 rojadirectatvlite.net

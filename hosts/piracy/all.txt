@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,618 | Updated: 2026-12-21
+# Domains: 1,630 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -13,6 +13,7 @@
 0.0.0.0 123moviesto.cv
 0.0.0.0 123putlockers.me
 0.0.0.0 1337x.com.im
+0.0.0.0 1footybite.xyz
 0.0.0.0 1kuttymovies.pro
 0.0.0.0 2fmovies.net
 0.0.0.0 4kiptvireland.irish
@@ -136,6 +137,7 @@
 0.0.0.0 bbs.viva-la-vita.org
 0.0.0.0 beinsports.satellite-tv.tv
 0.0.0.0 beoutq.tv
+0.0.0.0 bestbuffstreams.live
 0.0.0.0 bestfreestreaming.org
 0.0.0.0 bestiptv-ireland.irish
 0.0.0.0 bestiptvireland.net
@@ -238,6 +240,7 @@
 0.0.0.0 cpasmieux.team
 0.0.0.0 crack-streams.st
 0.0.0.0 crack-streams.vip
+0.0.0.0 crack-streams1.live
 0.0.0.0 crackstreammma.xyz
 0.0.0.0 crackstreams.ch
 0.0.0.0 crackstreams.foo
@@ -319,9 +322,9 @@
 0.0.0.0 diziizle2.icu
 0.0.0.0 dizilab.cc
 0.0.0.0 dizilab.to
-0.0.0.0 dizipal1836.com
-0.0.0.0 dizipal2333.com
+0.0.0.0 dizipal2168.com
 0.0.0.0 dizipaliptv.com.tr
+0.0.0.0 dizipalorj3.live
 0.0.0.0 diziyou.info
 0.0.0.0 diziyou.one
 0.0.0.0 diziyou.vip
@@ -378,6 +381,7 @@
 0.0.0.0 elitetorrent.world
 0.0.0.0 en9fyn9b0-amphtml.mutterspracheleilaberg.de
 0.0.0.0 enpelisplus.com
+0.0.0.0 enrojadirecta.org
 0.0.0.0 entertainment.iid.co.jp
 0.0.0.0 estonia.klaudiasimiot.pl
 0.0.0.0 eurostreaming-nuovo-indirizzo.com
@@ -595,6 +599,7 @@
 0.0.0.0 hesgoal.watch
 0.0.0.0 hesgoal.wiki
 0.0.0.0 hesgoal.zone
+0.0.0.0 hesgoal1.st
 0.0.0.0 hesgoalhd.com
 0.0.0.0 hesgoallive.quest
 0.0.0.0 hesgoals.nl
@@ -876,6 +881,7 @@
 0.0.0.0 meth-streams.pro
 0.0.0.0 methstreams-v2.lat
 0.0.0.0 methstreams.digital
+0.0.0.0 methstreamshd.cc
 0.0.0.0 methstreamslive.online
 0.0.0.0 methstreamstv.bar
 0.0.0.0 methstreamstv.run
@@ -922,6 +928,7 @@
 0.0.0.0 mp3indirdur.pro
 0.0.0.0 muave.hanoifc.com.vn
 0.0.0.0 muayded789.com
+0.0.0.0 multicanais.dk
 0.0.0.0 multicanaisbr.com
 0.0.0.0 multicanaishdtv.com.br
 0.0.0.0 museum.slavgorod.ru
@@ -1137,6 +1144,7 @@
 0.0.0.0 redecanaisrc.sale
 0.0.0.0 redecanaissh.biz
 0.0.0.0 refer.yasso.com
+0.0.0.0 repelis-plus.forum
 0.0.0.0 repelis.casa
 0.0.0.0 repelis.mom
 0.0.0.0 repelis24.bz
@@ -1205,6 +1213,7 @@
 0.0.0.0 rojadirectatv.skin
 0.0.0.0 rojadirectatv.tools
 0.0.0.0 rojadirectatv.win
+0.0.0.0 rojadirectatv1.org
 0.0.0.0 rojadirectatvgo.net
 0.0.0.0 rojadirectatvhd.lat
 0.0.0.0 rojadirectatvlite.net
@@ -1385,6 +1394,7 @@
 0.0.0.0 taraftarium24soturkiye.org
 0.0.0.0 taraftarium24turkiyetv.net
 0.0.0.0 tarjeta-roja.live
+0.0.0.0 tarjetapp.club
 0.0.0.0 tarjetaroja-tv.me
 0.0.0.0 tarjetaroja-tv.online
 0.0.0.0 tarjetaroja.love
@@ -1405,6 +1415,7 @@
 0.0.0.0 tarjetarojatv.boats
 0.0.0.0 tarjetarojatv.cam
 0.0.0.0 tarjetarojatv.fun
+0.0.0.0 tarjetarojatv.gold
 0.0.0.0 tarjetarojatv.hair
 0.0.0.0 tarjetarojatv.mobi
 0.0.0.0 tarjetarojatv.skin
@@ -1450,6 +1461,7 @@
 0.0.0.0 totalsportekl.is
 0.0.0.0 totalsportekplus.me
 0.0.0.0 totalsportekplus.org
+0.0.0.0 totalsports.pro
 0.0.0.0 totalsportscentral.com
 0.0.0.0 totalsportsindex.com
 0.0.0.0 totalsportsman.com

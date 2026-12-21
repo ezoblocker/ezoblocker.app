@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,615 | Updated: 2026-12-21
+# Domains: 1,616 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1209,6 +1209,7 @@
 0.0.0.0 rusdosug.com
 0.0.0.0 rusdosug.su
 0.0.0.0 rusdosug.xyz
+0.0.0.0 rvp.contcitmagci.blog
 0.0.0.0 saescorts.co.za
 0.0.0.0 saglamsohbet.com
 0.0.0.0 sahookup.com

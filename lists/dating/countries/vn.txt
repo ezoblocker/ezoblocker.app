@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, Vietnam (vn)
-# Domains: 46 | Updated: 2026-12-21
+# Domains: 47 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/dating/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -42,6 +42,7 @@ girlcall.forumvi.com
 *.henhovn.com
 henhovn.forumvi.com
 m.ymeet.me
+rvp.contcitmagci.blog
 *.timbanquanhe.com
 *.timbanvn.com
 w5sha47-css-import.nettoyagereunion.re

@@ -1,10 +1,11 @@
 ! Title: EZOBLOCKER Piracy, illegal sports streams
-! Domains: 720 | Updated: 2026-12-21
+! Domains: 730 | Updated: 2026-12-21
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/piracy-sports.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 ! App: https://ezoblocker.app
 ||123moviesto.cv^
+||1footybite.xyz^
 ||4socolive.tv^
 ||6stream.net^
 ||7msport.com^
@@ -32,6 +33,7 @@
 ||ballzaa.com^
 ||banthangtvxoilac.tv^
 |beinsports.satellite-tv.tv^
+||bestbuffstreams.live^
 ||bestfreestreaming.org^
 ||beststreameast.cfd^
 ||beststreameast.site^
@@ -88,6 +90,7 @@
 |contracts.dxw.com^
 ||crack-streams.st^
 ||crack-streams.vip^
+||crack-streams1.live^
 ||crackstreammma.xyz^
 ||crackstreams.ch^
 ||crackstreams.foo^
@@ -134,6 +137,7 @@
 |edu.gebbs.com^
 ||elbotola.com^
 ||eliteboxing.com.ph^
+||enrojadirecta.org^
 |estonia.klaudiasimiot.pl^
 ||famemma.tv^
 ||fankoora.biz^
@@ -219,6 +223,7 @@
 ||hesgoal.watch^
 ||hesgoal.wiki^
 ||hesgoal.zone^
+||hesgoal1.st^
 ||hesgoalhd.com^
 ||hesgoallive.quest^
 ||hesgoals.nl^
@@ -335,6 +340,7 @@
 ||meth-streams.pro^
 ||methstreams-v2.lat^
 ||methstreams.digital^
+||methstreamshd.cc^
 ||methstreamslive.online^
 ||methstreamstv.bar^
 ||methstreamstv.run^
@@ -444,6 +450,7 @@
 ||rojadirectatv.skin^
 ||rojadirectatv.tools^
 ||rojadirectatv.win^
+||rojadirectatv1.org^
 ||rojadirectatvgo.net^
 ||rojadirectatvhd.lat^
 ||rojadirectatvlite.net^
@@ -584,6 +591,7 @@
 ||taraftarium24soturkiye.org^
 ||taraftarium24turkiyetv.net^
 ||tarjeta-roja.live^
+||tarjetapp.club^
 ||tarjetaroja-tv.me^
 ||tarjetaroja-tv.online^
 ||tarjetaroja.love^
@@ -604,6 +612,7 @@
 ||tarjetarojatv.boats^
 ||tarjetarojatv.cam^
 ||tarjetarojatv.fun^
+||tarjetarojatv.gold^
 ||tarjetarojatv.hair^
 ||tarjetarojatv.mobi^
 ||tarjetarojatv.skin^
@@ -633,6 +642,7 @@
 ||totalsportekl.is^
 ||totalsportekplus.me^
 ||totalsportekplus.org^
+||totalsports.pro^
 ||totalsportscentral.com^
 ||totalsportsindex.com^
 ||totalsportsman.com^

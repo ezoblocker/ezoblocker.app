@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult, Japan (jp)
-! Domains: 51 | Updated: 2026-12-21
+! Domains: 47 | Updated: 2026-12-21
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/jp.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,7 +10,6 @@
 ||adultshop-navi.com^
 ||adulttoysspot.com^
 |alert.shop-bell.com^
-||anzen1.net^
 ||at-usagiya.com^
 |bbs.viva-la-vita.org^
 |bid.bertoiaauctions.com^
@@ -29,11 +28,8 @@
 ||ginza-soleil.jp^
 ||hotpowers.jp^
 ||inyarose.com^
-||javhd-master.com^
 ||javlib.com^
-||javmost2.video^
 ||jokegoods.info^
-||kandup.jp^
 ||kokunai-hikaku.com^
 ||lovecosmetic.jp^
 ||lovegoods.org^

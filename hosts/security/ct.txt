@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 30,301 | Updated: 2026-12-21
+# Domains: 30,296 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -513,7 +513,6 @@
 0.0.0.0 adobepdf00002.pages.dev
 0.0.0.0 adobepdffiles.pages.dev
 0.0.0.0 adobepdfsign.com
-0.0.0.0 adobereader.es
 0.0.0.0 adobereadersplugin.porr-groups.com
 0.0.0.0 adoberedirectwithmxvalue.pages.dev
 0.0.0.0 ads-alert-log-board.pages.dev
@@ -2758,6 +2757,7 @@
 0.0.0.0 bittmartt-login-eng.pages.dev
 0.0.0.0 bittrexglobal-574.pages.dev
 0.0.0.0 bitts-of-golld-login.pages.dev
+0.0.0.0 bitvavo-account.pro
 0.0.0.0 bitvavo-blocked.pages.dev
 0.0.0.0 bitvavo-co.pages.dev
 0.0.0.0 bitvavo-download.pages.dev
@@ -2881,7 +2881,6 @@
 0.0.0.0 bndpparibas-ia.digital
 0.0.0.0 bni-dna-portal.pages.dev
 0.0.0.0 bnllogin.pages.dev
-0.0.0.0 bnpparibas-verification.com
 0.0.0.0 bnpparibasfortis.pages.dev
 0.0.0.0 board-pudgypenguins.pages.dev
 0.0.0.0 bockfilogin.pages.dev
@@ -2915,7 +2914,11 @@
 0.0.0.0 booking-confirmation896447app.com
 0.0.0.0 booking-confirmation91210app.com
 0.0.0.0 booking-confirmation91211app.com
+0.0.0.0 booking-confirmation91212app.com
 0.0.0.0 booking-confirmation91213app.com
+0.0.0.0 booking-confirmation91214app.com
+0.0.0.0 booking-confirmation91215app.com
+0.0.0.0 booking-confirmation91216app.com
 0.0.0.0 booking-confirmation91217app.com
 0.0.0.0 booking-confirmation91218app.com
 0.0.0.0 booking-confirmation91219app.com
@@ -3488,7 +3491,6 @@
 0.0.0.0 bybitt-loginns.pages.dev
 0.0.0.0 bybittloginn.pages.dev
 0.0.0.0 c-coin-login.pages.dev
-0.0.0.0 c-coinbase.com
 0.0.0.0 c-im-whatsapp.com.cn
 0.0.0.0 c-loud-ledgr-eng.pages.dev
 0.0.0.0 c-oinbase-chrome-extension.pages.dev
@@ -4596,6 +4598,7 @@
 0.0.0.0 com-trezor-io-start-en.pages.dev
 0.0.0.0 com-trezr-brge.pages.dev
 0.0.0.0 com-us-ldgr-strt.pages.dev
+0.0.0.0 com-verlfication.help
 0.0.0.0 com-wallet.support
 0.0.0.0 com-wallettrefor-auth.pages.dev
 0.0.0.0 com-x-trzer-iostart.pages.dev
@@ -6158,8 +6161,6 @@
 0.0.0.0 elytrix-haven.pages.dev
 0.0.0.0 elyxa1-2qorin.pages.dev
 0.0.0.0 em-bitbuy-en.pages.dev
-0.0.0.0 email-esl-org.cfd
-0.0.0.0 email-esl-org.sbs
 0.0.0.0 email-new-session-outlook-com-veryfing-031125hqi-successfu.pages.dev
 0.0.0.0 email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev
 0.0.0.0 email-secured-esl-org.sbs
@@ -10361,7 +10362,6 @@
 0.0.0.0 high-phantomwallet-cdn.pages.dev
 0.0.0.0 hihna-sociedad-orquestra-cabo.pages.dev
 0.0.0.0 hilaw-softmid-intioh-admform-baquexola9981.pages.dev
-0.0.0.0 hilfswerk-deutsch-item.live
 0.0.0.0 hilton-login-microsite.pages.dev
 0.0.0.0 hiltra-qivon-biz-zovrek-filon-sp8ct12.pages.dev
 0.0.0.0 hime-ledgr-dwlod-live.pages.dev
@@ -12749,7 +12749,6 @@
 0.0.0.0 kdv-w-hatsapp.hl.cn
 0.0.0.0 keep-ledgr-download.pages.dev
 0.0.0.0 keep-tzr-logn.pages.dev
-0.0.0.0 keepmy-icloud.com
 0.0.0.0 kelddigitholm-app.com
 0.0.0.0 kelddigitholm-fi.live
 0.0.0.0 kelp-dao-io.pages.dev
@@ -17627,7 +17626,6 @@
 0.0.0.0 miller-3-betty-24-peak-agreement.pages.dev
 0.0.0.0 mimicrobloxr34.pages.dev
 0.0.0.0 minecraft-mac-download-code.pages.dev
-0.0.0.0 minerusdt.cc
 0.0.0.0 mini-login.pages.dev
 0.0.0.0 minigametask.minigame8.work
 0.0.0.0 mintchain-783.pages.dev
@@ -17650,7 +17648,6 @@
 0.0.0.0 mnbvcxz-3y0.pages.dev
 0.0.0.0 mnbvcxzfghjk.pages.dev
 0.0.0.0 mobiiili-s-pankki-fi.com
-0.0.0.0 mobil-ziraat.org
 0.0.0.0 mobile-appleid-icloud.phjhhlfz.test-web-app-analytics.comamazon-jp-verify-login.com.ph
 0.0.0.0 mobile-bsports-huya.com.cn
 0.0.0.0 mobile-desktop-suiwallet.pages.dev
@@ -20029,6 +20026,7 @@
 0.0.0.0 poin-fstvl-brimo-com.pages.dev
 0.0.0.0 poin-fstvl-co-id.pages.dev
 0.0.0.0 poin-fstvl-com.pages.dev
+0.0.0.0 point-whatsapp.com
 0.0.0.0 points-pudgypenguins.com
 0.0.0.0 poisonrobloxid.pages.dev
 0.0.0.0 poiuytrewqasdfghjklmnbvcxzqwe.pages.dev
@@ -23838,6 +23836,7 @@
 0.0.0.0 suiite-trzzr.pages.dev
 0.0.0.0 suiite-tzriir-us.pages.dev
 0.0.0.0 suiiwalet-io.pages.dev
+0.0.0.0 suilend.org
 0.0.0.0 suire-ledgr-eng.pages.dev
 0.0.0.0 suit---treezor.pages.dev
 0.0.0.0 suit--trazor.pages.dev
@@ -24631,7 +24630,6 @@
 0.0.0.0 tejeghsdmup.wiki
 0.0.0.0 tejeghtoyl.top
 0.0.0.0 tejegiaztl.click
-0.0.0.0 tejegiaztl.fit
 0.0.0.0 tejegiaztl.ink
 0.0.0.0 tejegiaztl.wiki
 0.0.0.0 tejegiufqpn.click
@@ -24786,7 +24784,6 @@
 0.0.0.0 teleproogr.club
 0.0.0.0 teleproogr.shop
 0.0.0.0 teleproogu.click
-0.0.0.0 teleproogu.club
 0.0.0.0 teleproogu.help
 0.0.0.0 teleproogu.shop
 0.0.0.0 teleroxixw.beer
@@ -29784,7 +29781,6 @@
 0.0.0.0 whatsappu.cc
 0.0.0.0 whatsappuhah69.pages.dev
 0.0.0.0 whatsappverify.pages.dev
-0.0.0.0 whatsappwebchina.com
 0.0.0.0 whatsappx3babyana.pages.dev
 0.0.0.0 whatsappxx69.pages.dev
 0.0.0.0 whatsdappi.com
@@ -29923,7 +29919,6 @@
 0.0.0.0 www-bitmart-login.pages.dev
 0.0.0.0 www-bri-fstvl.pages.dev
 0.0.0.0 www-celar-io.pages.dev
-0.0.0.0 www-coincheck.com
 0.0.0.0 www-comrzphototan-aktualisiere.com
 0.0.0.0 www-find-icloud-mail.com
 0.0.0.0 www-findity.com

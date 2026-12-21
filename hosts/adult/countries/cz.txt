@@ -1,27 +1,22 @@
 # Title: EZOBLOCKER Adult, Czechia (cz)
-# Domains: 43 | Updated: 2026-12-21
+# Domains: 36 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/cz.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 0.0.0.0 69shop.cz
 0.0.0.0 attessa.ch
-0.0.0.0 ceskepornovidea.cz
 0.0.0.0 chat.chatujme.cz
 0.0.0.0 czechcasting.tv
-0.0.0.0 czechharem.com
 0.0.0.0 deeplove.cz
 0.0.0.0 duisburg.city-map.de
 0.0.0.0 elegant.cz
 0.0.0.0 elektro-motor.cz
 0.0.0.0 epoptavka.cz
-0.0.0.0 erotickepomucky.net
 0.0.0.0 erotikshop-bottrop.de
 0.0.0.0 eshop.prokultura.sk
 0.0.0.0 eurobattle.net
-0.0.0.0 europorn.cz
 0.0.0.0 ferador.cz
-0.0.0.0 ge.mobilexh.blog
 0.0.0.0 hopnato.cz
 0.0.0.0 intimm.cz
 0.0.0.0 kamery.humlnet.cz
@@ -31,8 +26,6 @@
 0.0.0.0 nejenhra.cz
 0.0.0.0 nordfriesland.city-map.de
 0.0.0.0 obchodumotyla.cz
-0.0.0.0 porno-ceske.cz
-0.0.0.0 porny.cz
 0.0.0.0 raveshop.cz
 0.0.0.0 secretavenue.cz
 0.0.0.0 sex-info.cz

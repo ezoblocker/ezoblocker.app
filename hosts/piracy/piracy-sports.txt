@@ -1,10 +1,11 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 720 | Updated: 2026-12-21
+# Domains: 730 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 0.0.0.0 123moviesto.cv
+0.0.0.0 1footybite.xyz
 0.0.0.0 4socolive.tv
 0.0.0.0 6stream.net
 0.0.0.0 7msport.com
@@ -32,6 +33,7 @@
 0.0.0.0 ballzaa.com
 0.0.0.0 banthangtvxoilac.tv
 0.0.0.0 beinsports.satellite-tv.tv
+0.0.0.0 bestbuffstreams.live
 0.0.0.0 bestfreestreaming.org
 0.0.0.0 beststreameast.cfd
 0.0.0.0 beststreameast.site
@@ -88,6 +90,7 @@
 0.0.0.0 contracts.dxw.com
 0.0.0.0 crack-streams.st
 0.0.0.0 crack-streams.vip
+0.0.0.0 crack-streams1.live
 0.0.0.0 crackstreammma.xyz
 0.0.0.0 crackstreams.ch
 0.0.0.0 crackstreams.foo
@@ -134,6 +137,7 @@
 0.0.0.0 edu.gebbs.com
 0.0.0.0 elbotola.com
 0.0.0.0 eliteboxing.com.ph
+0.0.0.0 enrojadirecta.org
 0.0.0.0 estonia.klaudiasimiot.pl
 0.0.0.0 famemma.tv
 0.0.0.0 fankoora.biz
@@ -219,6 +223,7 @@
 0.0.0.0 hesgoal.watch
 0.0.0.0 hesgoal.wiki
 0.0.0.0 hesgoal.zone
+0.0.0.0 hesgoal1.st
 0.0.0.0 hesgoalhd.com
 0.0.0.0 hesgoallive.quest
 0.0.0.0 hesgoals.nl
@@ -335,6 +340,7 @@
 0.0.0.0 meth-streams.pro
 0.0.0.0 methstreams-v2.lat
 0.0.0.0 methstreams.digital
+0.0.0.0 methstreamshd.cc
 0.0.0.0 methstreamslive.online
 0.0.0.0 methstreamstv.bar
 0.0.0.0 methstreamstv.run
@@ -444,6 +450,7 @@
 0.0.0.0 rojadirectatv.skin
 0.0.0.0 rojadirectatv.tools
 0.0.0.0 rojadirectatv.win
+0.0.0.0 rojadirectatv1.org
 0.0.0.0 rojadirectatvgo.net
 0.0.0.0 rojadirectatvhd.lat
 0.0.0.0 rojadirectatvlite.net
@@ -584,6 +591,7 @@
 0.0.0.0 taraftarium24soturkiye.org
 0.0.0.0 taraftarium24turkiyetv.net
 0.0.0.0 tarjeta-roja.live
+0.0.0.0 tarjetapp.club
 0.0.0.0 tarjetaroja-tv.me
 0.0.0.0 tarjetaroja-tv.online
 0.0.0.0 tarjetaroja.love
@@ -604,6 +612,7 @@
 0.0.0.0 tarjetarojatv.boats
 0.0.0.0 tarjetarojatv.cam
 0.0.0.0 tarjetarojatv.fun
+0.0.0.0 tarjetarojatv.gold
 0.0.0.0 tarjetarojatv.hair
 0.0.0.0 tarjetarojatv.mobi
 0.0.0.0 tarjetarojatv.skin
@@ -633,6 +642,7 @@
 0.0.0.0 totalsportekl.is
 0.0.0.0 totalsportekplus.me
 0.0.0.0 totalsportekplus.org
+0.0.0.0 totalsports.pro
 0.0.0.0 totalsportscentral.com
 0.0.0.0 totalsportsindex.com
 0.0.0.0 totalsportsman.com

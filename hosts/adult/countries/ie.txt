@@ -1,13 +1,10 @@
 # Title: EZOBLOCKER Adult, Ireland (ie)
-# Domains: 47 | Updated: 2026-12-21
+# Domains: 42 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/ie.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 0.0.0.0 10bestwebcams.com
-0.0.0.0 adultcamreviewer.com
-0.0.0.0 adultfantasy.ie
-0.0.0.0 adultsextoys.ie
 0.0.0.0 adultsitecompass.com
 0.0.0.0 cams.valuecom.com
 0.0.0.0 camselectguide.com
@@ -32,7 +29,6 @@
 0.0.0.0 livesforce.com
 0.0.0.0 loveangels.ie
 0.0.0.0 lovecoupons.com.au
-0.0.0.0 lovetoyshopper.com
 0.0.0.0 mariesuelingerie.ie
 0.0.0.0 meowfursuits.com
 0.0.0.0 missfantasia.ie
@@ -45,7 +41,6 @@
 0.0.0.0 popup-ireland.com
 0.0.0.0 privatecamsites.com
 0.0.0.0 resolver.co.uk
-0.0.0.0 sexshopireland.ie
 0.0.0.0 shopinireland.ie
 0.0.0.0 thecamcompass.com
 0.0.0.0 theirishstore.com
