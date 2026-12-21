@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 30,317 | Updated: 2026-12-20
+# Domains: 30,313 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -702,6 +702,7 @@
 0.0.0.0 amazon-order-check.pages.dev
 0.0.0.0 amazon-os-demo.pages.dev
 0.0.0.0 amazon-promo-lp.pages.dev
+0.0.0.0 amazon-retail-okta.com
 0.0.0.0 amazon-secure-verify8574103926.pages.dev
 0.0.0.0 amazon-secure-verify8574105149.pages.dev
 0.0.0.0 amazon-shopping-ai-workbench.pages.dev
@@ -2609,7 +2610,6 @@
 0.0.0.0 billiejeanroblox.pages.dev
 0.0.0.0 binace.pages.dev
 0.0.0.0 binance-airdrop-2p2.pages.dev
-0.0.0.0 binance-birzha.ru
 0.0.0.0 binance-cat.top
 0.0.0.0 binance-cn.net.cn
 0.0.0.0 binance-cn.org.cn
@@ -8754,8 +8754,6 @@
 0.0.0.0 freedommobile-billing.com
 0.0.0.0 freedommobile-payments.com
 0.0.0.0 freeethereumho992.pages.dev
-0.0.0.0 freefire-max2.shop
-0.0.0.0 freefire-max3.shop
 0.0.0.0 freeiphone.pages.dev
 0.0.0.0 freeminecrafthost.com
 0.0.0.0 freerobux2025.pages.dev
@@ -19253,7 +19251,6 @@
 0.0.0.0 org-suiterezors.pages.dev
 0.0.0.0 org-trxrsuiite.pages.dev
 0.0.0.0 orinix.tech
-0.0.0.0 orveniquin.com
 0.0.0.0 orvex-option.pages.dev
 0.0.0.0 orvexa-mabes369.space
 0.0.0.0 orvion-enhancer.pages.dev
@@ -30135,7 +30132,6 @@
 0.0.0.0 xyran-kryliv-movac.pages.dev
 0.0.0.0 xyz-ledgerloginlive.pages.dev
 0.0.0.0 xyzverse-io.pages.dev
-0.0.0.0 yahoo-acceso.com
 0.0.0.0 yahoo-cezer.pages.dev
 0.0.0.0 yahoo-mail-login.pages.dev
 0.0.0.0 yandex-dostavka.tech

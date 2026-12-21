@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 30,317 | Updated: 2026-12-20
+# Domains: 30,313 | Updated: 2026-12-21
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -702,6 +702,7 @@ aktivasi-danaid.getx2x.web.id
 *.amazon-order-check.pages.dev
 *.amazon-os-demo.pages.dev
 *.amazon-promo-lp.pages.dev
+*.amazon-retail-okta.com
 *.amazon-secure-verify8574103926.pages.dev
 *.amazon-secure-verify8574105149.pages.dev
 *.amazon-shopping-ai-workbench.pages.dev
@@ -2609,7 +2610,6 @@ bet-up-sports-sign-bonus-344.hamdah.shop
 *.billiejeanroblox.pages.dev
 *.binace.pages.dev
 *.binance-airdrop-2p2.pages.dev
-*.binance-birzha.ru
 *.binance-cat.top
 *.binance-cn.net.cn
 *.binance-cn.org.cn
@@ -8754,8 +8754,6 @@ feedbackws.icloud.saii-parcel.lol
 *.freedommobile-billing.com
 *.freedommobile-payments.com
 *.freeethereumho992.pages.dev
-*.freefire-max2.shop
-*.freefire-max3.shop
 *.freeiphone.pages.dev
 *.freeminecrafthost.com
 *.freerobux2025.pages.dev
@@ -19253,7 +19251,6 @@ order-cdiscount.order-cdiscount.com
 *.org-suiterezors.pages.dev
 *.org-trxrsuiite.pages.dev
 *.orinix.tech
-*.orveniquin.com
 *.orvex-option.pages.dev
 *.orvexa-mabes369.space
 *.orvion-enhancer.pages.dev
@@ -30135,7 +30132,6 @@ www.zoom-usweb004.guopsr.top
 *.xyran-kryliv-movac.pages.dev
 *.xyz-ledgerloginlive.pages.dev
 *.xyzverse-io.pages.dev
-*.yahoo-acceso.com
 *.yahoo-cezer.pages.dev
 *.yahoo-mail-login.pages.dev
 *.yandex-dostavka.tech
