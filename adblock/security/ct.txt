@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security, ct
-! Domains: 27,879 | Updated: 2026-12-22
+! Domains: 27,878 | Updated: 2026-12-22
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2513,7 +2513,6 @@
 ||bitcoinwalletverificationsystem.pages.dev^
 ||bitcoinwealthsimplified.com^
 ||bitfinexch.com^
-||bitflyery.com^
 ||bitget-appeal.pages.dev^
 ||bitget-c2v.pages.dev^
 ||bitget-cdn.pages.dev^
@@ -3923,7 +3922,6 @@
 ||coinbase-mission-control.pages.dev^
 ||coinbase-net.pages.dev^
 ||coinbase-okex.cn^
-||coinbase-okex.com.cn^
 ||coinbase-ouyi.cn^
 ||coinbase-portal.pages.dev^
 ||coinbase-prime-extension.pages.dev^
@@ -5736,7 +5734,6 @@
 ||email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev^
 ||email-newsession-outlookf-241b-veryfing-5c2b26dsuccessfull.pages.dev^
 ||email-secured-esl-org.cfd^
-||email-secured-esl-org.sbs^
 ||emailpaypal.web.id^
 ||emersoncityhall.workers.dev^
 ||emeryvosika2tzd6.pages.dev^
@@ -11959,7 +11956,6 @@
 ||krakens-login.pages.dev^
 ||krakenslogin.pages.dev^
 ||krakenz-click.pages.dev^
-||krakexhub.vip^
 ||krakexna.vip^
 ||krakken-en-us-web.pages.dev^
 ||krakken-help-us-oauth.pages.dev^
@@ -15423,6 +15419,7 @@
 ||login-waltt--coinone-cloud.pages.dev^
 ||login-waltt-coinsquaree-coen.pages.dev^
 ||login-wen-trezr.pages.dev^
+||login-whatsapp.org^
 ||login-zih.icu^
 ||login-zimbra.com^
 ||login-zzyhn.icu^
@@ -16236,6 +16233,7 @@
 ||mislen-harvok-biz-jirlon-kesten-sp9ct12.pages.dev^
 ||mix-whatsapp.com^
 ||mk888login.lol^
+||mlcros0ft.com^
 ||mlcrosftsonllne.sbs^
 ||mldflrst-authverf.pages.dev^
 ||mn-apss-whatapp.com.cn^
@@ -23081,6 +23079,7 @@
 ||tokenpoketnora-cache-tw63.xyz^
 ||tokenpoketnow-dist-de08.lol^
 ||tokenpoketnv-cdn-jp34.lol^
+||tokenpoketprie-cdn-uk65.lol^
 ||tokenpoketprimx-cdn-kr8.lol^
 ||tokenpoketvap-dist-de82.lol^
 ||tokenpoketvip-dist-kr91.lol^

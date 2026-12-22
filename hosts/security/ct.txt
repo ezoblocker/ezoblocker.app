@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 27,879 | Updated: 2026-12-22
+# Domains: 27,878 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2513,7 +2513,6 @@
 0.0.0.0 bitcoinwalletverificationsystem.pages.dev
 0.0.0.0 bitcoinwealthsimplified.com
 0.0.0.0 bitfinexch.com
-0.0.0.0 bitflyery.com
 0.0.0.0 bitget-appeal.pages.dev
 0.0.0.0 bitget-c2v.pages.dev
 0.0.0.0 bitget-cdn.pages.dev
@@ -3923,7 +3922,6 @@
 0.0.0.0 coinbase-mission-control.pages.dev
 0.0.0.0 coinbase-net.pages.dev
 0.0.0.0 coinbase-okex.cn
-0.0.0.0 coinbase-okex.com.cn
 0.0.0.0 coinbase-ouyi.cn
 0.0.0.0 coinbase-portal.pages.dev
 0.0.0.0 coinbase-prime-extension.pages.dev
@@ -5736,7 +5734,6 @@
 0.0.0.0 email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev
 0.0.0.0 email-newsession-outlookf-241b-veryfing-5c2b26dsuccessfull.pages.dev
 0.0.0.0 email-secured-esl-org.cfd
-0.0.0.0 email-secured-esl-org.sbs
 0.0.0.0 emailpaypal.web.id
 0.0.0.0 emersoncityhall.workers.dev
 0.0.0.0 emeryvosika2tzd6.pages.dev
@@ -11959,7 +11956,6 @@
 0.0.0.0 krakens-login.pages.dev
 0.0.0.0 krakenslogin.pages.dev
 0.0.0.0 krakenz-click.pages.dev
-0.0.0.0 krakexhub.vip
 0.0.0.0 krakexna.vip
 0.0.0.0 krakken-en-us-web.pages.dev
 0.0.0.0 krakken-help-us-oauth.pages.dev
@@ -15423,6 +15419,7 @@
 0.0.0.0 login-waltt--coinone-cloud.pages.dev
 0.0.0.0 login-waltt-coinsquaree-coen.pages.dev
 0.0.0.0 login-wen-trezr.pages.dev
+0.0.0.0 login-whatsapp.org
 0.0.0.0 login-zih.icu
 0.0.0.0 login-zimbra.com
 0.0.0.0 login-zzyhn.icu
@@ -16236,6 +16233,7 @@
 0.0.0.0 mislen-harvok-biz-jirlon-kesten-sp9ct12.pages.dev
 0.0.0.0 mix-whatsapp.com
 0.0.0.0 mk888login.lol
+0.0.0.0 mlcros0ft.com
 0.0.0.0 mlcrosftsonllne.sbs
 0.0.0.0 mldflrst-authverf.pages.dev
 0.0.0.0 mn-apss-whatapp.com.cn
@@ -23081,6 +23079,7 @@
 0.0.0.0 tokenpoketnora-cache-tw63.xyz
 0.0.0.0 tokenpoketnow-dist-de08.lol
 0.0.0.0 tokenpoketnv-cdn-jp34.lol
+0.0.0.0 tokenpoketprie-cdn-uk65.lol
 0.0.0.0 tokenpoketprimx-cdn-kr8.lol
 0.0.0.0 tokenpoketvap-dist-de82.lol
 0.0.0.0 tokenpoketvip-dist-kr91.lol
