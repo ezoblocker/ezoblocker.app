@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 27,878 | Updated: 2026-12-22
+# Domains: 27,875 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1212,7 +1212,6 @@
 0.0.0.0 apple-buscar.app
 0.0.0.0 apple-customer-care-support-service.ph
 0.0.0.0 apple-customer-service-desk-support.ph
-0.0.0.0 apple-devicehelp.com
 0.0.0.0 apple-gift-card-storage.pages.dev
 0.0.0.0 apple-gift.pages.dev
 0.0.0.0 apple-help.pages.dev
@@ -8861,7 +8860,6 @@
 0.0.0.0 google-4qu.pages.dev
 0.0.0.0 google-facebook-auth-stagingv6.pages.dev
 0.0.0.0 google-hacks-tools.pages.dev
-0.0.0.0 google-pending-inquiry.live
 0.0.0.0 googlehelp.pages.dev
 0.0.0.0 googlehelp.studio
 0.0.0.0 googlehelp.team
@@ -11646,6 +11644,7 @@
 0.0.0.0 jayxstore.site
 0.0.0.0 jegustbestattungen.de
 0.0.0.0 jellycatoutelt.com
+0.0.0.0 jellycatoutlets.top
 0.0.0.0 jellycatr.shop
 0.0.0.0 jellycats-canada.com
 0.0.0.0 jemiini-login.pages.dev
@@ -15792,7 +15791,6 @@
 0.0.0.0 mercadon.website
 0.0.0.0 mercadona-2uz.pages.dev
 0.0.0.0 mercadona-ai.org
-0.0.0.0 mercadona-ai.site
 0.0.0.0 mercadona-vqrnma.rest
 0.0.0.0 mercadona.pages.dev
 0.0.0.0 mercadonacapitalai.com
@@ -22816,7 +22814,6 @@
 0.0.0.0 teletlnexs.shop
 0.0.0.0 teletlnexs.yoga
 0.0.0.0 telexleade.luxe
-0.0.0.0 telexleade.shop
 0.0.0.0 telexleade.yoga
 0.0.0.0 teleyprosm.help
 0.0.0.0 teleyproxs.club
