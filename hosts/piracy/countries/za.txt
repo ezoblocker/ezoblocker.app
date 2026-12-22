@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, South Africa (za)
-# Domains: 83 | Updated: 2026-12-21
+# Domains: 86 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/za.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -22,7 +22,9 @@
 0.0.0.0 crackstreammma.xyz
 0.0.0.0 crackstreams.mx
 0.0.0.0 crackstreams2.li
+0.0.0.0 crackstreamshd.bar
 0.0.0.0 crackstreamstv.club
+0.0.0.0 crackstreamstv.info
 0.0.0.0 cricketworld.com
 0.0.0.0 daddylive.pk
 0.0.0.0 djmattdaddy.com
@@ -81,6 +83,7 @@
 0.0.0.0 supersportschools.com
 0.0.0.0 torrenttrackerslist.com
 0.0.0.0 totalsportek1.st
+0.0.0.0 totalsporteks.co
 0.0.0.0 totalsports.pro
 0.0.0.0 totalsportscentral.com
 0.0.0.0 v2-buffstreams.my

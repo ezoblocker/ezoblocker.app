@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Vietnam (vn)
-# Domains: 181 | Updated: 2026-12-21
+# Domains: 181 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -84,8 +84,6 @@
 0.0.0.0 phimsexaz.net
 0.0.0.0 phimsexdep.org
 0.0.0.0 phimsexhay.us
-0.0.0.0 phimsexhay69z.com
-0.0.0.0 phimsexhay789.com
 0.0.0.0 phimsexhaybj.com
 0.0.0.0 phimsexhaychon.com
 0.0.0.0 phimsexhaydc.com
@@ -93,24 +91,22 @@
 0.0.0.0 phimsexhaynon.com
 0.0.0.0 phimsexhayvip99.com
 0.0.0.0 phimsexhayx.blog
-0.0.0.0 phimsexhayx.lol
 0.0.0.0 phimsexhayxinh.com
 0.0.0.0 phimsexhayxxvl.com
-0.0.0.0 phimsexhayz.app
 0.0.0.0 phimsexhayz.net
-0.0.0.0 phimsexhayz99.com
 0.0.0.0 phimsexme.com
 0.0.0.0 phimsexmy.click
 0.0.0.0 phimsextapthe.net
 0.0.0.0 phimsexviet128.com
-0.0.0.0 phimsexviet69z.com
 0.0.0.0 phimsexvietbj.com
 0.0.0.0 phimsexvietnhat.com
 0.0.0.0 phimsexvietsubx.blog
 0.0.0.0 phimsexvnquaylen.com
 0.0.0.0 phimsub.blog
 0.0.0.0 phimxex.net
+0.0.0.0 phimxxxhay99z.com
 0.0.0.0 qmhphimsex.com
+0.0.0.0 qmhsex.app
 0.0.0.0 qmhsex.beer
 0.0.0.0 qmhsexhd.com
 0.0.0.0 qmhsexza.net
@@ -121,6 +117,8 @@
 0.0.0.0 qmhsexzh.net
 0.0.0.0 qmhsexzi.net
 0.0.0.0 qmhsexzj.net
+0.0.0.0 qmhsexzk.net
+0.0.0.0 qmhsexzl.net
 0.0.0.0 qmhsexzq.com
 0.0.0.0 qmhsexzr.com
 0.0.0.0 qmhsexzu.com
@@ -174,10 +172,12 @@
 0.0.0.0 vietsexx.blog
 0.0.0.0 vintoy.vn
 0.0.0.0 viwaphd.blog
+0.0.0.0 vlxxz.net
 0.0.0.0 vntoy.vn
 0.0.0.0 xamvn18.blog
 0.0.0.0 xemsexvnonline.net
 0.0.0.0 xnhauz.com
+0.0.0.0 xnxx3x.net
 0.0.0.0 xoac.pro
 0.0.0.0 xphimsexhd.com
 0.0.0.0 xsexviet68.com

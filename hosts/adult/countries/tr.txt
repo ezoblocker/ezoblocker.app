@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Türkiye (tr)
-# Domains: 888 | Updated: 2026-12-21
+# Domains: 890 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -261,6 +261,7 @@
 0.0.0.0 erofilm.co
 0.0.0.0 eromega.com
 0.0.0.0 eros.hr
+0.0.0.0 erotikfilmizle.to
 0.0.0.0 erotikle5.lat
 0.0.0.0 escburda.com
 0.0.0.0 escort-bayan.com
@@ -381,6 +382,8 @@
 0.0.0.0 ifsaizlevakti25.com
 0.0.0.0 ifsaizlevakti26.com
 0.0.0.0 ifsaizlevakti28.com
+0.0.0.0 ifsaizlevakti29.com
+0.0.0.0 ifsaizlevakti30.com
 0.0.0.0 ifsaizlevakti32.com
 0.0.0.0 ifsaizlevakti33.com
 0.0.0.0 ifsaizlevakti34.com
@@ -390,6 +393,7 @@
 0.0.0.0 ifsakeyfi7.com
 0.0.0.0 ifsameydani5.com
 0.0.0.0 ifsameydani6.com
+0.0.0.0 ifsasokagi.com
 0.0.0.0 ifsatube46.lat
 0.0.0.0 ifsatube69.lat
 0.0.0.0 ifsatube73.lat
@@ -525,7 +529,6 @@
 0.0.0.0 ofilmizle9.cc
 0.0.0.0 onlineedistrict.amtron.in
 0.0.0.0 oscarshop.net
-0.0.0.0 paletistanbulhotel.sbs
 0.0.0.0 pamonopri.blog
 0.0.0.0 papelerias.com.es
 0.0.0.0 papimlor.site
@@ -536,7 +539,6 @@
 0.0.0.0 pendikseksshop.com
 0.0.0.0 pht64mnpy-object-data.nettoyagereunion.re
 0.0.0.0 pompatube45.pw
-0.0.0.0 porn10.cyou
 0.0.0.0 porn3.cyou
 0.0.0.0 porn4.cyou
 0.0.0.0 porn7.cyou
@@ -550,7 +552,6 @@
 0.0.0.0 porno31df.cyou
 0.0.0.0 porno31hc.cyou
 0.0.0.0 porno31tf.cfd
-0.0.0.0 porno80ta.net
 0.0.0.0 porno80ta.org
 0.0.0.0 porno80ta.site
 0.0.0.0 porno80to.site
@@ -813,6 +814,7 @@
 0.0.0.0 turkporno20.site
 0.0.0.0 turkporno26.icu
 0.0.0.0 turkporno29.icu
+0.0.0.0 turkporno30.icu
 0.0.0.0 turkporno61.lat
 0.0.0.0 turkporno65.lat
 0.0.0.0 turkporno67.lat

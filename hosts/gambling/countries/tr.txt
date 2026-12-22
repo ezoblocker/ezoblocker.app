@@ -1,11 +1,12 @@
 # Title: EZOBLOCKER Gambling, Türkiye (tr)
-# Domains: 318 | Updated: 2026-12-21
+# Domains: 321 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 0.0.0.0 1334bets10.com
 0.0.0.0 1427betvole.com
+0.0.0.0 1stclassnotaryservices.com
 0.0.0.0 41betmatik.com
 0.0.0.0 55bonusu.com
 0.0.0.0 73bonus.com
@@ -268,6 +269,7 @@
 0.0.0.0 senkazan1.pro
 0.0.0.0 shipstampsociety.com
 0.0.0.0 slotsonlinecanada.com
+0.0.0.0 solutionsworkshops.com
 0.0.0.0 sonbahisgirislinki.live
 0.0.0.0 south.asarecycling.com
 0.0.0.0 spinazonke.io
@@ -288,6 +290,7 @@
 0.0.0.0 tempobetde.com
 0.0.0.0 theallergyfreewife.com
 0.0.0.0 theguardiansofdemocracy.com
+0.0.0.0 thementhorprogram.org
 0.0.0.0 tktkishkinda.org
 0.0.0.0 tr-marsbahis-2025.vip
 0.0.0.0 trbet908.com

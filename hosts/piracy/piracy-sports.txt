@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 730 | Updated: 2026-12-21
+# Domains: 743 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -42,6 +42,7 @@
 0.0.0.0 bongdatv.me
 0.0.0.0 british.milarch.org
 0.0.0.0 browse.tonton.com.my
+0.0.0.0 bto3lkoora.website
 0.0.0.0 buff-streams.site
 0.0.0.0 buffstreams-live.me
 0.0.0.0 buffstreams-live.online
@@ -103,8 +104,10 @@
 0.0.0.0 crackstreams.onl
 0.0.0.0 crackstreams1.cx
 0.0.0.0 crackstreams2.li
+0.0.0.0 crackstreamshd.bar
 0.0.0.0 crackstreamsmax.site
 0.0.0.0 crackstreamstv.club
+0.0.0.0 crackstreamstv.info
 0.0.0.0 crackstreamstv.my
 0.0.0.0 crackstreamstv.online
 0.0.0.0 crackstreamstvs.online
@@ -188,15 +191,18 @@
 0.0.0.0 futbolibre.club
 0.0.0.0 futbolibre.xyz
 0.0.0.0 futbollibre.kim
+0.0.0.0 futbollibreaqui.org
 0.0.0.0 futbollibreenvivo.net
 0.0.0.0 futbollibrefullhd.org
 0.0.0.0 futbollibreplay.org
+0.0.0.0 futbollibresgo.pe
 0.0.0.0 futbollibresya.pe
 0.0.0.0 futbollibretvgol.org
 0.0.0.0 futbollibretvhd.co
 0.0.0.0 futbollibretvplus.com
 0.0.0.0 futbollibreyape.com
 0.0.0.0 futbolmx.mobi
+0.0.0.0 futbolperu.info
 0.0.0.0 futbolyconsolas.es
 0.0.0.0 futemax.at
 0.0.0.0 futemax.gay
@@ -212,7 +218,9 @@
 0.0.0.0 geoikp.operandum-project.eu
 0.0.0.0 getlive.pcb.com.pk
 0.0.0.0 go.flocollege.com
+0.0.0.0 gostreameast.bar
 0.0.0.0 hdlivehd7.live
+0.0.0.0 hdsportlive.live
 0.0.0.0 hesgoal.co.uk
 0.0.0.0 hesgoal.download
 0.0.0.0 hesgoal.ltd
@@ -284,6 +292,7 @@
 0.0.0.0 kora-star.misrlinks.com
 0.0.0.0 kora4live.surf
 0.0.0.0 koralive.pics
+0.0.0.0 koraliveeg.com
 0.0.0.0 koraliveivo.com
 0.0.0.0 koraonline.mom
 0.0.0.0 koraonline.quest
@@ -547,6 +556,8 @@
 0.0.0.0 streameastapp.watch
 0.0.0.0 streameastbost.top
 0.0.0.0 streameastfire.co
+0.0.0.0 streameastfl.wtf
+0.0.0.0 streameastfree.wtf
 0.0.0.0 streameasthd.watch
 0.0.0.0 streameasti.site
 0.0.0.0 streameastis.cfd
@@ -642,6 +653,7 @@
 0.0.0.0 totalsportekl.is
 0.0.0.0 totalsportekplus.me
 0.0.0.0 totalsportekplus.org
+0.0.0.0 totalsporteks.co
 0.0.0.0 totalsports.pro
 0.0.0.0 totalsportscentral.com
 0.0.0.0 totalsportsindex.com
@@ -728,6 +740,7 @@
 0.0.0.0 yallakora.com
 0.0.0.0 yallakora.misrlinks.com
 0.0.0.0 yallalives.net
+0.0.0.0 yallamod.site
 0.0.0.0 yallas.store
 0.0.0.0 yallashooota.com
 0.0.0.0 yallashoot.id

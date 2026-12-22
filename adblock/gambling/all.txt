@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling
-! Domains: 843,395 | Updated: 2026-12-21
+! Domains: 843,421 | Updated: 2026-12-22
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1052,6 +1052,7 @@
 ||10056bets10.com^
 ||10057bets10.com^
 ||10058bets10.com^
+||10059bets10.com^
 ||1008-royal-reels-casino-australia-site.pages.dev^
 ||1008-royal-reels-pandaoshop-com.pages.dev^
 ||1009-the-pokies-casino-site.pages.dev^
@@ -5949,6 +5950,7 @@
 ||1stbetcoin.com^
 ||1stcasino.ru^
 ||1stcasino.top^
+||1stclassnotaryservices.com^
 ||1stgamebet.com^
 ||1stop-casino.com^
 ||1stopcasinobonus.com^
@@ -15147,7 +15149,6 @@
 ||300freechipnodepositcasinocanada-com.pages.dev^
 ||300freechipnodepositcasinocanada-net.pages.dev^
 ||300freechipnodepositcasinocanada-org.pages.dev^
-||300freechipnodepositcasinocanada.org^
 ||300freespin.com^
 ||300jilii.com^
 ||300jilip.com^
@@ -39982,6 +39983,7 @@
 ||advocacyforhumankind-misteritogel.pages.dev^
 ||advocacyforhumankind-serubet.pages.dev^
 ||advocatenkantoormaastricht-qqdewa.pages.dev^
+||advokat-krysl.cz^
 ||adwenpasms-link-apk-slot.pages.dev^
 ||adyluckmoreuk.co.uk^
 ||adzoomapro-olxtogel.pages.dev^
@@ -78466,6 +78468,10 @@
 ||azino777-casinogx.casino^
 ||azino777-casinopro.ru^
 ||azino777-casinorus.us.com^
+||azino777-casinosa25.fun^
+||azino777-casinosa27.fun^
+||azino777-casinosa30.fun^
+||azino777-casinosa32.fun^
 ||azino777-cazino.buzz^
 ||azino777-cazino.co^
 ||azino777-kasik-casino.top^
@@ -106734,6 +106740,7 @@
 ||betcigirisadresi.com^
 ||betcigirisi.net^
 ||betcigirislinki.com^
+||betcio-appgirisi.com^
 ||betcio-demo.pages.dev^
 ||betcio-giris.net^
 ||betcio-giris.org^
@@ -107239,6 +107246,7 @@
 ||betconfig.app^
 ||betconfig.com^
 ||betcool.bet^
+||betcool.biz^
 ||betcool.cool^
 ||betcool.dk^
 ||betcool12.com^
@@ -147398,7 +147406,6 @@
 ||bonus321net-apk-slot.pages.dev^
 ||bonus333slotquantumx.pages.dev^
 ||bonus388-maxwindisini.pages.dev^
-||bonus4casino.fr^
 ||bonus4casino.net^
 ||bonus4gamble.com^
 ||bonus555net-apk-slot.pages.dev^
@@ -153426,6 +153433,7 @@
 ||br4betbrazil.bet^
 ||br4betbrg.com^
 ||br4betbrl.com^
+||br4betcasino.com^
 ||br4betlogin.com^
 ||br4betlogin.vu^
 ||br4betloginj.com^
@@ -157927,7 +157935,6 @@
 ||buffbets.net^
 ||buffbets.nl^
 ||buffbets.uk^
-||buffbets1.xyz^
 ||buffbets2.xyz^
 ||buffbetscasino.com^
 ||buffbetscasino.de^
@@ -167882,6 +167889,7 @@
 ||cashwin1119.com^
 ||cashwin1121.com^
 ||cashwin1123.com^
+||cashwin1124.com^
 ||cashwin1201.com^
 ||cashwin1221.com^
 ||cashwin1222.com^
@@ -172032,7 +172040,6 @@
 ||casino-cosmobet.co.uk^
 ||casino-cosmobet.com^
 ||casino-cosmobet.com.ua^
-||casino-cosmobet.fr^
 ||casino-cosmobet.in.ua^
 ||casino-cosmobet.kyiv.ua^
 ||casino-cosmobet.org.ua^
@@ -183949,7 +183956,6 @@
 ||casinoasbonusal.com^
 ||casinoasch-de.com^
 ||casinoasch.net^
-||casinoasia.org^
 ||casinoasia.site^
 ||casinoasino.de^
 ||casinoasino.net^
@@ -190359,6 +190365,7 @@
 ||casinofelixspin1.de^
 ||casinofellas.ru^
 ||casinofellow.com^
+||casinofemboy.buzz^
 ||casinofenikss.com^
 ||casinofenix.buzz^
 ||casinofenix.net^
@@ -214000,7 +214007,6 @@
 ||casiny-casino.online^
 ||casiny-casino1-com.pages.dev^
 ||casiny-casinos-com-f3e2555e.pages.dev^
-||casiny-casinos.com^
 ||casiny-casinos.org^
 ||casiny-cc.pages.dev^
 ||casiny-games-au.com^
@@ -244688,7 +244694,6 @@
 ||danielcasino.co.uk^
 ||danielcasino.es^
 ||danielcasino.eu^
-||danielcasino.fr^
 ||danielcasino.nl^
 ||danielcasino.pt^
 ||danielcasino.uk^
@@ -244908,6 +244913,7 @@
 ||dapokergw-cc.pages.dev^
 ||dapokergw.cc^
 ||daportoto-daportoto-wp.pages.dev^
+||dapperdurvendoen.nl^
 ||dapur-dizonaslot88.pages.dev^
 ||dapur-game-dragslot77com.pages.dev^
 ||dapur-game-dreamslot777org.pages.dev^
@@ -256838,7 +256844,6 @@
 ||dolly-casino1.com^
 ||dolly-casino10.com^
 ||dolly-casino4.it^
-||dolly-casinoca.com^
 ||dolly-casinoonline-com.pages.dev^
 ||dolly-casinos-1-it-3b819d44.pages.dev^
 ||dolly-casinos-au.com^
@@ -258071,6 +258076,7 @@
 ||dorahokitoto.club^
 ||dorahokiwin66.pages.dev^
 ||dorahokiwinrtp.pages.dev^
+||doramahjong.com^
 ||doraplay88-up.com^
 ||dorartp-slotgacor.pages.dev^
 ||doraslot-f0e.pages.dev^
@@ -267273,6 +267279,7 @@
 ||editorbet554.com^
 ||editorbet561.com^
 ||editorbet562.com^
+||editorbet566.com^
 ||editorbet8.com^
 ||editorbetamp4.com^
 ||editorbetegit.com^
@@ -274528,6 +274535,7 @@
 ||europencasino.com^
 ||europeonlinecasino.info^
 ||europeonlinecasino.net^
+||europesebeweging.nl^
 ||europetopslotonline.pages.dev^
 ||europoker-new.pages.dev^
 ||europoker.bet^
@@ -300542,7 +300550,6 @@
 ||gambom-online-casino.com^
 ||gambrik-casino.co.uk^
 ||gambrik-casino.de^
-||gambrik-casino.fr^
 ||gambrik-casino.nl^
 ||gambulls-casino-no-com.pages.dev^
 ||gambulls-casino-no.com^
@@ -304316,6 +304323,7 @@
 ||garantibahis267.com^
 ||garantibahis269.com^
 ||garantibahis271.com^
+||garantibahis272.com^
 ||garanticasino.net^
 ||garantiweb.com^
 ||garap-slot-naik.pages.dev^
@@ -308055,6 +308063,7 @@
 ||getx-casino-vqhb.buzz^
 ||getx-casino-x4v6.buzz^
 ||getx-casino0412g.buzz^
+||getx-casino0712g.buzz^
 ||getx-casino225.top^
 ||getx-casinos-amp.ru^
 ||getx-casinos-amp1.ru^
@@ -322947,7 +322956,9 @@
 ||grandpashabet9090.com^
 ||grandpashabet9091.cam^
 ||grandpashabet9091.com^
+||grandpashabet9093.com^
 ||grandpashabet9143.com^
+||grandpashabet9194.com^
 ||grandpashabet9577.com^
 ||grandpashabet9580.com^
 ||grandpashabet9581.com^
@@ -351346,6 +351357,7 @@
 ||ilbet1468.com^
 ||ilbet1474.com^
 ||ilbet1477.com^
+||ilbet1478.com^
 ||ilbet177.com^
 ||ilbet181.com^
 ||ilbet182.com^
@@ -385582,6 +385594,7 @@
 ||joycasino-621.top^
 ||joycasino-628.top^
 ||joycasino-6580.top^
+||joycasino-666-2026.buzz^
 ||joycasino-6666mobile-amp.ru^
 ||joycasino-6hxo.buzz^
 ||joycasino-709.top^
@@ -457909,7 +457922,6 @@
 ||magicalspincasino.casino^
 ||magicalspincasino.co^
 ||magicalspincasino.de^
-||magicalspincasino.fr^
 ||magicalspincasino.info^
 ||magicalspincasino1.com^
 ||magicalspincasinoavis.com^
@@ -542492,6 +542504,7 @@
 ||onlineconnecticutcasinos.com^
 ||onlinecrashgame.com^
 ||onlinecrazytowercasino-com.pages.dev^
+||onlinecricketidindia.com^
 ||onlinecristalcasino.com^
 ||onlinecryptocasino.io^
 ||onlinecryptocasino.org.uk^
@@ -570046,6 +570059,7 @@
 ||pinco-casino30.casino^
 ||pinco-casino34.com^
 ||pinco-casino35.com^
+||pinco-casino442.fun^
 ||pinco-casino502.buzz^
 ||pinco-casino564.fun^
 ||pinco-casino669.fun^
@@ -571824,6 +571838,9 @@
 ||pincocasino232.fun^
 ||pincocasino240.lol^
 ||pincocasino243.fun^
+||pincocasino258.fun^
+||pincocasino266.fun^
+||pincocasino271.fun^
 ||pincocasino366.buzz^
 ||pincocasino521.buzz^
 ||pincocasino653.team^
@@ -598852,6 +598869,7 @@
 ||probet715.com^
 ||probet716.com^
 ||probet717.com^
+||probet718.com^
 ||probet788fox.live^
 ||probet789vnm.live^
 ||probet855-gacorpisan.pages.dev^
@@ -628114,6 +628132,7 @@
 ||rkkkwin.com^
 ||rkkslot.com^
 ||rkkwin.com^
+||rkmmbankura.org^
 ||rkomegacasino.com^
 ||rkschanelec-slot-dana-slot5000-google-wakanda.pages.dev^
 ||rkslot.net^
@@ -670200,6 +670219,7 @@
 ||skycrownsonline.com^
 ||skycrownspin-au.com^
 ||skycrownuz.org^
+||skyeenergydrink.com^
 ||skyexch.ind.in^
 ||skyexchange-247.net^
 ||skyexchange-id.co^
@@ -697453,6 +697473,7 @@
 ||smokeacecasino.de^
 ||smokecasino-click.pages.dev^
 ||smokecasino.click^
+||smokefurs.pl^
 ||smokeshopcasino.com^
 ||smokesignalsjackpot.com^
 ||smokestikusa-slotflare.pages.dev^
@@ -699647,6 +699668,7 @@
 ||solution-mahadewa.pages.dev^
 ||solution-slotgacor.pages.dev^
 ||solutions-beton888.pages.dev^
+||solutionsworkshops.com^
 ||solvepoker.app^
 ||solverde-app-pt.pages.dev^
 ||solverde-app.pt^
@@ -742838,6 +742860,7 @@
 ||themellstroy.cz^
 ||themellstroy.fr^
 ||thememocasino.com^
+||thementhorprogram.org^
 ||themes-graphtheme-afktoto-rekomend.pages.dev^
 ||themicasino.com^
 ||themigrate-wakandaslot.pages.dev^
@@ -745125,6 +745148,7 @@
 ||thybahis367.com^
 ||thybahis368.com^
 ||thybahis369.com^
+||thybahis370.com^
 ||thybahis400.com^
 ||thyraxbetrouwbaarnl.shop^
 ||thzabbet1.com^
@@ -746990,6 +747014,7 @@
 ||tipobet3.com^
 ||tipobet365giris2026.com^
 ||tipobet9151.com^
+||tipobet99743.com^
 ||tipobetadres.net^
 ||tipobetanagiris.it.com^
 ||tipobetcasino-casino.pages.dev^
@@ -807434,6 +807459,7 @@
 ||westsidepokertour.com^
 ||westspin423.com^
 ||westspin424.com^
+||westspin425.com^
 ||westvirginiacasinoreview.com^
 ||westvirginiacasinoreview.pages.dev^
 ||westvirginiaonlinecasinos.net^

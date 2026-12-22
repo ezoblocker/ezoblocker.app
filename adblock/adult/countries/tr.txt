@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult, Türkiye (tr)
-! Domains: 888 | Updated: 2026-12-21
+! Domains: 890 | Updated: 2026-12-22
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/countries/tr.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -261,6 +261,7 @@
 ||erofilm.co^
 ||eromega.com^
 ||eros.hr^
+||erotikfilmizle.to^
 ||erotikle5.lat^
 ||escburda.com^
 ||escort-bayan.com^
@@ -381,6 +382,8 @@
 ||ifsaizlevakti25.com^
 ||ifsaizlevakti26.com^
 ||ifsaizlevakti28.com^
+||ifsaizlevakti29.com^
+||ifsaizlevakti30.com^
 ||ifsaizlevakti32.com^
 ||ifsaizlevakti33.com^
 ||ifsaizlevakti34.com^
@@ -390,6 +393,7 @@
 ||ifsakeyfi7.com^
 ||ifsameydani5.com^
 ||ifsameydani6.com^
+||ifsasokagi.com^
 ||ifsatube46.lat^
 ||ifsatube69.lat^
 ||ifsatube73.lat^
@@ -525,7 +529,6 @@
 ||ofilmizle9.cc^
 |onlineedistrict.amtron.in^
 ||oscarshop.net^
-||paletistanbulhotel.sbs^
 ||pamonopri.blog^
 ||papelerias.com.es^
 ||papimlor.site^
@@ -536,7 +539,6 @@
 ||pendikseksshop.com^
 |pht64mnpy-object-data.nettoyagereunion.re^
 ||pompatube45.pw^
-||porn10.cyou^
 ||porn3.cyou^
 ||porn4.cyou^
 ||porn7.cyou^
@@ -550,7 +552,6 @@
 ||porno31df.cyou^
 ||porno31hc.cyou^
 ||porno31tf.cfd^
-||porno80ta.net^
 ||porno80ta.org^
 ||porno80ta.site^
 ||porno80to.site^
@@ -813,6 +814,7 @@
 ||turkporno20.site^
 ||turkporno26.icu^
 ||turkporno29.icu^
+||turkporno30.icu^
 ||turkporno61.lat^
 ||turkporno65.lat^
 ||turkporno67.lat^

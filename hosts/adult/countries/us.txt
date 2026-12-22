@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, United States (us)
-# Domains: 42 | Updated: 2026-12-21
+# Domains: 43 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -14,6 +14,7 @@
 0.0.0.0 coomer.tv
 0.0.0.0 coomersu1.com
 0.0.0.0 cupidscloset.com
+0.0.0.0 desireintimate.com
 0.0.0.0 discreetie.com.au
 0.0.0.0 fapradar.com
 0.0.0.0 fluffcams.com

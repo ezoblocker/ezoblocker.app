@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 30,301 | Updated: 2026-12-21
+# Domains: 30,298 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2879,6 +2879,7 @@ bet-up-sports-sign-bonus-344.hamdah.shop
 *.bndpparibas-ia.digital
 *.bni-dna-portal.pages.dev
 *.bnllogin.pages.dev
+*.bnpparibas-ia.com
 *.bnpparibasfortis.pages.dev
 *.board-pudgypenguins.pages.dev
 *.bockfilogin.pages.dev
@@ -3260,7 +3261,6 @@ bet-up-sports-sign-bonus-344.hamdah.shop
 *.buronroblox.pages.dev
 *.buscar-app-apple.com
 *.buscar-apple.es
-*.buscar-appleld-es.com
 *.business-advertiser-policy-hub-ekx.pages.dev
 *.business-badge-help-page-vip-34652vsxf380608sdbfgsdfg.pages.dev
 *.business-badge-help-page-vip-34652vsxf3sdfbgsdfg.pages.dev
@@ -6161,7 +6161,6 @@ echallan.parivahan.ink
 *.elyxa1-2qorin.pages.dev
 *.em-bitbuy-en.pages.dev
 *.email-esl-org.cfd
-*.email-esl-org.sbs
 *.email-new-session-outlook-com-veryfing-031125hqi-successfu.pages.dev
 *.email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev
 *.email-secured-esl-org.sbs
@@ -10365,7 +10364,6 @@ group-private-free.join-tr-4p1.com
 *.high-phantomwallet-cdn.pages.dev
 *.hihna-sociedad-orquestra-cabo.pages.dev
 *.hilaw-softmid-intioh-admform-baquexola9981.pages.dev
-*.hilfswerk-deutsch-item.live
 *.hilton-login-microsite.pages.dev
 *.hiltra-qivon-biz-zovrek-filon-sp8ct12.pages.dev
 *.hime-ledgr-dwlod-live.pages.dev
@@ -24798,7 +24796,6 @@ telegramzc.redirecionar.online
 *.teletgyhuj.club
 *.teletlnexs.shop
 *.teletlnexs.yoga
-*.teletlnlxs.beer
 *.telexleade.luxe
 *.telexleade.shop
 *.telexleade.yoga

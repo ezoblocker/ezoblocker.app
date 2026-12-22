@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling, ct
-! Domains: 840,963 | Updated: 2026-12-21
+! Domains: 840,968 | Updated: 2026-12-22
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -15086,7 +15086,6 @@
 ||300freechipnodepositcasinocanada-com.pages.dev^
 ||300freechipnodepositcasinocanada-net.pages.dev^
 ||300freechipnodepositcasinocanada-org.pages.dev^
-||300freechipnodepositcasinocanada.org^
 ||300freespin.com^
 ||300jilii.com^
 ||300jilip.com^
@@ -78231,6 +78230,10 @@
 ||azino777-casinogx.casino^
 ||azino777-casinopro.ru^
 ||azino777-casinorus.us.com^
+||azino777-casinosa25.fun^
+||azino777-casinosa27.fun^
+||azino777-casinosa30.fun^
+||azino777-casinosa32.fun^
 ||azino777-cazino.buzz^
 ||azino777-cazino.co^
 ||azino777-kasik-casino.top^
@@ -106424,6 +106427,7 @@
 ||betcigirisadresi.com^
 ||betcigirisi.net^
 ||betcigirislinki.com^
+||betcio-appgirisi.com^
 ||betcio-demo.pages.dev^
 ||betcio-giris.net^
 ||betcio-girisi-top.pages.dev^
@@ -146856,7 +146860,6 @@
 ||bonus321net-apk-slot.pages.dev^
 ||bonus333slotquantumx.pages.dev^
 ||bonus388-maxwindisini.pages.dev^
-||bonus4casino.fr^
 ||bonus4casino.net^
 ||bonus4gamble.com^
 ||bonus555net-apk-slot.pages.dev^
@@ -152845,6 +152848,7 @@
 ||br4betbrazil.bet^
 ||br4betbrg.com^
 ||br4betbrl.com^
+||br4betcasino.com^
 ||br4betlogin.com^
 ||br4betlogin.vu^
 ||br4betloginj.com^
@@ -157340,7 +157344,6 @@
 ||buffbets.net^
 ||buffbets.nl^
 ||buffbets.uk^
-||buffbets1.xyz^
 ||buffbets2.xyz^
 ||buffbetscasino.com^
 ||buffbetscasino.de^
@@ -171378,7 +171381,6 @@
 ||casino-cosmobet.co.uk^
 ||casino-cosmobet.com^
 ||casino-cosmobet.com.ua^
-||casino-cosmobet.fr^
 ||casino-cosmobet.in.ua^
 ||casino-cosmobet.kyiv.ua^
 ||casino-cosmobet.org.ua^
@@ -183283,7 +183285,6 @@
 ||casinoasbonusal.com^
 ||casinoasch-de.com^
 ||casinoasch.net^
-||casinoasia.org^
 ||casinoasia.site^
 ||casinoasino.de^
 ||casinoasino.net^
@@ -189674,6 +189675,7 @@
 ||casinofelixspin1.de^
 ||casinofellas.ru^
 ||casinofellow.com^
+||casinofemboy.buzz^
 ||casinofenikss.com^
 ||casinofenix.buzz^
 ||casinofenix.net^
@@ -213250,7 +213252,6 @@
 ||casiny-casino.online^
 ||casiny-casino1-com.pages.dev^
 ||casiny-casinos-com-f3e2555e.pages.dev^
-||casiny-casinos.com^
 ||casiny-casinos.org^
 ||casiny-cc.pages.dev^
 ||casiny-games-au.com^
@@ -243834,7 +243835,6 @@
 ||danielcasino.co.uk^
 ||danielcasino.es^
 ||danielcasino.eu^
-||danielcasino.fr^
 ||danielcasino.nl^
 ||danielcasino.pt^
 ||danielcasino.uk^
@@ -255933,7 +255933,6 @@
 ||dolly-casino1.com^
 ||dolly-casino10.com^
 ||dolly-casino4.it^
-||dolly-casinoca.com^
 ||dolly-casinoonline-com.pages.dev^
 ||dolly-casinos-1-it-3b819d44.pages.dev^
 ||dolly-casinos-au.com^
@@ -299508,7 +299507,6 @@
 ||gambom-online-casino.com^
 ||gambrik-casino.co.uk^
 ||gambrik-casino.de^
-||gambrik-casino.fr^
 ||gambrik-casino.nl^
 ||gambulls-casino-no-com.pages.dev^
 ||gambulls-casino-no.com^
@@ -306992,6 +306990,7 @@
 ||getx-casino-vqhb.buzz^
 ||getx-casino-x4v6.buzz^
 ||getx-casino0412g.buzz^
+||getx-casino0712g.buzz^
 ||getx-casino225.top^
 ||getx-casinos-amp.ru^
 ||getx-casinos-amp1.ru^
@@ -321850,6 +321849,7 @@
 ||grandpashabet8992.com^
 ||grandpashabet9091.cam^
 ||grandpashabet9143.com^
+||grandpashabet9194.com^
 ||grandpashabet9577.com^
 ||grandpashabet9580.com^
 ||grandpashabet9581.com^
@@ -384356,6 +384356,7 @@
 ||joycasino-5d2.pages.dev^
 ||joycasino-621.top^
 ||joycasino-6580.top^
+||joycasino-666-2026.buzz^
 ||joycasino-6666mobile-amp.ru^
 ||joycasino-6hxo.buzz^
 ||joycasino-709.top^
@@ -456532,7 +456533,6 @@
 ||magicalspincasino.casino^
 ||magicalspincasino.co^
 ||magicalspincasino.de^
-||magicalspincasino.fr^
 ||magicalspincasino.info^
 ||magicalspincasino1.com^
 ||magicalspincasinoavis.com^
@@ -568284,6 +568284,7 @@
 ||pinco-casino30.casino^
 ||pinco-casino34.com^
 ||pinco-casino35.com^
+||pinco-casino442.fun^
 ||pinco-casino502.buzz^
 ||pinco-casino564.fun^
 ||pinco-casino669.fun^
@@ -570062,6 +570063,9 @@
 ||pincocasino232.fun^
 ||pincocasino240.lol^
 ||pincocasino243.fun^
+||pincocasino258.fun^
+||pincocasino266.fun^
+||pincocasino271.fun^
 ||pincocasino366.buzz^
 ||pincocasino521.buzz^
 ||pincocasino653.team^
@@ -744811,6 +744815,7 @@
 ||tipobet3.com^
 ||tipobet365giris2026.com^
 ||tipobet9151.com^
+||tipobet99743.com^
 ||tipobetadres.net^
 ||tipobetanagiris.it.com^
 ||tipobetcasino-casino.pages.dev^

@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, Spain (es)
-! Domains: 67 | Updated: 2026-12-21
+! Domains: 73 | Updated: 2026-12-22
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/countries/es.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -17,6 +17,8 @@
 ||cuevana3go.vip^
 ||cuevana3o.lat^
 ||cuevana3t.lat^
+||cuevana3y.lat^
+||cuevana5b.lat^
 ||descargardixmax.com^
 ||dixmax.es^
 ||dixmax.net^
@@ -27,14 +29,17 @@
 ||elitetorrent.world^
 ||enpelisplus.com^
 ||futbolibre.xyz^
+||futbollibresgo.pe^
 ||gnula.buzz^
 ||gnula.forum^
 ||gnula.guru^
 ||gnula.hair^
 ||gnula.living^
+||gnula.si^
 ||gnula.skin^
 ||gnulahd.best^
 ||gnulahd.live^
+||gnulas.my^
 ||grantorrent.foo^
 ||grantorrent.fyi^
 ||hdfull.company^
@@ -49,6 +54,7 @@
 ||pelisplus.one^
 ||pelisplus10.lat^
 ||pelisplus4k.online^
+||pelisplusapp.com^
 ||pelispluses.cam^
 ||pelisplush.net^
 ||pelisplusvip.com^

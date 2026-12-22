@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 30,301 | Updated: 2026-12-21
+# Domains: 30,298 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2879,6 +2879,7 @@
 0.0.0.0 bndpparibas-ia.digital
 0.0.0.0 bni-dna-portal.pages.dev
 0.0.0.0 bnllogin.pages.dev
+0.0.0.0 bnpparibas-ia.com
 0.0.0.0 bnpparibasfortis.pages.dev
 0.0.0.0 board-pudgypenguins.pages.dev
 0.0.0.0 bockfilogin.pages.dev
@@ -3260,7 +3261,6 @@
 0.0.0.0 buronroblox.pages.dev
 0.0.0.0 buscar-app-apple.com
 0.0.0.0 buscar-apple.es
-0.0.0.0 buscar-appleld-es.com
 0.0.0.0 business-advertiser-policy-hub-ekx.pages.dev
 0.0.0.0 business-badge-help-page-vip-34652vsxf380608sdbfgsdfg.pages.dev
 0.0.0.0 business-badge-help-page-vip-34652vsxf3sdfbgsdfg.pages.dev
@@ -6161,7 +6161,6 @@
 0.0.0.0 elyxa1-2qorin.pages.dev
 0.0.0.0 em-bitbuy-en.pages.dev
 0.0.0.0 email-esl-org.cfd
-0.0.0.0 email-esl-org.sbs
 0.0.0.0 email-new-session-outlook-com-veryfing-031125hqi-successfu.pages.dev
 0.0.0.0 email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev
 0.0.0.0 email-secured-esl-org.sbs
@@ -10365,7 +10364,6 @@
 0.0.0.0 high-phantomwallet-cdn.pages.dev
 0.0.0.0 hihna-sociedad-orquestra-cabo.pages.dev
 0.0.0.0 hilaw-softmid-intioh-admform-baquexola9981.pages.dev
-0.0.0.0 hilfswerk-deutsch-item.live
 0.0.0.0 hilton-login-microsite.pages.dev
 0.0.0.0 hiltra-qivon-biz-zovrek-filon-sp8ct12.pages.dev
 0.0.0.0 hime-ledgr-dwlod-live.pages.dev
@@ -24798,7 +24796,6 @@
 0.0.0.0 teletgyhuj.club
 0.0.0.0 teletlnexs.shop
 0.0.0.0 teletlnexs.yoga
-0.0.0.0 teletlnlxs.beer
 0.0.0.0 telexleade.luxe
 0.0.0.0 telexleade.shop
 0.0.0.0 telexleade.yoga

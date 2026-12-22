@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,630 | Updated: 2026-12-21
+# Domains: 1,659 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -9,7 +9,9 @@
 0.0.0.0 123moviehb.com
 0.0.0.0 123moviehub.net
 0.0.0.0 123movieputlockers.com
+0.0.0.0 123moviesago.pro
 0.0.0.0 123moviesflix.me
+0.0.0.0 123moviesplay.one
 0.0.0.0 123moviesto.cv
 0.0.0.0 123putlockers.me
 0.0.0.0 1337x.com.im
@@ -160,6 +162,7 @@
 0.0.0.0 british.milarch.org
 0.0.0.0 brm7hazb-amphtml.lackierprofi.ch
 0.0.0.0 browse.tonton.com.my
+0.0.0.0 bto3lkoora.website
 0.0.0.0 btuga.pt
 0.0.0.0 buff-streams.site
 0.0.0.0 buffstreams-live.me
@@ -253,8 +256,10 @@
 0.0.0.0 crackstreams.onl
 0.0.0.0 crackstreams1.cx
 0.0.0.0 crackstreams2.li
+0.0.0.0 crackstreamshd.bar
 0.0.0.0 crackstreamsmax.site
 0.0.0.0 crackstreamstv.club
+0.0.0.0 crackstreamstv.info
 0.0.0.0 crackstreamstv.my
 0.0.0.0 crackstreamstv.online
 0.0.0.0 crackstreamstvs.online
@@ -270,6 +275,7 @@
 0.0.0.0 crictime.is
 0.0.0.0 cuevana10.pro
 0.0.0.0 cuevana2o.lat
+0.0.0.0 cuevana2x.lat
 0.0.0.0 cuevana3.boo
 0.0.0.0 cuevana3.re
 0.0.0.0 cuevana3.sc
@@ -278,8 +284,12 @@
 0.0.0.0 cuevana3go.vip
 0.0.0.0 cuevana3m.lat
 0.0.0.0 cuevana3o.lat
+0.0.0.0 cuevana3q.lat
+0.0.0.0 cuevana3q.pro
 0.0.0.0 cuevana3t.biz
 0.0.0.0 cuevana3t.lat
+0.0.0.0 cuevana3y.lat
+0.0.0.0 cuevana5b.lat
 0.0.0.0 cuevanaa1.pro
 0.0.0.0 cuevanaserie.pro
 0.0.0.0 cuevanatv.vip
@@ -374,6 +384,7 @@
 0.0.0.0 eiec.kdi.re.kr
 0.0.0.0 ekino-tv.sugester.pl
 0.0.0.0 ekino-tvi.pl
+0.0.0.0 ekinoi.pl
 0.0.0.0 ekitapindir.net
 0.0.0.0 elbotola.com
 0.0.0.0 eliteboxing.com.ph
@@ -484,15 +495,18 @@
 0.0.0.0 futbolibre.club
 0.0.0.0 futbolibre.xyz
 0.0.0.0 futbollibre.kim
+0.0.0.0 futbollibreaqui.org
 0.0.0.0 futbollibreenvivo.net
 0.0.0.0 futbollibrefullhd.org
 0.0.0.0 futbollibreplay.org
+0.0.0.0 futbollibresgo.pe
 0.0.0.0 futbollibresya.pe
 0.0.0.0 futbollibretvgol.org
 0.0.0.0 futbollibretvhd.co
 0.0.0.0 futbollibretvplus.com
 0.0.0.0 futbollibreyape.com
 0.0.0.0 futbolmx.mobi
+0.0.0.0 futbolperu.info
 0.0.0.0 futbolyconsolas.es
 0.0.0.0 futebolplayhd.net
 0.0.0.0 futemax.at
@@ -527,6 +541,7 @@
 0.0.0.0 gnula.im
 0.0.0.0 gnula.living
 0.0.0.0 gnula.one
+0.0.0.0 gnula.si
 0.0.0.0 gnula.skin
 0.0.0.0 gnula.surf
 0.0.0.0 gnula.xin
@@ -538,6 +553,7 @@
 0.0.0.0 gnulahd.watch
 0.0.0.0 gnulahd.ws
 0.0.0.0 gnulas.lat
+0.0.0.0 gnulas.my
 0.0.0.0 go.flocollege.com
 0.0.0.0 gogo.anime.com.ro
 0.0.0.0 gogoanime.biz.in
@@ -555,6 +571,7 @@
 0.0.0.0 gogoanimez.online
 0.0.0.0 gomovieshd.today
 0.0.0.0 google-play.en.softmany.com
+0.0.0.0 gostreameast.bar
 0.0.0.0 grandpashabet-2026-giris.com
 0.0.0.0 grandpashabet7567.com
 0.0.0.0 grantorrent.foo
@@ -587,6 +604,7 @@
 0.0.0.0 hdrezka.fi
 0.0.0.0 hdrezka.my
 0.0.0.0 hdrezka.pl
+0.0.0.0 hdsportlive.live
 0.0.0.0 hellspy.to
 0.0.0.0 hemenfilmizle.icu
 0.0.0.0 hesgoal.co.uk
@@ -760,6 +778,7 @@
 0.0.0.0 kora-star.misrlinks.com
 0.0.0.0 kora4live.surf
 0.0.0.0 koralive.pics
+0.0.0.0 koraliveeg.com
 0.0.0.0 koraliveivo.com
 0.0.0.0 koraonline.mom
 0.0.0.0 koraonline.quest
@@ -1010,6 +1029,7 @@
 0.0.0.0 pelisplus3.town
 0.0.0.0 pelisplus4k.online
 0.0.0.0 pelisplusapkmax.com
+0.0.0.0 pelisplusapp.com
 0.0.0.0 pelispluses.cam
 0.0.0.0 pelispluses.lat
 0.0.0.0 pelisplush.net
@@ -1145,6 +1165,7 @@
 0.0.0.0 redecanaissh.biz
 0.0.0.0 refer.yasso.com
 0.0.0.0 repelis-plus.forum
+0.0.0.0 repelis-plus.online
 0.0.0.0 repelis.casa
 0.0.0.0 repelis.mom
 0.0.0.0 repelis24.bz
@@ -1158,6 +1179,7 @@
 0.0.0.0 repelisplus.beauty
 0.0.0.0 repelisplus.casa
 0.0.0.0 repelisplus.company
+0.0.0.0 repelisplus.deals
 0.0.0.0 repelisplus.fit
 0.0.0.0 repelisplus.lat
 0.0.0.0 repelisplus.li
@@ -1341,6 +1363,8 @@
 0.0.0.0 streameastapp.watch
 0.0.0.0 streameastbost.top
 0.0.0.0 streameastfire.co
+0.0.0.0 streameastfl.wtf
+0.0.0.0 streameastfree.wtf
 0.0.0.0 streameasthd.watch
 0.0.0.0 streameasti.site
 0.0.0.0 streameastis.cfd
@@ -1461,6 +1485,7 @@
 0.0.0.0 totalsportekl.is
 0.0.0.0 totalsportekplus.me
 0.0.0.0 totalsportekplus.org
+0.0.0.0 totalsporteks.co
 0.0.0.0 totalsports.pro
 0.0.0.0 totalsportscentral.com
 0.0.0.0 totalsportsindex.com
@@ -1544,6 +1569,7 @@
 0.0.0.0 webteizle.buzz
 0.0.0.0 webteizle.info
 0.0.0.0 webteizle3.xyz
+0.0.0.0 webtvapp.swishly.com
 0.0.0.0 welcome.blasttv.ph
 0.0.0.0 wemycima.ink
 0.0.0.0 wemycima1.casa
@@ -1623,6 +1649,7 @@
 0.0.0.0 yallakora.com
 0.0.0.0 yallakora.misrlinks.com
 0.0.0.0 yallalives.net
+0.0.0.0 yallamod.site
 0.0.0.0 yallas.store
 0.0.0.0 yallashooota.com
 0.0.0.0 yallashoot.id
@@ -1630,6 +1657,8 @@
 0.0.0.0 yallashootstudio.com
 0.0.0.0 yallashotx.live
 0.0.0.0 yozm.wishket.com
+0.0.0.0 zalukaj-tvp.pl
+0.0.0.0 zalukaj-tvx.pl
 0.0.0.0 zalukajx.pl
 0.0.0.0 zfilmizle.com
 0.0.0.0 zgwntql.saltandsolo.de
