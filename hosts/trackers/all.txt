@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers
-# Domains: 784 | Updated: 2026-12-22
+# Domains: 785 | Updated: 2026-12-22
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/trackers/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -641,6 +641,7 @@
 0.0.0.0 trck.besserimglas.de
 0.0.0.0 trck.bike-components.de
 0.0.0.0 trck.bike24.de
+0.0.0.0 trck.bitsandpretzels.com
 0.0.0.0 trck.bk-licht.eu
 0.0.0.0 trck.blomus.com
 0.0.0.0 trck.borussia.de
