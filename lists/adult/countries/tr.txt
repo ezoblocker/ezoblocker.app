@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Türkiye (tr)
-# Domains: 888 | Updated: 2026-12-22
+# Domains: 889 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/adult/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -343,6 +343,7 @@ foms.skamil.pl
 *.fransizfilmler1.cc
 *.fullerotiksite10.blog
 *.fullerotiksite11.blog
+*.fullerotiksite14.blog
 *.fullfilmizle3.cc
 *.fulyaescortum.site
 *.gaziantepbayan.xyz

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,660 | Updated: 2026-12-22
+# Domains: 1,684 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,9 +10,11 @@
 0.0.0.0 123moviehub.net
 0.0.0.0 123movieputlockers.com
 0.0.0.0 123moviesago.pro
+0.0.0.0 123moviesbox.one
 0.0.0.0 123moviesflix.me
 0.0.0.0 123moviesplay.one
 0.0.0.0 123moviesto.cv
+0.0.0.0 123moviestube.bar
 0.0.0.0 123putlockers.me
 0.0.0.0 1337x.com.im
 0.0.0.0 1footybite.xyz
@@ -144,6 +146,7 @@
 0.0.0.0 bestiptv-ireland.irish
 0.0.0.0 bestiptvireland.net
 0.0.0.0 bestiptvireland.store
+0.0.0.0 bestmovies123.top
 0.0.0.0 beststreameast.cfd
 0.0.0.0 beststreameast.site
 0.0.0.0 betteranime.com
@@ -267,6 +270,7 @@
 0.0.0.0 crackstreamsv.com
 0.0.0.0 crazykoora.online
 0.0.0.0 cricfree.beer
+0.0.0.0 crichd.es
 0.0.0.0 crichd.lol
 0.0.0.0 crichd.sbs
 0.0.0.0 cricketworld.com
@@ -381,6 +385,7 @@
 0.0.0.0 egybest.si
 0.0.0.0 egybesttv.net
 0.0.0.0 egybestv.cam
+0.0.0.0 egyybesstt.blog
 0.0.0.0 eiec.kdi.re.kr
 0.0.0.0 ekino-tv.sugester.pl
 0.0.0.0 ekino-tvi.pl
@@ -423,12 +428,14 @@
 0.0.0.0 filmmakinesi.to
 0.0.0.0 filmora.wondershare.kr
 0.0.0.0 filmpalast.de
+0.0.0.0 filmywap.bihar.in
 0.0.0.0 filmywap.moi
 0.0.0.0 filmywap.poker
 0.0.0.0 filmyzilla.holiday
 0.0.0.0 filmyzilla1.in
 0.0.0.0 filmyzilla76.in
 0.0.0.0 filmyzilla90.com.in
+0.0.0.0 filmyzillam.in
 0.0.0.0 firesticktvstream.com
 0.0.0.0 firstrows.net
 0.0.0.0 firstrowsports.be
@@ -547,6 +554,7 @@
 0.0.0.0 gnula.xin
 0.0.0.0 gnulahd.best
 0.0.0.0 gnulahd.casa
+0.0.0.0 gnulahd.cyou
 0.0.0.0 gnulahd.live
 0.0.0.0 gnulahd.my
 0.0.0.0 gnulahd.space
@@ -605,6 +613,7 @@
 0.0.0.0 hdrezka.my
 0.0.0.0 hdrezka.pl
 0.0.0.0 hdsportlive.live
+0.0.0.0 hdultrafilm.com
 0.0.0.0 hellspy.to
 0.0.0.0 hemenfilmizle.icu
 0.0.0.0 hesgoal.co.uk
@@ -676,6 +685,7 @@
 0.0.0.0 isaimini.eat
 0.0.0.0 isaimini.gold
 0.0.0.0 isaimini.here
+0.0.0.0 isaimini.makeup
 0.0.0.0 isaimini.men
 0.0.0.0 isaimini.poker
 0.0.0.0 isaimini.sale
@@ -922,6 +932,7 @@
 0.0.0.0 mostbet.fit
 0.0.0.0 motphimchill.hair
 0.0.0.0 motphimchilll.art
+0.0.0.0 motphimchilll.autos
 0.0.0.0 motphimchilll.fun
 0.0.0.0 motphimmoi.org
 0.0.0.0 motphimr.mom
@@ -1057,6 +1068,7 @@
 0.0.0.0 phimmoii.mx
 0.0.0.0 phimmoii.my
 0.0.0.0 phimmoii.sale
+0.0.0.0 phimmoiii.cx
 0.0.0.0 phimmoin.fun
 0.0.0.0 phimmoiw.to
 0.0.0.0 phutu.forumvi.com
@@ -1149,6 +1161,7 @@
 0.0.0.0 redecanais.solutions
 0.0.0.0 redecanais4k.my
 0.0.0.0 redecanaisbr1.com
+0.0.0.0 redecanaisby.casa
 0.0.0.0 redecanaisby.me
 0.0.0.0 redecanaisby.my
 0.0.0.0 redecanaisfhd.my
@@ -1161,6 +1174,7 @@
 0.0.0.0 redecanaishd1.online
 0.0.0.0 redecanaisoficial.cc
 0.0.0.0 redecanaisrc.baby
+0.0.0.0 redecanaisrc.lat
 0.0.0.0 redecanaisrc.sale
 0.0.0.0 redecanaissh.biz
 0.0.0.0 refer.yasso.com
@@ -1235,6 +1249,7 @@
 0.0.0.0 rojadirectatv.skin
 0.0.0.0 rojadirectatv.tools
 0.0.0.0 rojadirectatv.win
+0.0.0.0 rojadirectatv1.co
 0.0.0.0 rojadirectatv1.org
 0.0.0.0 rojadirectatvgo.net
 0.0.0.0 rojadirectatvhd.lat
@@ -1283,7 +1298,9 @@
 0.0.0.0 soap2dayhd.cc
 0.0.0.0 soap2days.ac
 0.0.0.0 soap2daytv.me
+0.0.0.0 soapgate.today
 0.0.0.0 socolive-bd-tv.art
+0.0.0.0 socolive-tructiepbongda.co
 0.0.0.0 socolive-tv.quest
 0.0.0.0 socolive.video
 0.0.0.0 socolive1.nl
@@ -1305,12 +1322,16 @@
 0.0.0.0 socoliveo.cc
 0.0.0.0 socolivept.top
 0.0.0.0 socolivet.cv
+0.0.0.0 socolivetai.com
+0.0.0.0 socolivetv.co
 0.0.0.0 socolivetv.living
 0.0.0.0 socolivetv.mov
 0.0.0.0 socolivetvz.top
 0.0.0.0 socolivev.co
+0.0.0.0 socolivex2.cc
 0.0.0.0 socolivez.cv
 0.0.0.0 socolivezam.tv
+0.0.0.0 socolivezbr.tv
 0.0.0.0 socolivezh.top
 0.0.0.0 socolivezq.tv
 0.0.0.0 socolivezw.tv
@@ -1522,6 +1543,7 @@
 0.0.0.0 uimzxt.drapichrusty.pl
 0.0.0.0 ultra-realistic-mod.apk.cafe
 0.0.0.0 ultrafilmizle.org
+0.0.0.0 ultraiz.net
 0.0.0.0 usasiz.dedadeno.blog
 0.0.0.0 usek-website-dev-h4gzccerh0gyeuf8.a02.azurefd.net
 0.0.0.0 usenet1.de
@@ -1614,6 +1636,8 @@
 0.0.0.0 xoilaclivettbdu.tv
 0.0.0.0 xoilaclivettbdy.tv
 0.0.0.0 xoilaclivettbdz.tv
+0.0.0.0 xoilactv-tructiepbongda.top
+0.0.0.0 xoilactv-xembongda.me
 0.0.0.0 xoilactvbm.cc
 0.0.0.0 xoilactvpp.live
 0.0.0.0 xoilactvttbdg.tv

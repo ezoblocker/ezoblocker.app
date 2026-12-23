@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Sweden (se)
-# Domains: 47 | Updated: 2026-12-22
+# Domains: 49 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/se.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -11,7 +11,9 @@
 0.0.0.0 casinia-casino-es.net
 0.0.0.0 casinia-online.eu
 0.0.0.0 casinia-si.si
+0.0.0.0 casinia.guru
 0.0.0.0 casinia.stake-bonus.casino
+0.0.0.0 casiniacanada.com
 0.0.0.0 casiniacasino.com.se
 0.0.0.0 casiniacasino.win
 0.0.0.0 casinobonus.se

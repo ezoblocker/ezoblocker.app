@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Vietnam (vn)
-# Domains: 145 | Updated: 2026-12-22
+# Domains: 152 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -72,6 +72,7 @@
 0.0.0.0 phimmoiw.to
 0.0.0.0 phutu.forumvi.com
 0.0.0.0 socolive-bd-tv.art
+0.0.0.0 socolive-tructiepbongda.co
 0.0.0.0 socolive-tv.quest
 0.0.0.0 socolive.video
 0.0.0.0 socolive1.nl
@@ -93,12 +94,16 @@
 0.0.0.0 socoliveo.cc
 0.0.0.0 socolivept.top
 0.0.0.0 socolivet.cv
+0.0.0.0 socolivetai.com
+0.0.0.0 socolivetv.co
 0.0.0.0 socolivetv.living
 0.0.0.0 socolivetv.mov
 0.0.0.0 socolivetvz.top
 0.0.0.0 socolivev.co
+0.0.0.0 socolivex2.cc
 0.0.0.0 socolivez.cv
 0.0.0.0 socolivezam.tv
+0.0.0.0 socolivezbr.tv
 0.0.0.0 socolivezh.top
 0.0.0.0 socolivezq.tv
 0.0.0.0 socolivezw.tv
@@ -127,6 +132,8 @@
 0.0.0.0 xoilaclivettbdu.tv
 0.0.0.0 xoilaclivettbdy.tv
 0.0.0.0 xoilaclivettbdz.tv
+0.0.0.0 xoilactv-tructiepbongda.top
+0.0.0.0 xoilactv-xembongda.me
 0.0.0.0 xoilactvbm.cc
 0.0.0.0 xoilactvpp.live
 0.0.0.0 xoilactvttbdg.tv

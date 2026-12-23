@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling
-! Domains: 873,841 | Updated: 2026-12-22
+! Domains: 873,856 | Updated: 2026-12-23
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -6205,6 +6205,7 @@
 ||1w-casino.co^
 ||1w-casinotn.com^
 ||1w-oficial-casino.com.co^
+||1watno.com^
 ||1weiss1bet.shop^
 ||1westace-pl.pages.dev^
 ||1wildzy.com^
@@ -35302,6 +35303,7 @@
 ||922betpremio.com^
 ||922bets10.com^
 ||922betsk.com^
+||922betticket.com^
 ||922bettz.com^
 ||922betvn.com^
 ||922brbetbr.com^
@@ -97880,6 +97882,7 @@
 ||beefcasino187.com^
 ||beefcasino189.com^
 ||beefcasino191.com^
+||beefcasino197.com^
 ||beefcasino2.de^
 ||beefcasino2000x.com^
 ||beefcasino2027.top^
@@ -109611,6 +109614,7 @@
 |betboo.jogo.com.br^
 ||betboo1142.com^
 ||betboo387.com^
+||betboo756.com^
 ||betboocasino.de^
 ||betboocasino.it^
 ||betboocasinogiris7.com^
@@ -115769,6 +115773,7 @@
 ||betizypt-casino.pages.dev^
 ||betizyscasino.com^
 ||betizz225.com^
+||betizz226.com^
 ||betjack-casino-vip.pages.dev^
 ||betjack-casino.vip^
 ||betjackcasino.com^
@@ -166684,6 +166689,7 @@
 ||bydcasino87.com^
 ||bydcasino89.com^
 ||bydcasino90.com^
+||bydcasino91.com^
 ||bydcasinobonus.com^
 ||bydcasinogir.xyz^
 ||bydcasinogiris.site^
@@ -175286,6 +175292,7 @@
 ||casiniabonus.games^
 ||casiniaca-com.pages.dev^
 ||casiniaca.ca^
+||casiniacanada.com^
 ||casiniacas-ch.pages.dev^
 ||casiniacas-gr.pages.dev^
 ||casiniacas-it.pages.dev^
@@ -372714,6 +372721,7 @@
 ||internetvideoslots.org^
 ||internetwettanbieter.com^
 ||interpratamaorion-sbobet88.pages.dev^
+||interschoolhorseshow.org^
 ||interslot-8j8.pages.dev^
 ||interslot-interslot.pages.dev^
 ||interslot-tempoyak.pages.dev^
@@ -508448,6 +508456,7 @@
 ||mobilbahis9329.com^
 ||mobilbahis9332.com^
 ||mobilbahis9334.com^
+||mobilbahis9335.com^
 ||mobilbahisbet.net^
 ||mobilbahisdestek1.com^
 ||mobilbahisdestekamp.com^
@@ -525147,6 +525156,7 @@
 ||mzohbonus.com^
 ||mzombonus.com^
 ||mzoobonus.com^
+||mzorbonus.com^
 ||mzowbonus.com^
 ||mzoxbonus.com^
 ||mzplus-x-waktogel.pages.dev^
@@ -574729,6 +574739,7 @@
 ||parimatch-cz-play.com^
 ||parimatch-cz-top.com^
 ||parimatch-cz-win.com^
+||parimatch-cz.net^
 ||parimatch-czech.com^
 ||parimatch-czech1.com^
 ||parimatch-de-com.pages.dev^
@@ -601040,6 +601051,7 @@
 ||playaciertabet.space^
 ||playadmiralbet.com^
 ||playadmiralbet.net^
+||playagegaming.com^
 ||playaja-2026.lol^
 ||playaja-69z.pages.dev^
 ||playaja-8c0.pages.dev^
@@ -625421,6 +625433,7 @@
 ||pusulabet5062.com^
 ||pusulabet5069.cam^
 ||pusulabet5071.com^
+||pusulabet5075.com^
 ||pusulabet5695.com^
 ||pusulabet6016.com^
 ||pusulabetadresi.com^
@@ -791008,6 +791021,7 @@
 ||trustdice-casino.cz^
 ||trustdice-casino.uk^
 ||trustdice-casinos.com^
+||trustdice80.win^
 ||trustdicebet-net.pages.dev^
 ||trustdicebet.net^
 ||trustdicecasino-be.com^
@@ -844249,6 +844263,7 @@
 ||winbum141.com^
 ||winbum144.com^
 ||winbum147.com^
+||winbum148.com^
 ||winbumapp.com^
 ||winbumgiris.net^
 ||winbumi22.id^

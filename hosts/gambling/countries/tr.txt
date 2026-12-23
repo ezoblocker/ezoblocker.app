@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Türkiye (tr)
-# Domains: 321 | Updated: 2026-12-22
+# Domains: 322 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -219,6 +219,7 @@
 0.0.0.0 mzohbonus.com
 0.0.0.0 mzombonus.com
 0.0.0.0 mzoobonus.com
+0.0.0.0 mzorbonus.com
 0.0.0.0 mzowbonus.com
 0.0.0.0 mzoxbonus.com
 0.0.0.0 nakitbahis.cam

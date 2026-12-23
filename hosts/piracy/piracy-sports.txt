@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 743 | Updated: 2026-12-22
+# Domains: 752 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -115,6 +115,7 @@
 0.0.0.0 crackstreamsv.com
 0.0.0.0 crazykoora.online
 0.0.0.0 cricfree.beer
+0.0.0.0 crichd.es
 0.0.0.0 crichd.lol
 0.0.0.0 crichd.sbs
 0.0.0.0 cricketworld.com
@@ -459,6 +460,7 @@
 0.0.0.0 rojadirectatv.skin
 0.0.0.0 rojadirectatv.tools
 0.0.0.0 rojadirectatv.win
+0.0.0.0 rojadirectatv1.co
 0.0.0.0 rojadirectatv1.org
 0.0.0.0 rojadirectatvgo.net
 0.0.0.0 rojadirectatvhd.lat
@@ -483,6 +485,7 @@
 0.0.0.0 sid.sejus.df.gov.br
 0.0.0.0 silsigan-toto-saiteu-jip.hogal.co.kr
 0.0.0.0 socolive-bd-tv.art
+0.0.0.0 socolive-tructiepbongda.co
 0.0.0.0 socolive-tv.quest
 0.0.0.0 socolive.video
 0.0.0.0 socolive1.nl
@@ -504,12 +507,16 @@
 0.0.0.0 socoliveo.cc
 0.0.0.0 socolivept.top
 0.0.0.0 socolivet.cv
+0.0.0.0 socolivetai.com
+0.0.0.0 socolivetv.co
 0.0.0.0 socolivetv.living
 0.0.0.0 socolivetv.mov
 0.0.0.0 socolivetvz.top
 0.0.0.0 socolivev.co
+0.0.0.0 socolivex2.cc
 0.0.0.0 socolivez.cv
 0.0.0.0 socolivezam.tv
+0.0.0.0 socolivezbr.tv
 0.0.0.0 socolivezh.top
 0.0.0.0 socolivezq.tv
 0.0.0.0 socolivezw.tv
@@ -707,6 +714,8 @@
 0.0.0.0 xoilaclivettbdu.tv
 0.0.0.0 xoilaclivettbdy.tv
 0.0.0.0 xoilaclivettbdz.tv
+0.0.0.0 xoilactv-tructiepbongda.top
+0.0.0.0 xoilactv-xembongda.me
 0.0.0.0 xoilactvbm.cc
 0.0.0.0 xoilactvpp.live
 0.0.0.0 xoilactvttbdg.tv

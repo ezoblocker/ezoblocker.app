@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling, Thailand (th)
-! Domains: 36 | Updated: 2026-12-22
+! Domains: 37 | Updated: 2026-12-23
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/countries/th.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -11,6 +11,7 @@
 |1lon276oz.abbadance.co.za^
 ||dinosaurcoffee.com^
 |empleo.somosaited.org^
+||interschoolhorseshow.org^
 ||joker123myanmar.com^
 ||lucabet.net^
 |lucabet168.admin.clinicaaguiars.com^

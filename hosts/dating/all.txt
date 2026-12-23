@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,802 | Updated: 2026-12-22
+# Domains: 1,803 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1788,6 +1788,7 @@
 0.0.0.0 yk.okasan.net
 0.0.0.0 yoasobi-heaven.com
 0.0.0.0 youbride.jp
+0.0.0.0 youngstown.bonepage.com
 0.0.0.0 yozm.wishket.com
 0.0.0.0 za.xtonight.com
 0.0.0.0 zap.struckd.com
