@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, International (intl)
-# Domains: 105 | Updated: 2026-12-23
+# Domains: 104 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/intl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -48,7 +48,6 @@
 0.0.0.0 cwinz.com
 0.0.0.0 daznbet.es
 0.0.0.0 expekt.dk
-0.0.0.0 firstbet.co.za
 0.0.0.0 football.com
 0.0.0.0 fortebet.ng
 0.0.0.0 fortebet.rw

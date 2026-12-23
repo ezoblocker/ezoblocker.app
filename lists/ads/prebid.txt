@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, ad exchange endpoints from Prebid.js / Prebid Server adapters
-# Domains: 171 | Updated: 2026-12-23
+# Domains: 173 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/ads/prebid.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -106,6 +106,7 @@ o.clickiocdn.com
 ortb2.pubstar-ad.com
 pb.optimizerx.com
 pbam.orangeclickmedia.com
+pbjs.iqzonertb.live
 pbjs.kiviads.live
 pbjs.league-m.media
 pbjs.revealonmedia.live
@@ -143,6 +144,7 @@ rtb.connektai.live
 rtb.dexerto.media
 rtb.dochaseadx.com
 rtb.hx.compasonline.com
+rtb.lunamedia.live
 rtb.upremium.asia
 rtb.vuukle.com
 rtb.zentotem.net
@@ -152,10 +154,10 @@ s.oa.opera.com
 sync.apester.com
 sync.hx.compasonline.com
 sync.kiviads.com
+sync.lunamedia.live
 sync.oraki.io
 sync.pubrise.ai
 sync.spoutroserve.com
-sync.ssmas.com
 sync.sweetgum.io
 sync.tagoras.io
 sync.twist.win

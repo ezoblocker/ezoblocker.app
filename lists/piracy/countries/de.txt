@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, Germany (de)
-# Domains: 23 | Updated: 2026-12-23
+# Domains: 22 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/countries/de.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -14,7 +14,6 @@ db.iptv.blog
 *.footybite1.live
 *.footybites.click
 geoikp.operandum-project.eu
-*.gostreameast.bar
 *.onlydebrid.com
 *.rapidgators.net
 refer.yasso.com

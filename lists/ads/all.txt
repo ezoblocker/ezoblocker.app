@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 516 | Updated: 2026-12-23
+# Domains: 518 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -355,6 +355,7 @@ p16-ttam-va.ibyteimg.com
 pb.optimizerx.com
 pbam.orangeclickmedia.com
 *.pbjs.algotoro.com
+pbjs.iqzonertb.live
 pbjs.kiviads.live
 pbjs.league-m.media
 pbjs.revealonmedia.live
@@ -416,6 +417,7 @@ rtb.dexerto.media
 rtb.dochaseadx.com
 rtb.hx.compasonline.com
 *.rtb.iageengineering.net
+rtb.lunamedia.live
 *.rtb.segmint.net
 *.rtb.servicesadmedia.com
 rtb.upremium.asia
@@ -456,10 +458,10 @@ sdk-orchestrator.tapresearch.com
 sync.apester.com
 sync.hx.compasonline.com
 sync.kiviads.com
+sync.lunamedia.live
 sync.oraki.io
 sync.pubrise.ai
 sync.spoutroserve.com
-sync.ssmas.com
 sync.sweetgum.io
 sync.tagoras.io
 sync.twist.win
