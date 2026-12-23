@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 28,012 | Updated: 2026-12-23
+# Domains: 28,011 | Updated: 2026-12-23
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3432,7 +3432,6 @@
 0.0.0.0 chainverseproceed.pages.dev
 0.0.0.0 changenow-io.io
 0.0.0.0 channel-tele-xlocal.pages.dev
-0.0.0.0 charge-verify-4frontcu.cfd
 0.0.0.0 charles-chwab-charles.sbs
 0.0.0.0 charlesschwabsigninaccount.pages.dev
 0.0.0.0 chaseonlineaccesslogin.workers.dev
@@ -3525,7 +3524,6 @@
 0.0.0.0 claim-qubetics.pages.dev
 0.0.0.0 claim-saharaai.live
 0.0.0.0 claim-superformfoundation.pages.dev
-0.0.0.0 claim-tokenpocket.pro
 0.0.0.0 claim-tokens-babydoge.pages.dev
 0.0.0.0 claim-xrp.pages.dev
 0.0.0.0 claimetfswaps.pages.dev
@@ -15793,6 +15791,7 @@
 0.0.0.0 mercadon.website
 0.0.0.0 mercadona-2uz.pages.dev
 0.0.0.0 mercadona-ai.org
+0.0.0.0 mercadona-ai.site
 0.0.0.0 mercadona-vqrnma.rest
 0.0.0.0 mercadona.pages.dev
 0.0.0.0 mercadonacapitalai.com
