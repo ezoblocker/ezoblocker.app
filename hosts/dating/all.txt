@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,813 | Updated: 2026-12-24
+# Domains: 1,819 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -372,6 +372,7 @@
 0.0.0.0 dansksugardating.com
 0.0.0.0 dardasha.com
 0.0.0.0 dardasha.net
+0.0.0.0 datesugarbaby.com
 0.0.0.0 dating-hookup.pages.dev
 0.0.0.0 datings.1st-attractive.com
 0.0.0.0 datingseitenosterreich.at
@@ -583,6 +584,7 @@
 0.0.0.0 escortsguide.net
 0.0.0.0 escortsinathens.gr
 0.0.0.0 escortsinburdubai.xyz
+0.0.0.0 escortsinpune.org
 0.0.0.0 escortsireland.eu
 0.0.0.0 escortsites.com
 0.0.0.0 escortsites.org
@@ -947,6 +949,7 @@
 0.0.0.0 latamdate.com
 0.0.0.0 latinamericancupid.com
 0.0.0.0 latinmodelescorts.com
+0.0.0.0 laufhaus-roma.at
 0.0.0.0 lavinsta.com
 0.0.0.0 leedssexdate.co.uk
 0.0.0.0 lehigh-valley.bonepage.com
@@ -1442,6 +1445,7 @@
 0.0.0.0 sextrader.co.za
 0.0.0.0 sextreffen-dresden.pages.dev
 0.0.0.0 sextreffen-schweiz.eu
+0.0.0.0 sextreffen.net
 0.0.0.0 sextreffen69.org
 0.0.0.0 sextreffenbasel.ch
 0.0.0.0 sextreffenlokal.de
@@ -1564,6 +1568,7 @@
 0.0.0.0 sugardaddyamerica.com
 0.0.0.0 sugardaddybh.com.br
 0.0.0.0 sugardaddybrazil.com
+0.0.0.0 sugardaddybuenosaires.com
 0.0.0.0 sugardaddydating.dk
 0.0.0.0 sugardaddyde.com
 0.0.0.0 sugardaddyforme.com
@@ -1576,6 +1581,7 @@
 0.0.0.0 sugardaddyvancouver.ca
 0.0.0.0 sugardatingau.com
 0.0.0.0 sugardatingau.pages.dev
+0.0.0.0 sugardatingnearme.com
 0.0.0.0 sugardatingsingapore.com
 0.0.0.0 sugarmommybrasil.com
 0.0.0.0 sugarmommyireland.com
