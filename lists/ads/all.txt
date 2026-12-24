@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 518 | Updated: 2026-12-24
+# Domains: 512 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -51,14 +51,12 @@ ads-pbs.scotty.orangeclickmedia.com
 *.ads-sys.com
 ads.biddertmz.com
 *.ads.euc.madsense.io
-*.ads.innovativeadserver.com
 ads.madsense.io
 *.ads.metroparent.com
 ads.nuba.io
 *.ads.pulsedsp.com
 *.ads.surveymachine.io
 *.ads.use.madsense.io
-*.ads2.innovativeadserver.com
 *.adserver.axelspringer.ad
 *.adserver.helpoid.ai
 *.adservermedia4.com
@@ -281,7 +279,6 @@ ghb.pgamssp.com
 hb.appush.com
 hb.crackle.co.in
 hb.hyperbrainz.com
-hb.incrementxserv.com
 hb.stngo.com
 hb.sweetgum.io
 *.hcurvecdn.com
@@ -355,7 +352,6 @@ p16-ttam-va.ibyteimg.com
 pb.optimizerx.com
 pbam.orangeclickmedia.com
 *.pbjs.algotoro.com
-pbjs.iqzonertb.live
 pbjs.kiviads.live
 pbjs.league-m.media
 pbjs.revealonmedia.live
@@ -365,7 +361,6 @@ pbs.dailyhunt.in
 pbs.kiviads.live
 *.pbs.phaistos.eu
 pbs.prebid-ownadx.com
-pbs.prebrid.tv
 pbsadverxo.com
 *.pbscache.admaxmedia.io
 *.personaly.bid
@@ -420,7 +415,6 @@ rtb.hx.compasonline.com
 rtb.lunamedia.live
 *.rtb.segmint.net
 *.rtb.servicesadmedia.com
-rtb.upremium.asia
 rtb.vuukle.com
 rtb.zentotem.net
 *.rtbads.position2.com

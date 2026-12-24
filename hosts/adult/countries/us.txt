@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, United States (us)
-# Domains: 43 | Updated: 2026-12-24
+# Domains: 44 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -30,6 +30,7 @@
 0.0.0.0 loversplayground.com
 0.0.0.0 modelcenter.lj.com
 0.0.0.0 mysterypleasurebox.com
+0.0.0.0 nacklinks.com
 0.0.0.0 newfinearts.com
 0.0.0.0 porrig.se
 0.0.0.0 rhodos-in-seelow.de

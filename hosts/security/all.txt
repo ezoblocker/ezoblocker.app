@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 28,009 | Updated: 2026-12-24
+# Domains: 28,005 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2491,6 +2491,8 @@
 0.0.0.0 bitcoin-one-ai.online
 0.0.0.0 bitcoin-one-ai.top
 0.0.0.0 bitcoin-trade-ai-it.top
+0.0.0.0 bitcoin-trade-ai-tr.click
+0.0.0.0 bitcoin-trade-ai.click
 0.0.0.0 bitcoin-trader-ai.top
 0.0.0.0 bitcoinapex.pro
 0.0.0.0 bitcoinapexsoftware-com.pages.dev
@@ -5848,8 +5850,6 @@
 0.0.0.0 email-new-session-outlook-com-veryfing-031125hqi-successfu.pages.dev
 0.0.0.0 email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev
 0.0.0.0 email-newsession-outlookf-241b-veryfing-5c2b26dsuccessfull.pages.dev
-0.0.0.0 email-secured-esl-org.cfd
-0.0.0.0 emailpaypal.web.id
 0.0.0.0 emersoncityhall.workers.dev
 0.0.0.0 emeryvosika2tzd6.pages.dev
 0.0.0.0 emg-app-ledgrlive.pages.dev
@@ -8967,7 +8967,6 @@
 0.0.0.0 govpts.cc
 0.0.0.0 govpttt.top
 0.0.0.0 govptut.top
-0.0.0.0 govptvi.top
 0.0.0.0 govptxx.top
 0.0.0.0 govtgu.shop
 0.0.0.0 govuao.cfd
@@ -10508,7 +10507,6 @@
 0.0.0.0 i-cloud-foto.com
 0.0.0.0 i-dsma-icioud.site
 0.0.0.0 i-exodusweb3.pages.dev
-0.0.0.0 i-feiji.com.cn
 0.0.0.0 i-phantom-wallet.pages.dev
 0.0.0.0 i-rustcapital-log.pages.dev
 0.0.0.0 i-trezorwallet.pages.dev
@@ -18376,7 +18374,6 @@
 0.0.0.0 pinterestdew.pages.dev
 0.0.0.0 pinterestdrop.pages.dev
 0.0.0.0 pionexxx.pages.dev
-0.0.0.0 pip-whatapp.hl.cn
 0.0.0.0 pisangjitunet-pusat-tabel-bayaran.pages.dev
 0.0.0.0 pivaro-meta-qantir-business-28126.pages.dev
 0.0.0.0 pjbradescoatendimento.com
@@ -19584,7 +19581,6 @@
 0.0.0.0 roubin--hood-login.pages.dev
 0.0.0.0 rovaneliq-mistufaro.pages.dev
 0.0.0.0 rovimatre-qulenavix.pages.dev
-0.0.0.0 royalbankcanada-support.com
 0.0.0.0 royalmailtracking-uk.one
 0.0.0.0 rpv-w-hatsapp.hl.cn
 0.0.0.0 rsvspintviationcontouswitchs.cc
@@ -22692,7 +22688,6 @@
 0.0.0.0 tejegcrjtw.ink
 0.0.0.0 tejegcrtfuo.ink
 0.0.0.0 tejegcrtfuo.wiki
-0.0.0.0 tejegcsmxop.work
 0.0.0.0 tejegcvlkmu.fit
 0.0.0.0 tejegcvlkmu.ink
 0.0.0.0 tejegdlpzu.click
@@ -22844,6 +22839,7 @@
 0.0.0.0 tejegxjdlo.fit
 0.0.0.0 tejegxnyrbt.fit
 0.0.0.0 tejegxnyrbt.ink
+0.0.0.0 tejegzloav.work
 0.0.0.0 tejejuxlkj.skin
 0.0.0.0 tejelanmzrq.work
 0.0.0.0 tejenebulace.work
@@ -22893,6 +22889,7 @@
 0.0.0.0 telesroixs.yoga
 0.0.0.0 telesrolog.help
 0.0.0.0 teletgyhuj.club
+0.0.0.0 teletlnexs.luxe
 0.0.0.0 teletlnexs.shop
 0.0.0.0 teletlnexs.yoga
 0.0.0.0 telexleade.luxe
@@ -25510,7 +25507,6 @@
 0.0.0.0 ttrrezzrbridgee.pages.dev
 0.0.0.0 tuezer-iostart.pages.dev
 0.0.0.0 tupperware-in-omaggio-per-clienti-esselunga.cfd
-0.0.0.0 turbo-hiberix-ai.space
 0.0.0.0 turizor-suites.pages.dev
 0.0.0.0 turkiyeisbankasiyatirimfonu-co.pages.dev
 0.0.0.0 turkiyeisbankasiyatirimprogrami-pro.pages.dev

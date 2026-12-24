@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Vietnam (vn)
-# Domains: 176 | Updated: 2026-12-24
+# Domains: 174 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -80,13 +80,11 @@
 0.0.0.0 phe69.today
 0.0.0.0 phevkl.dog
 0.0.0.0 phim18vn.top
-0.0.0.0 phimhaysex.com
 0.0.0.0 phimmupx.blog
 0.0.0.0 phimnhe.tv
 0.0.0.0 phimsexaz.net
 0.0.0.0 phimsexdep.org
 0.0.0.0 phimsexhay.us
-0.0.0.0 phimsexhay18z.com
 0.0.0.0 phimsexhaybj.com
 0.0.0.0 phimsexhaychon.com
 0.0.0.0 phimsexhaydc.com
@@ -94,6 +92,7 @@
 0.0.0.0 phimsexhaynon.com
 0.0.0.0 phimsexhayvip99.com
 0.0.0.0 phimsexhayx.blog
+0.0.0.0 phimsexhayx.lol
 0.0.0.0 phimsexhayxinh.com
 0.0.0.0 phimsexhayxxvl.com
 0.0.0.0 phimsexhayz.net
@@ -101,14 +100,12 @@
 0.0.0.0 phimsexmy.click
 0.0.0.0 phimsextapthe.net
 0.0.0.0 phimsexviet128.com
-0.0.0.0 phimsexviet18z.com
 0.0.0.0 phimsexvietbj.com
 0.0.0.0 phimsexvietnhat.com
 0.0.0.0 phimsexvietsubx.blog
 0.0.0.0 phimsexvnquaylen.com
 0.0.0.0 phimsub.blog
 0.0.0.0 phimxex.net
-0.0.0.0 phimxxxhay18z.com
 0.0.0.0 qmhphimsex.com
 0.0.0.0 qmhsex.beer
 0.0.0.0 qmhsexza.net
@@ -171,6 +168,7 @@
 0.0.0.0 vntoy.vn
 0.0.0.0 xamvn18.blog
 0.0.0.0 xemsexvnonline.net
+0.0.0.0 xemxxxhay.com
 0.0.0.0 xnhauz.com
 0.0.0.0 xnxx3x.net
 0.0.0.0 xoac.pro

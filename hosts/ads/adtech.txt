@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, adtech
-# Domains: 308 | Updated: 2026-12-24
+# Domains: 306 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/adtech.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -21,12 +21,10 @@
 0.0.0.0 ads-cdn.digitalturbine.com
 0.0.0.0 ads-sys.com
 0.0.0.0 ads.euc.madsense.io
-0.0.0.0 ads.innovativeadserver.com
 0.0.0.0 ads.metroparent.com
 0.0.0.0 ads.pulsedsp.com
 0.0.0.0 ads.surveymachine.io
 0.0.0.0 ads.use.madsense.io
-0.0.0.0 ads2.innovativeadserver.com
 0.0.0.0 adserver.axelspringer.ad
 0.0.0.0 adserver.helpoid.ai
 0.0.0.0 adservermedia4.com

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 27,997 | Updated: 2026-12-24
+# Domains: 27,993 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2489,6 +2489,8 @@ bet-up-sports-sign-bonus-344.hamdah.shop
 *.bitcoin-one-ai.online
 *.bitcoin-one-ai.top
 *.bitcoin-trade-ai-it.top
+*.bitcoin-trade-ai-tr.click
+*.bitcoin-trade-ai.click
 *.bitcoin-trader-ai.top
 *.bitcoinapex.pro
 *.bitcoinapexsoftware-com.pages.dev
@@ -5846,8 +5848,6 @@ docusign.bitbbuy.com
 *.email-new-session-outlook-com-veryfing-031125hqi-successfu.pages.dev
 *.email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev
 *.email-newsession-outlookf-241b-veryfing-5c2b26dsuccessfull.pages.dev
-*.email-secured-esl-org.cfd
-*.emailpaypal.web.id
 *.emersoncityhall.workers.dev
 *.emeryvosika2tzd6.pages.dev
 *.emg-app-ledgrlive.pages.dev
@@ -8963,7 +8963,6 @@ go.microsotfonline.cloud-auths.com
 *.govpts.cc
 *.govpttt.top
 *.govptut.top
-*.govptvi.top
 *.govptxx.top
 *.govtgu.shop
 *.govuao.cfd
@@ -10504,7 +10503,6 @@ group-private-free.join-tr-4p1.com
 *.i-cloud-foto.com
 *.i-dsma-icioud.site
 *.i-exodusweb3.pages.dev
-*.i-feiji.com.cn
 *.i-phantom-wallet.pages.dev
 *.i-rustcapital-log.pages.dev
 *.i-trezorwallet.pages.dev
@@ -18368,7 +18366,6 @@ outlook.microsotfonline.cloud-auths.com
 *.pinterestdew.pages.dev
 *.pinterestdrop.pages.dev
 *.pionexxx.pages.dev
-*.pip-whatapp.hl.cn
 *.pisangjitunet-pusat-tabel-bayaran.pages.dev
 *.pivaro-meta-qantir-business-28126.pages.dev
 *.pjbradescoatendimento.com
@@ -19575,7 +19572,6 @@ portal.sso.us-east-1.annazon.one
 *.roubin--hood-login.pages.dev
 *.rovaneliq-mistufaro.pages.dev
 *.rovimatre-qulenavix.pages.dev
-*.royalbankcanada-support.com
 *.royalmailtracking-uk.one
 *.rpv-w-hatsapp.hl.cn
 *.rsvspintviationcontouswitchs.cc
@@ -22680,7 +22676,6 @@ support.iphone.internetfreebug.win
 *.tejegcrjtw.ink
 *.tejegcrtfuo.ink
 *.tejegcrtfuo.wiki
-*.tejegcsmxop.work
 *.tejegcvlkmu.fit
 *.tejegcvlkmu.ink
 *.tejegdlpzu.click
@@ -22832,6 +22827,7 @@ support.iphone.internetfreebug.win
 *.tejegxjdlo.fit
 *.tejegxnyrbt.fit
 *.tejegxnyrbt.ink
+*.tejegzloav.work
 *.tejejuxlkj.skin
 *.tejelanmzrq.work
 *.tejenebulace.work
@@ -22881,6 +22877,7 @@ support.iphone.internetfreebug.win
 *.telesroixs.yoga
 *.telesrolog.help
 *.teletgyhuj.club
+*.teletlnexs.luxe
 *.teletlnexs.shop
 *.teletlnexs.yoga
 *.telexleade.luxe
@@ -25498,7 +25495,6 @@ support.iphone.internetfreebug.win
 *.ttrrezzrbridgee.pages.dev
 *.tuezer-iostart.pages.dev
 *.tupperware-in-omaggio-per-clienti-esselunga.cfd
-*.turbo-hiberix-ai.space
 *.turizor-suites.pages.dev
 *.turkiyeisbankasiyatirimfonu-co.pages.dev
 *.turkiyeisbankasiyatirimprogrami-pro.pages.dev
