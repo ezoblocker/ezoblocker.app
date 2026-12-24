@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling, ct
-! Domains: 901,713 | Updated: 2026-12-24
+! Domains: 901,715 | Updated: 2026-12-24
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -263536,6 +263536,7 @@
 ||davaslot.org^
 ||davbetcasino.com^
 ||davegas-casino-new-zealand.net^
+||davegas-casino.online^
 ||davegas-casinoo.de^
 ||davegas-de.de^
 ||davegas-demo.pages.dev^
@@ -784210,6 +784211,7 @@
 ||tabcasino.uk.net^
 ||tabcorp-online.com^
 ||tabel-bayaran-maxwin10net-wawasan.pages.dev^
+||tabelabrasileirosrieabestcryptocasino.com^
 ||tabeladocampeonatopaulista-cryptogambling.com^
 ||tabelafipe-site-placebethonda.pages.dev^
 ||tabelafipe-turbobet168-anti-rungkat.pages.dev^

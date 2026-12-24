@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 512 | Updated: 2026-12-24
+# Domains: 511 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -367,7 +367,6 @@
 0.0.0.0 pfsrvs.com
 0.0.0.0 ping.channel99.io
 0.0.0.0 pitk.unioneeu.com
-0.0.0.0 player-cdn.beachfrontmedia.com
 0.0.0.0 player.adswag.ai
 0.0.0.0 playerserve.com
 0.0.0.0 plrsrvcs.com

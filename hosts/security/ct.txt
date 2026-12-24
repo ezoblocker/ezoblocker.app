@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 28,431 | Updated: 2026-12-24
+# Domains: 28,429 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3332,7 +3332,6 @@
 0.0.0.0 caixa-bank.top
 0.0.0.0 caixabak.es
 0.0.0.0 caixaban.es
-0.0.0.0 caixabankseguridad.com
 0.0.0.0 cakrawala-hadiah-digital-permata777.pages.dev
 0.0.0.0 call-whatapp.hl.cn
 0.0.0.0 callmeewhtsp.pages.dev
@@ -8878,7 +8877,6 @@
 0.0.0.0 ghjh4527ghjhuhui.workers.dev
 0.0.0.0 ghjkjhghjkjghj.pages.dev
 0.0.0.0 ghost-wallets.pages.dev
-0.0.0.0 ghx-whatsapp.com.cn
 0.0.0.0 gifinac2667716.workers.dev
 0.0.0.0 gimini-login.pages.dev
 0.0.0.0 girel-qonva-biz-sentra-volmin-sp9ct12.pages.dev
@@ -14872,7 +14870,6 @@
 0.0.0.0 linkim-whatapp.hl.cn
 0.0.0.0 linkmantap.pages.dev
 0.0.0.0 linkmantapmangga2bet.pages.dev
-0.0.0.0 linkmygovsconnect.cc
 0.0.0.0 linkmygovsconnect.sbs
 0.0.0.0 linksmygovsonline.sbs
 0.0.0.0 linkwhatsapp-8y5.pages.dev
@@ -23026,6 +23023,7 @@
 0.0.0.0 tejeghsdmup.click
 0.0.0.0 tejeghsdmup.wiki
 0.0.0.0 tejeghtoyl.top
+0.0.0.0 tejeghtoyl.work
 0.0.0.0 tejegiaztl.click
 0.0.0.0 tejegiaztl.ink
 0.0.0.0 tejeglanmzr.click
