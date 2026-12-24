@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, Czechia (cz)
-# Domains: 36 | Updated: 2026-12-23
+# Domains: 37 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/cz.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -31,6 +31,7 @@
 0.0.0.0 panel.vrb.com.tr
 0.0.0.0 parimatch-cz.net
 0.0.0.0 parimirror.com
+0.0.0.0 plamenka.cz
 0.0.0.0 play-amo.com.pl
 0.0.0.0 playamo.playaac.com
 0.0.0.0 slotv-casino.ro

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, adult shops
-# Domains: 1,116 | Updated: 2026-12-23
+# Domains: 1,117 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/adult/adult-shop.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -376,6 +376,7 @@ hello-nancy.tenereteam.com
 *.iafi.info
 *.icgiyimist.com
 *.ideedudesir.fr
+*.ifyoumustglobal.com
 *.igoodsnovelties.com
 *.illusionslingerie.com.au
 *.iloveboutique.com.au

@@ -1,11 +1,13 @@
 ! Title: EZOBLOCKER Gambling, Saudi Arabia (sa)
-! Domains: 15 | Updated: 2026-12-23
+! Domains: 17 | Updated: 2026-12-24
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/countries/sa.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 ! App: https://ezoblocker.app
+||1win-depositar.click^
 ||1wins.community^
 ||bestarabiccasinos.com^
+||cerrajeriabimetal.es^
 ||emiratescasino.online^
 ||joycasino-628.top^
 ||joycasino-aza.top^

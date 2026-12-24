@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United States (us)
-# Domains: 34 | Updated: 2026-12-23
+# Domains: 36 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/us.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -21,6 +21,8 @@
 0.0.0.0 globalpokerindex.com
 0.0.0.0 globalpokersites.com
 0.0.0.0 greatlakesgearexchange.com
+0.0.0.0 gz4c.org
+0.0.0.0 harlowgilesunger.com
 0.0.0.0 newhopesolutionsinsurance.com
 0.0.0.0 picksandparlays.net
 0.0.0.0 play-slotslv.com

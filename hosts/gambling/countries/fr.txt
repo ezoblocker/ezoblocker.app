@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, France (fr)
-# Domains: 74 | Updated: 2026-12-23
+# Domains: 76 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/fr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -73,8 +73,10 @@
 0.0.0.0 rolldoradobelgie.com
 0.0.0.0 slotwolf.sbs
 0.0.0.0 sp-boulangerieparis.fr
+0.0.0.0 tetedailrennes.fr
 0.0.0.0 vegasplus-fr.fr
 0.0.0.0 vegasplus-france.fr
+0.0.0.0 vos-expertscomptables.fr
 0.0.0.0 wildsultancasino.de
 0.0.0.0 wildsultancasinoenfrance.shop
 0.0.0.0 winvegasplus.info

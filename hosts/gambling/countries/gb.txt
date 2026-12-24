@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United Kingdom (gb)
-# Domains: 138 | Updated: 2026-12-23
+# Domains: 143 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -9,12 +9,15 @@
 0.0.0.0 allgamestopsites.co
 0.0.0.0 amulette.co.uk
 0.0.0.0 andrewthwaite.org.uk
+0.0.0.0 anonymousnongamcasino.net
 0.0.0.0 anotherhorizon.org
 0.0.0.0 arslingua.co.uk
+0.0.0.0 asm3.org
 0.0.0.0 avenuemanagement.co.uk
 0.0.0.0 bamptonlakedistrict.org.uk
 0.0.0.0 bantenna.co.uk
 0.0.0.0 bestgamstopcompare.net
+0.0.0.0 bestnostopgambl.ing
 0.0.0.0 betrating.org
 0.0.0.0 bettingnogamstop.com
 0.0.0.0 biosure.co.uk
@@ -25,6 +28,7 @@
 0.0.0.0 casino-apps.net
 0.0.0.0 casino80.com
 0.0.0.0 casinonongamnokycuk.co
+0.0.0.0 casinonongamuknokyc.co
 0.0.0.0 casinonotongamnokyc.co
 0.0.0.0 casinonotongamuknokyc.co
 0.0.0.0 casinosnotongamnokyc.co
@@ -45,6 +49,7 @@
 0.0.0.0 computerdisposals.co.uk
 0.0.0.0 coverpointgroup.co.uk
 0.0.0.0 cpath.co.uk
+0.0.0.0 crossroads-cafe.co.uk
 0.0.0.0 davidpattillo.com
 0.0.0.0 deckingimport.co.uk
 0.0.0.0 desmes.co.uk

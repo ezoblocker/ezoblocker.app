@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, chat rooms and random video chat
-# Domains: 440 | Updated: 2026-12-23
+# Domains: 441 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/dating-chat.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -396,6 +396,7 @@
 0.0.0.0 talkwithstranger.com
 0.0.0.0 talkwithstranger.online
 0.0.0.0 tamsohbet.com
+0.0.0.0 tamsohbet.org
 0.0.0.0 tchatche.com
 0.0.0.0 tchatplancul.fr
 0.0.0.0 thailandchat.net

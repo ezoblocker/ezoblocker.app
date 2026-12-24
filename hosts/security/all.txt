@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 28,011 | Updated: 2026-12-23
+# Domains: 28,009 | Updated: 2026-12-24
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10836,7 +10836,6 @@
 0.0.0.0 infotrezr-suit.pages.dev
 0.0.0.0 infotzrstart.pages.dev
 0.0.0.0 infraxnode.dev
-0.0.0.0 ingdirect-portal-inicio.com
 0.0.0.0 initialize-ledgr-en.pages.dev
 0.0.0.0 initiate-trezor.pages.dev
 0.0.0.0 inn-trezrsuite.pages.dev
@@ -16759,7 +16758,6 @@
 0.0.0.0 netcoinslogin-io-us.pages.dev
 0.0.0.0 netcxoin-login.pages.dev
 0.0.0.0 netempresa-portal.com
-0.0.0.0 netempresapainelpjgerenciador.app
 0.0.0.0 netempresapj.org
 0.0.0.0 netempresas-portal.info
 0.0.0.0 netempresasatualizacao.online
@@ -20536,7 +20534,6 @@
 0.0.0.0 signin.aws.sign-in-core.one
 0.0.0.0 signin.awsapps.annazon.one
 0.0.0.0 signin.login.annazon.one
-0.0.0.0 signin.pnc-verify-online.com
 0.0.0.0 signin.sso.annazon.one
 0.0.0.0 signinwith-microsoft.sbs
 0.0.0.0 signup-meta-mask-io.pages.dev
@@ -22760,6 +22757,7 @@
 0.0.0.0 tejegnqszuf.ink
 0.0.0.0 tejegnqszuf.wiki
 0.0.0.0 tejegnqszuf.work
+0.0.0.0 tejegqbnxz.click
 0.0.0.0 tejegqcavyn.click
 0.0.0.0 tejegqcavyn.fit
 0.0.0.0 tejegqcavyn.wiki

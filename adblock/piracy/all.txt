@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy
-! Domains: 1,677 | Updated: 2026-12-23
+! Domains: 1,679 | Updated: 2026-12-24
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -219,6 +219,7 @@
 ||cima4u-offcial.cyou^
 ||cima4u.app^
 ||cima4u.college^
+||cima4u.fans^
 ||cima4u.lifestyle^
 ||cima4u.works^
 |cimaclub.ct.ws^
@@ -331,6 +332,7 @@
 ||diziizle.click^
 ||diziizle.wiki^
 ||diziizle2.icu^
+||diziizle3.biz^
 ||dizilab.cc^
 ||dizilab.to^
 ||dizipaliptv.com.tr^
