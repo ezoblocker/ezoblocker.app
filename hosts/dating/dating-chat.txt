@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, chat rooms and random video chat
-# Domains: 441 | Updated: 2026-12-25
+# Domains: 453 | Updated: 2026-12-25
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/dating-chat.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -43,6 +43,9 @@
 0.0.0.0 blogun.unilady.hu
 0.0.0.0 bolohub-call-video-chat.softonic.nl
 0.0.0.0 br.papinho.com
+0.0.0.0 brazink.chat
+0.0.0.0 brazink.cl
+0.0.0.0 brazink.es
 0.0.0.0 bumble.com
 0.0.0.0 bumpmatch.jetboy.jp
 0.0.0.0 busohbet.com
@@ -71,6 +74,9 @@
 0.0.0.0 chat.teenterapie.cz
 0.0.0.0 chat.vinbazar.com
 0.0.0.0 chatalya.com
+0.0.0.0 chatamizade.com.br
+0.0.0.0 chatamizade.pt
+0.0.0.0 chatamizades.com.br
 0.0.0.0 chatarab.chat
 0.0.0.0 chatarab.net
 0.0.0.0 chatarabic.chat
@@ -86,6 +92,9 @@
 0.0.0.0 chateagratis.net
 0.0.0.0 chatealo.chat
 0.0.0.0 chatear.co
+0.0.0.0 chatevangelicos.com.br
+0.0.0.0 chatgordinha.com.br
+0.0.0.0 chatgordinhas.com.br
 0.0.0.0 chathispano.com
 0.0.0.0 chathub.com.br
 0.0.0.0 chathub.gg
@@ -110,8 +119,10 @@
 0.0.0.0 chatlibertingratuit.fr
 0.0.0.0 chatmate.io
 0.0.0.0 chatmate.tv
+0.0.0.0 chatnamoro.com.br
 0.0.0.0 chatonline.pt
 0.0.0.0 chatous.com
+0.0.0.0 chatpaquera.com.br
 0.0.0.0 chatpia.jp
 0.0.0.0 chatplanet-random-video-chat.softonic.nl
 0.0.0.0 chatrandom.com
@@ -397,6 +408,7 @@
 0.0.0.0 talkwithstranger.online
 0.0.0.0 tamsohbet.com
 0.0.0.0 tamsohbet.org
+0.0.0.0 tchatche.club
 0.0.0.0 tchatche.com
 0.0.0.0 tchatplancul.fr
 0.0.0.0 thailandchat.net

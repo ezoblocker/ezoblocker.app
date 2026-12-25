@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Dating, chat rooms and random video chat
-! Domains: 441 | Updated: 2026-12-25
+! Domains: 453 | Updated: 2026-12-25
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/dating/dating-chat.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -43,6 +43,9 @@
 |blogun.unilady.hu^
 |bolohub-call-video-chat.softonic.nl^
 |br.papinho.com^
+||brazink.chat^
+||brazink.cl^
+||brazink.es^
 ||bumble.com^
 |bumpmatch.jetboy.jp^
 ||busohbet.com^
@@ -71,6 +74,9 @@
 |chat.teenterapie.cz^
 |chat.vinbazar.com^
 ||chatalya.com^
+||chatamizade.com.br^
+||chatamizade.pt^
+||chatamizades.com.br^
 ||chatarab.chat^
 ||chatarab.net^
 ||chatarabic.chat^
@@ -86,6 +92,9 @@
 ||chateagratis.net^
 ||chatealo.chat^
 ||chatear.co^
+||chatevangelicos.com.br^
+||chatgordinha.com.br^
+||chatgordinhas.com.br^
 ||chathispano.com^
 ||chathub.com.br^
 ||chathub.gg^
@@ -110,8 +119,10 @@
 ||chatlibertingratuit.fr^
 ||chatmate.io^
 ||chatmate.tv^
+||chatnamoro.com.br^
 ||chatonline.pt^
 ||chatous.com^
+||chatpaquera.com.br^
 ||chatpia.jp^
 |chatplanet-random-video-chat.softonic.nl^
 ||chatrandom.com^
@@ -397,6 +408,7 @@
 ||talkwithstranger.online^
 ||tamsohbet.com^
 ||tamsohbet.org^
+||tchatche.club^
 ||tchatche.com^
 ||tchatplancul.fr^
 ||thailandchat.net^

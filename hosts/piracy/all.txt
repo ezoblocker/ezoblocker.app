@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,677 | Updated: 2026-12-25
+# Domains: 1,682 | Updated: 2026-12-25
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -11,6 +11,7 @@
 0.0.0.0 123movieputlockers.com
 0.0.0.0 123moviesflix.me
 0.0.0.0 123moviesto.cv
+0.0.0.0 123moviestv.wiki
 0.0.0.0 123putlockers.me
 0.0.0.0 1337x.com.im
 0.0.0.0 1footybite.xyz
@@ -19,6 +20,7 @@
 0.0.0.0 4kiptvireland.irish
 0.0.0.0 4socolive.tv
 0.0.0.0 51lilai.com
+0.0.0.0 52filmywap.com
 0.0.0.0 6stream.net
 0.0.0.0 7msport.com
 0.0.0.0 90phut.dev
@@ -684,6 +686,7 @@
 0.0.0.0 isaimini.sale
 0.0.0.0 isaimini.sarl
 0.0.0.0 isaimini.spot
+0.0.0.0 isaimini.today
 0.0.0.0 isaiminimoviesda.com
 0.0.0.0 isaiminix.com
 0.0.0.0 ismyflixer.co
@@ -937,6 +940,7 @@
 0.0.0.0 movierulz.casa
 0.0.0.0 movierulz.center
 0.0.0.0 movierulzpk.pro
+0.0.0.0 moviesda.app
 0.0.0.0 moviesda.name
 0.0.0.0 moviesda.plus
 0.0.0.0 moviesda.stream
@@ -1063,6 +1067,7 @@
 0.0.0.0 phimmoii.sale
 0.0.0.0 phimmoiii.cx
 0.0.0.0 phimmoin.fun
+0.0.0.0 phimmoiw.co
 0.0.0.0 phimmoiw.to
 0.0.0.0 phutu.forumvi.com
 0.0.0.0 pinoyanimegroup.com
