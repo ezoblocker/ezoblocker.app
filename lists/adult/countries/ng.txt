@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Nigeria (ng)
-# Domains: 14 | Updated: 2026-12-24
+# Domains: 15 | Updated: 2026-12-25
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/adult/countries/ng.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -11,6 +11,7 @@
 *.magicmenshop.com
 *.masahub.quest
 *.measuredpleasure.com
+*.naijahomemade.com
 *.naijashop.com.ng
 *.ntlingerie.com
 *.oppsystore.com

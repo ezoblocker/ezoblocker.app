@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling, ct
-! Domains: 901,715 | Updated: 2026-12-24
+! Domains: 901,704 | Updated: 2026-12-25
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1496,7 +1496,6 @@
 ||10betcasinos.uk^
 ||10betcasinose.com^
 ||10betcasinosouthafrica.com^
-||10betcasinosverige.com^
 ||10betcasinouk.co.uk^
 ||10betcasinoz.com^
 ||10betcrown.org^
@@ -12233,7 +12232,6 @@
 ||20betsports.life^
 ||20betswin.com^
 ||20betswiss.ch^
-||20betswiss.com^
 ||20bettilt.com^
 ||20betting.app^
 ||20betting.top^
@@ -12850,7 +12848,6 @@
 ||21redcasino.shop^
 ||21redcasinodeutschland.com^
 ||21redcasinon.com^
-||21redcasinonederland.com^
 ||21redcasinouk.com^
 ||21resmiadres.com^
 ||21royalreels.com^
@@ -29800,6 +29797,7 @@
 ||7bitcasino-australia.com^
 ||7bitcasino-australia.net^
 ||7bitcasino-bond.pages.dev^
+||7bitcasino-bonus.com^
 ||7bitcasino-br.br.com^
 ||7bitcasino-ca.us.com^
 ||7bitcasino-can.com^
@@ -79540,7 +79538,6 @@
 ||australiaonpokies.ink^
 ||australiaozwincasino-com.pages.dev^
 ||australiaozwincasino.com^
-||australiaplayamocasino.com^
 ||australiapokerwtpglobal.pages.dev^
 ||australiapokies.online^
 ||australiapokies.org^
@@ -129399,7 +129396,6 @@
 ||betsilvax.com^
 ||betsin.club^
 ||betsin.ink^
-||betsin.org^
 ||betsin.top^
 ||betsin.win^
 ||betsinasia.com^
@@ -136865,7 +136861,6 @@
 ||betzillo1.info^
 ||betzillo1.org^
 ||betzillo10.cc^
-||betzillo10.com^
 ||betzillo10.one^
 ||betzillo11.com^
 ||betzillo12.com^
@@ -216658,7 +216653,6 @@
 ||casinoradar24.com^
 ||casinoradarde.com^
 ||casinoradarhub.nl^
-||casinoradarpt.com^
 ||casinoradce.com^
 ||casinoradce.cz^
 ||casinoradce.pages.dev^
@@ -266715,10 +266709,8 @@
 ||demoslotsgames.com^
 ||demoslotsmalaysia.com^
 ||demoslotsmkn1ngawen.pages.dev^
-||demoslotsnow.com^
 ||demoslotspaceman.pages.dev^
 ||demoslotsplay.pages.dev^
-||demoslotspro.com^
 ||demoslotsrush.com^
 ||demoslotsspelen.nl^
 ||demoslotsterpercaya.pages.dev^
@@ -287796,6 +287788,7 @@
 ||eldorado-casino31.ru^
 ||eldorado-casino4.fun^
 ||eldorado-casinok.lat^
+||eldorado-casinoo.buzz^
 ||eldorado-casinoo.fun^
 ||eldorado-casinoplay.fun^
 ||eldorado-casinos.us.com^
@@ -293373,6 +293366,7 @@
 ||eucasinouk.com^
 ||eucasinowin-es.com^
 ||euccasinos.co^
+||eufabet.live^
 ||euforia-gaming-maniapokernet.pages.dev^
 ||euforia-gaming-megaslot999org.pages.dev^
 ||euforia-gaming-nagaslot188net.pages.dev^
@@ -297680,7 +297674,6 @@
 ||fa-chai-stavki.pages.dev^
 ||fa-chai-stoixima-b4r.pages.dev^
 ||fa-chai-wetten.pages.dev^
-||fa777-casino.com^
 ||fa777slotlogin.com^
 ||fa88-khelo.com^
 ||fa88casinobet.com^
@@ -345938,6 +345931,7 @@
 ||grandpashabet9915.com^
 ||grandpashabet9917.com^
 ||grandpashabet9952.com^
+||grandpashabet9977.com^
 ||grandpashabet99890.com^
 ||grandpashabetcasino-net-127119-7rw.pages.dev^
 ||grandpashabetcasino.de^
@@ -409524,7 +409518,6 @@
 ||johnnykashcasino.com^
 ||johnnykashcasino.fun^
 ||johnnykashcasino.live^
-||johnnykashcasino.org^
 ||johnnykashcasino.rest^
 ||johnnykashcasino.top^
 ||johnnykashcasino.uk^
@@ -428611,6 +428604,7 @@
 ||kent-casino-ols.top^
 ||kent-casino-omg.top^
 ||kent-casino-omg1.top^
+||kent-casino-omg9.top^
 ||kent-casino-onlain-e.top^
 ||kent-casino-onlain-q.top^
 ||kent-casino-onlain-w.top^
@@ -428645,6 +428639,7 @@
 ||kent-casino-xxx.top^
 ||kent-casino-xxx1.top^
 ||kent-casino-xxx5.top^
+||kent-casino-xxx6.top^
 ||kent-casino.bond^
 ||kent-casino.cfd^
 ||kent-casino.click^
@@ -428836,6 +428831,7 @@
 ||kentcasino.bet^
 ||kentcasino.de^
 ||kentcasino.fr^
+||kentcasino.homes^
 ||kentcasino.moscow^
 ||kentcasino.net.ru^
 ||kentcasino.nl^
@@ -455780,7 +455776,6 @@
 ||leon-57-casino-com.pages.dev^
 ||leon-best-play-casino.top^
 ||leon-bet-app.com^
-||leon-bet-au.com^
 ||leon-bet-australia.com^
 ||leon-bet-bet.com^
 ||leon-bet-bonus.de^
@@ -465618,7 +465613,6 @@
 ||live-golf-betting.com^
 ||live-hoki-roma123slotcom.pages.dev^
 ||live-jackpot-jayabet89org.pages.dev^
-||live-jeetwin.com^
 ||live-ji-li.cc^
 ||live-kanggacor.pages.dev^
 ||live-kazino.lv^
@@ -535104,7 +535098,6 @@
 ||mrbencasino.org.uk^
 ||mrbencasino.pages.dev^
 ||mrbencasino.se^
-||mrbencasino.uk^
 ||mrbencasinochile-com-d6a78c1c.pages.dev^
 ||mrbencasinochile.com^
 ||mrbencasinogb.com^
@@ -555187,10 +555180,8 @@
 ||nine-casino-it.pages.dev^
 ||nine-casino-italia-it.com^
 ||nine-casino-italia-org.pages.dev^
-||nine-casino-italia.com^
 ||nine-casino-italia.org^
 ||nine-casino-italy.click^
-||nine-casino-italy.com^
 ||nine-casino-italy.it^
 ||nine-casino-jp-6dw.pages.dev^
 ||nine-casino-jp.pages.dev^
@@ -613995,7 +613986,6 @@
 ||pinup306.com^
 ||pinup306.org^
 ||pinup321ty.buzz^
-||pinup333.casino^
 ||pinup333.lol^
 ||pinup3333.top^
 ||pinup341.com^
@@ -627892,7 +627882,6 @@
 ||pokerdom327.top^
 ||pokerdom328.fun^
 ||pokerdom340.fun^
-||pokerdom34j.com^
 ||pokerdom365amp.ru^
 ||pokerdom367.buzz^
 ||pokerdom372.fun^
@@ -628048,7 +628037,6 @@
 ||pokerdomisu.casino^
 ||pokerdomjiv.cc^
 ||pokerdomkazinoplay777.ru^
-||pokerdomklp.top^
 ||pokerdomkox.top^
 ||pokerdomlogin.life^
 ||pokerdomlogin.today^
@@ -650304,6 +650292,7 @@
 ||r7bet-br-net.pages.dev^
 ||r7bet-br-org.pages.dev^
 ||r7bet-brazil.com^
+||r7bet-cryptocasinocomparison.com^
 ||r7bet-cryptogamblingsites.cc^
 ||r7bet-play-com.pages.dev^
 ||r7betapk.com^
@@ -716133,6 +716122,7 @@
 ||sky-scs-sungaitoto-rent.pages.dev^
 ||sky-slot1.xyz^
 ||sky-slots.one^
+||sky-stake-casino.com^
 ||sky-vegas-casino.co.uk^
 ||sky-vegas-casino.uk^
 ||sky-vegas-casino.uk.com^
@@ -739252,7 +739242,6 @@
 ||slotsiteleri.bid^
 ||slotsiteleri.co^
 ||slotsiteleri.guru^
-||slotsitelerilistesi.click^
 ||slotsitelerilistesi.me^
 ||slotsitelerilistesi.net^
 ||slotsitelerim.com^

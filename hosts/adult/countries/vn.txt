@@ -1,10 +1,11 @@
 # Title: EZOBLOCKER Adult, Vietnam (vn)
-# Domains: 175 | Updated: 2026-12-24
+# Domains: 204 | Updated: 2026-12-25
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/vn.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 0.0.0.0 88phimsexhay.com
+0.0.0.0 88phimsexviet.com
 0.0.0.0 99phimsexhay.com
 0.0.0.0 appsexhot.com
 0.0.0.0 arkana-muebles.com
@@ -31,8 +32,10 @@
 0.0.0.0 cliphotvnn.fun
 0.0.0.0 cliphotvnz.beauty
 0.0.0.0 cliphotvnz.cyou
+0.0.0.0 cliphotvnz.monster
 0.0.0.0 clipphot69.xyz
 0.0.0.0 clipvip.blog
+0.0.0.0 clipvn.blog
 0.0.0.0 coisexvn.net
 0.0.0.0 cophimsexhay.com
 0.0.0.0 dochoinam.com
@@ -71,6 +74,7 @@
 0.0.0.0 member.xoidau.live
 0.0.0.0 mobiblogtv.online
 0.0.0.0 mobiblogtvz.club
+0.0.0.0 mobiblogtvz.homes
 0.0.0.0 nam18.vn
 0.0.0.0 nuhoangkhoaicam.vn
 0.0.0.0 phaixemsex1.online
@@ -84,6 +88,7 @@
 0.0.0.0 phimnhe.tv
 0.0.0.0 phimsexaz.net
 0.0.0.0 phimsexdep.org
+0.0.0.0 phimsexgai.pro
 0.0.0.0 phimsexhay.us
 0.0.0.0 phimsexhaybj.com
 0.0.0.0 phimsexhaychon.com
@@ -99,26 +104,46 @@
 0.0.0.0 phimsexhayz.net
 0.0.0.0 phimsexme.com
 0.0.0.0 phimsexmy.click
+0.0.0.0 phimsexsuong.blog
 0.0.0.0 phimsextapthe.net
+0.0.0.0 phimsextapthe69.com
 0.0.0.0 phimsexviet128.com
+0.0.0.0 phimsexvieta69.com
 0.0.0.0 phimsexvietbj.com
 0.0.0.0 phimsexvietnhat.com
+0.0.0.0 phimsexvietnon.com
 0.0.0.0 phimsexvietsubx.blog
+0.0.0.0 phimsexvietvelo.com
+0.0.0.0 phimsexvietxinh.com
+0.0.0.0 phimsexvietxxx.com
+0.0.0.0 phimsexvn22.com
 0.0.0.0 phimsexvnquaylen.com
 0.0.0.0 phimsub.blog
 0.0.0.0 phimxex.net
 0.0.0.0 qmhphimsex.com
+0.0.0.0 qmhsex.app
 0.0.0.0 qmhsex.beer
+0.0.0.0 qmhsexhd.com
 0.0.0.0 qmhsexza.net
 0.0.0.0 qmhsexzd.net
 0.0.0.0 qmhsexze.net
 0.0.0.0 qmhsexzg.com
 0.0.0.0 qmhsexzg.net
+0.0.0.0 qmhsexzh.net
+0.0.0.0 qmhsexzi.net
+0.0.0.0 qmhsexzj.net
+0.0.0.0 qmhsexzk.net
+0.0.0.0 qmhsexzl.net
 0.0.0.0 qmhsexzm.com
+0.0.0.0 qmhsexzq.com
 0.0.0.0 qmhsexzr.com
+0.0.0.0 qmhsexzu.com
 0.0.0.0 rungrung.vn
 0.0.0.0 s1.sexheo.blog
 0.0.0.0 santasheaven.ch
+0.0.0.0 sex-viet69.com
+0.0.0.0 sex88.blog
+0.0.0.0 sexchinavn.blog
 0.0.0.0 sexhayvc.tv
 0.0.0.0 sexhotviet.com
 0.0.0.0 sexlive69.net
@@ -142,6 +167,7 @@
 0.0.0.0 sexvn.win
 0.0.0.0 sexvn88hd.blog
 0.0.0.0 sexvndep.com
+0.0.0.0 sexvnme.com
 0.0.0.0 sexvnn-tv.blog
 0.0.0.0 shopthaonguyen-store.com
 0.0.0.0 shoptinhai.org
@@ -153,9 +179,11 @@
 0.0.0.0 snapshop.vn
 0.0.0.0 sphimsex.net
 0.0.0.0 tmscsp.scoripfragin.blog
+0.0.0.0 top1sexvn.com
 0.0.0.0 trungdochoi.com
 0.0.0.0 viet69cam.com
 0.0.0.0 viet69hays.live
+0.0.0.0 viet69hihi.net
 0.0.0.0 viet69ws.com
 0.0.0.0 viet69z.blog
 0.0.0.0 viet69z.uno
@@ -166,6 +194,7 @@
 0.0.0.0 vietsexx.blog
 0.0.0.0 vintoy.vn
 0.0.0.0 viwaphd.blog
+0.0.0.0 vnsextop1.pro
 0.0.0.0 vntoy.vn
 0.0.0.0 xamvn18.blog
 0.0.0.0 xemsexvnonline.net

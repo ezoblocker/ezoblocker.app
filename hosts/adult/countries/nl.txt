@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Netherlands (nl)
-# Domains: 45 | Updated: 2026-12-24
+# Domains: 46 | Updated: 2026-12-25
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/nl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -35,6 +35,7 @@
 0.0.0.0 peachveilprive.com
 0.0.0.0 poppers-store.nl
 0.0.0.0 purelust.com
+0.0.0.0 samenprive.nl
 0.0.0.0 server.algeriatimes.net
 0.0.0.0 sexbaza.nl
 0.0.0.0 sextoyland.be

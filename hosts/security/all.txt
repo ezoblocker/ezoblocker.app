@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 28,441 | Updated: 2026-12-24
+# Domains: 28,438 | Updated: 2026-12-25
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2800,7 +2800,6 @@
 0.0.0.0 booking-reservation-confirmation-id-8159691.com
 0.0.0.0 booking-verify-usa.com
 0.0.0.0 booklng-gudtr.com
-0.0.0.0 booklng-reserve.com
 0.0.0.0 booklnge.cfd
 0.0.0.0 borqelva.site
 0.0.0.0 boursoramalivret.vip
@@ -12047,7 +12046,6 @@
 0.0.0.0 koinbaye-at-x-exchange.pages.dev
 0.0.0.0 konbase-logn.pages.dev
 0.0.0.0 konsquare-login-io.pages.dev
-0.0.0.0 konto-daten-aktualisieren.de
 0.0.0.0 kontoparibas-digital.pages.dev
 0.0.0.0 kontoparibassoft-click.pages.dev
 0.0.0.0 koocoin-login-eng.pages.dev
@@ -16317,6 +16315,7 @@
 0.0.0.0 meu-chat-openai.pages.dev
 0.0.0.0 mewhatsapp.pages.dev
 0.0.0.0 mewwalletfix.pages.dev
+0.0.0.0 mexcpro.store
 0.0.0.0 mexil-vonor-biz-haral-tovin-nd12kt12.pages.dev
 0.0.0.0 mexil-voron-biz-lenax-sadir-nd11kt12.pages.dev
 0.0.0.0 mexiro-meta-quantok-business-28126.pages.dev
@@ -18585,7 +18584,6 @@
 0.0.0.0 phantom-wallat.pages.dev
 0.0.0.0 phantom-watlats.pages.dev
 0.0.0.0 phantom-web-io.pages.dev
-0.0.0.0 phantomapp.click
 0.0.0.0 phantomextensionupdatev12.pages.dev
 0.0.0.0 phantomissue-fix.pages.dev
 0.0.0.0 phantompayment.net
@@ -23317,7 +23315,6 @@
 0.0.0.0 tevetjpnqa.shop
 0.0.0.0 tevewavix.club
 0.0.0.0 tew-whatsapp.com.cn
-0.0.0.0 texeluxosk.top
 0.0.0.0 texeprooio.club
 0.0.0.0 texeproxog.love
 0.0.0.0 texeroxsgf.love
