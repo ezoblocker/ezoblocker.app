@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 27,676 | Updated: 2026-12-25
+# Domains: 27,669 | Updated: 2026-12-25
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3487,7 +3487,6 @@
 0.0.0.0 claim-aethir-page.pages.dev
 0.0.0.0 claim-alert-verify-esl-org.cfd
 0.0.0.0 claim-alert-verify-esl-org.sbs
-0.0.0.0 claim-alert-verify-esl.cfd
 0.0.0.0 claim-alert-verify-esl.sbs
 0.0.0.0 claim-blockdagnet.pages.dev
 0.0.0.0 claim-bonus-mabar168loginnet.pages.dev
@@ -10258,7 +10257,6 @@
 0.0.0.0 howtosigninidriveusingfacebookorgoogle.pages.dev
 0.0.0.0 howw----startttt---ledgrrr.pages.dev
 0.0.0.0 hpme-kraken-en-pro.pages.dev
-0.0.0.0 hqr-whatsapp.com.cn
 0.0.0.0 hrd-in--logn-trezr-ng.pages.dev
 0.0.0.0 hrd-ldgr-login.pages.dev
 0.0.0.0 hrd-page--trzrlog-dev.pages.dev
@@ -11500,6 +11498,7 @@
 0.0.0.0 jaxomirav-velunarte.pages.dev
 0.0.0.0 jayxstore.site
 0.0.0.0 jegustbestattungen.de
+0.0.0.0 jellycatbrazil.com
 0.0.0.0 jellycatoutelt.com
 0.0.0.0 jellycatoutlets.top
 0.0.0.0 jellycatr.shop
@@ -11758,7 +11757,6 @@
 0.0.0.0 koulutus-cantante-piano-demokratia.pages.dev
 0.0.0.0 kovaro-meta-lentok-business-28126.pages.dev
 0.0.0.0 kpi-whatsapp.com.cn
-0.0.0.0 kqz-whatsapp.com.cn
 0.0.0.0 kr-binance.com.cn
 0.0.0.0 kr-ken-log-in.pages.dev
 0.0.0.0 kr-ken-login.pages.dev
@@ -14957,7 +14955,6 @@
 0.0.0.0 logi-krken-com-auths.pages.dev
 0.0.0.0 logi-ledg-livee-en.pages.dev
 0.0.0.0 logi-robiinhud-account.pages.dev
-0.0.0.0 logic-ai-update.com
 0.0.0.0 logicoins-quare.pages.dev
 0.0.0.0 logiien-uphold-en.pages.dev
 0.0.0.0 logiien-upholde.pages.dev
@@ -15301,7 +15298,6 @@
 0.0.0.0 lyve-laedger-com.pages.dev
 0.0.0.0 lyve-laedger-get.pages.dev
 0.0.0.0 lyve-laedger-io.pages.dev
-0.0.0.0 m-a-whatsapp.com.cn
 0.0.0.0 m-alignedlayer.pages.dev
 0.0.0.0 m-curvefinance.pages.dev
 0.0.0.0 m-euwhatsapp.com.cn
@@ -16173,7 +16169,6 @@
 0.0.0.0 mywhtspp.pages.dev
 0.0.0.0 myyonlyfanss.pages.dev
 0.0.0.0 myywhatsaap.pages.dev
-0.0.0.0 mzn-whatsapp.com.cn
 0.0.0.0 n-arwhatsapp.com.cn
 0.0.0.0 n-b-whatsapp.com.cn
 0.0.0.0 n-dax-log-en.pages.dev
@@ -18042,7 +18037,6 @@
 0.0.0.0 pepeunchnlive.pages.dev
 0.0.0.0 pepeuncle.pages.dev
 0.0.0.0 pepeunworkframe.pages.dev
-0.0.0.0 peq-whatsapp.com.cn
 0.0.0.0 perdium-aegion-uniswap-clone-107fa3.pages.dev
 0.0.0.0 perdium-aegion-uniswap-clone-7b5921.pages.dev
 0.0.0.0 perfect-exchange-margaret-hill-693.pages.dev
@@ -18132,6 +18126,7 @@
 0.0.0.0 pl-oferta672839.icu
 0.0.0.0 pl-oferta769438742.shop
 0.0.0.0 pl-oferta853654898.cfd
+0.0.0.0 pl-oferta9435-ipad-pro-13-m4-wifi-cellular-2tb.sbs
 0.0.0.0 pl-oferta983283.sbs
 0.0.0.0 pl-oferta983892.sbs
 0.0.0.0 pl-oferta98434.shop
@@ -22407,6 +22402,7 @@
 0.0.0.0 tejegqdzwa.club
 0.0.0.0 tejegqdzwa.ink
 0.0.0.0 tejegqdzwa.work
+0.0.0.0 tejegqiflx.club
 0.0.0.0 tejegqjrmkt.click
 0.0.0.0 tejegqjrmkt.ink
 0.0.0.0 tejegqrfyob.wiki
@@ -22736,7 +22732,6 @@
 0.0.0.0 tiger189-login-50m.pages.dev
 0.0.0.0 tiger24login.lol
 0.0.0.0 tiger78-login.click
-0.0.0.0 tij-whatsapp.com.cn
 0.0.0.0 tik-tok-mod-apk-7l3.pages.dev
 0.0.0.0 tik-tok-mod-apk.pages.dev
 0.0.0.0 tik-tokmode.icu
@@ -24900,7 +24895,6 @@
 0.0.0.0 trustwallet-usdt-airdrop-claim-eos453-ee3546w34-60dge3456.pages.dev
 0.0.0.0 trustwallet-usi.pages.dev
 0.0.0.0 trustwallet-validate.pages.dev
-0.0.0.0 trustwallet-verify.cc
 0.0.0.0 trustwalletbackup.pages.dev
 0.0.0.0 trustwalletbox.pages.dev
 0.0.0.0 trustwalletboxc.pages.dev
@@ -25164,6 +25158,7 @@
 0.0.0.0 ttrrezzrbridgee.pages.dev
 0.0.0.0 tuezer-iostart.pages.dev
 0.0.0.0 tupperware-in-omaggio-per-clienti-esselunga.cfd
+0.0.0.0 turbo200-codrix.click
 0.0.0.0 turizor-suites.pages.dev
 0.0.0.0 turkiyeisbankasiyatirimfonu-co.pages.dev
 0.0.0.0 turkiyeisbankasiyatirimprogrami-pro.pages.dev
@@ -25269,7 +25264,6 @@
 0.0.0.0 unphold-login.pages.dev
 0.0.0.0 unukdw2p.pages.dev
 0.0.0.0 uo-ledgr-starts.pages.dev
-0.0.0.0 uot-whatsapp.cn
 0.0.0.0 up-bridge--trezr.pages.dev
 0.0.0.0 up-heuld-logi.pages.dev
 0.0.0.0 up-hld-com--cdn-auth.pages.dev
@@ -26113,7 +26107,6 @@
 0.0.0.0 vinted-sale-confirmation-53142219.com
 0.0.0.0 vinted-terms.info
 0.0.0.0 vinted-trade-verification.shop
-0.0.0.0 vinteds-preparesverlflcatlons.com
 0.0.0.0 vintedshop.info
 0.0.0.0 violation-authentication.pages.dev
 0.0.0.0 viral33-evorixa.pages.dev
@@ -27063,6 +27056,7 @@
 0.0.0.0 whatsapp-sex-girl.pages.dev
 0.0.0.0 whatsapp-sex-local.pages.dev
 0.0.0.0 whatsapp-status-saver-site.pages.dev
+0.0.0.0 whatsapp-tugz.cloud
 0.0.0.0 whatsapp-ty.com.cn
 0.0.0.0 whatsapp-ud.com.cn
 0.0.0.0 whatsapp-vidios.pages.dev
@@ -27521,7 +27515,6 @@
 0.0.0.0 yronex-haven.pages.dev
 0.0.0.0 ytelcelgao.art
 0.0.0.0 ytrewesfdajhqijndsgtfybjkwdeygfdcbh.pages.dev
-0.0.0.0 ytv-whatsapp.com.cn
 0.0.0.0 yukon-gold-nz.org
 0.0.0.0 yukon-gold.co.uk
 0.0.0.0 yukongoldontario.ca
