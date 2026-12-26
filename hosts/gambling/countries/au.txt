@@ -1,9 +1,10 @@
 # Title: EZOBLOCKER Gambling, Australia (au)
-# Domains: 73 | Updated: 2026-12-25
+# Domains: 74 | Updated: 2026-12-26
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/au.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
+0.0.0.0 206bourkestreet.com
 0.0.0.0 2riverswater.com
 0.0.0.0 7bitcasino011.com
 0.0.0.0 afceamontgomery.org

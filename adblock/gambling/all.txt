@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling
-! Domains: 908,010 | Updated: 2026-12-25
+! Domains: 908,021 | Updated: 2026-12-26
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -12013,6 +12013,7 @@
 ||2068betfb.com^
 ||206betmatik.com^
 ||206bets10.com^
+||206bourkestreet.com^
 ||207betcomapp.com^
 ||207betjj.com^
 ||207betkk.com^
@@ -36724,6 +36725,7 @@
 ||963timebet.com^
 ||963tumbet.com^
 ||964goldspinia.com^
+||964hilbet.com^
 ||964kulisbet.com^
 ||964timebet.com^
 ||964tumbet.com^
@@ -104569,7 +104571,6 @@
 ||best10usaonlinecasinos.com^
 ||best168slotorg-ledakan-maxwin.pages.dev^
 ||best1xbetgames.com^
-||best2025-casino.ru^
 ||best2025-cazino.ru^
 ||best2026-cazinos.ru^
 ||best2026casino.ru^
@@ -119965,6 +119966,7 @@
 ||betizyscasino.com^
 ||betizz225.com^
 ||betizz226.com^
+||betizz227.com^
 ||betjack-casino-vip.pages.dev^
 ||betjack-casino.vip^
 ||betjackcasino.com^
@@ -164411,7 +164413,6 @@
 ||br4betbrazil.bet^
 ||br4betbrg.com^
 ||br4betbrl.com^
-||br4betcasino.com^
 ||br4betlogin.com^
 ||br4betlogin.vu^
 ||br4betloginj.com^
@@ -289932,6 +289933,10 @@
 ||eldorado-casino31.online^
 ||eldorado-casino31.ru^
 ||eldorado-casino4.fun^
+||eldorado-casino5.fun^
+||eldorado-casino6.fun^
+||eldorado-casino7.fun^
+||eldorado-casino8.fun^
 ||eldorado-casinok.lat^
 ||eldorado-casinoo.buzz^
 ||eldorado-casinoo.fun^
@@ -295190,7 +295195,6 @@
 ||eternalslots-3.pages.dev^
 ||eternalslots-6.pages.dev^
 ||eternalslots-casino-vip.pages.dev^
-||eternalslots-casino.com^
 ||eternalslots-casino.vip^
 ||eternalslots-com-de.pages.dev^
 ||eternalslots-cz.com^
@@ -313540,6 +313544,7 @@
 ||free-online-pokies.net^
 ||free-online-pokies.org^
 ||free-online-slotgames.com^
+||free-online-slots-usa.com^
 ||free-onlinecasino-gambling.com^
 ||free-patih.com^
 ||free-penny-machine-bonuses.pages.dev^
@@ -374450,6 +374455,7 @@
 ||ibiza168-slot88.pages.dev^
 ||ibiza88-slot.pages.dev^
 ||ibizabet-giris-top.pages.dev^
+||ibizabet-giris.top^
 ||ibizabet.bid^
 ||ibizabet.co^
 ||ibizabet.com^
@@ -412885,6 +412891,7 @@
 ||jojobettr.cc^
 ||jojobetturkiye.info^
 ||jojobettv.com^
+||jojobetwikipedia.com^
 ||jojobetwin.pages.dev^
 ||jojocasino.uk^
 ||jojocasino.uk.net^
@@ -480604,7 +480611,6 @@
 ||lucky-wave-casinos-nl.nl^
 ||lucky-wave-casinos.co.uk^
 ||lucky-wave-casinos.com^
-||lucky-wavecasinos.org^
 ||lucky-win-game482.cfd^
 ||lucky-win-spin.online^
 ||lucky-wins-au.com^
@@ -510259,7 +510265,6 @@
 ||mcwcasino-ww.pages.dev^
 ||mcwcasino.ae.org^
 ||mcwcasino.app^
-||mcwcasino.art^
 ||mcwcasino.asia^
 ||mcwcasino.beer^
 ||mcwcasino.bid^
@@ -529715,6 +529720,7 @@
 ||mondialcasino.ca^
 ||mondialcasinoca-com.pages.dev^
 ||mondialcasinoca.com^
+||mondialcasinolu.com^
 ||mondialcasinoonline-com.pages.dev^
 ||mondialcasinoonline.com^
 ||mondibet255.com^
@@ -539526,6 +539532,7 @@
 ||mrgreenuk.com^
 ||mrgreenvedonlyonti.com^
 ||mrgreenvip-ca.com^
+||mrgreenwin-de.com^
 ||mrgroupcasino.pages.dev^
 ||mrgroupslot.com^
 ||mrgroupslot.vu^
@@ -618819,6 +618826,10 @@
 ||pinupcasinomexico9.mx^
 ||pinupcasinomirror.com^
 ||pinupcasinomovil.cl^
+||pinupcasinomp5.fun^
+||pinupcasinomp6.fun^
+||pinupcasinomv5.fun^
+||pinupcasinomv6.fun^
 ||pinupcasinon.com^
 ||pinupcasinonicaragua.com^
 ||pinupcasinoo.net.ru^
@@ -624652,7 +624663,6 @@
 ||play567togel.pages.dev^
 ||play5lionsmegaways.com^
 ||play777-pokerdom.buzz^
-||play777-pokerdom.net^
 ||play777-pokerdom.shop^
 ||play777strikeslot.co.za^
 ||play77betlogin.club^
@@ -721507,7 +721517,6 @@
 ||skycrown-bonuses-au.com^
 ||skycrown-bonuses-com.pages.dev^
 ||skycrown-bonuses.com^
-||skycrown-casino-77.com^
 ||skycrown-casino-at.at^
 ||skycrown-casino-at.com^
 ||skycrown-casino-at.eu.com^
@@ -804897,6 +804906,7 @@
 ||titipan-jagoledak.pages.dev^
 ||titipan-merahtoto.pages.dev^
 ||titipansuburtoto.pages.dev^
+||titipoker.online^
 ||titipoker.top^
 ||titipokerrating.top^
 ||titipusat-slotgacor2026.pages.dev^
@@ -843214,6 +843224,7 @@
 ||vavadatop26s.com^
 ||vavadatop50fs.com^
 ||vavadatop70fs.com^
+||vavadatopcasino2.buzz^
 ||vavadatopone.com^
 ||vavadatopovi-43.sbs^
 ||vavadatops.com^
@@ -858036,6 +858047,7 @@
 ||vodkacasino12.skin^
 ||vodkacasino126.online^
 ||vodkacasino151.buzz^
+||vodkacasino153.buzz^
 ||vodkacasino18.online^
 ||vodkacasino1806.cc^
 ||vodkacasino1fp.buzz^
@@ -873962,7 +873974,6 @@
 ||win2daycasino-at.eu.com^
 ||win2daycasino-de.com^
 ||win2daycasino.co.uk^
-||win2daycasino.com^
 ||win2daycasino.fr^
 ||win2daycasino.it^
 ||win2daycasinos.at^

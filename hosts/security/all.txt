@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 27,681 | Updated: 2026-12-25
+# Domains: 27,673 | Updated: 2026-12-26
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3263,7 +3263,6 @@
 0.0.0.0 c-oinbase-chrome-extension.pages.dev
 0.0.0.0 c-oinsquarelogiapps.pages.dev
 0.0.0.0 c-op-whatsapp.com.cn
-0.0.0.0 c-q-whatsapp.com.cn
 0.0.0.0 ca-freedom-mobile5g.net
 0.0.0.0 caaaalllmeee452.pages.dev
 0.0.0.0 cache-bank-class-gear.pages.dev
@@ -3488,7 +3487,6 @@
 0.0.0.0 cl-icloud-find.com
 0.0.0.0 claim-aethir-page.pages.dev
 0.0.0.0 claim-alert-verify-esl-org.cfd
-0.0.0.0 claim-alert-verify-esl-org.sbs
 0.0.0.0 claim-alert-verify-esl.sbs
 0.0.0.0 claim-blockdagnet.pages.dev
 0.0.0.0 claim-bonus-mabar168loginnet.pages.dev
@@ -8048,6 +8046,7 @@
 0.0.0.0 finanzonline-at-com.pages.dev
 0.0.0.0 finanzonline-at.info
 0.0.0.0 finanzonline-bmf-26.com
+0.0.0.0 finanzonline-bmf-info.com
 0.0.0.0 finanzonline-portal.at
 0.0.0.0 finanzonline-secure.com
 0.0.0.0 find-icloud-fmi.org
@@ -8940,7 +8939,6 @@
 0.0.0.0 gpt3vadipexplatform.net
 0.0.0.0 gptopp.info
 0.0.0.0 gqb-w-hatsapp.hl.cn
-0.0.0.0 gqh-whatsapp.com.cn
 0.0.0.0 grand-bonus-up-rush-sign-17.hamdah.shop
 0.0.0.0 grandpashabetgirisleri.net
 0.0.0.0 gratis-sex-kontakt.info
@@ -11763,7 +11761,6 @@
 0.0.0.0 korzumo-velkavi-ravmelo.pages.dev
 0.0.0.0 koulutus-cantante-piano-demokratia.pages.dev
 0.0.0.0 kovaro-meta-lentok-business-28126.pages.dev
-0.0.0.0 kpi-whatsapp.com.cn
 0.0.0.0 kr-binance.com.cn
 0.0.0.0 kr-ken-log-in.pages.dev
 0.0.0.0 kr-ken-login.pages.dev
@@ -16177,7 +16174,6 @@
 0.0.0.0 myyonlyfanss.pages.dev
 0.0.0.0 myywhatsaap.pages.dev
 0.0.0.0 n-arwhatsapp.com.cn
-0.0.0.0 n-b-whatsapp.com.cn
 0.0.0.0 n-dax-log-en.pages.dev
 0.0.0.0 n-dax-loggin.pages.dev
 0.0.0.0 n-dex-login-en.pages.dev
@@ -22659,7 +22655,6 @@
 0.0.0.0 terzuni-mpt-qorvani-r6d2me51.pages.dev
 0.0.0.0 terzzor-login.pages.dev
 0.0.0.0 tevetjpnqa.shop
-0.0.0.0 tew-whatsapp.com.cn
 0.0.0.0 texeprooio.club
 0.0.0.0 texeproxog.love
 0.0.0.0 texeroxsgf.love
@@ -27224,10 +27219,8 @@
 0.0.0.0 whtsappaedzuan.bond
 0.0.0.0 whtsapww.pages.dev
 0.0.0.0 whtspp.pages.dev
-0.0.0.0 whz-whatsapp.com.cn
 0.0.0.0 will-ledgre-start.pages.dev
 0.0.0.0 wilran-lostek-biz-harvok-selmor-sp9ct12.pages.dev
-0.0.0.0 wim-whatsapp.com.cn
 0.0.0.0 win-a-500-tesco-gift-card-174d7d.pages.dev
 0.0.0.0 win-whatapp.com
 0.0.0.0 windows-microsoft-updates-gateway.pages.dev
@@ -27613,7 +27606,6 @@
 0.0.0.0 zhifeiji-j.com.cn
 0.0.0.0 zhondaruve-shop.pages.dev
 0.0.0.0 zian-whatsapp.com.cn
-0.0.0.0 zifeiji-img.com.cn
 0.0.0.0 zifeijicore.com.cn
 0.0.0.0 zimra-kemvi-biz-lento-korxo-sp21ct3.pages.dev
 0.0.0.0 zimra-zarxo-biz-lento-kemvi-sp21ct3.pages.dev
