@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 26,842 | Updated: 2026-12-26
+# Domains: 26,834 | Updated: 2026-12-26
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7884,6 +7884,7 @@
 0.0.0.0 flowbit-panelhub.pages.dev
 0.0.0.0 fluxaro.es
 0.0.0.0 fluxo-caixa-blacaman.pages.dev
+0.0.0.0 fmi-info-apple.com
 0.0.0.0 fol-whatapp.com.cn
 0.0.0.0 foluxaravi.cfd
 0.0.0.0 footjobvirgin-pamela-morrison-foot-show-and-toy-try.pages.dev
@@ -7924,7 +7925,6 @@
 0.0.0.0 fpmarketsthailand-com.pages.dev
 0.0.0.0 fpmarketsuae-com.pages.dev
 0.0.0.0 fqa-trerz.pages.dev
-0.0.0.0 fqp-whatsapp.com.cn
 0.0.0.0 fqs-ledgrewalite-helps.pages.dev
 0.0.0.0 fr-lmpts.pages.dev
 0.0.0.0 fr-outlook-selfservice.pages.dev
@@ -9327,7 +9327,6 @@
 0.0.0.0 herqorvax-biz-mortax-603026.pages.dev
 0.0.0.0 hervar-biz-penqor-1326xfz.pages.dev
 0.0.0.0 hervil-biz-penqor-100326.pages.dev
-0.0.0.0 hex-whatsapp.com.cn
 0.0.0.0 hezoowhatsapaaaa.pages.dev
 0.0.0.0 hgdfhfdherdhfdtfg.xyz
 0.0.0.0 hgfdfggtfdfgh.pages.dev
@@ -10402,7 +10401,6 @@
 0.0.0.0 instagram-login-805.pages.dev
 0.0.0.0 instagram-login-bci.pages.dev
 0.0.0.0 instagram-login-csb.pages.dev
-0.0.0.0 instagram-login.page
 0.0.0.0 instagram-model-outfits-roblox.pages.dev
 0.0.0.0 instagram-secure-c32.pages.dev
 0.0.0.0 instagram-stories-facebook-1.pages.dev
@@ -11153,7 +11151,6 @@
 0.0.0.0 jksdfj2-lol.pages.dev
 0.0.0.0 jljl3cashph.com
 0.0.0.0 jls-whats-app.com.cn
-0.0.0.0 jnc-whatsapp.com.cn
 0.0.0.0 jo9cdn4h.pages.dev
 0.0.0.0 joanthivenerl3tz3q707.pages.dev
 0.0.0.0 jogarrobloxdragonballxenoverse.pages.dev
@@ -14986,6 +14983,7 @@
 0.0.0.0 media-leedger-download.pages.dev
 0.0.0.0 medias-trustwallet.com
 0.0.0.0 medibank-glsgroup.com.ph
+0.0.0.0 meet-googlc-app.live
 0.0.0.0 meet-google-com.cc
 0.0.0.0 meet-google3859855.pages.dev
 0.0.0.0 meine-deutsche-bank-treuhand.de
@@ -14998,7 +14996,6 @@
 0.0.0.0 melxora-vault.pages.dev
 0.0.0.0 melzuri-mpt-qorvavo-a6d8ka93.pages.dev
 0.0.0.0 memberttktokcs.org
-0.0.0.0 mer-whatsapp.com.cn
 0.0.0.0 mercadon.website
 0.0.0.0 mercadona-2uz.pages.dev
 0.0.0.0 mercadona-ai.org
@@ -17501,7 +17498,6 @@
 0.0.0.0 pisangjitunet-pusat-tabel-bayaran.pages.dev
 0.0.0.0 pivaro-meta-qantir-business-28126.pages.dev
 0.0.0.0 pjbradescoatendimento.com
-0.0.0.0 pjc-whatsapp.com.cn
 0.0.0.0 pjlska-bitradex.top
 0.0.0.0 pk-dostawa649307inpost.cyou
 0.0.0.0 pkobp-pl-weryfikacja.com
@@ -21546,7 +21542,6 @@
 0.0.0.0 t-rezosuite-app.pages.dev
 0.0.0.0 t-s-whats-app.hl.cn
 0.0.0.0 t-trezosuiteus.pages.dev
-0.0.0.0 t-z-whatsapp.com.cn
 0.0.0.0 t1everdayadget.shop
 0.0.0.0 t1whatsappsex.pages.dev
 0.0.0.0 t2332traz0r75xvc.pages.dev
@@ -25656,7 +25651,6 @@
 0.0.0.0 wb-ledger-live-us.pages.dev
 0.0.0.0 wbcloud-wallt-tresm.pages.dev
 0.0.0.0 wbe-whastapp.cc
-0.0.0.0 wcz-whatsapp.com.cn
 0.0.0.0 we-love-faberliccom.site
 0.0.0.0 we-treezrr-bridge.pages.dev
 0.0.0.0 wealthsilo.io
@@ -26429,7 +26423,6 @@
 0.0.0.0 withdraw-uniswapv4.pages.dev
 0.0.0.0 wlcome-io-kucoin-en.pages.dev
 0.0.0.0 wlcome-trzor-suite.pages.dev
-0.0.0.0 wlf-whatsapp.com.cn
 0.0.0.0 wlpafasfasfasfasfafas.pages.dev
 0.0.0.0 wlt-exdust-access.pages.dev
 0.0.0.0 wlt-exodus.pages.dev
@@ -26644,7 +26637,6 @@
 0.0.0.0 xn--trustwllt-51a4g.com
 0.0.0.0 xn--trzor-suite-3qb.org
 0.0.0.0 xn--volksbank-osterburg-lchow-dannenberg-y0d.de
-0.0.0.0 xn--yutube-bgb.com
 0.0.0.0 xn--zalora-gp7i269vesva5r7a.cc
 0.0.0.0 xnxx-viral-2025.pages.dev
 0.0.0.0 xodus-wallet-us.pages.dev
