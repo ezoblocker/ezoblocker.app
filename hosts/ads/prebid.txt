@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, ad exchange endpoints from Prebid.js / Prebid Server adapters
-# Domains: 169 | Updated: 2026-12-26
+# Domains: 162 | Updated: 2026-12-26
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/prebid.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -56,13 +56,10 @@
 0.0.0.0 bid.revantage.io
 0.0.0.0 bid.rtbshark.com
 0.0.0.0 bidder-us-east-1.getblue.io
-0.0.0.0 bidder.apester.com
 0.0.0.0 bidder.onomagic.com
-0.0.0.0 bidder.yaleo.com
 0.0.0.0 bidsmind.pbsadverxo.com
 0.0.0.0 bn.bidfuse.com
 0.0.0.0 capi.connatix.com
-0.0.0.0 cdn.bmcdn7.com
 0.0.0.0 cdn.dxtech.ai
 0.0.0.0 cdn.orangeclickmedia.com
 0.0.0.0 cds.connatix.com
@@ -75,7 +72,6 @@
 0.0.0.0 dsp.brainx.tech
 0.0.0.0 dsp.rcoreads.com
 0.0.0.0 east-api.harion-ma.com
-0.0.0.0 east-backend.mycodemedia.com
 0.0.0.0 east-node.verben.com
 0.0.0.0 endpoint1.nativeagents.ai
 0.0.0.0 endpoint1.qt.io
@@ -147,17 +143,14 @@
 0.0.0.0 rtbinsight.ru
 0.0.0.0 s-bid.rmp.rakuten.com
 0.0.0.0 s.oa.opera.com
-0.0.0.0 sync.apester.com
+0.0.0.0 service.gnetrtb.com
 0.0.0.0 sync.hx.compasonline.com
 0.0.0.0 sync.kiviads.com
-0.0.0.0 sync.lunamedia.live
 0.0.0.0 sync.oraki.io
 0.0.0.0 sync.pubrise.ai
-0.0.0.0 sync.spoutroserve.com
 0.0.0.0 sync.sweetgum.io
 0.0.0.0 sync.tagoras.io
 0.0.0.0 sync.twist.win
-0.0.0.0 sync.zxyvrtd.com
 0.0.0.0 sync2.adnetwork.agency
 0.0.0.0 taetee.com
 0.0.0.0 traffic1.rocketlab.ai

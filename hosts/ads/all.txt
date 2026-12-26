@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 511 | Updated: 2026-12-26
+# Domains: 504 | Updated: 2026-12-26
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -55,6 +55,7 @@
 0.0.0.0 ads.metroparent.com
 0.0.0.0 ads.nuba.io
 0.0.0.0 ads.pulsedsp.com
+0.0.0.0 ads.purelocalmedia.de
 0.0.0.0 ads.surveymachine.io
 0.0.0.0 ads.use.madsense.io
 0.0.0.0 adserver.axelspringer.ad
@@ -137,9 +138,7 @@
 0.0.0.0 bid.rtbshark.com
 0.0.0.0 bidagent.xadchina.cn
 0.0.0.0 bidder-us-east-1.getblue.io
-0.0.0.0 bidder.apester.com
 0.0.0.0 bidder.onomagic.com
-0.0.0.0 bidder.yaleo.com
 0.0.0.0 bidsmind.pbsadverxo.com
 0.0.0.0 bidswitch.bidder.mediakeys.io
 0.0.0.0 bksnimages.com
@@ -179,7 +178,6 @@
 0.0.0.0 cdn.assetsopen.com
 0.0.0.0 cdn.bidzapstream.com
 0.0.0.0 cdn.bighappy.co
-0.0.0.0 cdn.bmcdn7.com
 0.0.0.0 cdn.dxtech.ai
 0.0.0.0 cdn.liftoffintl-creatives.io
 0.0.0.0 cdn.madisondsp.com
@@ -238,7 +236,6 @@
 0.0.0.0 e164130.playdigo.live
 0.0.0.0 e238249.playdigo.live
 0.0.0.0 east-api.harion-ma.com
-0.0.0.0 east-backend.mycodemedia.com
 0.0.0.0 east-node.verben.com
 0.0.0.0 eexsync.com
 0.0.0.0 eficiens-serving.com
@@ -425,6 +422,7 @@
 0.0.0.0 semseoymas.com
 0.0.0.0 semseoymas.net
 0.0.0.0 servedbyivo.com
+0.0.0.0 service.gnetrtb.com
 0.0.0.0 servicesadmedia.io
 0.0.0.0 sniperimg4.com
 0.0.0.0 spirable.com
@@ -444,21 +442,16 @@
 0.0.0.0 static.highvibes.media
 0.0.0.0 static.recod3suite.com
 0.0.0.0 static.retailspotads.com
-0.0.0.0 static2.creative-serving.org
 0.0.0.0 stats.feeltapmobi.com
 0.0.0.0 streamads.exiber.com
 0.0.0.0 svas.skoiy.xyz
-0.0.0.0 sync.apester.com
 0.0.0.0 sync.hx.compasonline.com
 0.0.0.0 sync.kiviads.com
-0.0.0.0 sync.lunamedia.live
 0.0.0.0 sync.oraki.io
 0.0.0.0 sync.pubrise.ai
-0.0.0.0 sync.spoutroserve.com
 0.0.0.0 sync.sweetgum.io
 0.0.0.0 sync.tagoras.io
 0.0.0.0 sync.twist.win
-0.0.0.0 sync.zxyvrtd.com
 0.0.0.0 sync2.adnetwork.agency
 0.0.0.0 t.adctv.com
 0.0.0.0 taetee.com

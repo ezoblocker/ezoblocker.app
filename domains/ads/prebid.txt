@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, ad exchange endpoints from Prebid.js / Prebid Server adapters
-# Domains: 169 | Updated: 2026-12-26
+# Domains: 162 | Updated: 2026-12-26
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/domains/ads/prebid.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -56,13 +56,10 @@ bid.realry.com
 bid.revantage.io
 bid.rtbshark.com
 bidder-us-east-1.getblue.io
-bidder.apester.com
 bidder.onomagic.com
-bidder.yaleo.com
 bidsmind.pbsadverxo.com
 bn.bidfuse.com
 capi.connatix.com
-cdn.bmcdn7.com
 cdn.dxtech.ai
 cdn.orangeclickmedia.com
 cds.connatix.com
@@ -75,7 +72,6 @@ directo.prebidserving.com
 dsp.brainx.tech
 dsp.rcoreads.com
 east-api.harion-ma.com
-east-backend.mycodemedia.com
 east-node.verben.com
 endpoint1.nativeagents.ai
 endpoint1.qt.io
@@ -147,17 +143,14 @@ rtb.zentotem.net
 rtbinsight.ru
 s-bid.rmp.rakuten.com
 s.oa.opera.com
-sync.apester.com
+service.gnetrtb.com
 sync.hx.compasonline.com
 sync.kiviads.com
-sync.lunamedia.live
 sync.oraki.io
 sync.pubrise.ai
-sync.spoutroserve.com
 sync.sweetgum.io
 sync.tagoras.io
 sync.twist.win
-sync.zxyvrtd.com
 sync2.adnetwork.agency
 taetee.com
 traffic1.rocketlab.ai

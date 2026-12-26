@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 511 | Updated: 2026-12-26
+# Domains: 504 | Updated: 2026-12-26
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -55,6 +55,7 @@ ads.madsense.io
 *.ads.metroparent.com
 ads.nuba.io
 *.ads.pulsedsp.com
+*.ads.purelocalmedia.de
 *.ads.surveymachine.io
 *.ads.use.madsense.io
 *.adserver.axelspringer.ad
@@ -137,9 +138,7 @@ bid.revantage.io
 bid.rtbshark.com
 *.bidagent.xadchina.cn
 bidder-us-east-1.getblue.io
-bidder.apester.com
 bidder.onomagic.com
-bidder.yaleo.com
 bidsmind.pbsadverxo.com
 *.bidswitch.bidder.mediakeys.io
 *.bksnimages.com
@@ -179,7 +178,6 @@ capi.connatix.com
 *.cdn.assetsopen.com
 *.cdn.bidzapstream.com
 *.cdn.bighappy.co
-cdn.bmcdn7.com
 cdn.dxtech.ai
 *.cdn.liftoffintl-creatives.io
 *.cdn.madisondsp.com
@@ -238,7 +236,6 @@ dsp.rcoreads.com
 e164130.playdigo.live
 e238249.playdigo.live
 east-api.harion-ma.com
-east-backend.mycodemedia.com
 east-node.verben.com
 *.eexsync.com
 *.eficiens-serving.com
@@ -425,6 +422,7 @@ sdk-orchestrator.tapresearch.com
 *.semseoymas.com
 *.semseoymas.net
 *.servedbyivo.com
+service.gnetrtb.com
 *.servicesadmedia.io
 *.sniperimg4.com
 *.spirable.com
@@ -444,21 +442,16 @@ sdk-orchestrator.tapresearch.com
 *.static.highvibes.media
 *.static.recod3suite.com
 *.static.retailspotads.com
-*.static2.creative-serving.org
 *.stats.feeltapmobi.com
 *.streamads.exiber.com
 *.svas.skoiy.xyz
-sync.apester.com
 sync.hx.compasonline.com
 sync.kiviads.com
-sync.lunamedia.live
 sync.oraki.io
 sync.pubrise.ai
-sync.spoutroserve.com
 sync.sweetgum.io
 sync.tagoras.io
 sync.twist.win
-sync.zxyvrtd.com
 sync2.adnetwork.agency
 *.t.adctv.com
 taetee.com

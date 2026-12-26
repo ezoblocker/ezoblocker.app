@@ -23,6 +23,7 @@
 *.ads.euc.madsense.io
 *.ads.metroparent.com
 *.ads.pulsedsp.com
+*.ads.purelocalmedia.de
 *.ads.surveymachine.io
 *.ads.use.madsense.io
 *.adserver.axelspringer.ad
@@ -267,7 +268,6 @@
 *.static.highvibes.media
 *.static.recod3suite.com
 *.static.retailspotads.com
-*.static2.creative-serving.org
 *.stats.feeltapmobi.com
 *.streamads.exiber.com
 *.svas.skoiy.xyz

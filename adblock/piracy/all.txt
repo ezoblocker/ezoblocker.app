@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy
-! Domains: 1,682 | Updated: 2026-12-26
+! Domains: 1,681 | Updated: 2026-12-26
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -11,7 +11,6 @@
 ||123movieputlockers.com^
 ||123moviesflix.me^
 ||123moviesto.cv^
-||123moviestv.wiki^
 ||123putlockers.me^
 ||1337x.com.im^
 ||1footybite.xyz^
