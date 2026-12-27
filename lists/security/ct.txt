@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 26,822 | Updated: 2026-12-26
+# Domains: 26,810 | Updated: 2026-12-27
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -651,7 +651,6 @@ aktivasi-dana-paylaterx.getx1x.web.id
 *.amazongiveaway1634.pages.dev
 *.amazoninvest-digital.pages.dev
 *.amazonnnnnn.pages.dev
-*.amazonprime-support.fr
 *.amazonproject.pages.dev
 *.amazonquasenovo.pages.dev
 *.amendesjusticegovmao.top
@@ -2678,7 +2677,6 @@ bet-up-sports-sign-bonus-344.hamdah.shop
 *.book-iostarttrez.pages.dev
 *.book-trezor-suite.pages.dev
 *.booking-confirmation179426app.com
-*.booking-confirmation219368app.com
 *.booking-confirmation229368app.com
 *.booking-confirmation301481app.online
 *.booking-confirmation5400912.com
@@ -7369,7 +7367,6 @@ eu-west-1.signin.aws.sign-in-core.one
 *.f-g-h-whatsapp.com.cn
 *.f-indmyiphone.info
 *.f-k-w-whatsapp.com.cn
-*.f-p-b-whatsapp.com.cn
 *.f-whatsap-p.com.cn
 *.f-x-p-whatsapp.com.cn
 *.f8e3-482c-coinbase-listing.pages.dev
@@ -7718,7 +7715,6 @@ eu-west-1.signin.aws.sign-in-core.one
 *.faqs-trzr-io-logg.pages.dev
 *.faqs-trzzo-io.pages.dev
 *.faqs-us-exxods.pages.dev
-*.far-whatsapp.com.cn
 *.farnixo-biz-kelvar-5126.pages.dev
 *.farynox17-1haven.pages.dev
 *.farynox17-1vault.pages.dev
@@ -7996,7 +7992,6 @@ feedbackws.icloud.saii-parcel.lol
 *.g-at-whatsapp.com.cn
 *.g-im-whatsapp.com.cn
 *.g-ou-whatsapp.com.cn
-*.g-q-w-whatsapp.com.cn
 *.g00gle-servlces-notificaiton.com
 *.gaemini-login.pages.dev
 *.galabet-girisleriadresimiztr.com
@@ -11550,7 +11545,6 @@ iphone14.gift-base.top
 *.l-ive--ldgr.pages.dev
 *.l-live-learn.pages.dev
 *.l-r-w-whatsapp.com.cn
-*.l-s-whatsapp.com.cn
 *.l-webedger-login-nav.pages.dev
 *.l0bd-pemulihan-akun-gopay-co-id.pages.dev
 *.l1whatsappsex.pages.dev
@@ -15641,7 +15635,6 @@ mobile-appleid-icloud.phjhhlfz.test-web-app-analytics.comamazon-jp-verify-login.
 *.n-dax-loggin.pages.dev
 *.n-dex-login-en.pages.dev
 *.n-dex-login.pages.dev
-*.n-l-e-whatsapp.com.cn
 *.n-p-s-whatsapp.com.cn
 *.n-trzr-start.pages.dev
 *.n9invt2nbafasfiasfasfasfas.pages.dev
@@ -16105,7 +16098,6 @@ netfilx-renew.setting-payment.netfilx.com.acupgrades.com
 *.nnbxdrftyuio.pages.dev
 *.node-connectdapp.pages.dev
 *.nodechainappfix.pages.dev
-*.nop-whatsapp.com.cn
 *.nora-coinebse.pages.dev
 *.nordiqo-crypto.net
 *.nordiqo-trading.com
@@ -16978,7 +16970,6 @@ outlook.microsotfonline.cloud-auths.com
 *.oyisites-okx26-app.pages.dev
 *.oyisites-ouyicex-com.pages.dev
 *.oz-whats-app.com.cn
-*.p-q-r-whatsapp.com.cn
 *.p0rtalkeys-centrelin0kasses00.sbs
 *.p0shmarkorders.com
 *.packly-paypal-store.pages.dev
@@ -18168,7 +18159,6 @@ portal.sso.us-east-1.annazon.one
 *.pypal-online-help.pages.dev
 *.pypal.com
 *.q-ledger.pages.dev
-*.q-r-v-whatsapp.com.cn
 *.q-r-whats-app.hl.cn
 *.qantor-biz-velnix-2n03t26-8hx.pages.dev
 *.qantor-biz-velnix-2n03t26-cvw.pages.dev
@@ -25376,7 +25366,6 @@ us-west-2.signin.aws.sign-in-core.one
 *.vyrqolen-italy.com
 *.vyrqolen-netherlands.com
 *.vzn-whatsapp.com.cn
-*.w-e-q-whatsapp.com.cn
 *.w-exodswallt.pages.dev
 *.w-ledglivedownload.pages.dev
 *.w-ledgrwallet-dev.pages.dev
@@ -26680,7 +26669,6 @@ www.opay-50k-cash-transfer.fast-claim.website
 *.yutube.cm
 *.yutube.co.com
 *.yutube.pages.dev
-*.z-a-b-whatsapp.com.cn
 *.z-zhifeijiapp.com.cn
 *.z5-w-hatsapp.com.cn
 *.za-deilivery-thecourier-guy.pages.dev

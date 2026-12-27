@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 26,834 | Updated: 2026-12-26
+# Domains: 26,822 | Updated: 2026-12-27
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -651,7 +651,6 @@
 0.0.0.0 amazongiveaway1634.pages.dev
 0.0.0.0 amazoninvest-digital.pages.dev
 0.0.0.0 amazonnnnnn.pages.dev
-0.0.0.0 amazonprime-support.fr
 0.0.0.0 amazonproject.pages.dev
 0.0.0.0 amazonquasenovo.pages.dev
 0.0.0.0 amendesjusticegovmao.top
@@ -2680,7 +2679,6 @@
 0.0.0.0 book-iostarttrez.pages.dev
 0.0.0.0 book-trezor-suite.pages.dev
 0.0.0.0 booking-confirmation179426app.com
-0.0.0.0 booking-confirmation219368app.com
 0.0.0.0 booking-confirmation229368app.com
 0.0.0.0 booking-confirmation301481app.online
 0.0.0.0 booking-confirmation5400912.com
@@ -7371,7 +7369,6 @@
 0.0.0.0 f-g-h-whatsapp.com.cn
 0.0.0.0 f-indmyiphone.info
 0.0.0.0 f-k-w-whatsapp.com.cn
-0.0.0.0 f-p-b-whatsapp.com.cn
 0.0.0.0 f-whatsap-p.com.cn
 0.0.0.0 f-x-p-whatsapp.com.cn
 0.0.0.0 f8e3-482c-coinbase-listing.pages.dev
@@ -7720,7 +7717,6 @@
 0.0.0.0 faqs-trzr-io-logg.pages.dev
 0.0.0.0 faqs-trzzo-io.pages.dev
 0.0.0.0 faqs-us-exxods.pages.dev
-0.0.0.0 far-whatsapp.com.cn
 0.0.0.0 farnixo-biz-kelvar-5126.pages.dev
 0.0.0.0 farynox17-1haven.pages.dev
 0.0.0.0 farynox17-1vault.pages.dev
@@ -7999,7 +7995,6 @@
 0.0.0.0 g-at-whatsapp.com.cn
 0.0.0.0 g-im-whatsapp.com.cn
 0.0.0.0 g-ou-whatsapp.com.cn
-0.0.0.0 g-q-w-whatsapp.com.cn
 0.0.0.0 g00gle-servlces-notificaiton.com
 0.0.0.0 gaemini-login.pages.dev
 0.0.0.0 galabet-girisleriadresimiztr.com
@@ -11557,7 +11552,6 @@
 0.0.0.0 l-ive--ldgr.pages.dev
 0.0.0.0 l-live-learn.pages.dev
 0.0.0.0 l-r-w-whatsapp.com.cn
-0.0.0.0 l-s-whatsapp.com.cn
 0.0.0.0 l-webedger-login-nav.pages.dev
 0.0.0.0 l0bd-pemulihan-akun-gopay-co-id.pages.dev
 0.0.0.0 l1whatsappsex.pages.dev
@@ -15648,7 +15642,6 @@
 0.0.0.0 n-dax-loggin.pages.dev
 0.0.0.0 n-dex-login-en.pages.dev
 0.0.0.0 n-dex-login.pages.dev
-0.0.0.0 n-l-e-whatsapp.com.cn
 0.0.0.0 n-p-s-whatsapp.com.cn
 0.0.0.0 n-trzr-start.pages.dev
 0.0.0.0 n9invt2nbafasfiasfasfasfas.pages.dev
@@ -16112,7 +16105,6 @@
 0.0.0.0 nnbxdrftyuio.pages.dev
 0.0.0.0 node-connectdapp.pages.dev
 0.0.0.0 nodechainappfix.pages.dev
-0.0.0.0 nop-whatsapp.com.cn
 0.0.0.0 nora-coinebse.pages.dev
 0.0.0.0 nordiqo-crypto.net
 0.0.0.0 nordiqo-trading.com
@@ -16986,7 +16978,6 @@
 0.0.0.0 oyisites-okx26-app.pages.dev
 0.0.0.0 oyisites-ouyicex-com.pages.dev
 0.0.0.0 oz-whats-app.com.cn
-0.0.0.0 p-q-r-whatsapp.com.cn
 0.0.0.0 p0rtalkeys-centrelin0kasses00.sbs
 0.0.0.0 p0shmarkorders.com
 0.0.0.0 packly-paypal-store.pages.dev
@@ -18177,7 +18168,6 @@
 0.0.0.0 pypal-online-help.pages.dev
 0.0.0.0 pypal.com
 0.0.0.0 q-ledger.pages.dev
-0.0.0.0 q-r-v-whatsapp.com.cn
 0.0.0.0 q-r-whats-app.hl.cn
 0.0.0.0 qantor-biz-velnix-2n03t26-8hx.pages.dev
 0.0.0.0 qantor-biz-velnix-2n03t26-cvw.pages.dev
@@ -25388,7 +25378,6 @@
 0.0.0.0 vyrqolen-italy.com
 0.0.0.0 vyrqolen-netherlands.com
 0.0.0.0 vzn-whatsapp.com.cn
-0.0.0.0 w-e-q-whatsapp.com.cn
 0.0.0.0 w-exodswallt.pages.dev
 0.0.0.0 w-ledglivedownload.pages.dev
 0.0.0.0 w-ledgrwallet-dev.pages.dev
@@ -26692,7 +26681,6 @@
 0.0.0.0 yutube.cm
 0.0.0.0 yutube.co.com
 0.0.0.0 yutube.pages.dev
-0.0.0.0 z-a-b-whatsapp.com.cn
 0.0.0.0 z-zhifeijiapp.com.cn
 0.0.0.0 z5-w-hatsapp.com.cn
 0.0.0.0 za-deilivery-thecourier-guy.pages.dev
