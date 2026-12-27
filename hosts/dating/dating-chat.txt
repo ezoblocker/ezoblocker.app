@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, chat rooms and random video chat
-# Domains: 453 | Updated: 2026-12-27
+# Domains: 456 | Updated: 2026-12-27
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/dating-chat.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -46,6 +46,7 @@
 0.0.0.0 brazink.chat
 0.0.0.0 brazink.cl
 0.0.0.0 brazink.es
+0.0.0.0 brazink.pt
 0.0.0.0 bumble.com
 0.0.0.0 bumpmatch.jetboy.jp
 0.0.0.0 busohbet.com
@@ -349,6 +350,7 @@
 0.0.0.0 schauspielhaus-graz.buehnen-graz.com
 0.0.0.0 seo.imaiko.com
 0.0.0.0 service.link.link
+0.0.0.0 sesliask.com
 0.0.0.0 seslichat.com
 0.0.0.0 seslidunya.com
 0.0.0.0 seslimirc.com
@@ -432,6 +434,7 @@
 0.0.0.0 uppsala.boj.se
 0.0.0.0 uppsala.hjarnkoll.se
 0.0.0.0 urdu.chat.org.in
+0.0.0.0 uyeliksizsohbet.com
 0.0.0.0 v3uwmrli8.rostayasha.blog
 0.0.0.0 vard.regionstockholm.se
 0.0.0.0 vard.skane.se

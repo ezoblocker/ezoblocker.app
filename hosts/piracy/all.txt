@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,681 | Updated: 2026-12-27
+# Domains: 1,682 | Updated: 2026-12-27
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1580,6 +1580,7 @@
 0.0.0.0 warez-bb.website
 0.0.0.0 wareztuga.io
 0.0.0.0 watch.onesoccer.ca
+0.0.0.0 watch123movies.live
 0.0.0.0 watchnflstream.site
 0.0.0.0 watchseries.net
 0.0.0.0 watchseriesfree.watch
