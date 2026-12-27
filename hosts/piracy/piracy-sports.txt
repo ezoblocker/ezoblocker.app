@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 751 | Updated: 2026-12-27
+# Domains: 761 | Updated: 2026-12-27
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -28,6 +28,7 @@
 0.0.0.0 agespisa.sead.pi.gov.br
 0.0.0.0 akhbarelkoora.com
 0.0.0.0 alkkoora.live
+0.0.0.0 alkooralive.live
 0.0.0.0 api.sap.ce.gov.br
 0.0.0.0 arabickoora.info
 0.0.0.0 ballzaa.com
@@ -151,9 +152,11 @@
 0.0.0.0 firstrows.net
 0.0.0.0 firstrowsports.be
 0.0.0.0 footballbet.gr
+0.0.0.0 footballstreams.online
 0.0.0.0 footybite.beauty
 0.0.0.0 footybite.boats
 0.0.0.0 footybite.com.co
+0.0.0.0 footybite.cx
 0.0.0.0 footybite.cyou
 0.0.0.0 footybite.dev
 0.0.0.0 footybite.football
@@ -267,6 +270,7 @@
 0.0.0.0 koora-11.site
 0.0.0.0 koora-lives.art
 0.0.0.0 koora.com
+0.0.0.0 koora2.tech
 0.0.0.0 koora4ever.net
 0.0.0.0 koora4live.today
 0.0.0.0 koora4livee.live
@@ -296,6 +300,7 @@
 0.0.0.0 koraliveivo.com
 0.0.0.0 koraonline.mom
 0.0.0.0 koraonline.quest
+0.0.0.0 koraweb.site
 0.0.0.0 librefutbol.vip
 0.0.0.0 librefutbolapk.com
 0.0.0.0 live.pcb.com.pk
@@ -538,6 +543,7 @@
 0.0.0.0 sportstribal.tv
 0.0.0.0 sportsurge1.st
 0.0.0.0 sportsurges.st
+0.0.0.0 sportsurgez.st
 0.0.0.0 staging.elkford.ca
 0.0.0.0 start.sportdigital.de
 0.0.0.0 streamcode.fit
@@ -580,6 +586,7 @@
 0.0.0.0 streameastv2.click
 0.0.0.0 streameastv2.mom
 0.0.0.0 streameastxyz.blog
+0.0.0.0 streameastz.st
 0.0.0.0 streamed.cyou
 0.0.0.0 streamonsport.blog
 0.0.0.0 streamonsport.lat
@@ -660,6 +667,7 @@
 0.0.0.0 totalsportekplus.me
 0.0.0.0 totalsportekplus.org
 0.0.0.0 totalsporteks.co
+0.0.0.0 totalsporteky.st
 0.0.0.0 totalsports.pro
 0.0.0.0 totalsportscentral.com
 0.0.0.0 totalsportsindex.com
@@ -675,6 +683,7 @@
 0.0.0.0 tv.kleague.com
 0.0.0.0 tv.makeevka.com
 0.0.0.0 tv.sfl.ch
+0.0.0.0 tvgoal.net
 0.0.0.0 tvrojadirectaonline.me
 0.0.0.0 tvsiir.co
 0.0.0.0 uimzxt.drapichrusty.pl
@@ -745,6 +754,7 @@
 0.0.0.0 yalla7.site
 0.0.0.0 yallah-shooot.top
 0.0.0.0 yallakora.cam
+0.0.0.0 yallakora.cloud
 0.0.0.0 yallakora.com
 0.0.0.0 yallakora.misrlinks.com
 0.0.0.0 yallalives.net

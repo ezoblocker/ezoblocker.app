@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling
-# Domains: 904,830 | Updated: 2026-12-27
+# Domains: 904,820 | Updated: 2026-12-27
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2930,6 +2930,7 @@
 0.0.0.0 12bet-viet.cc
 0.0.0.0 12bet-vietnam.net
 0.0.0.0 12bet-vna.cc
+0.0.0.0 12bet.promo
 0.0.0.0 12betapps.com
 0.0.0.0 12betbookievip.com
 0.0.0.0 12betbrl.com
@@ -32885,7 +32886,6 @@
 0.0.0.0 888-starz-ptcasino-com-521e02dd.pages.dev
 0.0.0.0 888-starzbet-cameroun.online
 0.0.0.0 888-starzbet-es-eaf06e8e.pages.dev
-0.0.0.0 888-thaicasino.com
 0.0.0.0 888-winbet.com
 0.0.0.0 8888-casino-bg.com
 0.0.0.0 8888-casino-canada.com
@@ -42699,6 +42699,7 @@
 0.0.0.0 aerobet15.com
 0.0.0.0 aerobet2.de
 0.0.0.0 aerobet24.com
+0.0.0.0 aerobet47.com
 0.0.0.0 aerobet7-com.pages.dev
 0.0.0.0 aerobet7.com
 0.0.0.0 aerobet77-hokiii.pages.dev
@@ -73359,8 +73360,6 @@
 0.0.0.0 arubabetcasinofrance.com
 0.0.0.0 arubabetcasinos.com
 0.0.0.0 arubabetonline.com
-0.0.0.0 arubabets-eu.com
-0.0.0.0 arubabets-fr.com
 0.0.0.0 arubabets-fr.pages.dev
 0.0.0.0 arubabets.net
 0.0.0.0 arubabetscasino.com
@@ -93342,7 +93341,6 @@
 0.0.0.0 bassbet-belgium.com
 0.0.0.0 bassbet-bet-com-be4203e1.pages.dev
 0.0.0.0 bassbet-bet.com
-0.0.0.0 bassbet-bets.com
 0.0.0.0 bassbet-biz-pl.pages.dev
 0.0.0.0 bassbet-bond.pages.dev
 0.0.0.0 bassbet-bonus.it
@@ -93871,7 +93869,6 @@
 0.0.0.0 bassbetpt.net
 0.0.0.0 bassbetrecenze.com
 0.0.0.0 bassbetrush.xyz
-0.0.0.0 bassbets-bet.com
 0.0.0.0 bassbets-ca.pages.dev
 0.0.0.0 bassbets-casino.de
 0.0.0.0 bassbets-com-de.pages.dev
@@ -93879,7 +93876,6 @@
 0.0.0.0 bassbets-com-pl-6222.pages.dev
 0.0.0.0 bassbets-de.com.de
 0.0.0.0 bassbets-eu-com.pages.dev
-0.0.0.0 bassbets-eu.com
 0.0.0.0 bassbets-eu.pages.dev
 0.0.0.0 bassbets-gr-com.pages.dev
 0.0.0.0 bassbets-pl-52799.pages.dev
@@ -98904,7 +98900,6 @@
 0.0.0.0 bdmbet-belgium-com.pages.dev
 0.0.0.0 bdmbet-bet-sk.pages.dev
 0.0.0.0 bdmbet-bet.gr
-0.0.0.0 bdmbet-bets.com
 0.0.0.0 bdmbet-bg-13t.pages.dev
 0.0.0.0 bdmbet-bg-84h.pages.dev
 0.0.0.0 bdmbet-bg.pages.dev
@@ -99432,7 +99427,6 @@
 0.0.0.0 bdmbetpt1.com
 0.0.0.0 bdmbetpt1.net
 0.0.0.0 bdmbetroman-com.pages.dev
-0.0.0.0 bdmbets-bet.com
 0.0.0.0 bdmbets-casino.es
 0.0.0.0 bdmbets-pl.pl
 0.0.0.0 bdmbets.app
@@ -101012,9 +101006,7 @@
 0.0.0.0 beefcasino-deutschland.com
 0.0.0.0 beefcasino-dk.com
 0.0.0.0 beefcasino-eu-17189.pages.dev
-0.0.0.0 beefcasino-eu.com
 0.0.0.0 beefcasino-fi-17357.pages.dev
-0.0.0.0 beefcasino-fr.com
 0.0.0.0 beefcasino-fr.fr
 0.0.0.0 beefcasino-germ-com.pages.dev
 0.0.0.0 beefcasino-germany.com
@@ -132108,7 +132100,6 @@
 0.0.0.0 betsystemexpert.com
 0.0.0.0 betsystems.co.uk
 0.0.0.0 betszillocasino.com
-0.0.0.0 betszino-casino.com
 0.0.0.0 betszzzzbet.com
 0.0.0.0 bett-100perak-naik9juta.pages.dev
 0.0.0.0 bett-market.com
@@ -137809,7 +137800,6 @@
 0.0.0.0 betzino-avis.com
 0.0.0.0 betzino-be.com
 0.0.0.0 betzino-betcasino-com.pages.dev
-0.0.0.0 betzino-bets.com
 0.0.0.0 betzino-buzz.pages.dev
 0.0.0.0 betzino-casino-en-ligne-fr-com-2a3e75fb.pages.dev
 0.0.0.0 betzino-casino-en-ligne-france-com-ed90b48f.pages.dev
@@ -144678,6 +144668,7 @@
 0.0.0.0 bingbong-casino.com.de
 0.0.0.0 bingbong-casino.de.com
 0.0.0.0 bingbong-casino.eu.com
+0.0.0.0 bingbong-casinos.com
 0.0.0.0 bingbongcasino-ca.com
 0.0.0.0 bingbongcasino-de.website
 0.0.0.0 bingbongcasino-ro-com.pages.dev
@@ -145518,7 +145509,6 @@
 0.0.0.0 binobetonline.net
 0.0.0.0 binobetpromo.com
 0.0.0.0 binobets-casino.nl
-0.0.0.0 binobets-fr.com
 0.0.0.0 binobets-netherlands.nl
 0.0.0.0 binobets-nl.nl
 0.0.0.0 binobets.co.nl
@@ -154329,8 +154319,6 @@
 0.0.0.0 bohocasino-cloud.pages.dev
 0.0.0.0 bohocasino-dk-50877.pages.dev
 0.0.0.0 bohocasino-dk.com
-0.0.0.0 bohocasino-eu.com
-0.0.0.0 bohocasino-fr.com
 0.0.0.0 bohocasino-germany.de
 0.0.0.0 bohocasino-ireland.com
 0.0.0.0 bohocasino-it.com
@@ -157420,7 +157408,9 @@
 0.0.0.0 bonus-yonibet-fr.com
 0.0.0.0 bonus-zonder-storten-casino.nl
 0.0.0.0 bonus.com
+0.0.0.0 bonus.com.de
 0.0.0.0 bonus.direct
+0.0.0.0 bonus.net.nz
 0.0.0.0 bonus.wiki
 0.0.0.0 bonus1-mostbet.com
 0.0.0.0 bonus100-slot-bebasip.pages.dev
@@ -157870,7 +157860,9 @@
 0.0.0.0 bonusfaradepunere.ro
 0.0.0.0 bonusfaradepunerecasino.ro
 0.0.0.0 bonusfaradepunerecasinonou.com.ro
+0.0.0.0 bonusfinder.com
 0.0.0.0 bonusfinder.ie
+0.0.0.0 bonusfinder.it
 0.0.0.0 bonusforcasino.com
 0.0.0.0 bonusfortunebet.com
 0.0.0.0 bonusforwardcasino.com
@@ -220430,7 +220422,6 @@
 0.0.0.0 casinoscaspero1.de
 0.0.0.0 casinoscastle.com
 0.0.0.0 casinoscat.de
-0.0.0.0 casinoscatalog.com
 0.0.0.0 casinoscatters.net
 0.0.0.0 casinoscatterslots.com
 0.0.0.0 casinoscdn.com
@@ -235471,8 +235462,6 @@
 0.0.0.0 celsius-casinos.org
 0.0.0.0 celsius-casinos.site
 0.0.0.0 celsius-fr-casino-com-02e48c8a.pages.dev
-0.0.0.0 celsius-fr-casinos.com
-0.0.0.0 celsius-france-casino.com
 0.0.0.0 celsius-online-casino-com-c88f8bf8.pages.dev
 0.0.0.0 celsius188slot.club
 0.0.0.0 celsiuscasino-3-com-861fc2a0-6on.pages.dev
@@ -247659,6 +247648,7 @@
 0.0.0.0 comeoncasinos.nl
 0.0.0.0 comeoncasinosverige-com.pages.dev
 0.0.0.0 comeoncasinouk.co.uk
+0.0.0.0 comeonconnect.com
 0.0.0.0 comeongokkasten.nl
 0.0.0.0 comeonnederlandcasino.com
 0.0.0.0 comeonslots.co.uk
@@ -253294,6 +253284,7 @@
 0.0.0.0 cricketlivescoreipl-in.pages.dev
 0.0.0.0 cricketlivescoreipl.in
 0.0.0.0 cricketlivescores.in
+0.0.0.0 cricketprediction.com
 0.0.0.0 cricketroad-casino-casino.pages.dev
 0.0.0.0 cricketroad-slot-net-d872f31a.pages.dev
 0.0.0.0 cricketroadcasinocasino.pages.dev
@@ -255751,6 +255742,7 @@
 0.0.0.0 cryptocasinopaymentbet09.me
 0.0.0.0 cryptocasinopaymentbetdonjo.me
 0.0.0.0 cryptocasinopaymentmethods-33bet.me
+0.0.0.0 cryptocasinopayout-6gbet.com
 0.0.0.0 cryptocasinopayout-c5hbet.cc
 0.0.0.0 cryptocasinophilippines.com
 0.0.0.0 cryptocasinopick.com
@@ -286785,6 +286777,7 @@
 0.0.0.0 ecocharita-slot-gacor.pages.dev
 0.0.0.0 ecocharita-slot-zeus.pages.dev
 0.0.0.0 ecocontrolsystem-totoslot.pages.dev
+0.0.0.0 ecogra.org
 0.0.0.0 ecograapprovedcasinos.com
 0.0.0.0 ecoledusavoir-jackpot-slot138naek.pages.dev
 0.0.0.0 ecolimpbet.com
@@ -306214,6 +306207,7 @@
 0.0.0.0 findlaterphotography-sungaitotobekasi-online.pages.dev
 0.0.0.0 findlegitcasinos.com
 0.0.0.0 findlegitsweepscasino.com
+0.0.0.0 findmyaff.com
 0.0.0.0 findmycasino.net
 0.0.0.0 findmycasinos.com
 0.0.0.0 findmyukcasino.com
@@ -311248,7 +311242,6 @@
 0.0.0.0 fr-aerobet.com
 0.0.0.0 fr-alexander-casino.com
 0.0.0.0 fr-alexandercasino.com
-0.0.0.0 fr-alexandercasinos.com
 0.0.0.0 fr-allyspin.com
 0.0.0.0 fr-allyspin.fr
 0.0.0.0 fr-amon-casino.com
@@ -311257,20 +311250,14 @@
 0.0.0.0 fr-amunra.com
 0.0.0.0 fr-amunra.fr
 0.0.0.0 fr-aphroditecasino.com
-0.0.0.0 fr-arubabets.com
-0.0.0.0 fr-azur-casino.com
-0.0.0.0 fr-azurcasino.com
-0.0.0.0 fr-azurcasinos.com
 0.0.0.0 fr-banzaicasino.com
 0.0.0.0 fr-bassbet-casino.com
 0.0.0.0 fr-bassbetcasino.com
-0.0.0.0 fr-bassbets.com
 0.0.0.0 fr-bassbets.net
 0.0.0.0 fr-bdmbet.app
 0.0.0.0 fr-bdmbet.fr
 0.0.0.0 fr-bdmbet.net
 0.0.0.0 fr-bdmbet.org
-0.0.0.0 fr-beefcasino.com
 0.0.0.0 fr-bet-riviera.com
 0.0.0.0 fr-betify-casino.com
 0.0.0.0 fr-betify-casino.org
@@ -311286,7 +311273,6 @@
 0.0.0.0 fr-betory.com
 0.0.0.0 fr-betportal-com-52583aff.pages.dev
 0.0.0.0 fr-betportal.com
-0.0.0.0 fr-betsriviera.com
 0.0.0.0 fr-betzino-casino.com
 0.0.0.0 fr-betzino.fr
 0.0.0.0 fr-betzino.site
@@ -311295,9 +311281,7 @@
 0.0.0.0 fr-bigclashcasino.fr
 0.0.0.0 fr-billionairespin.com
 0.0.0.0 fr-billionairespincasino-com.pages.dev
-0.0.0.0 fr-binobets.com
 0.0.0.0 fr-boaboa.com
-0.0.0.0 fr-bohocasino.com
 0.0.0.0 fr-boomerang-casino.com
 0.0.0.0 fr-boomerangbet.com
 0.0.0.0 fr-brutal-casino.com
@@ -311343,7 +311327,6 @@
 0.0.0.0 fr-cazeus-casino.com
 0.0.0.0 fr-cazeus.com
 0.0.0.0 fr-cazeus.fr
-0.0.0.0 fr-celsius-casino.com
 0.0.0.0 fr-celsiuscasinofrance.com
 0.0.0.0 fr-chexx-com-9e798b0b.pages.dev
 0.0.0.0 fr-chexx.com
@@ -311415,7 +311398,6 @@
 0.0.0.0 fr-inkybet-com-c24f6803.pages.dev
 0.0.0.0 fr-instant-casino.net
 0.0.0.0 fr-instasinocasino.com
-0.0.0.0 fr-iriscasino.com
 0.0.0.0 fr-iriscasino.net
 0.0.0.0 fr-jackpot-bob-casino.com
 0.0.0.0 fr-joka-casino.com
@@ -311531,7 +311513,6 @@
 0.0.0.0 fr-savaspin.com
 0.0.0.0 fr-savaspin.net
 0.0.0.0 fr-savaspincasino.com
-0.0.0.0 fr-scoredcasino.com
 0.0.0.0 fr-simsinos-casino-com-f580df1b.pages.dev
 0.0.0.0 fr-simsinos-casino-net-56899437.pages.dev
 0.0.0.0 fr-simsinos.com
@@ -311571,7 +311552,6 @@
 0.0.0.0 fr-talismania.com
 0.0.0.0 fr-talismania.org
 0.0.0.0 fr-talismaniacasino.com
-0.0.0.0 fr-theoriginalscasino.com
 0.0.0.0 fr-thor-casino.com
 0.0.0.0 fr-thorcasino.com
 0.0.0.0 fr-tikicasino.com
@@ -317160,6 +317140,7 @@
 0.0.0.0 fun88-vnweb.com
 0.0.0.0 fun88.ceo
 0.0.0.0 fun88.wien
+0.0.0.0 fun888.com.mx
 0.0.0.0 fun888casino.org
 0.0.0.0 fun888casinobet.com
 0.0.0.0 fun888casinos.com
@@ -358193,6 +358174,7 @@
 0.0.0.0 hello88homebet.com
 0.0.0.0 hello88linkbet.com
 0.0.0.0 hello88logincasino.com
+0.0.0.0 hello88s.store
 0.0.0.0 hello88slot.com
 0.0.0.0 hello88slot.net
 0.0.0.0 hello88win.co
@@ -387705,7 +387687,6 @@
 0.0.0.0 iriscasino-casino-erfahrungen.pages.dev
 0.0.0.0 iriscasino-de.com
 0.0.0.0 iriscasino-deutschland.de
-0.0.0.0 iriscasino-fr.com
 0.0.0.0 iriscasino-germany.de
 0.0.0.0 iriscasino-germany.pages.dev
 0.0.0.0 iriscasino-login-casino.pages.dev
@@ -401063,11 +401044,8 @@
 0.0.0.0 jeetwien.com
 0.0.0.0 jeetwiins.com
 0.0.0.0 jeetwim.org
-0.0.0.0 jeetwin-1.com
-0.0.0.0 jeetwin-188.com
 0.0.0.0 jeetwin-3mu.pages.dev
 0.0.0.0 jeetwin-3vk.pages.dev
-0.0.0.0 jeetwin-7.com
 0.0.0.0 jeetwin-bd.casino
 0.0.0.0 jeetwin-bd.com
 0.0.0.0 jeetwin-bd.net
@@ -426574,7 +426552,6 @@
 0.0.0.0 kasyno-vulkanvegas.com
 0.0.0.0 kasyno-vulkanvegas.pl
 0.0.0.0 kasyno-xonbet-com.pages.dev
-0.0.0.0 kasyno-xonbet.com
 0.0.0.0 kasyno-z-wplata-skrill-xae.x-house.pl
 0.0.0.0 kasyno-zaloguj-poker-bet.pages.dev
 0.0.0.0 kasyno.co.pl
@@ -430573,6 +430550,7 @@
 0.0.0.0 keobongda.bar
 0.0.0.0 keobongda.bet
 0.0.0.0 keobongda.bingo
+0.0.0.0 keobongda.buzz
 0.0.0.0 keobongda.date
 0.0.0.0 keobongda.fyi
 0.0.0.0 keobongda.pages.dev
@@ -461976,7 +461954,6 @@
 0.0.0.0 likesbetcasinonederland.nl
 0.0.0.0 likesbetcasinonl.org
 0.0.0.0 likesbetcasinoonline.nl
-0.0.0.0 likesbetcasinos-nl.com
 0.0.0.0 likesbetcasinos.net
 0.0.0.0 likesbetcasinos.sbs
 0.0.0.0 likesbetcasinoww.pages.dev
@@ -468377,6 +468354,7 @@
 0.0.0.0 liveonlinecasinosingapore.com
 0.0.0.0 livepaigowcasinos.com
 0.0.0.0 liveparlay-kaisarjp.pages.dev
+0.0.0.0 livepartners.com
 0.0.0.0 livepediatoto.com
 0.0.0.0 livepilihtogel.com
 0.0.0.0 livepkvgames.pages.dev
@@ -476570,7 +476548,6 @@
 0.0.0.0 loyalbetcasinoit.com
 0.0.0.0 loyalbetcasinoitalia.com
 0.0.0.0 loyalbets.in
-0.0.0.0 loyalcasino-eu.com
 0.0.0.0 loyalcasino.co.com
 0.0.0.0 loyalcasino.com.de
 0.0.0.0 loyalcasino.de.com
@@ -478000,6 +477977,7 @@
 0.0.0.0 lucklandcasino24fr.casino
 0.0.0.0 lucklandcasinoappa.com
 0.0.0.0 lucklandcasinos.org
+0.0.0.0 lucklandia.com
 0.0.0.0 lucklandscasino.com
 0.0.0.0 luckleopard-casino-10.pages.dev
 0.0.0.0 luckleopard-casino-de.pages.dev
@@ -478238,6 +478216,7 @@
 0.0.0.0 lucky-8-casino-online-fr-net-d885c645.pages.dev
 0.0.0.0 lucky-8-casino.ca
 0.0.0.0 lucky-8-casino.com
+0.0.0.0 lucky-8.xyz
 0.0.0.0 lucky-8casino-art.pages.dev
 0.0.0.0 lucky-8casino-fr-34134.pages.dev
 0.0.0.0 lucky-8casino-org.pages.dev
@@ -494004,6 +493983,7 @@
 0.0.0.0 mahadausbet.pages.dev
 0.0.0.0 mahadev-casino.com
 0.0.0.0 mahadevbetting.net
+0.0.0.0 mahadevbook.ac
 0.0.0.0 mahadevbook.game
 0.0.0.0 mahadevcasino.info
 0.0.0.0 mahadevcasino.live
@@ -515436,6 +515416,7 @@
 0.0.0.0 melbet96841.help
 0.0.0.0 melbet972.buzz
 0.0.0.0 melbet974.buzz
+0.0.0.0 melbetagent.com
 0.0.0.0 melbetagent.ru
 0.0.0.0 melbetagentlist.online
 0.0.0.0 melbetagentregistration.com
@@ -517248,6 +517229,7 @@
 0.0.0.0 mellstroytop7.com
 0.0.0.0 mellstroytox.buzz
 0.0.0.0 mellstroytv.fun
+0.0.0.0 mellstroyugu.casino
 0.0.0.0 mellstroyuk-uk-f3dac054.pages.dev
 0.0.0.0 mellstroyuk.uk
 0.0.0.0 mellstroyvhod.online
@@ -517255,6 +517237,7 @@
 0.0.0.0 mellstroyvin.cc
 0.0.0.0 mellstroyvk.com
 0.0.0.0 mellstroyvmp.fun
+0.0.0.0 mellstroyvul.casino
 0.0.0.0 mellstroyvvp.buzz
 0.0.0.0 mellstroyvvt.fun
 0.0.0.0 mellstroyvyd.buzz
@@ -531249,6 +531232,7 @@
 0.0.0.0 mostbet-59.pages.dev
 0.0.0.0 mostbet-5msb.buzz
 0.0.0.0 mostbet-5n66.buzz
+0.0.0.0 mostbet-5q8.online
 0.0.0.0 mostbet-62.pages.dev
 0.0.0.0 mostbet-65.pages.dev
 0.0.0.0 mostbet-6531.buzz
@@ -531401,6 +531385,7 @@
 0.0.0.0 mostbet-az-spin.com
 0.0.0.0 mostbet-az-yukle.com
 0.0.0.0 mostbet-az-yukle.site
+0.0.0.0 mostbet-az.bet
 0.0.0.0 mostbet-az.com.co
 0.0.0.0 mostbet-az.download
 0.0.0.0 mostbet-az.fun
@@ -531941,6 +531926,7 @@
 0.0.0.0 mostbet-download.org
 0.0.0.0 mostbet-downloadkz.com
 0.0.0.0 mostbet-e24.pages.dev
+0.0.0.0 mostbet-eg.bet
 0.0.0.0 mostbet-egypt-casino.com
 0.0.0.0 mostbet-egypt-club.com
 0.0.0.0 mostbet-elite.com
@@ -532228,6 +532214,7 @@
 0.0.0.0 mostbet-kazakhstan-download.com
 0.0.0.0 mostbet-kazakhstan-official-com.pages.dev
 0.0.0.0 mostbet-kazakhstan-online.com
+0.0.0.0 mostbet-kazakhstan.kz
 0.0.0.0 mostbet-kazakhstan.us.com
 0.0.0.0 mostbet-kazakhstan1.com
 0.0.0.0 mostbet-kazino-2026-ink.pages.dev
@@ -535049,6 +535036,7 @@
 0.0.0.0 mostbets-casinomagyar.net
 0.0.0.0 mostbets-casinos.cz
 0.0.0.0 mostbets-casinos.it.com
+0.0.0.0 mostbets-ci.com
 0.0.0.0 mostbets-colomb.co
 0.0.0.0 mostbets-cz.com
 0.0.0.0 mostbets-cz.it.com
@@ -535064,6 +535052,7 @@
 0.0.0.0 mostbets-ind.com
 0.0.0.0 mostbets-india-login.com
 0.0.0.0 mostbets-india.net
+0.0.0.0 mostbets-it.com
 0.0.0.0 mostbets-kazino.in.net
 0.0.0.0 mostbets-kz.kz
 0.0.0.0 mostbets-kzt.com
@@ -535078,6 +535067,7 @@
 0.0.0.0 mostbets-promo2.com
 0.0.0.0 mostbets-pt.com
 0.0.0.0 mostbets-radio-fm-116780-f26.pages.dev
+0.0.0.0 mostbets-sri-lanka.com
 0.0.0.0 mostbets-turkiye-com.pages.dev
 0.0.0.0 mostbets-turkiye.com
 0.0.0.0 mostbets-ua.com
@@ -535097,6 +535087,7 @@
 0.0.0.0 mostbets.com.pk
 0.0.0.0 mostbets.cz
 0.0.0.0 mostbets.fr
+0.0.0.0 mostbets.gr
 0.0.0.0 mostbets.in
 0.0.0.0 mostbets.kg
 0.0.0.0 mostbets.net.in
@@ -552417,6 +552408,7 @@
 0.0.0.0 neototoview.com
 0.0.0.0 neototovirar.com
 0.0.0.0 neovavada.space
+0.0.0.0 neoview.pl
 0.0.0.0 nepackages-hoki711.pages.dev
 0.0.0.0 nepal-casino.com
 0.0.0.0 nepal-mostbet.com
@@ -559802,7 +559794,6 @@
 0.0.0.0 nl-letsjackpot.org
 0.0.0.0 nl-likesbet-casino-nl.nl
 0.0.0.0 nl-likesbet-casino.nl
-0.0.0.0 nl-likesbet-casinos.com
 0.0.0.0 nl-likesbet-net.pages.dev
 0.0.0.0 nl-likesbet.co.nl
 0.0.0.0 nl-likesbet.nl
@@ -559824,7 +559815,6 @@
 0.0.0.0 nl-lolajack.casino
 0.0.0.0 nl-loyal-casino.net
 0.0.0.0 nl-loyalcasino.co.nl
-0.0.0.0 nl-loyalcasinos.com
 0.0.0.0 nl-luckygem.com
 0.0.0.0 nl-luckygem.net
 0.0.0.0 nl-luckygem.org
@@ -560095,8 +560085,6 @@
 0.0.0.0 nl-trivelabet-nl.pages.dev
 0.0.0.0 nl-trueluckcasino.com
 0.0.0.0 nl-trueluckcasino.net
-0.0.0.0 nl-vbet-casino.com
-0.0.0.0 nl-vbetcasino.com
 0.0.0.0 nl-vegashero-casino.com
 0.0.0.0 nl-vegashero-casino.nl
 0.0.0.0 nl-vegasherocasino-com.pages.dev
@@ -560121,7 +560109,6 @@
 0.0.0.0 nl-winnercasino.nl
 0.0.0.0 nl-winningz-casino.com
 0.0.0.0 nl-winningz.com
-0.0.0.0 nl-winnitcasino.com
 0.0.0.0 nl-winzoria-casino-com-4924.pages.dev
 0.0.0.0 nl-zombillion-com-5106.pages.dev
 0.0.0.0 nl-zombillion.com
@@ -560977,6 +560964,7 @@
 0.0.0.0 nodeposit.radio.fm
 0.0.0.0 nodeposit24.com
 0.0.0.0 nodeposit365.ca
+0.0.0.0 nodeposit365.co.nz
 0.0.0.0 nodeposit365.co.uk
 0.0.0.0 nodepositacademy.com
 0.0.0.0 nodepositau-top.pages.dev
@@ -561284,6 +561272,7 @@
 0.0.0.0 nodepositrequiredcasino.net
 0.0.0.0 nodepositreviewer.com
 0.0.0.0 nodepositrewards.com
+0.0.0.0 nodepositrewards.org
 0.0.0.0 nodepositroom.com
 0.0.0.0 nodepositrush.com
 0.0.0.0 nodepositrussia.ru
@@ -581879,6 +581868,7 @@
 0.0.0.0 onlinecasinosadvice.com
 0.0.0.0 onlinecasinosadvisor.com
 0.0.0.0 onlinecasinosafrica.com
+0.0.0.0 onlinecasinosajt.se
 0.0.0.0 onlinecasinosamerica.com
 0.0.0.0 onlinecasinosamerica.us.org
 0.0.0.0 onlinecasinosanskyc.eu
@@ -616784,8 +616774,10 @@
 0.0.0.0 pinupcasinomexico9.mx
 0.0.0.0 pinupcasinomirror.com
 0.0.0.0 pinupcasinomovil.cl
+0.0.0.0 pinupcasinomp4.fun
 0.0.0.0 pinupcasinomp5.fun
 0.0.0.0 pinupcasinomp6.fun
+0.0.0.0 pinupcasinomv4.fun
 0.0.0.0 pinupcasinomv5.fun
 0.0.0.0 pinupcasinomv6.fun
 0.0.0.0 pinupcasinon.com
@@ -620458,7 +620450,6 @@
 0.0.0.0 planet338slotnebulax.pages.dev
 0.0.0.0 planet338slotroyal.pages.dev
 0.0.0.0 planet338slotwinner.pages.dev
-0.0.0.0 planet7-casino-bonus.com
 0.0.0.0 planet7-casino-canada.com
 0.0.0.0 planet7-casino-vip.pages.dev
 0.0.0.0 planet7-casino.ca
@@ -622099,6 +622090,7 @@
 0.0.0.0 play-lucky-pharaoh-de.net
 0.0.0.0 play-lucky-pharaoh.com
 0.0.0.0 play-lucky-pharaoh.net
+0.0.0.0 play-lucky8.com
 0.0.0.0 play-luckybet.com
 0.0.0.0 play-luckyhills.ca
 0.0.0.0 play-luckyhills.com
@@ -703108,6 +703100,7 @@
 0.0.0.0 sc7casino.wtf
 0.0.0.0 sc7casinotipsau.com
 0.0.0.0 sc88-jasminbet297.pages.dev
+0.0.0.0 sc88.day
 0.0.0.0 sc880homebet.com
 0.0.0.0 sc882homebet.com
 0.0.0.0 sc887homebet.com
@@ -703803,9 +703796,7 @@
 0.0.0.0 scoredcasino-de.com
 0.0.0.0 scoredcasino-dk-27225.pages.dev
 0.0.0.0 scoredcasino-es-26652.pages.dev
-0.0.0.0 scoredcasino-eu.com
 0.0.0.0 scoredcasino-fi-26587.pages.dev
-0.0.0.0 scoredcasino-fr.com
 0.0.0.0 scoredcasino-fr.fr
 0.0.0.0 scoredcasino-gr-26605.pages.dev
 0.0.0.0 scoredcasino-it-26725.pages.dev
@@ -706548,6 +706539,7 @@
 0.0.0.0 senyumtotokl2.com
 0.0.0.0 senyumtotokl5.com
 0.0.0.0 senza-depozito-bonus.it
+0.0.0.0 senzadeposito365.com
 0.0.0.0 senzadocumenticasino-com.pages.dev
 0.0.0.0 senzadocumenticasino.com
 0.0.0.0 senzadocumenticasino.it
@@ -780081,6 +780073,7 @@
 0.0.0.0 sunwin-win.com.co
 0.0.0.0 sunwin-win.net
 0.0.0.0 sunwin-worldcup2026-org.pages.dev
+0.0.0.0 sunwin11.info
 0.0.0.0 sunwin189-slotbeast.pages.dev
 0.0.0.0 sunwin189-spinmania.pages.dev
 0.0.0.0 sunwin189-supergold.pages.dev
@@ -795301,7 +795294,6 @@
 0.0.0.0 the-online-casino.uk.com
 0.0.0.0 the-onlinecasino.org
 0.0.0.0 the-only-one-sidaktoto-best.pages.dev
-0.0.0.0 the-originals-casino.com
 0.0.0.0 the-outline-tempototo.pages.dev
 0.0.0.0 the-ozwincasino.com
 0.0.0.0 the-palace-casino-casino.pages.dev
@@ -796791,10 +796783,8 @@
 0.0.0.0 theoriginals-casino-pl.pages.dev
 0.0.0.0 theoriginals-casino.de
 0.0.0.0 theoriginals-casinofr-com.pages.dev
-0.0.0.0 theoriginalscasino-fr.com
 0.0.0.0 theoriginalscasino.org
 0.0.0.0 theoriginalscasinode.com
-0.0.0.0 theoriginalscasinos.com
 0.0.0.0 theorobet.net
 0.0.0.0 theoryandpractice-grandbetdfkpgsdpg.pages.dev
 0.0.0.0 theoslotimes.us
@@ -801131,6 +801121,7 @@
 0.0.0.0 tipobet365-giris.us
 0.0.0.0 tipobet365-turkiye.com
 0.0.0.0 tipobet365giris2026.com
+0.0.0.0 tipobet45.com
 0.0.0.0 tipobet65342.com
 0.0.0.0 tipobet8912.com
 0.0.0.0 tipobet99416.com
@@ -820413,6 +820404,7 @@
 0.0.0.0 tuffpuff-casino.uk
 0.0.0.0 tuffpuff-casinos-com-130034-53e.pages.dev
 0.0.0.0 tuffpuff-casinos-org-130817-15j.pages.dev
+0.0.0.0 tuffpuff9.com
 0.0.0.0 tuffpuffbet-com-5c7b961a.pages.dev
 0.0.0.0 tuffpuffbonuses.com
 0.0.0.0 tuffpuffcasino-at-com.pages.dev
@@ -830474,7 +830466,6 @@
 0.0.0.0 upxslots292.fun
 0.0.0.0 upxslots535.fun
 0.0.0.0 upxslots868.fun
-0.0.0.0 upxslots894.fun
 0.0.0.0 upyunitotoresmi.pages.dev
 0.0.0.0 upzorototo.com
 0.0.0.0 uqam-slotgacor.pages.dev
@@ -841053,7 +841044,6 @@
 0.0.0.0 vbetcasino-at.com
 0.0.0.0 vbetcasino-at.eu.com
 0.0.0.0 vbetcasino-ca.com
-0.0.0.0 vbetcasino-casino.com
 0.0.0.0 vbetcasino-cz-com.pages.dev
 0.0.0.0 vbetcasino-cz.com
 0.0.0.0 vbetcasino-de-com.pages.dev
@@ -841117,7 +841107,6 @@
 0.0.0.0 vbetcasinor.com
 0.0.0.0 vbetcasinoro-com.pages.dev
 0.0.0.0 vbetcasinoro.com
-0.0.0.0 vbetcasinos-casino.com
 0.0.0.0 vbetcasinos.app
 0.0.0.0 vbetcasinos.com
 0.0.0.0 vbetcasinose-com.pages.dev
@@ -854276,6 +854265,7 @@
 0.0.0.0 vnlotobet.com
 0.0.0.0 vnlotoo.com
 0.0.0.0 vnlotor.com
+0.0.0.0 vnlotosoicau.com
 0.0.0.0 vnlotox.pro
 0.0.0.0 vnluckywin.online
 0.0.0.0 vnluckywin882.com
@@ -869326,6 +869316,7 @@
 0.0.0.0 wildtokyo68.org
 0.0.0.0 wildtokyo70.com
 0.0.0.0 wildtokyo71.com
+0.0.0.0 wildtokyo74.com
 0.0.0.0 wildtokyo777.casino
 0.0.0.0 wildtokyo777.de
 0.0.0.0 wildtokyo9-it.pages.dev
@@ -878602,8 +878593,6 @@
 0.0.0.0 winnitawebsite.it
 0.0.0.0 winnitaworld.it
 0.0.0.0 winnitax.it
-0.0.0.0 winnitcasino-eu.com
-0.0.0.0 winnitcasinos.com
 0.0.0.0 winnitt-casino-nederland.com
 0.0.0.0 winnitt-casino-nederland.nl
 0.0.0.0 winnitt-casino-nl-605.pages.dev
@@ -902667,6 +902656,7 @@
 0.0.0.0 zonderregistratiecasino-gr-com.pages.dev
 0.0.0.0 zonderregistratiecasino.gr.com
 0.0.0.0 zonderregistratiecasinos.com
+0.0.0.0 zonderstorting365.com
 0.0.0.0 zone-brionis-polskie77.fun
 0.0.0.0 zone-casino.com
 0.0.0.0 zone-casino.org

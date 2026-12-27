@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, illegal sports streams
-! Domains: 751 | Updated: 2026-12-27
+! Domains: 761 | Updated: 2026-12-27
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/piracy-sports.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -28,6 +28,7 @@
 |agespisa.sead.pi.gov.br^
 ||akhbarelkoora.com^
 ||alkkoora.live^
+||alkooralive.live^
 |api.sap.ce.gov.br^
 ||arabickoora.info^
 ||ballzaa.com^
@@ -151,9 +152,11 @@
 ||firstrows.net^
 ||firstrowsports.be^
 ||footballbet.gr^
+||footballstreams.online^
 ||footybite.beauty^
 ||footybite.boats^
 ||footybite.com.co^
+||footybite.cx^
 ||footybite.cyou^
 ||footybite.dev^
 ||footybite.football^
@@ -267,6 +270,7 @@
 ||koora-11.site^
 ||koora-lives.art^
 ||koora.com^
+||koora2.tech^
 ||koora4ever.net^
 ||koora4live.today^
 ||koora4livee.live^
@@ -296,6 +300,7 @@
 ||koraliveivo.com^
 ||koraonline.mom^
 ||koraonline.quest^
+||koraweb.site^
 ||librefutbol.vip^
 ||librefutbolapk.com^
 |live.pcb.com.pk^
@@ -538,6 +543,7 @@
 ||sportstribal.tv^
 ||sportsurge1.st^
 ||sportsurges.st^
+||sportsurgez.st^
 |staging.elkford.ca^
 |start.sportdigital.de^
 ||streamcode.fit^
@@ -580,6 +586,7 @@
 ||streameastv2.click^
 ||streameastv2.mom^
 ||streameastxyz.blog^
+||streameastz.st^
 ||streamed.cyou^
 ||streamonsport.blog^
 ||streamonsport.lat^
@@ -660,6 +667,7 @@
 ||totalsportekplus.me^
 ||totalsportekplus.org^
 ||totalsporteks.co^
+||totalsporteky.st^
 ||totalsports.pro^
 ||totalsportscentral.com^
 ||totalsportsindex.com^
@@ -675,6 +683,7 @@
 |tv.kleague.com^
 |tv.makeevka.com^
 |tv.sfl.ch^
+||tvgoal.net^
 ||tvrojadirectaonline.me^
 ||tvsiir.co^
 |uimzxt.drapichrusty.pl^
@@ -745,6 +754,7 @@
 ||yalla7.site^
 ||yallah-shooot.top^
 ||yallakora.cam^
+||yallakora.cloud^
 ||yallakora.com^
 |yallakora.misrlinks.com^
 ||yallalives.net^

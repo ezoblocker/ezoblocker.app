@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 25,806 | Updated: 2026-12-27
+# Domains: 25,802 | Updated: 2026-12-27
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1205,7 +1205,6 @@ apple.icloud.saii-parcel.lol
 *.applefmi-map.com
 *.applefmi-map.net
 *.applefmi-map.us
-*.applefmi-nl.info
 *.applefmi.services
 *.applegiftcard-autochecker.pages.dev
 *.applegiftcard-checker.pages.dev
@@ -2352,7 +2351,6 @@ bet-up-sports-sign-bonus-344.hamdah.shop
 *.bing-bridge-trexo-en.pages.dev
 *.bintfbt.com
 *.bintfcnw.com
-*.bintfcp.com
 *.bintfhqx.com
 *.bintfiq.com
 *.bintfjcq.com
@@ -7119,7 +7117,6 @@ eu-west-1.signin.aws.sign-in-core.one
 *.f-indmyiphone.info
 *.f-k-w-whatsapp.com.cn
 *.f-whatsap-p.com.cn
-*.f-x-p-whatsapp.com.cn
 *.f8e3-482c-coinbase-listing.pages.dev
 *.fa-trezrsuite.pages.dev
 *.faberlic-24online.online
@@ -8628,7 +8625,6 @@ grand-bonus-up-rush-sign-17.hamdah.shop
 *.gymsharkgym.com.tr
 *.h-core-sso-stag.herokuapp.com
 *.h-ou-whatsapp.com.cn
-*.h-p-z-whatsapp.com.cn
 *.h-tx-login-io.pages.dev
 *.h2sindrm.pages.dev
 *.hackroblox2023robux.pages.dev
@@ -14172,7 +14168,6 @@ loginlive.microsotfonline.cloud-auths.com
 *.m-pudgypenguins.pages.dev
 *.m-qubetics.pages.dev
 *.m-r-whatsapp.com.cn
-*.m-t-whatsapp.com.cn
 *.m-ytrsutportal.pages.dev
 *.m1cros0ft.pages.dev
 *.m2cashph.com
@@ -14793,6 +14788,7 @@ loginlive.microsotfonline.cloud-auths.com
 *.mk888login.lol
 *.mlcros0ft.com
 *.mlcrosftsonllne.sbs
+*.mlcrosoftrefurbishedproducts.store
 *.mnbvcxz-3y0.pages.dev
 *.mnbvcxzfghjk.pages.dev
 *.mobiiili-s-pankki-fi.com
@@ -16600,6 +16596,7 @@ outlook.microsotfonline.cloud-auths.com
 *.paypal-calculator.pages.dev
 *.paypal-clone.pages.dev
 *.paypal-k00n3d16wh3lb2y.pages.dev
+*.paypal-konto-status-check.com
 *.paypal-kyrjj8h9k6349z9.pages.dev
 *.paypal-payment-210-usd.pages.dev
 *.paypal-support-center.com.de
@@ -20799,6 +20796,7 @@ support.iphone.internetfreebug.win
 *.tejegnqszuf.ink
 *.tejegnqszuf.work
 *.tejegqbnxz.click
+*.tejegqbnxz.fit
 *.tejegqcavyn.click
 *.tejegqcavyn.fit
 *.tejegqcavyn.wiki
@@ -24100,7 +24098,6 @@ us-west-2.signin.aws.sign-in-core.one
 *.vaxnorlit-biz-penqor-603026.pages.dev
 *.vbfsyugtftgychnjkdygtrewedfghjjjjvccdfv.pages.dev
 *.vbkp-epasig.info
-*.vccardtrust.org
 *.vcdfertaswedrftgyhuomjnhbgvfdcsweawsedrftgvbfghyu.net
 *.vcs-telegramxxx.pages.dev
 *.vdkkonlliine.mom
@@ -25798,7 +25795,6 @@ www.opay-50k-cash-transfer.fast-claim.website
 *.zulmero-velkavi-ravzani-cu.pages.dev
 *.zulmero-velkavi-ravzani.pages.dev
 *.zumvori-lavkelo-dormavi.pages.dev
-*.zun-whatsapp.com.cn
 *.zunfari-mpt-melqavo-h5d9pe36.pages.dev
 *.zunfaro-mpt-qelvani-r6x9me82.pages.dev
 *.zunvoro-mpt-qelqavi-c4x9ka75.pages.dev

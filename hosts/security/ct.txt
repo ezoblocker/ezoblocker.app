@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 25,806 | Updated: 2026-12-27
+# Domains: 25,802 | Updated: 2026-12-27
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1205,7 +1205,6 @@
 0.0.0.0 applefmi-map.com
 0.0.0.0 applefmi-map.net
 0.0.0.0 applefmi-map.us
-0.0.0.0 applefmi-nl.info
 0.0.0.0 applefmi.services
 0.0.0.0 applegiftcard-autochecker.pages.dev
 0.0.0.0 applegiftcard-checker.pages.dev
@@ -2352,7 +2351,6 @@
 0.0.0.0 bing-bridge-trexo-en.pages.dev
 0.0.0.0 bintfbt.com
 0.0.0.0 bintfcnw.com
-0.0.0.0 bintfcp.com
 0.0.0.0 bintfhqx.com
 0.0.0.0 bintfiq.com
 0.0.0.0 bintfjcq.com
@@ -7119,7 +7117,6 @@
 0.0.0.0 f-indmyiphone.info
 0.0.0.0 f-k-w-whatsapp.com.cn
 0.0.0.0 f-whatsap-p.com.cn
-0.0.0.0 f-x-p-whatsapp.com.cn
 0.0.0.0 f8e3-482c-coinbase-listing.pages.dev
 0.0.0.0 fa-trezrsuite.pages.dev
 0.0.0.0 faberlic-24online.online
@@ -8628,7 +8625,6 @@
 0.0.0.0 gymsharkgym.com.tr
 0.0.0.0 h-core-sso-stag.herokuapp.com
 0.0.0.0 h-ou-whatsapp.com.cn
-0.0.0.0 h-p-z-whatsapp.com.cn
 0.0.0.0 h-tx-login-io.pages.dev
 0.0.0.0 h2sindrm.pages.dev
 0.0.0.0 hackroblox2023robux.pages.dev
@@ -14172,7 +14168,6 @@
 0.0.0.0 m-pudgypenguins.pages.dev
 0.0.0.0 m-qubetics.pages.dev
 0.0.0.0 m-r-whatsapp.com.cn
-0.0.0.0 m-t-whatsapp.com.cn
 0.0.0.0 m-ytrsutportal.pages.dev
 0.0.0.0 m1cros0ft.pages.dev
 0.0.0.0 m2cashph.com
@@ -14793,6 +14788,7 @@
 0.0.0.0 mk888login.lol
 0.0.0.0 mlcros0ft.com
 0.0.0.0 mlcrosftsonllne.sbs
+0.0.0.0 mlcrosoftrefurbishedproducts.store
 0.0.0.0 mnbvcxz-3y0.pages.dev
 0.0.0.0 mnbvcxzfghjk.pages.dev
 0.0.0.0 mobiiili-s-pankki-fi.com
@@ -16600,6 +16596,7 @@
 0.0.0.0 paypal-calculator.pages.dev
 0.0.0.0 paypal-clone.pages.dev
 0.0.0.0 paypal-k00n3d16wh3lb2y.pages.dev
+0.0.0.0 paypal-konto-status-check.com
 0.0.0.0 paypal-kyrjj8h9k6349z9.pages.dev
 0.0.0.0 paypal-payment-210-usd.pages.dev
 0.0.0.0 paypal-support-center.com.de
@@ -20799,6 +20796,7 @@
 0.0.0.0 tejegnqszuf.ink
 0.0.0.0 tejegnqszuf.work
 0.0.0.0 tejegqbnxz.click
+0.0.0.0 tejegqbnxz.fit
 0.0.0.0 tejegqcavyn.click
 0.0.0.0 tejegqcavyn.fit
 0.0.0.0 tejegqcavyn.wiki
@@ -24100,7 +24098,6 @@
 0.0.0.0 vaxnorlit-biz-penqor-603026.pages.dev
 0.0.0.0 vbfsyugtftgychnjkdygtrewedfghjjjjvccdfv.pages.dev
 0.0.0.0 vbkp-epasig.info
-0.0.0.0 vccardtrust.org
 0.0.0.0 vcdfertaswedrftgyhuomjnhbgvfdcsweawsedrftgvbfghyu.net
 0.0.0.0 vcs-telegramxxx.pages.dev
 0.0.0.0 vdkkonlliine.mom
@@ -25798,7 +25795,6 @@
 0.0.0.0 zulmero-velkavi-ravzani-cu.pages.dev
 0.0.0.0 zulmero-velkavi-ravzani.pages.dev
 0.0.0.0 zumvori-lavkelo-dormavi.pages.dev
-0.0.0.0 zun-whatsapp.com.cn
 0.0.0.0 zunfari-mpt-melqavo-h5d9pe36.pages.dev
 0.0.0.0 zunfaro-mpt-qelvani-r6x9me82.pages.dev
 0.0.0.0 zunvoro-mpt-qelqavi-c4x9ka75.pages.dev
