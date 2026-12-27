@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers, cname
-# Domains: 198 | Updated: 2026-12-27
+# Domains: 199 | Updated: 2026-12-27
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/trackers/cname.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -201,4 +201,5 @@
 0.0.0.0 wizaly.com
 0.0.0.0 wizaly.net
 0.0.0.0 xray-superpixel.com
+0.0.0.0 yeil.cloud
 0.0.0.0 zdbb.net

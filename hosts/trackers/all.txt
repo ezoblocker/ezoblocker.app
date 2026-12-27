@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Trackers
-# Domains: 786 | Updated: 2026-12-27
+# Domains: 787 | Updated: 2026-12-27
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/trackers/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -787,6 +787,7 @@
 0.0.0.0 x1.spideraf.com
 0.0.0.0 xdn-ttp.de
 0.0.0.0 xray-superpixel.com
+0.0.0.0 yeil.cloud
 0.0.0.0 zafun-rilde.com
 0.0.0.0 zdbb.net
 0.0.0.0 zenil-marik.com
