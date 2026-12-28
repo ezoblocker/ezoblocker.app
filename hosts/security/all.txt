@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 25,814 | Updated: 2026-12-27
+# Domains: 25,814 | Updated: 2026-12-28
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1172,7 +1172,6 @@
 0.0.0.0 apple-localiser.app
 0.0.0.0 apple-localizar.info
 0.0.0.0 apple-locate.us
-0.0.0.0 apple-location-device.com
 0.0.0.0 apple-location.help
 0.0.0.0 apple-lost-suport-inc.ph
 0.0.0.0 apple-lost-ug.com
@@ -8379,7 +8378,6 @@
 0.0.0.0 governance-kinetiqfoundation.icu
 0.0.0.0 governance-kinetiqfoundation.pages.dev
 0.0.0.0 governance-megaeth.app
-0.0.0.0 governance-megaeth.co
 0.0.0.0 govghi.shop
 0.0.0.0 govghq.shop
 0.0.0.0 govinb.shop
@@ -9003,6 +9001,7 @@
 0.0.0.0 hhwtgxx-specpravamskspecpravamskspecpravamsk-specpravamsk.click
 0.0.0.0 hihna-sociedad-orquestra-cabo.pages.dev
 0.0.0.0 hilaw-softmid-intioh-admform-baquexola9981.pages.dev
+0.0.0.0 hilfswerk-deutsch-item.live
 0.0.0.0 hilton-login-microsite.pages.dev
 0.0.0.0 hiltra-qivon-biz-zovrek-filon-sp8ct12.pages.dev
 0.0.0.0 hime-ledgr-dwlod-live.pages.dev
@@ -10813,6 +10812,7 @@
 0.0.0.0 ketumoriv-xulinarop.pages.dev
 0.0.0.0 kevoniraf-lupimatro.pages.dev
 0.0.0.0 kexkra27.vip
+0.0.0.0 kexkra75.vip
 0.0.0.0 kexkra79.vip
 0.0.0.0 kexkra81.vip
 0.0.0.0 kexkra82.vip
@@ -11076,7 +11076,6 @@
 0.0.0.0 l-b-whatsapp.com.cn
 0.0.0.0 l-ive--ldgr.pages.dev
 0.0.0.0 l-live-learn.pages.dev
-0.0.0.0 l-r-w-whatsapp.com.cn
 0.0.0.0 l-webedger-login-nav.pages.dev
 0.0.0.0 l0bd-pemulihan-akun-gopay-co-id.pages.dev
 0.0.0.0 l1whatsappsex.pages.dev
@@ -15333,7 +15332,6 @@
 0.0.0.0 netempresasbradescopj.info
 0.0.0.0 netempresaspj.cfd
 0.0.0.0 netempresaspj.net
-0.0.0.0 netfilx-invoice.com
 0.0.0.0 netfilx-renew.setting-payment.netfilx.com.acupgrades.com
 0.0.0.0 netfilx.net
 0.0.0.0 netflix-2a2.pages.dev
@@ -17723,6 +17721,7 @@
 0.0.0.0 replay-convers.workers.dev
 0.0.0.0 reqire-ledgelives.pages.dev
 0.0.0.0 request-appleid.com
+0.0.0.0 requests-appleid.com
 0.0.0.0 requi-paketzentrum.pages.dev
 0.0.0.0 required-trezo-eng.pages.dev
 0.0.0.0 rerqorvax-biz-mortil-603026.pages.dev
@@ -20816,6 +20815,7 @@
 0.0.0.0 tejegqdzwa.club
 0.0.0.0 tejegqdzwa.ink
 0.0.0.0 tejegqdzwa.work
+0.0.0.0 tejegqhmrl.work
 0.0.0.0 tejegqiflx.club
 0.0.0.0 tejegqjrmkt.click
 0.0.0.0 tejegqjrmkt.ink

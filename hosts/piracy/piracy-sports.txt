@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 761 | Updated: 2026-12-27
+# Domains: 765 | Updated: 2026-12-28
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -52,6 +52,7 @@
 0.0.0.0 buffstreams.ch
 0.0.0.0 buffstreams.support
 0.0.0.0 buffstreams24.org
+0.0.0.0 buffstreams24.xyz
 0.0.0.0 buffstreamsapp.com
 0.0.0.0 buffstreamstv.net
 0.0.0.0 buffstreamstv.watch
@@ -103,6 +104,7 @@
 0.0.0.0 crackstreams.mobile
 0.0.0.0 crackstreams.mx
 0.0.0.0 crackstreams.onl
+0.0.0.0 crackstreams.so
 0.0.0.0 crackstreams1.cx
 0.0.0.0 crackstreams2.li
 0.0.0.0 crackstreamshd.bar
@@ -144,6 +146,7 @@
 0.0.0.0 eliteboxing.com.ph
 0.0.0.0 enrojadirecta.org
 0.0.0.0 estonia.klaudiasimiot.pl
+0.0.0.0 f1streams.st
 0.0.0.0 famemma.tv
 0.0.0.0 fankoora.biz
 0.0.0.0 filmdozu.com
@@ -195,7 +198,6 @@
 0.0.0.0 futbolibre.club
 0.0.0.0 futbolibre.xyz
 0.0.0.0 futbollibre.kim
-0.0.0.0 futbollibreaqui.org
 0.0.0.0 futbollibreenvivo.net
 0.0.0.0 futbollibrefullhd.org
 0.0.0.0 futbollibreplay.org
@@ -370,11 +372,13 @@
 0.0.0.0 nbabite.gd
 0.0.0.0 nbabite.info
 0.0.0.0 nbabite.net
+0.0.0.0 nbabite.vg
 0.0.0.0 netspor.co
 0.0.0.0 netsporhd10.cc
 0.0.0.0 netsportv34.pro
 0.0.0.0 new.touchcric.com
 0.0.0.0 nflbite.is
+0.0.0.0 nflbite.run
 0.0.0.0 nflbites.today
 0.0.0.0 nyc-dsp1.kavanga.com
 0.0.0.0 offsoccer.thezill.com

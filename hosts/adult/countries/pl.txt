@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Poland (pl)
-# Domains: 53 | Updated: 2026-12-27
+# Domains: 52 | Updated: 2026-12-28
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/pl.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -35,7 +35,6 @@
 0.0.0.0 podkoronka.pl
 0.0.0.0 podoshoes.pl
 0.0.0.0 polskieof.pl
-0.0.0.0 pornstar.pl
 0.0.0.0 redshop24.pl
 0.0.0.0 renahandmade.pl
 0.0.0.0 roksa.priv.pl

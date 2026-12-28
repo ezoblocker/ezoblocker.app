@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 25,802 | Updated: 2026-12-27
+# Domains: 25,802 | Updated: 2026-12-28
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1172,7 +1172,6 @@ ap-south-1.signin.aws.sign-in-core.one
 *.apple-localiser.app
 *.apple-localizar.info
 *.apple-locate.us
-*.apple-location-device.com
 *.apple-location.help
 *.apple-lost-suport-inc.ph
 *.apple-lost-ug.com
@@ -8375,7 +8374,6 @@ go.microsotfonline.cloud-auths.com
 *.governance-kinetiqfoundation.icu
 *.governance-kinetiqfoundation.pages.dev
 *.governance-megaeth.app
-*.governance-megaeth.co
 *.govghi.shop
 *.govghq.shop
 *.govinb.shop
@@ -8999,6 +8997,7 @@ grand-bonus-up-rush-sign-17.hamdah.shop
 *.hhwtgxx-specpravamskspecpravamskspecpravamsk-specpravamsk.click
 *.hihna-sociedad-orquestra-cabo.pages.dev
 *.hilaw-softmid-intioh-admform-baquexola9981.pages.dev
+*.hilfswerk-deutsch-item.live
 *.hilton-login-microsite.pages.dev
 *.hiltra-qivon-biz-zovrek-filon-sp8ct12.pages.dev
 *.hime-ledgr-dwlod-live.pages.dev
@@ -10807,6 +10806,7 @@ iphone14.gift-base.top
 *.ketumoriv-xulinarop.pages.dev
 *.kevoniraf-lupimatro.pages.dev
 *.kexkra27.vip
+*.kexkra75.vip
 *.kexkra79.vip
 *.kexkra81.vip
 *.kexkra82.vip
@@ -11069,7 +11069,6 @@ iphone14.gift-base.top
 *.l-b-whatsapp.com.cn
 *.l-ive--ldgr.pages.dev
 *.l-live-learn.pages.dev
-*.l-r-w-whatsapp.com.cn
 *.l-webedger-login-nav.pages.dev
 *.l0bd-pemulihan-akun-gopay-co-id.pages.dev
 *.l1whatsappsex.pages.dev
@@ -15326,7 +15325,6 @@ mobile-appleid-icloud.phjhhlfz.test-web-app-analytics.comamazon-jp-verify-login.
 *.netempresasbradescopj.info
 *.netempresaspj.cfd
 *.netempresaspj.net
-*.netfilx-invoice.com
 netfilx-renew.setting-payment.netfilx.com.acupgrades.com
 *.netfilx.net
 *.netflix-2a2.pages.dev
@@ -17714,6 +17712,7 @@ portal.sso.us-east-1.annazon.one
 *.replay-convers.workers.dev
 *.reqire-ledgelives.pages.dev
 *.request-appleid.com
+*.requests-appleid.com
 *.requi-paketzentrum.pages.dev
 *.required-trezo-eng.pages.dev
 *.rerqorvax-biz-mortil-603026.pages.dev
@@ -20804,6 +20803,7 @@ support.iphone.internetfreebug.win
 *.tejegqdzwa.club
 *.tejegqdzwa.ink
 *.tejegqdzwa.work
+*.tejegqhmrl.work
 *.tejegqiflx.club
 *.tejegqjrmkt.click
 *.tejegqjrmkt.ink

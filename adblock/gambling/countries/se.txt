@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Gambling, Sweden (se)
-! Domains: 49 | Updated: 2026-12-27
+! Domains: 50 | Updated: 2026-12-28
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/gambling/countries/se.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7,6 +7,7 @@
 ||avstod.se^
 ||bankonbetbe.com^
 ||bankonbetcasino.eu^
+||bestenorskebookies.com^
 |bonukset-ilman-kierratysta-lab.tervarinne.fi^
 ||casinia-casino-es.net^
 ||casinia-online.eu^

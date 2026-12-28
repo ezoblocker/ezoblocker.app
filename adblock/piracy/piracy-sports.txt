@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, illegal sports streams
-! Domains: 761 | Updated: 2026-12-27
+! Domains: 765 | Updated: 2026-12-28
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/piracy-sports.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -52,6 +52,7 @@
 ||buffstreams.ch^
 ||buffstreams.support^
 ||buffstreams24.org^
+||buffstreams24.xyz^
 ||buffstreamsapp.com^
 ||buffstreamstv.net^
 ||buffstreamstv.watch^
@@ -103,6 +104,7 @@
 ||crackstreams.mobile^
 ||crackstreams.mx^
 ||crackstreams.onl^
+||crackstreams.so^
 ||crackstreams1.cx^
 ||crackstreams2.li^
 ||crackstreamshd.bar^
@@ -144,6 +146,7 @@
 ||eliteboxing.com.ph^
 ||enrojadirecta.org^
 |estonia.klaudiasimiot.pl^
+||f1streams.st^
 ||famemma.tv^
 ||fankoora.biz^
 ||filmdozu.com^
@@ -195,7 +198,6 @@
 ||futbolibre.club^
 ||futbolibre.xyz^
 ||futbollibre.kim^
-||futbollibreaqui.org^
 ||futbollibreenvivo.net^
 ||futbollibrefullhd.org^
 ||futbollibreplay.org^
@@ -370,11 +372,13 @@
 ||nbabite.gd^
 ||nbabite.info^
 ||nbabite.net^
+||nbabite.vg^
 ||netspor.co^
 ||netsporhd10.cc^
 ||netsportv34.pro^
 |new.touchcric.com^
 ||nflbite.is^
+||nflbite.run^
 ||nflbites.today^
 |nyc-dsp1.kavanga.com^
 |offsoccer.thezill.com^

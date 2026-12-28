@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult
-! Domains: 2,815 | Updated: 2026-12-27
+! Domains: 2,815 | Updated: 2026-12-28
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -732,6 +732,7 @@
 ||enguardia.co^
 |eof0qwxvf.esswe10.lt^
 ||epoptavka.cz^
+||epproductscanada.com^
 ||erectus.com^
 ||ero315.com^
 ||erocraves.com^
@@ -1247,7 +1248,6 @@
 |kibana.compactorstore.com^
 ||kidsister.ca^
 |kiev.ukrgo.com^
-||kimbokep.com^
 ||kimonohana.com^
 ||kingbokep.si^
 ||kingbokep2.cc^
@@ -1380,6 +1380,7 @@
 ||lovesexshop.no^
 ||lovesexvn.com^
 ||loveshop.ca^
+||loveshopcn.com^
 ||loveshops.mx^
 ||lovespice.gr^
 ||lovestore.com.mx^
@@ -1863,7 +1864,6 @@
 ||pornozaz89.site^
 ||pornozaz90.online^
 ||pornozaz90.shop^
-||pornstar.pl^
 ||porrig.se^
 ||portoxxi.com^
 ||poulpeo.com^
