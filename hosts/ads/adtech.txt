@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, adtech
-# Domains: 305 | Updated: 2026-12-28
+# Domains: 307 | Updated: 2026-12-28
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/adtech.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -16,6 +16,7 @@
 0.0.0.0 adcentricagency.com
 0.0.0.0 adcentricsolutions.com
 0.0.0.0 adctrl.com
+0.0.0.0 adloader.aidemsrv.com
 0.0.0.0 adplugg.io
 0.0.0.0 ads-cdn-3p.digitalturbine.com
 0.0.0.0 ads-cdn.digitalturbine.com
@@ -46,7 +47,6 @@
 0.0.0.0 adverty-cloudflare.com
 0.0.0.0 advgbid.com
 0.0.0.0 adx.io
-0.0.0.0 aj2670.bid
 0.0.0.0 alvolia.com
 0.0.0.0 ampbid.org
 0.0.0.0 api-dsp.ysocorp.com
@@ -62,6 +62,7 @@
 0.0.0.0 arteabee.com
 0.0.0.0 asrv205.com
 0.0.0.0 assets.aryel.io
+0.0.0.0 assets.dataseat.com
 0.0.0.0 audi-on.com
 0.0.0.0 aupsrv.com
 0.0.0.0 authorizedbuyers.boomplay.com
@@ -109,7 +110,6 @@
 0.0.0.0 cdn.assets-lab.net
 0.0.0.0 cdn.assetsopen.com
 0.0.0.0 cdn.bidzapstream.com
-0.0.0.0 cdn.bighappy.co
 0.0.0.0 cdn.liftoffintl-creatives.io
 0.0.0.0 cdn.madisondsp.com
 0.0.0.0 cdn.om-meta.com
@@ -123,6 +123,7 @@
 0.0.0.0 cgnl.io
 0.0.0.0 clickhubs.com
 0.0.0.0 cloud-cdn.co
+0.0.0.0 cloud.aderserve.com
 0.0.0.0 cloud.adjust-digital.com
 0.0.0.0 cmm.poppin.com
 0.0.0.0 coadvertise.cubecdn.net
@@ -143,7 +144,6 @@
 0.0.0.0 da.ironsads.com
 0.0.0.0 dartmotif.net
 0.0.0.0 def-service.com
-0.0.0.0 deliver.madington.com
 0.0.0.0 digital-services.solutions
 0.0.0.0 digitalmatter.services
 0.0.0.0 dimatter.ai
@@ -165,6 +165,7 @@
 0.0.0.0 grxchange.gr
 0.0.0.0 gtarget.info
 0.0.0.0 hcurvecdn.com
+0.0.0.0 hermes.aidemsrv.com
 0.0.0.0 hubdsp.com
 0.0.0.0 hueserver.com
 0.0.0.0 hyj.mobi
@@ -183,7 +184,6 @@
 0.0.0.0 kubico-adhosting.com
 0.0.0.0 kubico-advertisement.com
 0.0.0.0 lacunads.ushareit.com
-0.0.0.0 locsensads.com
 0.0.0.0 madington.io
 0.0.0.0 media-adserver.com
 0.0.0.0 media-adserver2.com
@@ -227,6 +227,7 @@
 0.0.0.0 ping.channel99.io
 0.0.0.0 playerserve.com
 0.0.0.0 plrsrvcs.com
+0.0.0.0 pmsrv.co
 0.0.0.0 polarcdn-static.com
 0.0.0.0 prebid.admaxmedia.io
 0.0.0.0 primoadserver.com
@@ -248,6 +249,7 @@
 0.0.0.0 sdk.algotoro.com
 0.0.0.0 semseoymas.com
 0.0.0.0 semseoymas.net
+0.0.0.0 serve.aderserve.com
 0.0.0.0 servedbyivo.com
 0.0.0.0 servicesadmedia.io
 0.0.0.0 sniperimg4.com

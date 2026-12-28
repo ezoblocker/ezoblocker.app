@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, adtech
-# Domains: 305 | Updated: 2026-12-28
+# Domains: 307 | Updated: 2026-12-28
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/domains/ads/adtech.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -16,6 +16,7 @@ ad.hyp.mobi
 adcentricagency.com
 adcentricsolutions.com
 adctrl.com
+adloader.aidemsrv.com
 adplugg.io
 ads-cdn-3p.digitalturbine.com
 ads-cdn.digitalturbine.com
@@ -46,7 +47,6 @@ adventivecdn.com
 adverty-cloudflare.com
 advgbid.com
 adx.io
-aj2670.bid
 alvolia.com
 ampbid.org
 api-dsp.ysocorp.com
@@ -62,6 +62,7 @@ arkeero.net
 arteabee.com
 asrv205.com
 assets.aryel.io
+assets.dataseat.com
 audi-on.com
 aupsrv.com
 authorizedbuyers.boomplay.com
@@ -109,7 +110,6 @@ cdn.airtory.com
 cdn.assets-lab.net
 cdn.assetsopen.com
 cdn.bidzapstream.com
-cdn.bighappy.co
 cdn.liftoffintl-creatives.io
 cdn.madisondsp.com
 cdn.om-meta.com
@@ -123,6 +123,7 @@ cdnyeah.com
 cgnl.io
 clickhubs.com
 cloud-cdn.co
+cloud.aderserve.com
 cloud.adjust-digital.com
 cmm.poppin.com
 coadvertise.cubecdn.net
@@ -143,7 +144,6 @@ ctech.works
 da.ironsads.com
 dartmotif.net
 def-service.com
-deliver.madington.com
 digital-services.solutions
 digitalmatter.services
 dimatter.ai
@@ -165,6 +165,7 @@ gmediation.com
 grxchange.gr
 gtarget.info
 hcurvecdn.com
+hermes.aidemsrv.com
 hubdsp.com
 hueserver.com
 hyj.mobi
@@ -183,7 +184,6 @@ kbnt.com
 kubico-adhosting.com
 kubico-advertisement.com
 lacunads.ushareit.com
-locsensads.com
 madington.io
 media-adserver.com
 media-adserver2.com
@@ -227,6 +227,7 @@ pfsrvs.com
 ping.channel99.io
 playerserve.com
 plrsrvcs.com
+pmsrv.co
 polarcdn-static.com
 prebid.admaxmedia.io
 primoadserver.com
@@ -248,6 +249,7 @@ rtbads.position2.com
 sdk.algotoro.com
 semseoymas.com
 semseoymas.net
+serve.aderserve.com
 servedbyivo.com
 servicesadmedia.io
 sniperimg4.com

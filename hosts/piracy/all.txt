@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,751 | Updated: 2026-12-28
+# Domains: 1,752 | Updated: 2026-12-28
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1392,6 +1392,7 @@
 0.0.0.0 somosgalapagos.padf.org
 0.0.0.0 sonhdfilm.net
 0.0.0.0 sp.supercell.jp
+0.0.0.0 spinbetapp.com
 0.0.0.0 spolecznosc.payload.pl
 0.0.0.0 sport.sky.ch
 0.0.0.0 sport168.app

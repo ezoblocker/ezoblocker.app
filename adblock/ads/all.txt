@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Ads
-! Domains: 504 | Updated: 2026-12-28
+! Domains: 510 | Updated: 2026-12-28
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/ads/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -27,6 +27,7 @@
 ||adctrl.com^
 |addigi-prebid.attekmi.co^
 |adinify-prebid.attekmi.co^
+||adloader.aidemsrv.com^
 |adlywise-prebid.attekmi.co^
 |adm.vidyome.com^
 |adnex-prebid.attekmi.co^
@@ -35,18 +36,11 @@
 |ads-api-svr.6677g.com^
 ||ads-cdn-3p.digitalturbine.com^
 ||ads-cdn.digitalturbine.com^
-|ads-pbs.adops.streamvisionmedia.com^
 |ads-pbs.ads-altstarmedia.com^
 |ads-pbs.ads-rtbdemand.com^
 |ads-pbs.bidder-embi.media^
-|ads-pbs.marketplace-anzu.io^
-|ads-pbs.ortb.tech^
-|ads-pbs.performserv.com^
-|ads-pbs.pgamrtb.com^
 |ads-pbs.pre.vr-tb.com^
 |ads-pbs.rtb-greedygame.com^
-|ads-pbs.rtb-nuclion.io^
-|ads-pbs.rtb-oveeo.com^
 |ads-pbs.scotty.orangeclickmedia.com^
 ||ads-sys.com^
 |ads.biddertmz.com^
@@ -80,7 +74,6 @@
 ||advgbid.com^
 |adx-sg.billowlink.com^
 ||adx.io^
-||aj2670.bid^
 |alchemyx.live^
 |alchemyx.online^
 ||alvolia.com^
@@ -107,6 +100,7 @@
 |artechnology-prebid.attekmi.co^
 ||asrv205.com^
 ||assets.aryel.io^
+||assets.dataseat.com^
 |auction.adpearl.io^
 |auction.bidespresso.com^
 ||audi-on.com^
@@ -177,7 +171,6 @@
 ||cdn.assets-lab.net^
 ||cdn.assetsopen.com^
 ||cdn.bidzapstream.com^
-||cdn.bighappy.co^
 |cdn.dxtech.ai^
 ||cdn.liftoffintl-creatives.io^
 ||cdn.madisondsp.com^
@@ -196,7 +189,9 @@
 ||clickhubs.com^
 |client-api.apptimism.com^
 ||cloud-cdn.co^
+||cloud.aderserve.com^
 ||cloud.adjust-digital.com^
+|cm.anyrtb.com^
 ||cmm.poppin.com^
 ||coadvertise.cubecdn.net^
 ||codevelop.network^
@@ -218,12 +213,10 @@
 ||creative.shareit-ecom.com^
 ||creatives.metroparent.com^
 |cs.engagemedia.tv^
-|cs.qt.io^
 ||ctech.works^
 ||da.ironsads.com^
 ||dartmotif.net^
 ||def-service.com^
-||deliver.madington.com^
 ||digital-services.solutions^
 ||digitalmatter.services^
 ||dimatter.ai^
@@ -266,13 +259,13 @@
 ||gexperiments2.com^
 ||gexperiments3.com^
 ||gexperiments4.com^
-|ghb.console.indicue.com^
 |ghb.hb.streamkey.net^
 |ghb.pgamssp.com^
 ||gmediation.com^
 ||googletagservices.com^
 ||grxchange.gr^
 ||gtarget.info^
+|gum.aidemsrv.com^
 |hb.appush.com^
 |hb.crackle.co.in^
 |hb.hyperbrainz.com^
@@ -280,6 +273,7 @@
 |hb.stngo.com^
 |hb.sweetgum.io^
 ||hcurvecdn.com^
+||hermes.aidemsrv.com^
 |hmidssp.com^
 ||hubdsp.com^
 ||hueserver.com^
@@ -303,7 +297,6 @@
 ||lacunads.ushareit.com^
 |lb.kiviads.com^
 |lib-cdn.8pod.com^
-||locsensads.com^
 ||madington.io^
 |matching.kubient.net^
 ||media-adserver.com^
@@ -347,9 +340,11 @@
 |p16-ttam-va.ibyteimg.com^
 ||pan.docdisplay.fr^
 ||paradoxgroup.co^
+|pb.anyrtb.com^
 |pb.optimizerx.com^
 |pbam.orangeclickmedia.com^
 ||pbjs.algotoro.com^
+|pbjs.iqzonertb.live^
 |pbjs.kiviads.live^
 |pbjs.league-m.media^
 |pbjs.revealonmedia.live^
@@ -359,6 +354,7 @@
 |pbs.kiviads.live^
 ||pbs.phaistos.eu^
 |pbs.prebid-ownadx.com^
+|pbs.prebrid.tv^
 |pbsadverxo.com^
 ||pbscache.admaxmedia.io^
 ||personaly.bid^
@@ -368,9 +364,11 @@
 |player.adswag.ai^
 ||playerserve.com^
 ||plrsrvcs.com^
+||pmsrv.co^
 ||polarcdn-static.com^
 |prebid-apac.attekmi.co^
 |prebid-eu.attekmi.co^
+|prebid-server.ioadx.com^
 |prebid-srv.mtflll-system.live^
 |prebid-srv.xe.works^
 |prebid-us-east-1.getblue.io^
@@ -380,10 +378,14 @@
 |prebid.cht.hinet.net^
 |prebid.ecdrsvc.com^
 |prebid.eu-central-1.bidder.mediakeys.io^
+|prebid.ioadx.com^
 |prebid.melozen.com^
 |prebid.mes.glomex.cloud^
 |prebid.optinadserving.com^
 |prebid.rtb.allegro.pl^
+|prebidjs-bids-us1.sonar-ads.com^
+|prebidjs-events-us1.sonar-ads.com^
+|prebidjs-sync-us1.sonar-ads.com^
 ||primoadserver.com^
 ||prov9ads.com^
 ||provenpixel.com^
@@ -416,11 +418,11 @@
 ||rtbads.position2.com^
 |rtbinsight.ru^
 |s-bid.rmp.rakuten.com^
-|s.oa.opera.com^
 |sdk-orchestrator.tapresearch.com^
 ||sdk.algotoro.com^
 ||semseoymas.com^
 ||semseoymas.net^
+||serve.aderserve.com^
 ||servedbyivo.com^
 |service.gnetrtb.com^
 ||servicesadmedia.io^
@@ -428,6 +430,7 @@
 ||spirable.com^
 ||spotlightingbrands.com^
 ||srtb.madisondsp.com^
+|srv.adklip.net^
 ||srv.clrgns.com^
 ||srv.springtime-sun.com^
 ||srv.tmcadptr.com^
@@ -447,10 +450,10 @@
 ||svas.skoiy.xyz^
 |sync.hx.compasonline.com^
 |sync.kiviads.com^
+|sync.lemmadigital.com^
 |sync.oraki.io^
 |sync.pubrise.ai^
 |sync.sweetgum.io^
-|sync.tagoras.io^
 |sync.twist.win^
 |sync2.adnetwork.agency^
 ||t.adctv.com^
@@ -466,6 +469,7 @@
 ||tpadx.com^
 ||tqe36.flx10.com^
 ||tr.monetrix.me^
+|track.adklip.net^
 |traffic1.rocketlab.ai^
 ||trkio.co^
 ||trtm.io^
@@ -498,6 +502,7 @@
 |vpb-server.jwplayer.com^
 ||vsrv.tmvsrv.com^
 ||warp90.com^
+|web-rtb.anyrtb.com^
 |web.hb.ad.cpe.dotomi.com^
 ||webmedia.chicos.com^
 ||webmedia.johnvarvatos.com^
@@ -507,4 +512,5 @@
 |x.padsquad.com^
 |y.one.impact-ad.jp^
 ||yeahtargeter.com^
+|zero.aidemsrv.com^
 ||zeus-ads.com^
