@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 510 | Updated: 2026-12-28
+# Domains: 507 | Updated: 2026-12-28
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -191,7 +191,6 @@
 0.0.0.0 cloud-cdn.co
 0.0.0.0 cloud.aderserve.com
 0.0.0.0 cloud.adjust-digital.com
-0.0.0.0 cm.anyrtb.com
 0.0.0.0 cmm.poppin.com
 0.0.0.0 coadvertise.cubecdn.net
 0.0.0.0 codevelop.network
@@ -344,7 +343,6 @@
 0.0.0.0 pb.optimizerx.com
 0.0.0.0 pbam.orangeclickmedia.com
 0.0.0.0 pbjs.algotoro.com
-0.0.0.0 pbjs.iqzonertb.live
 0.0.0.0 pbjs.kiviads.live
 0.0.0.0 pbjs.league-m.media
 0.0.0.0 pbjs.revealonmedia.live
@@ -354,7 +352,6 @@
 0.0.0.0 pbs.kiviads.live
 0.0.0.0 pbs.phaistos.eu
 0.0.0.0 pbs.prebid-ownadx.com
-0.0.0.0 pbs.prebrid.tv
 0.0.0.0 pbsadverxo.com
 0.0.0.0 pbscache.admaxmedia.io
 0.0.0.0 personaly.bid

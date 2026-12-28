@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult
-# Domains: 2,839 | Updated: 2026-12-28
+# Domains: 2,838 | Updated: 2026-12-28
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -71,7 +71,6 @@
 0.0.0.0 66seks-hikayeleri.yeahh.com
 0.0.0.0 67zr.resumecv.eu
 0.0.0.0 69phim.com
-0.0.0.0 69phimheo.com
 0.0.0.0 69shop.cz
 0.0.0.0 6arab.site
 0.0.0.0 6hmw45sfkvpb-script-js.run-transport.re

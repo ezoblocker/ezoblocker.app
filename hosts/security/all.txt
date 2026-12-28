@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 24,726 | Updated: 2026-12-28
+# Domains: 24,721 | Updated: 2026-12-28
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2774,7 +2774,6 @@
 0.0.0.0 bronik-qelvar-0cb846-hn1504gh-gb2406yro.pages.dev
 0.0.0.0 brontex-biz-lorqit-1326xfz.pages.dev
 0.0.0.0 brookcrompton.pages.dev
-0.0.0.0 brower-whatapp.hl.cn
 0.0.0.0 browse-sui-wallet.pages.dev
 0.0.0.0 browser---start-io.pages.dev
 0.0.0.0 browser--extension--coin.pages.dev
@@ -3021,7 +3020,6 @@
 0.0.0.0 caixabak.es
 0.0.0.0 caixaban.es
 0.0.0.0 cakrawala-hadiah-digital-permata777.pages.dev
-0.0.0.0 call-whatapp.hl.cn
 0.0.0.0 callmeewhtsp.pages.dev
 0.0.0.0 callmewhatsapfds.pages.dev
 0.0.0.0 calvito-hemrani-biz-zorvani-plutero-sp11ct12.pages.dev
@@ -8098,7 +8096,6 @@
 0.0.0.0 govptkk.top
 0.0.0.0 govptnn.cc
 0.0.0.0 govptoo.cc
-0.0.0.0 govptoo.top
 0.0.0.0 govpts.cc
 0.0.0.0 govpttt.top
 0.0.0.0 govptut.top
@@ -9352,7 +9349,6 @@
 0.0.0.0 icloud-protects.help
 0.0.0.0 icloud-secure-check.com
 0.0.0.0 icloud-security-id-apple.ph
-0.0.0.0 icloud-security-myaccount.com
 0.0.0.0 icloud-security.ph
 0.0.0.0 icloud-segiuridad.com
 0.0.0.0 icloud-service-authentication-message-support.ph
@@ -14135,6 +14131,7 @@
 0.0.0.0 mnbvcxz-3y0.pages.dev
 0.0.0.0 mnbvcxzfghjk.pages.dev
 0.0.0.0 mobiiili-s-pankki-fi.com
+0.0.0.0 mobil-ziraat.org
 0.0.0.0 mobile-appleid-icloud.phjhhlfz.test-web-app-analytics.comamazon-jp-verify-login.com.ph
 0.0.0.0 mobile-bsports-huya.com.cn
 0.0.0.0 mobile-desktop-suiwallet.pages.dev
@@ -14850,7 +14847,6 @@
 0.0.0.0 ntcoinlogin.pages.dev
 0.0.0.0 nttcoin-lgn-us-help.pages.dev
 0.0.0.0 nw-ledgerr-live.pages.dev
-0.0.0.0 nwnawow-russiansdiplomrussiansdiplomrussiansdiplom-russiansdip2.click
 0.0.0.0 nxqa-lrmt-biz25-vnps-xtra-sp1ct.pages.dev
 0.0.0.0 nythera-vault.pages.dev
 0.0.0.0 nzpost-glsgroup.ph
@@ -20085,7 +20081,6 @@
 0.0.0.0 terapienaturalne.wloclawek.pl
 0.0.0.0 terbukti-link-login-alternatif-situs-toto-sgp-aman.pages.dev
 0.0.0.0 terepazplx.work
-0.0.0.0 tereqmnbvcx.shop
 0.0.0.0 tereqwomlu.fit
 0.0.0.0 tereuikplm.work
 0.0.0.0 tereuio-saerion.pages.dev
