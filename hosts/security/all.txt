@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 23,885 | Updated: 2026-12-29
+# Domains: 23,888 | Updated: 2026-12-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3281,6 +3281,7 @@
 0.0.0.0 claims-pudgypenguin.pages.dev
 0.0.0.0 claims-pudgypenguins.pages.dev
 0.0.0.0 claims-remittix.pages.dev
+0.0.0.0 claims-secure-esl-org.cfd
 0.0.0.0 claims-secure-esl-org.sbs
 0.0.0.0 claims-waronusd1.com
 0.0.0.0 claimsolaxy.pages.dev
@@ -16959,6 +16960,7 @@
 0.0.0.0 secure-wallet-binance.com
 0.0.0.0 secure-www-robinhud.pages.dev
 0.0.0.0 secure-your-vvallet-now.pages.dev
+0.0.0.0 secureaccount-robinhood.com
 0.0.0.0 secureairwallex.com
 0.0.0.0 secureanzonline.com
 0.0.0.0 securedanzonline.com
@@ -19369,6 +19371,7 @@
 0.0.0.0 teletlnexs.luxe
 0.0.0.0 teletlnexs.shop
 0.0.0.0 teletlnexs.yoga
+0.0.0.0 teletlnlxs.beer
 0.0.0.0 telexleade.luxe
 0.0.0.0 telexlinxz.club
 0.0.0.0 teleyprosm.help

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, ad exchange endpoints from Prebid.js / Prebid Server adapters
-# Domains: 163 | Updated: 2026-12-29
+# Domains: 160 | Updated: 2026-12-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/domains/ads/prebid.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -46,7 +46,6 @@ be-agent.teqblaze.io
 bid.asterio.ai
 bid.bedigitech.com
 bid.realry.com
-bid.revantage.io
 bid.rtbshark.com
 bidder-us-east-1.getblue.io
 bidder.onomagic.com
@@ -129,7 +128,6 @@ radiantfusion-prebid.attekmi.co
 region.rubiconproject.com
 revphpe.djaxbidder.com
 rtb.adipolo.live
-rtb.aniview.com
 rtb.boldwin.live
 rtb.connektai.live
 rtb.dexerto.media
@@ -148,7 +146,6 @@ sync.lemmadigital.com
 sync.oraki.io
 sync.pubrise.ai
 sync.sweetgum.io
-sync.twist.win
 sync2.adnetwork.agency
 taetee.com
 track.adklip.net

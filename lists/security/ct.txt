@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 23,873 | Updated: 2026-12-29
+# Domains: 23,876 | Updated: 2026-12-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3279,6 +3279,7 @@ ckdatabasews.icloud.saii-parcel.lol
 *.claims-pudgypenguin.pages.dev
 *.claims-pudgypenguins.pages.dev
 *.claims-remittix.pages.dev
+*.claims-secure-esl-org.cfd
 *.claims-secure-esl-org.sbs
 *.claims-waronusd1.com
 *.claimsolaxy.pages.dev
@@ -16950,6 +16951,7 @@ santanderbanco.de-groene-opera.be
 *.secure-wallet-binance.com
 *.secure-www-robinhud.pages.dev
 *.secure-your-vvallet-now.pages.dev
+*.secureaccount-robinhood.com
 *.secureairwallex.com
 *.secureanzonline.com
 *.securedanzonline.com
@@ -19357,6 +19359,7 @@ support.iphone.internetfreebug.win
 *.teletlnexs.luxe
 *.teletlnexs.shop
 *.teletlnexs.yoga
+*.teletlnlxs.beer
 *.telexleade.luxe
 *.telexlinxz.club
 *.teleyprosm.help
