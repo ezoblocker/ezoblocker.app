@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 24,709 | Updated: 2026-12-28
+# Domains: 24,709 | Updated: 2026-12-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3209,6 +3209,7 @@
 0.0.0.0 ckdatabasews.icloud.saii-parcel.lol
 0.0.0.0 cl-icloud-find.com
 0.0.0.0 claim-aethir-page.pages.dev
+0.0.0.0 claim-alert-verify-esl-org.cfd
 0.0.0.0 claim-bonus-mabar168loginnet.pages.dev
 0.0.0.0 claim-bonus-mabar188logincom.pages.dev
 0.0.0.0 claim-bonus-mabar66com.pages.dev
@@ -4671,7 +4672,6 @@
 0.0.0.0 desk-lezr-logiin.pages.dev
 0.0.0.0 desk-top-leddger-cdn-en.pages.dev
 0.0.0.0 desk-top-ledeger.pages.dev
-0.0.0.0 desk-w-hatsapp.com.cn
 0.0.0.0 deskp-ledglivve.pages.dev
 0.0.0.0 deskpop-ledgr-eng.pages.dev
 0.0.0.0 desktoop-ledger-live.pages.dev
@@ -6375,6 +6375,7 @@
 0.0.0.0 esl-org-msg-claim-verify.sbs
 0.0.0.0 esl-org-text-alert.cfd
 0.0.0.0 esl-org-text-alert.sbs
+0.0.0.0 esl-org-txt-claim-verify.cfd
 0.0.0.0 especial-para-voce.online
 0.0.0.0 esselunga-kitchen-reward-agisci-ora.cfd
 0.0.0.0 essential-ledgrr-r-r.pages.dev
@@ -14273,7 +14274,6 @@
 0.0.0.0 myhermes-paketsendung.com
 0.0.0.0 myhermessupport.info
 0.0.0.0 myhome-ldxzr-logis.pages.dev
-0.0.0.0 myjcb-j-point-login.com
 0.0.0.0 myledgerdiagnostics.com
 0.0.0.0 myminfin-spf-financesbe.xyz
 0.0.0.0 mymoneroweb.com
@@ -20024,6 +20024,7 @@
 0.0.0.0 teleproogr.club
 0.0.0.0 teleproogr.shop
 0.0.0.0 teleproogu.click
+0.0.0.0 teleproogu.club
 0.0.0.0 teleproogu.help
 0.0.0.0 teleproogu.shop
 0.0.0.0 telesroixs.beer
@@ -24511,7 +24512,6 @@
 0.0.0.0 xmagnetic.io
 0.0.0.0 xmagneticapp.pages.dev
 0.0.0.0 xmagnetics.site
-0.0.0.0 xmas-binance.com
 0.0.0.0 xn--frstlich-castellsche-bank-fwc.com
 0.0.0.0 xn--frstlich-castellsche-bank-fwc.de
 0.0.0.0 xn--frstlich-castellsche-bank-fwc.eu

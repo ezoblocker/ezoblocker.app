@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 24,721 | Updated: 2026-12-28
+! Domains: 24,721 | Updated: 2026-12-29
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -3211,6 +3211,7 @@
 |ckdatabasews.icloud.saii-parcel.lol^
 ||cl-icloud-find.com^
 ||claim-aethir-page.pages.dev^
+||claim-alert-verify-esl-org.cfd^
 ||claim-bonus-mabar168loginnet.pages.dev^
 ||claim-bonus-mabar188logincom.pages.dev^
 ||claim-bonus-mabar66com.pages.dev^
@@ -4673,7 +4674,6 @@
 ||desk-lezr-logiin.pages.dev^
 ||desk-top-leddger-cdn-en.pages.dev^
 ||desk-top-ledeger.pages.dev^
-||desk-w-hatsapp.com.cn^
 ||deskp-ledglivve.pages.dev^
 ||deskpop-ledgr-eng.pages.dev^
 ||desktoop-ledger-live.pages.dev^
@@ -6377,6 +6377,7 @@
 ||esl-org-msg-claim-verify.sbs^
 ||esl-org-text-alert.cfd^
 ||esl-org-text-alert.sbs^
+||esl-org-txt-claim-verify.cfd^
 ||especial-para-voce.online^
 ||esselunga-kitchen-reward-agisci-ora.cfd^
 ||essential-ledgrr-r-r.pages.dev^
@@ -14280,7 +14281,6 @@
 ||myhermes-paketsendung.com^
 ||myhermessupport.info^
 ||myhome-ldxzr-logis.pages.dev^
-||myjcb-j-point-login.com^
 ||myledgerdiagnostics.com^
 ||myminfin-spf-financesbe.xyz^
 ||mymoneroweb.com^
@@ -20036,6 +20036,7 @@
 ||teleproogr.club^
 ||teleproogr.shop^
 ||teleproogu.click^
+||teleproogu.club^
 ||teleproogu.help^
 ||teleproogu.shop^
 ||telesroixs.beer^
@@ -24523,7 +24524,6 @@
 ||xmagnetic.io^
 ||xmagneticapp.pages.dev^
 ||xmagnetics.site^
-||xmas-binance.com^
 ||xn--frstlich-castellsche-bank-fwc.com^
 ||xn--frstlich-castellsche-bank-fwc.de^
 ||xn--frstlich-castellsche-bank-fwc.eu^

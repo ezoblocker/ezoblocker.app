@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,754 | Updated: 2026-12-28
+# Domains: 1,759 | Updated: 2026-12-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -788,12 +788,14 @@
 0.0.0.0 koora.com
 0.0.0.0 koora2.tech
 0.0.0.0 koora4ever.net
+0.0.0.0 koora4live.boats
 0.0.0.0 koora4live.today
 0.0.0.0 koora4livee.live
 0.0.0.0 koora4stream.site
 0.0.0.0 koora4u.club
 0.0.0.0 koora4uyt.blogspot.com
 0.0.0.0 kooraa4kooraa.com
+0.0.0.0 kooraall.com
 0.0.0.0 kooraforus.blogspot.com
 0.0.0.0 kooragoal.beer
 0.0.0.0 kooral.top
@@ -814,6 +816,7 @@
 0.0.0.0 koralive.pics
 0.0.0.0 koraliveeg.com
 0.0.0.0 koraliveivo.com
+0.0.0.0 koraliveoum.com
 0.0.0.0 koraonline.mom
 0.0.0.0 koraonline.quest
 0.0.0.0 koraweb.site
@@ -848,6 +851,7 @@
 0.0.0.0 livebola.com
 0.0.0.0 livebola.net
 0.0.0.0 liveekoora.com
+0.0.0.0 livehd.video
 0.0.0.0 livehd7.buzz
 0.0.0.0 livehd7.fit
 0.0.0.0 livehd7.forum
@@ -976,6 +980,7 @@
 0.0.0.0 movierulz.center
 0.0.0.0 movierulzpk.pro
 0.0.0.0 movies2watch.gs
+0.0.0.0 movies4u2u.com
 0.0.0.0 moviesda.app
 0.0.0.0 moviesda.name
 0.0.0.0 moviesda.plus
