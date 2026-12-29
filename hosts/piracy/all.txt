@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,777 | Updated: 2026-12-29
+# Domains: 1,789 | Updated: 2026-12-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,6 +10,7 @@
 0.0.0.0 123moviehub.net
 0.0.0.0 123movieputlockers.com
 0.0.0.0 123moviesflix.me
+0.0.0.0 123moviesforfree.org
 0.0.0.0 123moviesto.cv
 0.0.0.0 123putlockers.me
 0.0.0.0 1337x.com.im
@@ -43,6 +44,7 @@
 0.0.0.0 9anime.com.lv
 0.0.0.0 9anime.direct
 0.0.0.0 9anime.me.uk
+0.0.0.0 9anime.mov
 0.0.0.0 9anime.or.at
 0.0.0.0 9anime.org.ng
 0.0.0.0 9animepro.com
@@ -74,6 +76,7 @@
 0.0.0.0 akhbarelkoora.com
 0.0.0.0 alkkoora.live
 0.0.0.0 alkooralive.live
+0.0.0.0 americaiptv.com
 0.0.0.0 anihentai.pages.dev
 0.0.0.0 anime4up.bond
 0.0.0.0 anime4up.rest
@@ -423,8 +426,11 @@
 0.0.0.0 famemma.tv
 0.0.0.0 fankoora.biz
 0.0.0.0 farmacia.vilhena.ro.gov.br
+0.0.0.0 faseelhd.autos
+0.0.0.0 faselhd.baby
 0.0.0.0 faselhd.beer
 0.0.0.0 faselhd.energy
+0.0.0.0 faselhd.poker
 0.0.0.0 faselhd.ws
 0.0.0.0 fboxto.net
 0.0.0.0 filmancc.com.pl
@@ -465,6 +471,7 @@
 0.0.0.0 flixmomo.asia
 0.0.0.0 flixmovie.online
 0.0.0.0 flixmovie.xyz
+0.0.0.0 flixnseries.com
 0.0.0.0 fmoviee.app
 0.0.0.0 fmoviesto.uk
 0.0.0.0 fmoviezs.top
@@ -942,6 +949,8 @@
 0.0.0.0 megafilmeshd.help
 0.0.0.0 megafilmeshd.homes
 0.0.0.0 megafilmeshd.press
+0.0.0.0 megafilmeshd.wiki
+0.0.0.0 megafilmeshd1.com
 0.0.0.0 megafilmeshd1.lat
 0.0.0.0 megafilmeshd1.online
 0.0.0.0 mejortorrent.cc
@@ -1029,6 +1038,7 @@
 0.0.0.0 mystreameast.link
 0.0.0.0 myvipbox.com
 0.0.0.0 naijaloaded.com.ng
+0.0.0.0 naijaprey.com
 0.0.0.0 naijaprey.org
 0.0.0.0 naijaprey.tv
 0.0.0.0 nbabite.gd
@@ -1604,7 +1614,9 @@
 0.0.0.0 ttbd-socolive.wiki
 0.0.0.0 tufutbollibre.online
 0.0.0.0 tugaiptv.com
+0.0.0.0 tugaiptvbest.com
 0.0.0.0 tugaiptvbest.net
+0.0.0.0 tugaott.com
 0.0.0.0 tv.kleague.com
 0.0.0.0 tv.lord-filmu2.biz
 0.0.0.0 tv.makeevka.com

@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy
-! Domains: 1,777 | Updated: 2026-12-29
+! Domains: 1,789 | Updated: 2026-12-29
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,6 +10,7 @@
 ||123moviehub.net^
 ||123movieputlockers.com^
 ||123moviesflix.me^
+||123moviesforfree.org^
 ||123moviesto.cv^
 ||123putlockers.me^
 ||1337x.com.im^
@@ -43,6 +44,7 @@
 ||9anime.com.lv^
 ||9anime.direct^
 ||9anime.me.uk^
+||9anime.mov^
 ||9anime.or.at^
 ||9anime.org.ng^
 ||9animepro.com^
@@ -74,6 +76,7 @@
 ||akhbarelkoora.com^
 ||alkkoora.live^
 ||alkooralive.live^
+||americaiptv.com^
 ||anihentai.pages.dev^
 ||anime4up.bond^
 ||anime4up.rest^
@@ -423,8 +426,11 @@
 ||famemma.tv^
 ||fankoora.biz^
 |farmacia.vilhena.ro.gov.br^
+||faseelhd.autos^
+||faselhd.baby^
 ||faselhd.beer^
 ||faselhd.energy^
+||faselhd.poker^
 ||faselhd.ws^
 ||fboxto.net^
 ||filmancc.com.pl^
@@ -465,6 +471,7 @@
 ||flixmomo.asia^
 ||flixmovie.online^
 ||flixmovie.xyz^
+||flixnseries.com^
 ||fmoviee.app^
 ||fmoviesto.uk^
 ||fmoviezs.top^
@@ -942,6 +949,8 @@
 ||megafilmeshd.help^
 ||megafilmeshd.homes^
 ||megafilmeshd.press^
+||megafilmeshd.wiki^
+||megafilmeshd1.com^
 ||megafilmeshd1.lat^
 ||megafilmeshd1.online^
 ||mejortorrent.cc^
@@ -1029,6 +1038,7 @@
 ||mystreameast.link^
 ||myvipbox.com^
 ||naijaloaded.com.ng^
+||naijaprey.com^
 ||naijaprey.org^
 ||naijaprey.tv^
 ||nbabite.gd^
@@ -1604,7 +1614,9 @@
 ||ttbd-socolive.wiki^
 ||tufutbollibre.online^
 ||tugaiptv.com^
+||tugaiptvbest.com^
 ||tugaiptvbest.net^
+||tugaott.com^
 |tv.kleague.com^
 |tv.lord-filmu2.biz^
 |tv.makeevka.com^
