@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Adult
-! Domains: 2,842 | Updated: 2026-12-29
+! Domains: 2,846 | Updated: 2026-12-29
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/adult/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -38,6 +38,7 @@
 ||31vaktixc31.shop^
 ||31vaktixc38.click^
 ||31vaktixc4.cyou^
+||31vaktixc43.click^
 ||31vaktixc6.cyou^
 ||31vaktixc6.lat^
 ||31vaktixc9.cyou^
@@ -1032,6 +1033,7 @@
 ||hotnights.in.ua^
 ||hotpowers.jp^
 ||hotsexshop.com.br^
+||hotsextop.com^
 ||houseerotic.com^
 ||houseofcandy.in^
 ||htvc.com.vn^
@@ -1925,6 +1927,7 @@
 ||qmhsexzg.com^
 ||qmhsexzg.net^
 ||qmhsexzh.net^
+||qmhsexzi.net^
 ||qmhsexzr.com^
 ||queer.de^
 ||qufolima.com^
@@ -2442,6 +2445,7 @@
 ||turkceporna31.shop^
 ||turkceporna33.lat^
 ||turkceporna35.site^
+||turkceporna37.cfd^
 ||turkceporna38.site^
 ||turkceporna4.click^
 ||turkceporna5.shop^

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,759 | Updated: 2026-12-29
+# Domains: 1,777 | Updated: 2026-12-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -9,7 +9,6 @@
 0.0.0.0 123moviehb.com
 0.0.0.0 123moviehub.net
 0.0.0.0 123movieputlockers.com
-0.0.0.0 123moviesbox.live
 0.0.0.0 123moviesflix.me
 0.0.0.0 123moviesto.cv
 0.0.0.0 123putlockers.me
@@ -97,10 +96,12 @@
 0.0.0.0 animesonline.io
 0.0.0.0 animesonlinecc.to
 0.0.0.0 animesub.info
+0.0.0.0 animetvn-offcial.cyou
 0.0.0.0 animeunity.so
 0.0.0.0 animeworld.ac
 0.0.0.0 animeworlditalia.com
 0.0.0.0 animeyt.cc
+0.0.0.0 animezid-offcial.cyou
 0.0.0.0 anitube.pro
 0.0.0.0 aniwatch.co.at
 0.0.0.0 aniwatch.co.bz
@@ -134,6 +135,7 @@
 0.0.0.0 arabtorrent.web.tv
 0.0.0.0 as.akwam.tube
 0.0.0.0 assistindofilmesonline.com
+0.0.0.0 atzmovies-official.cyou
 0.0.0.0 aussieiptv.com
 0.0.0.0 avanshin.apk.cafe
 0.0.0.0 b9dm.org
@@ -247,6 +249,7 @@
 0.0.0.0 cinecalidadonline.xyz
 0.0.0.0 cityofsurrey.perfectmind.com
 0.0.0.0 clare.gaa.ie
+0.0.0.0 cokeandpopcorn-official.cyou
 0.0.0.0 comprariptv.com
 0.0.0.0 compucalitv.lol
 0.0.0.0 compucalitv.tv
@@ -368,6 +371,7 @@
 0.0.0.0 doonungfree.com
 0.0.0.0 dovik.ferit.hr
 0.0.0.0 drakorid.co
+0.0.0.0 drakorid.to
 0.0.0.0 dreamfilmsw.se
 0.0.0.0 drecov.pandaoffice.com
 0.0.0.0 duniafilm.cfd
@@ -444,6 +448,7 @@
 0.0.0.0 filmora.wondershare.kr
 0.0.0.0 filmpalast.de
 0.0.0.0 filmywap.bihar.in
+0.0.0.0 filmywap.co.im
 0.0.0.0 filmywap.moi
 0.0.0.0 filmywap.poker
 0.0.0.0 filmyzilla.holiday
@@ -523,6 +528,7 @@
 0.0.0.0 futbollibre.kim
 0.0.0.0 futbollibreenvivo.net
 0.0.0.0 futbollibrefullhd.org
+0.0.0.0 futbollibregol.biz
 0.0.0.0 futbollibreplay.org
 0.0.0.0 futbollibresgo.pe
 0.0.0.0 futbollibresya.pe
@@ -599,6 +605,7 @@
 0.0.0.0 gogoanimez.online
 0.0.0.0 gomovieshd.today
 0.0.0.0 google-play.en.softmany.com
+0.0.0.0 gostreameast.link
 0.0.0.0 grandpashabet-2026-giris.com
 0.0.0.0 grandpashabet7567.com
 0.0.0.0 grantorrent.foo
@@ -837,6 +844,7 @@
 0.0.0.0 layarkaca21sweet.com
 0.0.0.0 layartancap21film.shop
 0.0.0.0 lec.medilink-study.com
+0.0.0.0 leedsunited.live
 0.0.0.0 leisure.harianjogja.com
 0.0.0.0 library.sunshinecoast.qld.gov.au
 0.0.0.0 librefutbol.vip
@@ -968,6 +976,7 @@
 0.0.0.0 motphimchilll.art
 0.0.0.0 motphimchilll.autos
 0.0.0.0 motphimchilll.fun
+0.0.0.0 motphimchilll.work
 0.0.0.0 motphimmoi.org
 0.0.0.0 motphimr.mom
 0.0.0.0 motphims.fun
@@ -975,6 +984,7 @@
 0.0.0.0 motphimtv.im
 0.0.0.0 movie2freehd.com
 0.0.0.0 movie44.com
+0.0.0.0 movie4u-official.live
 0.0.0.0 movieboxapp.to
 0.0.0.0 movierulz.casa
 0.0.0.0 movierulz.center
@@ -990,6 +1000,7 @@
 0.0.0.0 moviesflixdl.org
 0.0.0.0 moviesflixmax.net
 0.0.0.0 moviesflixzip.xyz
+0.0.0.0 moviesjoy-official.site
 0.0.0.0 movir.mom
 0.0.0.0 movizland.app
 0.0.0.0 movizland.bar
@@ -1009,6 +1020,7 @@
 0.0.0.0 mycimaa.cc
 0.0.0.0 myflixer.com.co
 0.0.0.0 myflixerfree.cc
+0.0.0.0 myflixerfree.sx
 0.0.0.0 myflixertv.pw
 0.0.0.0 mynetnaija.ng
 0.0.0.0 myseed.sbs
@@ -1098,6 +1110,7 @@
 0.0.0.0 pelisplushd3.com
 0.0.0.0 pelisplusmx.co
 0.0.0.0 pelisplusvip.com
+0.0.0.0 pelisplusx.com
 0.0.0.0 pelotalibre.today
 0.0.0.0 pelotalibreenvivo.cl
 0.0.0.0 pelotalibreplus.com
@@ -1105,6 +1118,7 @@
 0.0.0.0 pelotalibretotal.org
 0.0.0.0 pelotalibretv1.biz
 0.0.0.0 pezzottoiptv.com
+0.0.0.0 pezzottoiptv.eu
 0.0.0.0 ph-panaloko.com
 0.0.0.0 phimmoi.cat
 0.0.0.0 phimmoi.doraflixvn.com
@@ -1228,6 +1242,7 @@
 0.0.0.0 redecanaisrc.sale
 0.0.0.0 redecanaissh.biz
 0.0.0.0 refer.yasso.com
+0.0.0.0 repelis-hd.forum
 0.0.0.0 repelis-official.cyou
 0.0.0.0 repelis-plus.forum
 0.0.0.0 repelis-plus.online
@@ -1354,6 +1369,7 @@
 0.0.0.0 soap2dayhd.cc
 0.0.0.0 soap2days.ac
 0.0.0.0 soap2daytv.me
+0.0.0.0 soapgate.cloud
 0.0.0.0 soapgate.today
 0.0.0.0 socolive-bd-tv.art
 0.0.0.0 socolive-tructiepbongda.co
@@ -1501,6 +1517,7 @@
 0.0.0.0 taraftarium24soturkiye.org
 0.0.0.0 taraftarium24turkiyetv.net
 0.0.0.0 tarjeta-roja.live
+0.0.0.0 tarjeta.icu
 0.0.0.0 tarjetapp.club
 0.0.0.0 tarjetaroja-tv.me
 0.0.0.0 tarjetaroja-tv.online
@@ -1650,8 +1667,8 @@
 0.0.0.0 warez-bb.website
 0.0.0.0 wareztuga.io
 0.0.0.0 watch.onesoccer.ca
-0.0.0.0 watch123movies.live
 0.0.0.0 watchnflstream.site
+0.0.0.0 watchseries.boo
 0.0.0.0 watchseries.net
 0.0.0.0 watchseries.sc
 0.0.0.0 watchseries.tech
@@ -1757,6 +1774,7 @@
 0.0.0.0 yesmovie.vip
 0.0.0.0 yesmovies.cv
 0.0.0.0 yozm.wishket.com
+0.0.0.0 ysflix.pro
 0.0.0.0 zalukaj-tvp.pl
 0.0.0.0 zalukaj-tvx.pl
 0.0.0.0 zalukajx.pl

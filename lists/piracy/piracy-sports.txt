@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 770 | Updated: 2026-12-29
+# Domains: 774 | Updated: 2026-12-29
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -200,6 +200,7 @@ french.visitkorea.or.kr
 *.futbollibre.kim
 *.futbollibreenvivo.net
 *.futbollibrefullhd.org
+*.futbollibregol.biz
 *.futbollibreplay.org
 *.futbollibresgo.pe
 *.futbollibresya.pe
@@ -224,6 +225,7 @@ french.visitkorea.or.kr
 geoikp.operandum-project.eu
 getlive.pcb.com.pk
 go.flocollege.com
+*.gostreameast.link
 *.hdlivehd7.live
 *.hdsportlive.live
 *.hesgoal.co.uk
@@ -307,6 +309,7 @@ kora-star.misrlinks.com
 *.koraonline.mom
 *.koraonline.quest
 *.koraweb.site
+*.leedsunited.live
 *.librefutbol.vip
 *.librefutbolapk.com
 live.pcb.com.pk
@@ -624,6 +627,7 @@ t.matec.kr
 *.taraftarium24soturkiye.org
 *.taraftarium24turkiyetv.net
 *.tarjeta-roja.live
+*.tarjeta.icu
 *.tarjetapp.club
 *.tarjetaroja-tv.me
 *.tarjetaroja-tv.online
