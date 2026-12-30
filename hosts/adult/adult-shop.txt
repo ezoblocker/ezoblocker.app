@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, adult shops
-# Domains: 1,128 | Updated: 2026-12-30
+# Domains: 1,127 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/adult-shop.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -59,7 +59,6 @@
 0.0.0.0 anoeses.com
 0.0.0.0 aphroditi.gr
 0.0.0.0 arhook.com
-0.0.0.0 armonishop.com
 0.0.0.0 arzumshop.com.tr
 0.0.0.0 askari-jagd.at
 0.0.0.0 asmc.de

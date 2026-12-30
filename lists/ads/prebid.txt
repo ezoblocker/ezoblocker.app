@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, ad exchange endpoints from Prebid.js / Prebid Server adapters
-# Domains: 160 | Updated: 2026-12-30
+# Domains: 147 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/ads/prebid.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -19,7 +19,6 @@ adnex-prebid.attekmi.co
 adport.pbsadverxo.com
 ads-pbs.ads-altstarmedia.com
 ads-pbs.ads-rtbdemand.com
-ads-pbs.bidder-embi.media
 ads-pbs.pre.vr-tb.com
 ads-pbs.rtb-greedygame.com
 ads-pbs.scotty.orangeclickmedia.com
@@ -77,7 +76,6 @@ ferio.bid
 g.ezoic.net
 ghb.hb.streamkey.net
 ghb.pgamssp.com
-gum.aidemsrv.com
 hb.appush.com
 hb.hyperbrainz.com
 hb.incrementxserv.com
@@ -91,7 +89,6 @@ matching.kubient.net
 nexbid.uk
 o.clickiocdn.com
 ortb2.pubstar-ad.com
-pb.anyrtb.com
 pb.optimizerx.com
 pbam.orangeclickmedia.com
 pbjs.kiviads.live
@@ -106,7 +103,6 @@ pbsadverxo.com
 player.adswag.ai
 prebid-apac.attekmi.co
 prebid-eu.attekmi.co
-prebid-server.ioadx.com
 prebid-srv.mtflll-system.live
 prebid-srv.xe.works
 prebid-us-east-1.getblue.io
@@ -115,14 +111,10 @@ prebid.chocolateplatform.co
 prebid.cht.hinet.net
 prebid.ecdrsvc.com
 prebid.eu-central-1.bidder.mediakeys.io
-prebid.ioadx.com
 prebid.melozen.com
 prebid.mes.glomex.cloud
 prebid.optinadserving.com
 prebid.rtb.allegro.pl
-prebidjs-bids-us1.sonar-ads.com
-prebidjs-events-us1.sonar-ads.com
-prebidjs-sync-us1.sonar-ads.com
 pubsmart-prebid.attekmi.co
 radiantfusion-prebid.attekmi.co
 region.rubiconproject.com
@@ -139,16 +131,13 @@ rtb.zentotem.net
 rtbinsight.ru
 s-bid.rmp.rakuten.com
 service.gnetrtb.com
-srv.adklip.net
 sync.hx.compasonline.com
 sync.kiviads.com
-sync.lemmadigital.com
 sync.oraki.io
 sync.pubrise.ai
 sync.sweetgum.io
 sync2.adnetwork.agency
 taetee.com
-track.adklip.net
 traffic1.rocketlab.ai
 us-east-ep.engagemedia.tv
 us.matterfull.co
@@ -158,9 +147,7 @@ usync.rocketlab.ai
 usync.smxconv.com
 v.ex.co
 vpb-server.jwplayer.com
-web-rtb.anyrtb.com
 web.hb.ad.cpe.dotomi.com
 wild.8podx.com
 x.padsquad.com
 y.one.impact-ad.jp
-zero.aidemsrv.com

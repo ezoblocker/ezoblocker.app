@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 22,882 | Updated: 2026-12-30
+# Domains: 22,880 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2878,7 +2878,6 @@
 0.0.0.0 bussolacapitivo-ai.com
 0.0.0.0 butmart-login.pages.dev
 0.0.0.0 buy-pepecoin-ai.pages.dev
-0.0.0.0 buyback-blockdagmainnet-allocation.live
 0.0.0.0 bvhfnujhcertryughnijkhgfder45tyuhinuytrewedfgfvyujh.pages.dev
 0.0.0.0 bvxdfghgfdsdfghjhgf.pages.dev
 0.0.0.0 byannawhatsappdate.pages.dev
@@ -3785,6 +3784,7 @@
 0.0.0.0 conetc-exods-app.pages.dev
 0.0.0.0 confirm-grailed.com
 0.0.0.0 confirm-meta-business-identity-id100050307020072694353430.pages.dev
+0.0.0.0 confirm-rakuten-travel.click
 0.0.0.0 confirmation-advanced-reser14889372.com
 0.0.0.0 confirmation-advanced-reser75935012.com
 0.0.0.0 confirmation-advanced-reser76428556.com
@@ -13162,7 +13162,6 @@
 0.0.0.0 microsoft-verify-identity-183748494875899474.pages.dev
 0.0.0.0 microsoft-verifyonedrivefolder.pages.dev
 0.0.0.0 microsoft-webteams.com
-0.0.0.0 microsoftn.com
 0.0.0.0 microsofts-onenote9373.workers.dev
 0.0.0.0 microsoftsetup.com
 0.0.0.0 microsoftsharepoint-9xd.pages.dev
@@ -16600,7 +16599,6 @@
 0.0.0.0 service-your-ldgercom.pages.dev
 0.0.0.0 serviceconnectdapps.pages.dev
 0.0.0.0 serviceid-icloud.com.ph
-0.0.0.0 servicepaypal.app
 0.0.0.0 servicer-start-io.pages.dev
 0.0.0.0 servlce-ordlist09885.top
 0.0.0.0 session-mlcrosoft.com

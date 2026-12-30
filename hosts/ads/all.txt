@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 500 | Updated: 2026-12-30
+# Domains: 481 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -27,7 +27,6 @@
 0.0.0.0 adctrl.com
 0.0.0.0 addigi-prebid.attekmi.co
 0.0.0.0 adinify-prebid.attekmi.co
-0.0.0.0 adloader.aidemsrv.com
 0.0.0.0 adlywise-prebid.attekmi.co
 0.0.0.0 adm.vidyome.com
 0.0.0.0 adnex-prebid.attekmi.co
@@ -38,7 +37,6 @@
 0.0.0.0 ads-cdn.digitalturbine.com
 0.0.0.0 ads-pbs.ads-altstarmedia.com
 0.0.0.0 ads-pbs.ads-rtbdemand.com
-0.0.0.0 ads-pbs.bidder-embi.media
 0.0.0.0 ads-pbs.pre.vr-tb.com
 0.0.0.0 ads-pbs.rtb-greedygame.com
 0.0.0.0 ads-pbs.scotty.orangeclickmedia.com
@@ -100,7 +98,6 @@
 0.0.0.0 artechnology-prebid.attekmi.co
 0.0.0.0 asrv205.com
 0.0.0.0 assets.aryel.io
-0.0.0.0 assets.dataseat.com
 0.0.0.0 auction.adpearl.io
 0.0.0.0 auction.bidespresso.com
 0.0.0.0 audi-on.com
@@ -187,7 +184,6 @@
 0.0.0.0 clickhubs.com
 0.0.0.0 client-api.apptimism.com
 0.0.0.0 cloud-cdn.co
-0.0.0.0 cloud.aderserve.com
 0.0.0.0 cloud.adjust-digital.com
 0.0.0.0 cmm.poppin.com
 0.0.0.0 coadvertise.cubecdn.net
@@ -259,7 +255,6 @@
 0.0.0.0 googletagservices.com
 0.0.0.0 grxchange.gr
 0.0.0.0 gtarget.info
-0.0.0.0 gum.aidemsrv.com
 0.0.0.0 hb.appush.com
 0.0.0.0 hb.crackle.co.in
 0.0.0.0 hb.hyperbrainz.com
@@ -267,7 +262,6 @@
 0.0.0.0 hb.stngo.com
 0.0.0.0 hb.sweetgum.io
 0.0.0.0 hcurvecdn.com
-0.0.0.0 hermes.aidemsrv.com
 0.0.0.0 hmidssp.com
 0.0.0.0 hubdsp.com
 0.0.0.0 hueserver.com
@@ -334,7 +328,6 @@
 0.0.0.0 p16-ttam-va.ibyteimg.com
 0.0.0.0 pan.docdisplay.fr
 0.0.0.0 paradoxgroup.co
-0.0.0.0 pb.anyrtb.com
 0.0.0.0 pb.optimizerx.com
 0.0.0.0 pbam.orangeclickmedia.com
 0.0.0.0 pbjs.algotoro.com
@@ -356,11 +349,9 @@
 0.0.0.0 player.adswag.ai
 0.0.0.0 playerserve.com
 0.0.0.0 plrsrvcs.com
-0.0.0.0 pmsrv.co
 0.0.0.0 polarcdn-static.com
 0.0.0.0 prebid-apac.attekmi.co
 0.0.0.0 prebid-eu.attekmi.co
-0.0.0.0 prebid-server.ioadx.com
 0.0.0.0 prebid-srv.mtflll-system.live
 0.0.0.0 prebid-srv.xe.works
 0.0.0.0 prebid-us-east-1.getblue.io
@@ -370,14 +361,10 @@
 0.0.0.0 prebid.cht.hinet.net
 0.0.0.0 prebid.ecdrsvc.com
 0.0.0.0 prebid.eu-central-1.bidder.mediakeys.io
-0.0.0.0 prebid.ioadx.com
 0.0.0.0 prebid.melozen.com
 0.0.0.0 prebid.mes.glomex.cloud
 0.0.0.0 prebid.optinadserving.com
 0.0.0.0 prebid.rtb.allegro.pl
-0.0.0.0 prebidjs-bids-us1.sonar-ads.com
-0.0.0.0 prebidjs-events-us1.sonar-ads.com
-0.0.0.0 prebidjs-sync-us1.sonar-ads.com
 0.0.0.0 primoadserver.com
 0.0.0.0 prov9ads.com
 0.0.0.0 provenpixel.com
@@ -413,7 +400,6 @@
 0.0.0.0 sdk.algotoro.com
 0.0.0.0 semseoymas.com
 0.0.0.0 semseoymas.net
-0.0.0.0 serve.aderserve.com
 0.0.0.0 servedbyivo.com
 0.0.0.0 service.gnetrtb.com
 0.0.0.0 servicesadmedia.io
@@ -421,7 +407,6 @@
 0.0.0.0 spirable.com
 0.0.0.0 spotlightingbrands.com
 0.0.0.0 srtb.madisondsp.com
-0.0.0.0 srv.adklip.net
 0.0.0.0 srv.clrgns.com
 0.0.0.0 srv.springtime-sun.com
 0.0.0.0 srv.tmcadptr.com
@@ -441,7 +426,6 @@
 0.0.0.0 svas.skoiy.xyz
 0.0.0.0 sync.hx.compasonline.com
 0.0.0.0 sync.kiviads.com
-0.0.0.0 sync.lemmadigital.com
 0.0.0.0 sync.oraki.io
 0.0.0.0 sync.pubrise.ai
 0.0.0.0 sync.sweetgum.io
@@ -459,7 +443,6 @@
 0.0.0.0 tpadx.com
 0.0.0.0 tqe36.flx10.com
 0.0.0.0 tr.monetrix.me
-0.0.0.0 track.adklip.net
 0.0.0.0 traffic1.rocketlab.ai
 0.0.0.0 trkio.co
 0.0.0.0 trtm.io
@@ -492,7 +475,6 @@
 0.0.0.0 vpb-server.jwplayer.com
 0.0.0.0 vsrv.tmvsrv.com
 0.0.0.0 warp90.com
-0.0.0.0 web-rtb.anyrtb.com
 0.0.0.0 web.hb.ad.cpe.dotomi.com
 0.0.0.0 webmedia.chicos.com
 0.0.0.0 webmedia.johnvarvatos.com
@@ -502,5 +484,4 @@
 0.0.0.0 x.padsquad.com
 0.0.0.0 y.one.impact-ad.jp
 0.0.0.0 yeahtargeter.com
-0.0.0.0 zero.aidemsrv.com
 0.0.0.0 zeus-ads.com

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads, adtech
-# Domains: 307 | Updated: 2026-12-30
+# Domains: 301 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/ads/adtech.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -16,7 +16,6 @@
 *.adcentricagency.com
 *.adcentricsolutions.com
 *.adctrl.com
-*.adloader.aidemsrv.com
 *.adplugg.io
 *.ads-cdn-3p.digitalturbine.com
 *.ads-cdn.digitalturbine.com
@@ -62,7 +61,6 @@
 *.arteabee.com
 *.asrv205.com
 *.assets.aryel.io
-*.assets.dataseat.com
 *.audi-on.com
 *.aupsrv.com
 *.authorizedbuyers.boomplay.com
@@ -123,7 +121,6 @@
 *.cgnl.io
 *.clickhubs.com
 *.cloud-cdn.co
-*.cloud.aderserve.com
 *.cloud.adjust-digital.com
 *.cmm.poppin.com
 *.coadvertise.cubecdn.net
@@ -165,7 +162,6 @@
 *.grxchange.gr
 *.gtarget.info
 *.hcurvecdn.com
-*.hermes.aidemsrv.com
 *.hubdsp.com
 *.hueserver.com
 *.hyj.mobi
@@ -227,7 +223,6 @@
 *.ping.channel99.io
 *.playerserve.com
 *.plrsrvcs.com
-*.pmsrv.co
 *.polarcdn-static.com
 *.prebid.admaxmedia.io
 *.primoadserver.com
@@ -249,7 +244,6 @@
 *.sdk.algotoro.com
 *.semseoymas.com
 *.semseoymas.net
-*.serve.aderserve.com
 *.servedbyivo.com
 *.servicesadmedia.io
 *.sniperimg4.com

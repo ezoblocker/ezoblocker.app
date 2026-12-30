@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult
-# Domains: 2,875 | Updated: 2026-12-30
+# Domains: 2,874 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -239,7 +239,6 @@
 0.0.0.0 arkakapi15.live
 0.0.0.0 arkakapi9.live
 0.0.0.0 arkana-muebles.com
-0.0.0.0 armonishop.com
 0.0.0.0 arsiv-vip2.xyz
 0.0.0.0 artvinescortbulucu.xyz
 0.0.0.0 arzumshop.com.tr

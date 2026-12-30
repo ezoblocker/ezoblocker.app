@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 22,882 | Updated: 2026-12-30
+# Domains: 22,880 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2878,7 +2878,6 @@ bet-up-sports-sign-bonus-344.hamdah.shop
 *.bussolacapitivo-ai.com
 *.butmart-login.pages.dev
 *.buy-pepecoin-ai.pages.dev
-*.buyback-blockdagmainnet-allocation.live
 *.bvhfnujhcertryughnijkhgfder45tyuhinuytrewedfgfvyujh.pages.dev
 *.bvxdfghgfdsdfghjhgf.pages.dev
 *.byannawhatsappdate.pages.dev
@@ -3785,6 +3784,7 @@ clients-cdiscount.order-cdiscount.com
 *.conetc-exods-app.pages.dev
 *.confirm-grailed.com
 *.confirm-meta-business-identity-id100050307020072694353430.pages.dev
+*.confirm-rakuten-travel.click
 *.confirmation-advanced-reser14889372.com
 *.confirmation-advanced-reser75935012.com
 *.confirmation-advanced-reser76428556.com
@@ -13162,7 +13162,6 @@ loginlive.microsotfonline.cloud-auths.com
 *.microsoft-verify-identity-183748494875899474.pages.dev
 *.microsoft-verifyonedrivefolder.pages.dev
 *.microsoft-webteams.com
-*.microsoftn.com
 *.microsofts-onenote9373.workers.dev
 *.microsoftsetup.com
 *.microsoftsharepoint-9xd.pages.dev
@@ -16600,7 +16599,6 @@ santanderbanco.de-groene-opera.be
 *.service-your-ldgercom.pages.dev
 *.serviceconnectdapps.pages.dev
 *.serviceid-icloud.com.ph
-*.servicepaypal.app
 *.servicer-start-io.pages.dev
 *.servlce-ordlist09885.top
 *.session-mlcrosoft.com
