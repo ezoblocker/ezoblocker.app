@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 774 | Updated: 2026-12-30
+# Domains: 781 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -133,6 +133,8 @@ deportes.cartagena.es
 dev-forms-engine-api.brisbane.qld.gov.au
 *.direttagoal.it
 *.djmattdaddy.com
+*.dlhd.pk
+*.dlstreams.st
 *.dooball66.sbs
 *.dooball99.top
 *.dooballathome.com
@@ -156,6 +158,7 @@ filmora.wondershare.kr
 *.firstrowsports.be
 *.footballbet.gr
 *.footballstreams.online
+*.footy-bite.blog
 *.footybite.beauty
 *.footybite.boats
 *.footybite.com.co
@@ -660,6 +663,8 @@ t.matec.kr
 *.tarjetarojatvonline.info
 *.tarjetarojatvonline.site
 *.the-futbollibre.com
+*.thedaddy.li
+*.thedaddy.pk
 *.thstreameast.xyz
 tipperary.gaa.ie
 *.today-yalla-shoot.com
@@ -676,6 +681,7 @@ tipperary.gaa.ie
 *.totalsporteki.fit
 *.totalsporteki.icu
 *.totalsporteki.lol
+*.totalsporteki.skin
 *.totalsportekl.is
 *.totalsportekplus.me
 *.totalsportekplus.org
@@ -714,6 +720,7 @@ viet.jajag.me
 *.vipleague.stream
 *.viprow.pro
 watch.onesoccer.ca
+*.watchcric.online
 *.watchnflstream.site
 welcome.blasttv.ph
 www.mae.gov.bi

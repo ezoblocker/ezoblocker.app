@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,789 | Updated: 2026-12-30
+# Domains: 1,799 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -253,6 +253,7 @@
 0.0.0.0 cityofsurrey.perfectmind.com
 0.0.0.0 clare.gaa.ie
 0.0.0.0 cokeandpopcorn-official.cyou
+0.0.0.0 colatv77.live
 0.0.0.0 comprariptv.com
 0.0.0.0 compucalitv.lol
 0.0.0.0 compucalitv.tv
@@ -361,6 +362,8 @@
 0.0.0.0 diziyou.one
 0.0.0.0 diziyou.vip
 0.0.0.0 djmattdaddy.com
+0.0.0.0 dlhd.pk
+0.0.0.0 dlstreams.st
 0.0.0.0 dnsrepo.noc.org
 0.0.0.0 dontorrent.blog
 0.0.0.0 dooball66.sbs
@@ -478,6 +481,7 @@
 0.0.0.0 fmyflixer.com
 0.0.0.0 footballbet.gr
 0.0.0.0 footballstreams.online
+0.0.0.0 footy-bite.blog
 0.0.0.0 footybite.beauty
 0.0.0.0 footybite.boats
 0.0.0.0 footybite.com.co
@@ -985,6 +989,7 @@
 0.0.0.0 motphimchilll.art
 0.0.0.0 motphimchilll.autos
 0.0.0.0 motphimchilll.fun
+0.0.0.0 motphimchilll.homes
 0.0.0.0 motphimchilll.work
 0.0.0.0 motphimmoi.org
 0.0.0.0 motphimr.mom
@@ -1028,6 +1033,7 @@
 0.0.0.0 mycima.watch
 0.0.0.0 mycimaa.cc
 0.0.0.0 myflixer.com.co
+0.0.0.0 myflixerfree.ca
 0.0.0.0 myflixerfree.cc
 0.0.0.0 myflixerfree.sx
 0.0.0.0 myflixertv.pw
@@ -1563,6 +1569,8 @@
 0.0.0.0 taxielcima-official.cyou
 0.0.0.0 the-futbollibre.com
 0.0.0.0 thebolly4u.co.in
+0.0.0.0 thedaddy.li
+0.0.0.0 thedaddy.pk
 0.0.0.0 thenaijaprey.org
 0.0.0.0 thenetnaija.com.ng
 0.0.0.0 thenetnaija.ng
@@ -1594,6 +1602,7 @@
 0.0.0.0 totalsporteki.fit
 0.0.0.0 totalsporteki.icu
 0.0.0.0 totalsporteki.lol
+0.0.0.0 totalsporteki.skin
 0.0.0.0 totalsportekl.is
 0.0.0.0 totalsportekplus.me
 0.0.0.0 totalsportekplus.org
@@ -1679,6 +1688,7 @@
 0.0.0.0 warez-bb.website
 0.0.0.0 wareztuga.io
 0.0.0.0 watch.onesoccer.ca
+0.0.0.0 watchcric.online
 0.0.0.0 watchnflstream.site
 0.0.0.0 watchseries.boo
 0.0.0.0 watchseries.net
