@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy
-! Domains: 1,799 | Updated: 2026-12-30
+! Domains: 1,820 | Updated: 2026-12-30
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,7 +10,6 @@
 ||123moviehub.net^
 ||123movieputlockers.com^
 ||123moviesflix.me^
-||123moviesforfree.org^
 ||123moviesto.cv^
 ||123putlockers.me^
 ||1337x.com.im^
@@ -18,6 +17,7 @@
 ||1kuttymovies.pro^
 ||2fmovie.online^
 ||2fmovies.net^
+||4kfilmizle.top^
 ||4kiptvireland.irish^
 ||4socolive.tv^
 ||51lilai.com^
@@ -43,12 +43,14 @@
 ||9anime.co.nl^
 ||9anime.com.lv^
 ||9anime.direct^
+||9anime.ke^
 ||9anime.me.uk^
 ||9anime.mov^
 ||9anime.or.at^
 ||9anime.org.ng^
 ||9animepro.com^
 ||9animes.casa^
+||9animes.com.mx^
 ||9animes.ro^
 ||9animeto.vip^
 ||9animetv.co.za^
@@ -224,6 +226,7 @@
 ||cakhiazja.cc^
 ||canlifilmizle.com^
 ||canlimacizlet.altervista.org^
+||cartoony-official.cyou^
 ||cb01.channel^
 ||cb01official.com^
 ||cb01official.uno^
@@ -423,8 +426,10 @@
 ||enrojadirecta.org^
 |entertainment.iid.co.jp^
 |estonia.klaudiasimiot.pl^
+||estrenostorrent.org^
 ||eurostreaming-nuovo-indirizzo.com^
 ||eyasflix.com^
+||f1livestream.st^
 ||f1streams.st^
 ||famemma.tv^
 ||fankoora.biz^
@@ -461,7 +466,9 @@
 ||filmywap.moi^
 ||filmywap.poker^
 ||filmyzilla.holiday^
+||filmyzilla.shiksha^
 ||filmyzilla1.in^
+||filmyzilla6.in^
 ||filmyzilla76.in^
 ||filmyzilla90.com.in^
 ||filmyzillam.in^
@@ -674,6 +681,7 @@
 ||hesgoaltv.quest^
 ||hintfilmizle.com^
 |homepage.nusens.net^
+||hoofoot.is^
 ||hurawatch.ca^
 ||icc-cricket.com^
 ||icuevana3.art^
@@ -792,6 +800,7 @@
 ||kissanimetv.dk^
 ||kissanimetv.lol^
 ||kissanimetv.to^
+||kisscartoon.is^
 |kmanga.kodansha.com^
 ||kooora.com^
 |kooora.misrlinks.com^
@@ -816,6 +825,7 @@
 ||kooraall.com^
 ||kooraforus.blogspot.com^
 ||kooragoal.beer^
+||kooraksa.com^
 ||kooral.top^
 ||kooralive-koora.live^
 ||kooralive.beer^
@@ -829,6 +839,7 @@
 ||kooratop.live^
 ||kooratv.club^
 ||kooratv.life^
+||kora-ksa.com^
 |kora-star.misrlinks.com^
 ||kora4live.surf^
 ||koralive.pics^
@@ -920,6 +931,7 @@
 ||lordfilm.homes^
 ||lordfilms.pub^
 ||lordfilms.pw^
+||lordi2026.lol^
 ||luffyindex.pages.dev^
 ||lxmovie-8d4.pages.dev^
 |m.3smedi.co.kr^
@@ -959,6 +971,7 @@
 ||megafilmeshd1.online^
 ||mejortorrent.cc^
 ||mejortorrent.eu^
+||mejortorrent.me^
 ||mejortorrent.mov^
 |members.cocoleech.com^
 |membros.baixedetudo.net.br^
@@ -1003,6 +1016,7 @@
 ||movierulz.casa^
 ||movierulz.center^
 ||movierulzpk.pro^
+||movierulztv.pro^
 ||movies2watch.gs^
 ||movies4u2u.com^
 ||moviesda.app^
@@ -1100,8 +1114,10 @@
 ||pagalworld.courses^
 ||pandora.net^
 ||papystreaming.one^
+||pasateatorrent.org^
 ||pdfkitapkurdu.blogspot.com^
 ||pdfkitapoku.org^
+||pelisgram.com^
 ||pelisiphone.lat^
 ||pelispedia.mov^
 ||pelisplus-3.lat^
@@ -1505,6 +1521,7 @@
 ||strims.com.pl^
 ||strimstv.pl^
 ||subindo.co.uk^
+||subtorrents.zip^
 |suisse.moniptv.ch^
 |sukebei.nyaa.mom^
 ||superfilmizle.org^
@@ -1574,6 +1591,8 @@
 ||thenaijaprey.org^
 ||thenetnaija.com.ng^
 ||thenetnaija.ng^
+||thepiratebay.cloud^
+||thepiratebay.zone^
 ||thstreameast.xyz^
 ||tikfilmizle.com^
 |tipperary.gaa.ie^
@@ -1587,6 +1606,7 @@
 ||torrentdevi.org^
 ||torrentfreak.com^
 ||torrentgalaxy.hair^
+||torrentkong.cc^
 ||torrentoyunindir.co^
 ||torrenttrackerslist.com^
 ||totalsport.fans^
@@ -1613,6 +1633,7 @@
 ||totalsportsindex.com^
 ||totalsportsman.com^
 |tour.gra.uk.com^
+||tpbay.site^
 |trace.icheck.vn^
 ||trdiziizle.tv^
 |tributario.piracicaba.sp.gov.br^

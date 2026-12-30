@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,799 | Updated: 2026-12-30
+# Domains: 1,820 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,7 +10,6 @@
 0.0.0.0 123moviehub.net
 0.0.0.0 123movieputlockers.com
 0.0.0.0 123moviesflix.me
-0.0.0.0 123moviesforfree.org
 0.0.0.0 123moviesto.cv
 0.0.0.0 123putlockers.me
 0.0.0.0 1337x.com.im
@@ -18,6 +17,7 @@
 0.0.0.0 1kuttymovies.pro
 0.0.0.0 2fmovie.online
 0.0.0.0 2fmovies.net
+0.0.0.0 4kfilmizle.top
 0.0.0.0 4kiptvireland.irish
 0.0.0.0 4socolive.tv
 0.0.0.0 51lilai.com
@@ -43,12 +43,14 @@
 0.0.0.0 9anime.co.nl
 0.0.0.0 9anime.com.lv
 0.0.0.0 9anime.direct
+0.0.0.0 9anime.ke
 0.0.0.0 9anime.me.uk
 0.0.0.0 9anime.mov
 0.0.0.0 9anime.or.at
 0.0.0.0 9anime.org.ng
 0.0.0.0 9animepro.com
 0.0.0.0 9animes.casa
+0.0.0.0 9animes.com.mx
 0.0.0.0 9animes.ro
 0.0.0.0 9animeto.vip
 0.0.0.0 9animetv.co.za
@@ -224,6 +226,7 @@
 0.0.0.0 cakhiazja.cc
 0.0.0.0 canlifilmizle.com
 0.0.0.0 canlimacizlet.altervista.org
+0.0.0.0 cartoony-official.cyou
 0.0.0.0 cb01.channel
 0.0.0.0 cb01official.com
 0.0.0.0 cb01official.uno
@@ -423,8 +426,10 @@
 0.0.0.0 enrojadirecta.org
 0.0.0.0 entertainment.iid.co.jp
 0.0.0.0 estonia.klaudiasimiot.pl
+0.0.0.0 estrenostorrent.org
 0.0.0.0 eurostreaming-nuovo-indirizzo.com
 0.0.0.0 eyasflix.com
+0.0.0.0 f1livestream.st
 0.0.0.0 f1streams.st
 0.0.0.0 famemma.tv
 0.0.0.0 fankoora.biz
@@ -461,7 +466,9 @@
 0.0.0.0 filmywap.moi
 0.0.0.0 filmywap.poker
 0.0.0.0 filmyzilla.holiday
+0.0.0.0 filmyzilla.shiksha
 0.0.0.0 filmyzilla1.in
+0.0.0.0 filmyzilla6.in
 0.0.0.0 filmyzilla76.in
 0.0.0.0 filmyzilla90.com.in
 0.0.0.0 filmyzillam.in
@@ -674,6 +681,7 @@
 0.0.0.0 hesgoaltv.quest
 0.0.0.0 hintfilmizle.com
 0.0.0.0 homepage.nusens.net
+0.0.0.0 hoofoot.is
 0.0.0.0 hurawatch.ca
 0.0.0.0 icc-cricket.com
 0.0.0.0 icuevana3.art
@@ -792,6 +800,7 @@
 0.0.0.0 kissanimetv.dk
 0.0.0.0 kissanimetv.lol
 0.0.0.0 kissanimetv.to
+0.0.0.0 kisscartoon.is
 0.0.0.0 kmanga.kodansha.com
 0.0.0.0 kooora.com
 0.0.0.0 kooora.misrlinks.com
@@ -816,6 +825,7 @@
 0.0.0.0 kooraall.com
 0.0.0.0 kooraforus.blogspot.com
 0.0.0.0 kooragoal.beer
+0.0.0.0 kooraksa.com
 0.0.0.0 kooral.top
 0.0.0.0 kooralive-koora.live
 0.0.0.0 kooralive.beer
@@ -829,6 +839,7 @@
 0.0.0.0 kooratop.live
 0.0.0.0 kooratv.club
 0.0.0.0 kooratv.life
+0.0.0.0 kora-ksa.com
 0.0.0.0 kora-star.misrlinks.com
 0.0.0.0 kora4live.surf
 0.0.0.0 koralive.pics
@@ -920,6 +931,7 @@
 0.0.0.0 lordfilm.homes
 0.0.0.0 lordfilms.pub
 0.0.0.0 lordfilms.pw
+0.0.0.0 lordi2026.lol
 0.0.0.0 luffyindex.pages.dev
 0.0.0.0 lxmovie-8d4.pages.dev
 0.0.0.0 m.3smedi.co.kr
@@ -959,6 +971,7 @@
 0.0.0.0 megafilmeshd1.online
 0.0.0.0 mejortorrent.cc
 0.0.0.0 mejortorrent.eu
+0.0.0.0 mejortorrent.me
 0.0.0.0 mejortorrent.mov
 0.0.0.0 members.cocoleech.com
 0.0.0.0 membros.baixedetudo.net.br
@@ -1003,6 +1016,7 @@
 0.0.0.0 movierulz.casa
 0.0.0.0 movierulz.center
 0.0.0.0 movierulzpk.pro
+0.0.0.0 movierulztv.pro
 0.0.0.0 movies2watch.gs
 0.0.0.0 movies4u2u.com
 0.0.0.0 moviesda.app
@@ -1100,8 +1114,10 @@
 0.0.0.0 pagalworld.courses
 0.0.0.0 pandora.net
 0.0.0.0 papystreaming.one
+0.0.0.0 pasateatorrent.org
 0.0.0.0 pdfkitapkurdu.blogspot.com
 0.0.0.0 pdfkitapoku.org
+0.0.0.0 pelisgram.com
 0.0.0.0 pelisiphone.lat
 0.0.0.0 pelispedia.mov
 0.0.0.0 pelisplus-3.lat
@@ -1505,6 +1521,7 @@
 0.0.0.0 strims.com.pl
 0.0.0.0 strimstv.pl
 0.0.0.0 subindo.co.uk
+0.0.0.0 subtorrents.zip
 0.0.0.0 suisse.moniptv.ch
 0.0.0.0 sukebei.nyaa.mom
 0.0.0.0 superfilmizle.org
@@ -1574,6 +1591,8 @@
 0.0.0.0 thenaijaprey.org
 0.0.0.0 thenetnaija.com.ng
 0.0.0.0 thenetnaija.ng
+0.0.0.0 thepiratebay.cloud
+0.0.0.0 thepiratebay.zone
 0.0.0.0 thstreameast.xyz
 0.0.0.0 tikfilmizle.com
 0.0.0.0 tipperary.gaa.ie
@@ -1587,6 +1606,7 @@
 0.0.0.0 torrentdevi.org
 0.0.0.0 torrentfreak.com
 0.0.0.0 torrentgalaxy.hair
+0.0.0.0 torrentkong.cc
 0.0.0.0 torrentoyunindir.co
 0.0.0.0 torrenttrackerslist.com
 0.0.0.0 totalsport.fans
@@ -1613,6 +1633,7 @@
 0.0.0.0 totalsportsindex.com
 0.0.0.0 totalsportsman.com
 0.0.0.0 tour.gra.uk.com
+0.0.0.0 tpbay.site
 0.0.0.0 trace.icheck.vn
 0.0.0.0 trdiziizle.tv
 0.0.0.0 tributario.piracicaba.sp.gov.br

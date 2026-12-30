@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 781 | Updated: 2026-12-30
+# Domains: 785 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -148,6 +148,7 @@
 0.0.0.0 eliteboxing.com.ph
 0.0.0.0 enrojadirecta.org
 0.0.0.0 estonia.klaudiasimiot.pl
+0.0.0.0 f1livestream.st
 0.0.0.0 f1streams.st
 0.0.0.0 famemma.tv
 0.0.0.0 fankoora.biz
@@ -249,6 +250,7 @@
 0.0.0.0 hesgoals.rest
 0.0.0.0 hesgoaltv.biz
 0.0.0.0 hesgoaltv.quest
+0.0.0.0 hoofoot.is
 0.0.0.0 icc-cricket.com
 0.0.0.0 info.rugbypass.tv
 0.0.0.0 iptv-new-york.lionott.vu
@@ -290,6 +292,7 @@
 0.0.0.0 kooraall.com
 0.0.0.0 kooraforus.blogspot.com
 0.0.0.0 kooragoal.beer
+0.0.0.0 kooraksa.com
 0.0.0.0 kooral.top
 0.0.0.0 kooralive-koora.live
 0.0.0.0 kooralive.beer
@@ -303,6 +306,7 @@
 0.0.0.0 kooratop.live
 0.0.0.0 kooratv.club
 0.0.0.0 kooratv.life
+0.0.0.0 kora-ksa.com
 0.0.0.0 kora-star.misrlinks.com
 0.0.0.0 kora4live.surf
 0.0.0.0 koralive.pics

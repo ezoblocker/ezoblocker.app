@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Türkiye (tr)
-# Domains: 907 | Updated: 2026-12-30
+# Domains: 908 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -366,6 +366,7 @@
 0.0.0.0 goruklekizlari.site
 0.0.0.0 guncelarsivizle.com
 0.0.0.0 hd720pizle.click
+0.0.0.0 hdabla101.click
 0.0.0.0 hdabla76.click
 0.0.0.0 hdabla87.click
 0.0.0.0 hderotik4.blog
