@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, ct
-# Domains: 882,545 | Updated: 2026-12-29
+# Domains: 882,555 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -2348,6 +2348,7 @@
 0.0.0.0 11xplaypro.ind.in
 0.0.0.0 11xplaypro.ing
 0.0.0.0 11xplaypro.io
+0.0.0.0 11xplaypro.online
 0.0.0.0 11xplaypro.xyz
 0.0.0.0 11xplayprologin.com.in
 0.0.0.0 11xplayproo.in
@@ -212870,6 +212871,7 @@
 0.0.0.0 casinoroyalace.co
 0.0.0.0 casinoroyalace.com
 0.0.0.0 casinoroyalace.net
+0.0.0.0 casinoroyaladres.net
 0.0.0.0 casinoroyalbet.de
 0.0.0.0 casinoroyalbet.net
 0.0.0.0 casinoroyalbet.org
@@ -278002,7 +278004,6 @@
 0.0.0.0 duxxcasinos.nl
 0.0.0.0 duyung999slotstorm.pages.dev
 0.0.0.0 dv188judionline.com
-0.0.0.0 dv77-casino.com
 0.0.0.0 dv77-casino.org
 0.0.0.0 dv777slots.com
 0.0.0.0 dv77casino.best
@@ -366861,7 +366862,6 @@
 0.0.0.0 igobetcasinofr.shop
 0.0.0.0 igobetcasinonederland.com
 0.0.0.0 igobetcasinonl.net
-0.0.0.0 igobetcasinonl.nl
 0.0.0.0 igobetcasinos.co.nl
 0.0.0.0 igobetcasinos.nl
 0.0.0.0 igobetcasinosnl.com
@@ -435479,6 +435479,8 @@
 0.0.0.0 kush-casino.fun
 0.0.0.0 kush-casino.net
 0.0.0.0 kush-casino0242.buzz
+0.0.0.0 kush-casino2781.fun
+0.0.0.0 kush-casino32a.fun
 0.0.0.0 kush-casino3912.com
 0.0.0.0 kush-casino7.casino
 0.0.0.0 kush-casino7821.buzz
@@ -435517,10 +435519,12 @@
 0.0.0.0 kushcasino104.top
 0.0.0.0 kushcasino134s.buzz
 0.0.0.0 kushcasino219s.buzz
+0.0.0.0 kushcasino21ns.buzz
 0.0.0.0 kushcasino220s.buzz
 0.0.0.0 kushcasino221s.buzz
 0.0.0.0 kushcasino245s.buzz
 0.0.0.0 kushcasino2561t.buzz
+0.0.0.0 kushcasino27sx.buzz
 0.0.0.0 kushcasino289s.buzz
 0.0.0.0 kushcasino290s.buzz
 0.0.0.0 kushcasino292s.buzz
@@ -435560,22 +435564,29 @@
 0.0.0.0 kushcasino34d.fun
 0.0.0.0 kushcasino34d.team
 0.0.0.0 kushcasino432.buzz
+0.0.0.0 kushcasino4gs2.buzz
+0.0.0.0 kushcasino62j.buzz
+0.0.0.0 kushcasino717m.fun
 0.0.0.0 kushcasino762fd.lol
 0.0.0.0 kushcasino777.buzz
 0.0.0.0 kushcasino777.cc
 0.0.0.0 kushcasino786q.fun
+0.0.0.0 kushcasino7ds.buzz
 0.0.0.0 kushcasino88.top
 0.0.0.0 kushcasino888.buzz
 0.0.0.0 kushcasino888.casino
 0.0.0.0 kushcasino9817.buzz
+0.0.0.0 kushcasino98fj.buzz
 0.0.0.0 kushcasinobonus.buzz
 0.0.0.0 kushcasinobonus.lol
 0.0.0.0 kushcasinobonus.top
 0.0.0.0 kushcasinobs2.buzz
 0.0.0.0 kushcasinoclub.buzz
 0.0.0.0 kushcasinoe.ru
+0.0.0.0 kushcasinoe67.buzz
 0.0.0.0 kushcasinogames.buzz
 0.0.0.0 kushcasinoi.ru
+0.0.0.0 kushcasinoj1.team
 0.0.0.0 kushcasinoofficial.lol
 0.0.0.0 kushcasinoofficial.online
 0.0.0.0 kushcasinoonline.buzz
@@ -873258,7 +873269,6 @@
 0.0.0.0 yepcasino-pt.com
 0.0.0.0 yepcasino-ro-net-112322.pages.dev
 0.0.0.0 yepcasino-ro.ro
-0.0.0.0 yepcasino-romania.ro
 0.0.0.0 yepcasino-se-com.pages.dev
 0.0.0.0 yepcasino-si-23860.pages.dev
 0.0.0.0 yepcasino-si-com.pages.dev

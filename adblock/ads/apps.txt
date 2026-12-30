@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Ads, apps
-! Domains: 36 | Updated: 2026-12-29
+! Domains: 32 | Updated: 2026-12-30
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/ads/apps.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -10,21 +10,17 @@
 ||adveradvertismentthebest.com^
 |api.aiadsapp.net^
 ||audiomob.io^
-|auth.ssp.taxssp.com^
 |banner.dsp.bmncbtech.com^
 |betbqj.donlgx.net^
 |betcjeejoh.donlgx.net^
 |betdgh.donlgx.net^
 ||bucoup.com^
 |client-api.apptimism.com^
-|config.ssp.taxssp.com^
 |content.offerwall.unity3d.com^
 |crackle.co.in^
 |e164130.playdigo.live^
 |e238249.playdigo.live^
 |eu.rtb.munimob123.com^
-|event-eu.ssp.taxssp.com^
-|event.ssp.taxssp.com^
 |gateway-b.offerwall.unity3d.com^
 |gateway.prod.anzu-us.com^
 |gecko-pangle-sg.byteoversea.com^

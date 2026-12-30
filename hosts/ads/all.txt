@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 504 | Updated: 2026-12-29
+# Domains: 500 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -106,7 +106,6 @@
 0.0.0.0 audi-on.com
 0.0.0.0 audiomob.io
 0.0.0.0 aupsrv.com
-0.0.0.0 auth.ssp.taxssp.com
 0.0.0.0 authorizedbuyers.boomplay.com
 0.0.0.0 axon.adtechlab.eu
 0.0.0.0 axpcdn.ovh
@@ -193,7 +192,6 @@
 0.0.0.0 cmm.poppin.com
 0.0.0.0 coadvertise.cubecdn.net
 0.0.0.0 codevelop.network
-0.0.0.0 config.ssp.taxssp.com
 0.0.0.0 consumabletv.com
 0.0.0.0 content.adswag.ai
 0.0.0.0 content.dsadserver.com
@@ -239,8 +237,6 @@
 0.0.0.0 eu.rtb.munimob123.com
 0.0.0.0 eu1.oraki.io
 0.0.0.0 eu2.adnetwork.agency
-0.0.0.0 event-eu.ssp.taxssp.com
-0.0.0.0 event.ssp.taxssp.com
 0.0.0.0 exchange.adtonos.com
 0.0.0.0 exchange.alkimi-onboarding.com
 0.0.0.0 exchange.tagoras.io

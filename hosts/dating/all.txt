@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,890 | Updated: 2026-12-29
+# Domains: 1,896 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -545,6 +545,7 @@
 0.0.0.0 escort.club
 0.0.0.0 escort.com.ua
 0.0.0.0 escort.directory
+0.0.0.0 escort2day.be
 0.0.0.0 escort46.se
 0.0.0.0 escort69.lu
 0.0.0.0 escorta.com
@@ -559,11 +560,13 @@
 0.0.0.0 escortbureaus.nl
 0.0.0.0 escortbuzz.com
 0.0.0.0 escortchandigarh.in
+0.0.0.0 escortdendermonde.be
 0.0.0.0 escortdirectory.com
 0.0.0.0 escortdirectory.xxx
 0.0.0.0 escortdude.com
 0.0.0.0 escorte.com
 0.0.0.0 escorteantwerpen.be
+0.0.0.0 escortebrussel.be
 0.0.0.0 escorteurolatin.it
 0.0.0.0 escortface.com
 0.0.0.0 escortfans.com
@@ -1217,6 +1220,7 @@
 0.0.0.0 omegle.fm
 0.0.0.0 omegle.fun
 0.0.0.0 omegle.life
+0.0.0.0 omegle.me
 0.0.0.0 omegle.online
 0.0.0.0 omegle.webcam
 0.0.0.0 omegleapp.me
@@ -1504,6 +1508,7 @@
 0.0.0.0 sexkontakte.at
 0.0.0.0 sexmassage.eu
 0.0.0.0 sexopretoria.com
+0.0.0.0 sexopretoria.mobi
 0.0.0.0 sextrader.co.za
 0.0.0.0 sextreffen-dresden.pages.dev
 0.0.0.0 sextreffen-schweiz.eu
@@ -1590,6 +1595,7 @@
 0.0.0.0 spacompanhantes.net
 0.0.0.0 special-room-sexdatexx.pages.dev
 0.0.0.0 spicedubai.com
+0.0.0.0 spicyseekers.com
 0.0.0.0 spinchat.com
 0.0.0.0 springfield.bonepage.com
 0.0.0.0 ss.okasan.net

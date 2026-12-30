@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Türkiye (tr)
-# Domains: 906 | Updated: 2026-12-29
+# Domains: 907 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -564,6 +564,7 @@
 0.0.0.0 porno31hc.cyou
 0.0.0.0 porno31jf.lat
 0.0.0.0 porno31tf.cfd
+0.0.0.0 porno31tj.site
 0.0.0.0 porno31ts.click
 0.0.0.0 porno80ta.site
 0.0.0.0 porno80to.site

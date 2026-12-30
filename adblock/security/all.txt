@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 23,888 | Updated: 2026-12-29
+! Domains: 23,884 | Updated: 2026-12-30
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7321,7 +7321,6 @@
 ||gatwayexods-eng-cdn.pages.dev^
 ||gavin-lorix-biz-melvo-natra-nd10kt12.pages.dev^
 ||gbk808-login-amp.pages.dev^
-||gbwhatsap.app^
 ||gcash-egovph.pages.dev^
 ||gcash-inc.pages.dev^
 ||gcash-ind.pages.dev^
@@ -15533,7 +15532,6 @@
 ||pionexxx.pages.dev^
 ||pisangjitunet-pusat-tabel-bayaran.pages.dev^
 ||pivaro-meta-qantir-business-28126.pages.dev^
-||pjbradescoatendimento.com^
 ||pjlska-bitradex.top^
 ||pk-dostawa649307inpost.cyou^
 ||pkobp-pl-weryfikacja.com^
@@ -16572,6 +16570,7 @@
 ||robinhood-supportt.pages.dev^
 ||robinhoodaccessprofileverify.pages.dev^
 ||robinhoodai69.pages.dev^
+||robinhoodassetrecoverygroupllc.com^
 ||robinhoodatlas.pages.dev^
 ||robinhoodlogin-fed.pages.dev^
 ||robinhoodss-24x7-customer-help-services-yu.pages.dev^
@@ -19354,14 +19353,11 @@
 ||telegrupsxx.pages.dev^
 ||teleoxixce.click^
 ||teleoxlxqu.click^
-||teleoxxeni.luxe^
-||teleoxxeni.yoga^
 ||teleproogr.click^
 ||teleproogr.club^
 ||teleproogr.shop^
 ||teleproogu.click^
 ||teleproogu.club^
-||teleproogu.help^
 ||teleproogu.shop^
 ||telesroixs.beer^
 ||telesroixs.luxe^

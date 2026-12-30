@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Dating
-! Domains: 1,890 | Updated: 2026-12-29
+! Domains: 1,896 | Updated: 2026-12-30
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/dating/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -545,6 +545,7 @@
 ||escort.club^
 ||escort.com.ua^
 ||escort.directory^
+||escort2day.be^
 ||escort46.se^
 ||escort69.lu^
 ||escorta.com^
@@ -559,11 +560,13 @@
 ||escortbureaus.nl^
 ||escortbuzz.com^
 ||escortchandigarh.in^
+||escortdendermonde.be^
 ||escortdirectory.com^
 ||escortdirectory.xxx^
 ||escortdude.com^
 ||escorte.com^
 ||escorteantwerpen.be^
+||escortebrussel.be^
 ||escorteurolatin.it^
 ||escortface.com^
 ||escortfans.com^
@@ -1217,6 +1220,7 @@
 ||omegle.fm^
 ||omegle.fun^
 ||omegle.life^
+||omegle.me^
 ||omegle.online^
 ||omegle.webcam^
 ||omegleapp.me^
@@ -1504,6 +1508,7 @@
 ||sexkontakte.at^
 ||sexmassage.eu^
 ||sexopretoria.com^
+||sexopretoria.mobi^
 ||sextrader.co.za^
 ||sextreffen-dresden.pages.dev^
 ||sextreffen-schweiz.eu^
@@ -1590,6 +1595,7 @@
 ||spacompanhantes.net^
 ||special-room-sexdatexx.pages.dev^
 ||spicedubai.com^
+||spicyseekers.com^
 ||spinchat.com^
 |springfield.bonepage.com^
 |ss.okasan.net^

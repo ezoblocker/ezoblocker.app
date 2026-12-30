@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating, chat rooms and random video chat
-# Domains: 456 | Updated: 2026-12-29
+# Domains: 457 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/domains/dating/dating-chat.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -296,6 +296,7 @@ omegle.com
 omegle.fm
 omegle.fun
 omegle.life
+omegle.me
 omegle.online
 omegle.webcam
 omegleapp.me

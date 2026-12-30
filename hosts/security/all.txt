@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 23,888 | Updated: 2026-12-29
+# Domains: 23,884 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7321,7 +7321,6 @@
 0.0.0.0 gatwayexods-eng-cdn.pages.dev
 0.0.0.0 gavin-lorix-biz-melvo-natra-nd10kt12.pages.dev
 0.0.0.0 gbk808-login-amp.pages.dev
-0.0.0.0 gbwhatsap.app
 0.0.0.0 gcash-egovph.pages.dev
 0.0.0.0 gcash-inc.pages.dev
 0.0.0.0 gcash-ind.pages.dev
@@ -15533,7 +15532,6 @@
 0.0.0.0 pionexxx.pages.dev
 0.0.0.0 pisangjitunet-pusat-tabel-bayaran.pages.dev
 0.0.0.0 pivaro-meta-qantir-business-28126.pages.dev
-0.0.0.0 pjbradescoatendimento.com
 0.0.0.0 pjlska-bitradex.top
 0.0.0.0 pk-dostawa649307inpost.cyou
 0.0.0.0 pkobp-pl-weryfikacja.com
@@ -16572,6 +16570,7 @@
 0.0.0.0 robinhood-supportt.pages.dev
 0.0.0.0 robinhoodaccessprofileverify.pages.dev
 0.0.0.0 robinhoodai69.pages.dev
+0.0.0.0 robinhoodassetrecoverygroupllc.com
 0.0.0.0 robinhoodatlas.pages.dev
 0.0.0.0 robinhoodlogin-fed.pages.dev
 0.0.0.0 robinhoodss-24x7-customer-help-services-yu.pages.dev
@@ -19354,14 +19353,11 @@
 0.0.0.0 telegrupsxx.pages.dev
 0.0.0.0 teleoxixce.click
 0.0.0.0 teleoxlxqu.click
-0.0.0.0 teleoxxeni.luxe
-0.0.0.0 teleoxxeni.yoga
 0.0.0.0 teleproogr.click
 0.0.0.0 teleproogr.club
 0.0.0.0 teleproogr.shop
 0.0.0.0 teleproogu.click
 0.0.0.0 teleproogu.club
-0.0.0.0 teleproogu.help
 0.0.0.0 teleproogu.shop
 0.0.0.0 telesroixs.beer
 0.0.0.0 telesroixs.luxe

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult
-# Domains: 2,854 | Updated: 2026-12-29
+# Domains: 2,864 | Updated: 2026-12-30
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -36,9 +36,10 @@
 0.0.0.0 31vaktixc23.click
 0.0.0.0 31vaktixc25.cfd
 0.0.0.0 31vaktixc31.shop
+0.0.0.0 31vaktixc36.cyou
 0.0.0.0 31vaktixc38.click
+0.0.0.0 31vaktixc39.site
 0.0.0.0 31vaktixc4.cyou
-0.0.0.0 31vaktixc43.click
 0.0.0.0 31vaktixc6.cyou
 0.0.0.0 31vaktixc6.lat
 0.0.0.0 31vaktixc9.cyou
@@ -62,6 +63,8 @@
 0.0.0.0 31vqkticx34.shop
 0.0.0.0 31vqkticx36.shop
 0.0.0.0 31vqkticx37.shop
+0.0.0.0 31vqkticx43.lat
+0.0.0.0 31vqkticx44.cfd
 0.0.0.0 31vqkticx7.cfd
 0.0.0.0 31vqkticx7.click
 0.0.0.0 3fxgnz.sariopal.blog
@@ -153,6 +156,7 @@
 0.0.0.0 altyazilihubxnx25.cfd
 0.0.0.0 altyazilihubxnx30.shop
 0.0.0.0 altyazilihubxnx33.click
+0.0.0.0 altyazilihubxnx34.lat
 0.0.0.0 altyazilihubxnx35.cfd
 0.0.0.0 altyazilihubxt12.site
 0.0.0.0 altyazilihubxt15.cyou
@@ -1813,6 +1817,7 @@
 0.0.0.0 porno31hc.cyou
 0.0.0.0 porno31jf.lat
 0.0.0.0 porno31tf.cfd
+0.0.0.0 porno31tj.site
 0.0.0.0 porno31ts.click
 0.0.0.0 porno365.plus
 0.0.0.0 porno80ta.site
@@ -1860,6 +1865,8 @@
 0.0.0.0 pornokase18.click
 0.0.0.0 pornokase31.cfd
 0.0.0.0 pornokase32.lat
+0.0.0.0 pornokase41.cfd
+0.0.0.0 pornokase42.click
 0.0.0.0 pornokase44.click
 0.0.0.0 pornolar.world
 0.0.0.0 pornolara4.blog
@@ -2449,8 +2456,11 @@
 0.0.0.0 turkceporna28.shop
 0.0.0.0 turkceporna31.shop
 0.0.0.0 turkceporna33.lat
+0.0.0.0 turkceporna34.cfd
 0.0.0.0 turkceporna35.site
+0.0.0.0 turkceporna36.lat
 0.0.0.0 turkceporna37.cfd
+0.0.0.0 turkceporna37.click
 0.0.0.0 turkceporna38.site
 0.0.0.0 turkceporna4.click
 0.0.0.0 turkceporna5.shop
