@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,820 | Updated: 2026-12-30
+# Domains: 1,822 | Updated: 2026-12-31
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -127,6 +127,7 @@
 0.0.0.0 app.plastiks.io
 0.0.0.0 arabickoora.info
 0.0.0.0 arabsed.live
+0.0.0.0 arabsed.org
 0.0.0.0 arabsed.watch
 0.0.0.0 arabseed.city
 0.0.0.0 arabseed.college
@@ -1697,6 +1698,7 @@
 0.0.0.0 vizer.best
 0.0.0.0 vizer.biz
 0.0.0.0 vizer.guru
+0.0.0.0 vizer.loan
 0.0.0.0 vizer.website
 0.0.0.0 vizerhd.lat
 0.0.0.0 vod.app-liv.jp

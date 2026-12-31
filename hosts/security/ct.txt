@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 22,880 | Updated: 2026-12-30
+# Domains: 22,884 | Updated: 2026-12-31
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1689,6 +1689,7 @@
 0.0.0.0 backup-trzr-logn.pages.dev
 0.0.0.0 bagi-ya-bang-3zh.pages.dev
 0.0.0.0 bajudj7vpzy4.pages.dev
+0.0.0.0 bakabilirsintop1e.org
 0.0.0.0 balenciagaofficialshop.com
 0.0.0.0 balenciagas-taiwan.com
 0.0.0.0 balenciagasus.com
@@ -2466,6 +2467,7 @@
 0.0.0.0 booking-reservation-confirmation-id-8159691.com
 0.0.0.0 booklng-gudtr.com
 0.0.0.0 booklnge.cfd
+0.0.0.0 boostnivaro7software.pro
 0.0.0.0 borqelva.site
 0.0.0.0 boursoramalivret.vip
 0.0.0.0 bpb-worker-panel-14z.pages.dev
@@ -2995,6 +2997,7 @@
 0.0.0.0 ce-icloud-account-secure-authenticated-cgi-tls.ph
 0.0.0.0 ce-x-io-lgin.pages.dev
 0.0.0.0 ce41bsq7-appleid.pages.dev
+0.0.0.0 cekilis-binance.com
 0.0.0.0 celvarios.shop
 0.0.0.0 cemoriva-lanutiro.pages.dev
 0.0.0.0 cenphoria-vexphoria.pages.dev
@@ -8151,6 +8154,7 @@
 0.0.0.0 hime-ledgr-dwlod-live.pages.dev
 0.0.0.0 hitechebank.com
 0.0.0.0 hizlica-gecis-ykleme.lol
+0.0.0.0 hizlirandevularbizz.org
 0.0.0.0 hjebajhjkwefr3487324825t4hj5hb4cgt435784548-sharepoint.pages.dev
 0.0.0.0 hk-whatscpp.com
 0.0.0.0 hk2026-whatsapp.co
@@ -8766,7 +8770,6 @@
 0.0.0.0 icloud-photo.online
 0.0.0.0 icloud-photostream.us
 0.0.0.0 icloud-pk.support
-0.0.0.0 icloud-protection.com
 0.0.0.0 icloud-protection.help
 0.0.0.0 icloud-protects.help
 0.0.0.0 icloud-secure-check.com
@@ -8882,7 +8885,6 @@
 0.0.0.0 index-trezer-io-start.pages.dev
 0.0.0.0 indirect-trezer-en.pages.dev
 0.0.0.0 indirecting-trez-wallet-eng.pages.dev
-0.0.0.0 indrmlrmbnlrkapida-kpaid-9sn3dk.sbs
 0.0.0.0 inexora.digital
 0.0.0.0 inflation-blockchain-virus-ethics.pages.dev
 0.0.0.0 info--coinsquare-en-c--auth.pages.dev
@@ -15259,6 +15261,7 @@
 0.0.0.0 presale-remittix-io.pages.dev
 0.0.0.0 present-extaansion-coin.pages.dev
 0.0.0.0 present-extension-coin.pages.dev
+0.0.0.0 prftlio-prsmyolhizmeti.com
 0.0.0.0 prime-aura.sbs
 0.0.0.0 prime-factu-1316.com
 0.0.0.0 prime-factu-2.com
@@ -15713,6 +15716,7 @@
 0.0.0.0 ramorine-wexolira.pages.dev
 0.0.0.0 ramra-zarxo-biz-lento-kemvi-sp21ct3.pages.dev
 0.0.0.0 ranchimallsuiwallet.pages.dev
+0.0.0.0 randevulariniz.click
 0.0.0.0 raqilt97.pages.dev
 0.0.0.0 raqilugev.pro
 0.0.0.0 raqzuri-mpt-felqavo-r8x4me73.pages.dev
@@ -16720,6 +16724,7 @@
 0.0.0.0 signin.aws.sign-in-core.one
 0.0.0.0 signin.awsapps.annazon.one
 0.0.0.0 signin.login.annazon.one
+0.0.0.0 signin.pnc-verify-online.com
 0.0.0.0 signin.sso.annazon.one
 0.0.0.0 signinwith-microsoft.sbs
 0.0.0.0 sihn-in-robin-hood.pages.dev
@@ -22702,7 +22707,6 @@
 0.0.0.0 xn--frstlich-castellsche-bank-fwc.net
 0.0.0.0 xn--frstlich-castellsche-bank-fwc.org
 0.0.0.0 xn--icloud-18a.ph
-0.0.0.0 xn--metamas-bhb.com
 0.0.0.0 xn--tktok-m3a.live
 0.0.0.0 xn--trustwllt-51a4g.com
 0.0.0.0 xn--trzor-suite-3qb.org
