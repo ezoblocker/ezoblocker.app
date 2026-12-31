@@ -1,9 +1,10 @@
 # Title: EZOBLOCKER Dating, chat rooms and random video chat
-# Domains: 458 | Updated: 2026-12-31
+# Domains: 465 | Updated: 2026-12-31
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/dating-chat.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
+0.0.0.0 1v1cam.com
 0.0.0.0 321chat.com
 0.0.0.0 3n9wbv054n-amphtml.sullealideiricordi.it
 0.0.0.0 5y9nv9ytfw.troupedespatarins.fr
@@ -114,7 +115,10 @@
 0.0.0.0 chatinireland.com
 0.0.0.0 chatiw.best
 0.0.0.0 chatiw.com
+0.0.0.0 chatiw.es
 0.0.0.0 chatiw.im
+0.0.0.0 chatiw.uk
+0.0.0.0 chatiw.us
 0.0.0.0 chatlady.rei35.com
 0.0.0.0 chatlatinos.cl
 0.0.0.0 chatlibertingratuit.fr
@@ -150,8 +154,10 @@
 0.0.0.0 chatua.com.ua
 0.0.0.0 chatujme.cz
 0.0.0.0 chaturro.com
+0.0.0.0 chatuss.com
 0.0.0.0 chatvideo.fun
 0.0.0.0 chatville.com
+0.0.0.0 chatws.com
 0.0.0.0 chatza.co.za
 0.0.0.0 cloud.invantive.com
 0.0.0.0 cname.minical.io
@@ -454,6 +460,7 @@
 0.0.0.0 www.bucuresti.romaniachat.eu
 0.0.0.0 www.chatting.chatkaro.in
 0.0.0.0 www.chis.regionstockholm.se
+0.0.0.0 xn--4gbrim.chat
 0.0.0.0 xy1j6ymihi-amphtml.dreamkids974.re
 0.0.0.0 yazgulu.net
 0.0.0.0 yb9buvbt.nettoyagereunion.re

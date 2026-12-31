@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,822 | Updated: 2026-12-31
+# Domains: 1,824 | Updated: 2026-12-31
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -335,6 +335,7 @@ db.iptv.blog
 *.dekoora.store
 deportes.cartagena.es
 *.descargardixmax.com
+*.desperate-housewife-slordfilm.ru
 dev-forms-engine-api.brisbane.qld.gov.au
 directory.acci.gr
 *.direttagoal.it
@@ -1583,6 +1584,7 @@ t.matec.kr
 *.tarjetarojatvlive.pl
 *.tarjetarojatvonline.info
 *.tarjetarojatvonline.site
+*.tarjetavirtual.mobi
 task.joby.com
 *.taxielcima-official.cyou
 *.the-futbollibre.com
