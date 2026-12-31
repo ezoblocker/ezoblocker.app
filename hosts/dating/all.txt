@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Dating
-# Domains: 1,915 | Updated: 2026-12-31
+# Domains: 1,919 | Updated: 2026-12-31
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/dating/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -619,9 +619,13 @@
 0.0.0.0 escortselitetop.com
 0.0.0.0 escortservice-arnhem.vip
 0.0.0.0 escortservice-brugge.vip
+0.0.0.0 escortservice-gent.vip
 0.0.0.0 escortservice-helmond.nl
+0.0.0.0 escortservice-oostende.vip
 0.0.0.0 escortservice-rotterdam.nl
+0.0.0.0 escortservice-vlaanderen.vip
 0.0.0.0 escortservice.nl
+0.0.0.0 escortservice.xxx
 0.0.0.0 escortservicehubchandigarh.com
 0.0.0.0 escortseverywhere.com
 0.0.0.0 escortsgirls.co.in

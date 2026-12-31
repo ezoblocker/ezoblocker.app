@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling
-# Domains: 911,511 | Updated: 2026-12-31
+# Domains: 911,552 | Updated: 2026-12-31
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -13707,6 +13707,7 @@
 0.0.0.0 22betmozambique.com
 0.0.0.0 22betnaija.com
 0.0.0.0 22betnetwork.com
+0.0.0.0 22betnews.com
 0.0.0.0 22betng.com
 0.0.0.0 22betng.com.ng
 0.0.0.0 22betng.net
@@ -99148,6 +99149,7 @@
 0.0.0.0 bcgamex.in
 0.0.0.0 bcgamez.app
 0.0.0.0 bcgamingcasino.com
+0.0.0.0 bcgcommunity.com
 0.0.0.0 bchgames-casino.com
 0.0.0.0 bchgamescasino-be.com
 0.0.0.0 bchgamescasino-be.eu.com
@@ -137889,6 +137891,7 @@
 0.0.0.0 betwinnerespana.net
 0.0.0.0 betwinnerethiopia.com
 0.0.0.0 betwinnerf.com
+0.0.0.0 betwinnerfrance.net
 0.0.0.0 betwinnergambia.bet
 0.0.0.0 betwinnergambia.com
 0.0.0.0 betwinnergambia.net
@@ -137955,6 +137958,7 @@
 0.0.0.0 betwinnerph3.com
 0.0.0.0 betwinnerplay.com
 0.0.0.0 betwinnerplayar.com
+0.0.0.0 betwinnerportugal.com
 0.0.0.0 betwinnerportugal.org
 0.0.0.0 betwinnerq.com
 0.0.0.0 betwinnerquoten.de
@@ -151520,6 +151524,7 @@
 0.0.0.0 blackroulettecasino.com
 0.0.0.0 blackrushcasino-org.pages.dev
 0.0.0.0 blackscatterkitabet138gacor.pages.dev
+0.0.0.0 blackskies.com
 0.0.0.0 blackslot-hall.pages.dev
 0.0.0.0 blackslot.pages.dev
 0.0.0.0 blackslot.shop
@@ -376319,6 +376324,7 @@
 0.0.0.0 icecasino-pl.net
 0.0.0.0 icecasino-pl.net.pl
 0.0.0.0 icecasino-pl.org
+0.0.0.0 icecasino-pl.org.pl
 0.0.0.0 icecasino-pl1-com.pages.dev
 0.0.0.0 icecasino-pl1.com
 0.0.0.0 icecasino-pl2.org
@@ -376429,6 +376435,7 @@
 0.0.0.0 icecasino24.org
 0.0.0.0 icecasino24.pl
 0.0.0.0 icecasino28.pl
+0.0.0.0 icecasino3.pl
 0.0.0.0 icecasino331.net
 0.0.0.0 icecasino34.com
 0.0.0.0 icecasino4.com
@@ -388613,6 +388620,8 @@
 0.0.0.0 interwetten-ch.com
 0.0.0.0 interwetten-dcp.pages.dev
 0.0.0.0 interwetten-de.co.de
+0.0.0.0 interwetten-de.com.de
+0.0.0.0 interwetten-de.org
 0.0.0.0 interwetten-decasino-com-1d8cbe0c-ewj.pages.dev
 0.0.0.0 interwetten-decasino-com-1d8cbe0c.pages.dev
 0.0.0.0 interwetten-deutschland.com.de
@@ -388641,6 +388650,7 @@
 0.0.0.0 interwetten.com.se
 0.0.0.0 interwetten.io
 0.0.0.0 interwetten.irish
+0.0.0.0 interwetten.it.com
 0.0.0.0 interwetten.one
 0.0.0.0 interwetten.radio.fm
 0.0.0.0 interwetten.space
@@ -388722,6 +388732,7 @@
 0.0.0.0 interwettenplay.ch
 0.0.0.0 interwettens-ch.pages.dev
 0.0.0.0 interwettens.casino
+0.0.0.0 interwettens.com.de
 0.0.0.0 interwettensite.ch
 0.0.0.0 interwettenslot.ch
 0.0.0.0 interwettenspiele.com
@@ -396596,12 +396607,14 @@
 0.0.0.0 jacks-casino-nl.org
 0.0.0.0 jacks-casino.com.de
 0.0.0.0 jacks-casino.de.com
+0.0.0.0 jacks-casino.eu
 0.0.0.0 jacks-casino.eu.com
 0.0.0.0 jacks-casino.it
 0.0.0.0 jacks-casino.online
 0.0.0.0 jacks-casino.org
 0.0.0.0 jacks-casinobar.com
 0.0.0.0 jacks-nl-casino.nl
+0.0.0.0 jacks.eu.com
 0.0.0.0 jacksberrycasino.com
 0.0.0.0 jackscasino-1.nl
 0.0.0.0 jackscasino-de.com
@@ -405756,6 +405769,7 @@
 0.0.0.0 jetcasino.ch
 0.0.0.0 jetcasino.cl
 0.0.0.0 jetcasino.club
+0.0.0.0 jetcasino.cn.com
 0.0.0.0 jetcasino.co.at
 0.0.0.0 jetcasino.co.com
 0.0.0.0 jetcasino.co.cz
@@ -405769,6 +405783,7 @@
 0.0.0.0 jetcasino.ec
 0.0.0.0 jetcasino.fr
 0.0.0.0 jetcasino.fyi
+0.0.0.0 jetcasino.gr.com
 0.0.0.0 jetcasino.im
 0.0.0.0 jetcasino.ing
 0.0.0.0 jetcasino.ink
@@ -416197,6 +416212,7 @@
 0.0.0.0 joocasino.top
 0.0.0.0 joocasino.uk.com
 0.0.0.0 joocasino.uk.net
+0.0.0.0 joocasino.us.com
 0.0.0.0 joocasino.vip
 0.0.0.0 joocasino1.click
 0.0.0.0 joocasino1.fr
@@ -438720,6 +438736,7 @@
 0.0.0.0 kingmakerscasino.ca
 0.0.0.0 kingmakerscasino.co
 0.0.0.0 kingmakerscasino.com
+0.0.0.0 kingmakerscasino.de
 0.0.0.0 kingmakerscasino.es
 0.0.0.0 kingmakerscasino.fi
 0.0.0.0 kingmakerscasino.org
@@ -452838,6 +452855,7 @@
 0.0.0.0 lalabet.br.com
 0.0.0.0 lalabet.casino
 0.0.0.0 lalabet.click
+0.0.0.0 lalabet.cn.com
 0.0.0.0 lalabet.cz
 0.0.0.0 lalabet.ec
 0.0.0.0 lalabet.games
@@ -452855,6 +452873,7 @@
 0.0.0.0 lalabet.tech
 0.0.0.0 lalabet.top
 0.0.0.0 lalabet.uk.com
+0.0.0.0 lalabet.us.com
 0.0.0.0 lalabet.world
 0.0.0.0 lalabet1.co.nl
 0.0.0.0 lalabet1.com
@@ -452992,6 +453011,7 @@
 0.0.0.0 lalabets-nederland-nl-ea13e320.pages.dev
 0.0.0.0 lalabets-nederland.nl
 0.0.0.0 lalabets.casino
+0.0.0.0 lalabets.it.com
 0.0.0.0 lalabets.radio.fm
 0.0.0.0 lalabetscasino.co.nl
 0.0.0.0 lalabetscasino.org
@@ -454563,8 +454583,12 @@
 0.0.0.0 lapalingo-casinos-de-de.pages.dev
 0.0.0.0 lapalingo-casinos-de.de
 0.0.0.0 lapalingo-casinos.de
+0.0.0.0 lapalingo-de.eu.com
 0.0.0.0 lapalingo-decasino-com-c2049580-sgx.pages.dev
 0.0.0.0 lapalingo-decasino-com-c2049580.pages.dev
+0.0.0.0 lapalingo.us.com
+0.0.0.0 lapalingo7.com
+0.0.0.0 lapalingo7.eu.com
 0.0.0.0 lapalingocasino-de.com
 0.0.0.0 lapalingocasino-deutsch.de
 0.0.0.0 lapalingocasino-online.de
@@ -454583,6 +454607,8 @@
 0.0.0.0 lapalingocasinoonline-com.pages.dev
 0.0.0.0 lapalingocasinoonline.com
 0.0.0.0 lapalingocasinos.com
+0.0.0.0 lapalingoo.de
+0.0.0.0 lapalingoo.de.com
 0.0.0.0 lapalmcasino.com
 0.0.0.0 lapan88slot.org
 0.0.0.0 lapangan-voli-aztec123slotcom.pages.dev
@@ -458030,6 +458056,7 @@
 0.0.0.0 legiano-casino.eu.com
 0.0.0.0 legiano-casino.fi
 0.0.0.0 legiano-casino.fr
+0.0.0.0 legiano-casino.hu.net
 0.0.0.0 legiano-casino.ing
 0.0.0.0 legiano-casino.it
 0.0.0.0 legiano-casino.life
@@ -458295,6 +458322,7 @@
 0.0.0.0 legiano.irish
 0.0.0.0 legiano.it
 0.0.0.0 legiano.jetzt
+0.0.0.0 legiano.jpn.com
 0.0.0.0 legiano.link
 0.0.0.0 legiano.lt
 0.0.0.0 legiano.ltd
@@ -458314,7 +458342,9 @@
 0.0.0.0 legiano.space
 0.0.0.0 legiano.stream
 0.0.0.0 legiano.uk.com
+0.0.0.0 legiano.uk.net
 0.0.0.0 legiano.uno
+0.0.0.0 legiano.us.com
 0.0.0.0 legiano.uy
 0.0.0.0 legiano.wiki
 0.0.0.0 legiano.world
@@ -458481,6 +458511,7 @@
 0.0.0.0 legianocasino.shop
 0.0.0.0 legianocasino.space
 0.0.0.0 legianocasino.uk.com
+0.0.0.0 legianocasino.uk.net
 0.0.0.0 legianocasino.us.com
 0.0.0.0 legianocasino.uy
 0.0.0.0 legianocasino.waw.pl
@@ -460022,6 +460053,7 @@
 0.0.0.0 lemoncasino.bz
 0.0.0.0 lemoncasino.casino
 0.0.0.0 lemoncasino.center
+0.0.0.0 lemoncasino.cn.com
 0.0.0.0 lemoncasino.co.cz
 0.0.0.0 lemoncasino.co.ke
 0.0.0.0 lemoncasino.co.kr
@@ -460035,6 +460067,8 @@
 0.0.0.0 lemoncasino.es
 0.0.0.0 lemoncasino.eu.com
 0.0.0.0 lemoncasino.fr
+0.0.0.0 lemoncasino.gr.com
+0.0.0.0 lemoncasino.in.net
 0.0.0.0 lemoncasino.ink
 0.0.0.0 lemoncasino.is
 0.0.0.0 lemoncasino.it
@@ -460044,6 +460078,7 @@
 0.0.0.0 lemoncasino.li
 0.0.0.0 lemoncasino.ltd
 0.0.0.0 lemoncasino.mex.com
+0.0.0.0 lemoncasino.mobi
 0.0.0.0 lemoncasino.one
 0.0.0.0 lemoncasino.onl
 0.0.0.0 lemoncasino.pages.dev
@@ -460057,6 +460092,7 @@
 0.0.0.0 lemoncasino.to
 0.0.0.0 lemoncasino.uk
 0.0.0.0 lemoncasino.uk.com
+0.0.0.0 lemoncasino.uk.net
 0.0.0.0 lemoncasino.uno
 0.0.0.0 lemoncasino.win
 0.0.0.0 lemoncasino.world
@@ -519073,6 +519109,7 @@
 0.0.0.0 melbetagent.ru
 0.0.0.0 melbetagentlist.online
 0.0.0.0 melbetagentregistration.com
+0.0.0.0 melbetagents.net
 0.0.0.0 melbetagentsbd.com
 0.0.0.0 melbetai.com
 0.0.0.0 melbetandroidapp.com
@@ -530224,6 +530261,7 @@
 0.0.0.0 mobilbahis9334.com
 0.0.0.0 mobilbahis9335.com
 0.0.0.0 mobilbahis9336.com
+0.0.0.0 mobilbahis9337.com
 0.0.0.0 mobilbahisbet.net
 0.0.0.0 mobilbahisdestek1.com
 0.0.0.0 mobilbahisdestekamp.com
@@ -538981,6 +539019,7 @@
 0.0.0.0 mostbetting.casino
 0.0.0.0 mostbetting.games
 0.0.0.0 mostbetting.ltd
+0.0.0.0 mostbettips.com
 0.0.0.0 mostbettj.net
 0.0.0.0 mostbettjk.com
 0.0.0.0 mostbettn.bet
@@ -599751,6 +599790,7 @@
 0.0.0.0 parimatchkaszino.net
 0.0.0.0 parimatchkaszino.org
 0.0.0.0 parimatchkazino.net.ua
+0.0.0.0 parimatchlinks.com
 0.0.0.0 parimatchlive.in
 0.0.0.0 parimatchlogin-vip.pages.dev
 0.0.0.0 parimatchlogin.app
@@ -633150,6 +633190,7 @@
 0.0.0.0 poker-base-ph.top
 0.0.0.0 poker-base.com
 0.0.0.0 poker-basics.com
+0.0.0.0 poker-bc.com
 0.0.0.0 poker-best-sites-uk.com
 0.0.0.0 poker-bet-casino-casino-pl.pages.dev
 0.0.0.0 poker-bet-casino-casino-polska.pages.dev

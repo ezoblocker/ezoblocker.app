@@ -1,11 +1,12 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,824 | Updated: 2026-12-31
+# Domains: 1,827 | Updated: 2026-12-31
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
 # App: https://ezoblocker.app
 *.0gomovies.one
 0jb7na1ub3-amphtml.sear.lu
+*.123movieflix.one
 *.123moviehb.com
 *.123moviehub.net
 *.123movieputlockers.com
@@ -844,6 +845,7 @@ kooora.misrlinks.com
 *.kora-ksa.com
 kora-star.misrlinks.com
 *.kora4live.surf
+*.koraapress.com
 *.koralive.pics
 *.koraliveeg.com
 *.koraliveivo.com
@@ -1017,6 +1019,7 @@ mooreok.govbuilt.com
 *.movieboxapp.to
 *.movierulz.casa
 *.movierulz.center
+*.movierulzlink.net
 *.movierulzpk.pro
 *.movierulztv.pro
 *.movies2watch.gs
