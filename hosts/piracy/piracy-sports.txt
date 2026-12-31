@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 787 | Updated: 2026-12-31
+# Domains: 792 | Updated: 2026-12-31
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -214,6 +214,7 @@
 0.0.0.0 futbollibreyape.com
 0.0.0.0 futbolmx.mobi
 0.0.0.0 futbolperu.info
+0.0.0.0 futbolporinternet.net
 0.0.0.0 futbolyconsolas.es
 0.0.0.0 futemax.at
 0.0.0.0 futemax.gay
@@ -254,6 +255,7 @@
 0.0.0.0 icc-cricket.com
 0.0.0.0 info.rugbypass.tv
 0.0.0.0 iptv-new-york.lionott.vu
+0.0.0.0 iptvservices.online
 0.0.0.0 isportsurge.ws
 0.0.0.0 istreameast.uno
 0.0.0.0 istreameast.work
@@ -342,6 +344,7 @@
 0.0.0.0 livehd7now.live
 0.0.0.0 livehd7pro.xyz
 0.0.0.0 livehd7soccer.live
+0.0.0.0 livehd7sports.com
 0.0.0.0 livehd7watch.com
 0.0.0.0 livehdkooratv.live
 0.0.0.0 livekoora.com
@@ -359,6 +362,7 @@
 0.0.0.0 livetv.fr
 0.0.0.0 livetv.life
 0.0.0.0 livetv.tv-vlaanderen.be
+0.0.0.0 liveyalla.com
 0.0.0.0 liveyallashot0.xyz
 0.0.0.0 llsflwjo.riverpeak.lat
 0.0.0.0 lockoora.top
@@ -774,6 +778,7 @@
 0.0.0.0 xoilaczcd.tv
 0.0.0.0 yalla-live.gg
 0.0.0.0 yalla-server.site
+0.0.0.0 yalla-tv.mobi
 0.0.0.0 yalla.host
 0.0.0.0 yalla1shoot.club
 0.0.0.0 yalla365.co

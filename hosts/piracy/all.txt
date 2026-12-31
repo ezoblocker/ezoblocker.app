@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,827 | Updated: 2026-12-31
+# Domains: 1,838 | Updated: 2026-12-31
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -95,6 +95,7 @@
 0.0.0.0 animeflv.one
 0.0.0.0 animeflv.or.at
 0.0.0.0 animeflvv.com
+0.0.0.0 animeone.id
 0.0.0.0 animepahe.ch
 0.0.0.0 animepahe.net
 0.0.0.0 animepahe.ng
@@ -103,6 +104,7 @@
 0.0.0.0 animesonlinecc.to
 0.0.0.0 animesub.info
 0.0.0.0 animetvn-offcial.cyou
+0.0.0.0 animeunity.cv
 0.0.0.0 animeunity.so
 0.0.0.0 animeworld.ac
 0.0.0.0 animeworlditalia.com
@@ -559,6 +561,7 @@
 0.0.0.0 futbollibreyape.com
 0.0.0.0 futbolmx.mobi
 0.0.0.0 futbolperu.info
+0.0.0.0 futbolporinternet.net
 0.0.0.0 futbolyconsolas.es
 0.0.0.0 futebolplayhd.net
 0.0.0.0 futemax.at
@@ -716,6 +719,7 @@
 0.0.0.0 iptvireland-4k.irish
 0.0.0.0 iptvireland.homes
 0.0.0.0 iptvireland.io
+0.0.0.0 iptvireland.tv
 0.0.0.0 iptvirelandpro.irish
 0.0.0.0 iptvlatinoamerica.us
 0.0.0.0 iptvmexico.cloud
@@ -724,6 +728,7 @@
 0.0.0.0 iptvpolska24.pl
 0.0.0.0 iptvpolska4k.pl
 0.0.0.0 iptvportugal.com.pt
+0.0.0.0 iptvservices.online
 0.0.0.0 iptvsmarter.irish
 0.0.0.0 iptvsmartersubscription.com
 0.0.0.0 iptvukservice.com
@@ -902,6 +907,7 @@
 0.0.0.0 livehd7now.live
 0.0.0.0 livehd7pro.xyz
 0.0.0.0 livehd7soccer.live
+0.0.0.0 livehd7sports.com
 0.0.0.0 livehd7watch.com
 0.0.0.0 livehdkooratv.live
 0.0.0.0 livekoora.com
@@ -919,6 +925,7 @@
 0.0.0.0 livetv.fr
 0.0.0.0 livetv.life
 0.0.0.0 livetv.tv-vlaanderen.be
+0.0.0.0 liveyalla.com
 0.0.0.0 liveyallashot0.xyz
 0.0.0.0 lk21-layarkaca21.com
 0.0.0.0 lk21-layarkaca21.online
@@ -945,6 +952,7 @@
 0.0.0.0 m.kino-sokol.pl
 0.0.0.0 m.snrtbotola.ma
 0.0.0.0 macizletv.net
+0.0.0.0 madroy.com.im
 0.0.0.0 maltcasinotv28.com
 0.0.0.0 mangadex.dev
 0.0.0.0 mangadex.live
@@ -1031,6 +1039,7 @@
 0.0.0.0 moviesflix.com.im
 0.0.0.0 moviesflixdl.com
 0.0.0.0 moviesflixdl.org
+0.0.0.0 moviesflixhub.me
 0.0.0.0 moviesflixmax.net
 0.0.0.0 moviesflixzip.xyz
 0.0.0.0 moviesjoy-official.site
@@ -1236,6 +1245,7 @@
 0.0.0.0 projectfreetvm.lol
 0.0.0.0 promethstreams.cc
 0.0.0.0 pusatfilm.id
+0.0.0.0 pusatfilm21.asia
 0.0.0.0 putlocker.uk
 0.0.0.0 quicksportstv.com
 0.0.0.0 rapidgators.net
@@ -1804,6 +1814,7 @@
 0.0.0.0 yabancidizi.news
 0.0.0.0 yalla-live.gg
 0.0.0.0 yalla-server.site
+0.0.0.0 yalla-tv.mobi
 0.0.0.0 yalla.host
 0.0.0.0 yalla1shoot.club
 0.0.0.0 yalla365.co

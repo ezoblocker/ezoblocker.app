@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Piracy, illegal sports streams
-! Domains: 787 | Updated: 2026-12-31
+! Domains: 792 | Updated: 2026-12-31
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/piracy/piracy-sports.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -214,6 +214,7 @@
 ||futbollibreyape.com^
 ||futbolmx.mobi^
 ||futbolperu.info^
+||futbolporinternet.net^
 ||futbolyconsolas.es^
 ||futemax.at^
 ||futemax.gay^
@@ -254,6 +255,7 @@
 ||icc-cricket.com^
 |info.rugbypass.tv^
 |iptv-new-york.lionott.vu^
+||iptvservices.online^
 ||isportsurge.ws^
 ||istreameast.uno^
 ||istreameast.work^
@@ -342,6 +344,7 @@
 ||livehd7now.live^
 ||livehd7pro.xyz^
 ||livehd7soccer.live^
+||livehd7sports.com^
 ||livehd7watch.com^
 ||livehdkooratv.live^
 ||livekoora.com^
@@ -359,6 +362,7 @@
 ||livetv.fr^
 ||livetv.life^
 |livetv.tv-vlaanderen.be^
+||liveyalla.com^
 ||liveyallashot0.xyz^
 |llsflwjo.riverpeak.lat^
 ||lockoora.top^
@@ -774,6 +778,7 @@
 ||xoilaczcd.tv^
 ||yalla-live.gg^
 ||yalla-server.site^
+||yalla-tv.mobi^
 ||yalla.host^
 ||yalla1shoot.club^
 ||yalla365.co^
