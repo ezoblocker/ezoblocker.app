@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, Türkiye (tr)
-# Domains: 907 | Updated: 2026-12-31
+# Domains: 908 | Updated: 2027-01-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/tr.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -132,6 +132,7 @@
 0.0.0.0 behcetdayispecial.com
 0.0.0.0 besiktaseskort.org
 0.0.0.0 besterotiksite10.blog
+0.0.0.0 besterotiksite13.blog
 0.0.0.0 bestturks1.xyz
 0.0.0.0 bestturks2.xyz
 0.0.0.0 bestturks24.com

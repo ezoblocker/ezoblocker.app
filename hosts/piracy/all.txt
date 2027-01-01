@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,838 | Updated: 2026-12-31
+# Domains: 1,837 | Updated: 2027-01-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -1029,7 +1029,6 @@
 0.0.0.0 movierulz.center
 0.0.0.0 movierulzlink.net
 0.0.0.0 movierulzpk.pro
-0.0.0.0 movierulztv.pro
 0.0.0.0 movies2watch.gs
 0.0.0.0 movies4u2u.com
 0.0.0.0 moviesda.app

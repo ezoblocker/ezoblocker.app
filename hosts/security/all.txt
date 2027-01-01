@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security
-# Domains: 22,181 | Updated: 2026-12-31
+# Domains: 22,132 | Updated: 2027-01-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -106,7 +106,6 @@
 0.0.0.0 4132-08c9-2026-rewards-jup-ag.pages.dev
 0.0.0.0 4503-482c-coinbase-listing.pages.dev
 0.0.0.0 4522-coinbase-listing-evm.pages.dev
-0.0.0.0 4axiomeltharvonicquantumengineering.cyou
 0.0.0.0 4lndiri5.pages.dev
 0.0.0.0 4t3r2t4t4r3r4t2.pages.dev
 0.0.0.0 4y8h-9hhoc-dnho-y106-fxq.pages.dev
@@ -333,7 +332,6 @@
 0.0.0.0 accunt-uphld-login.pages.dev
 0.0.0.0 acess-com-strt-faq-ldgr.pages.dev
 0.0.0.0 acess-ldgr-log-live.pages.dev
-0.0.0.0 acesso-netemprrsasativar.click
 0.0.0.0 acesso-segurostoreplay-googleplay.com
 0.0.0.0 acessoscorporativobradesco.digital
 0.0.0.0 act-bridge-en-trezrr.pages.dev
@@ -396,7 +394,6 @@
 0.0.0.0 adobepdf-4qt.pages.dev
 0.0.0.0 adobepdf-dj6.pages.dev
 0.0.0.0 adobepdf00002.pages.dev
-0.0.0.0 adobepdfsign.com
 0.0.0.0 ads-alert-log-board.pages.dev
 0.0.0.0 ads-operations-control-center.pages.dev
 0.0.0.0 ads-violation-alert-system.pages.dev
@@ -1076,7 +1073,6 @@
 0.0.0.0 apple-medical-recovery-support.ph
 0.0.0.0 apple-mydevice-location.com
 0.0.0.0 apple-myphone-location.com
-0.0.0.0 apple-service-point.ru
 0.0.0.0 apple-soport.com
 0.0.0.0 apple-store.me
 0.0.0.0 apple-suport.pages.dev
@@ -1388,7 +1384,6 @@
 0.0.0.0 at-trezr-suite.pages.dev
 0.0.0.0 atalantaadvisors-sharepointdrive.pages.dev
 0.0.0.0 atendimentopjnetempresas.site
-0.0.0.0 ativacaobradescobia.com
 0.0.0.0 attcustomerservice.support
 0.0.0.0 atualizacao-netempresas.info
 0.0.0.0 atualizacaonetempresapj.online
@@ -1622,7 +1617,6 @@
 0.0.0.0 avelnix-biz-torvax-15126.pages.dev
 0.0.0.0 avendroka.com
 0.0.0.0 avexlino-biz-telran-5126.pages.dev
-0.0.0.0 avsfilobayi.com
 0.0.0.0 avsfilom.net
 0.0.0.0 award-syncswap.pages.dev
 0.0.0.0 awce-whatsapp.com
@@ -1849,7 +1843,6 @@
 0.0.0.0 betflix-wallet.space
 0.0.0.0 betflix-wallet.us.com
 0.0.0.0 betflixtruewallet888b.pro
-0.0.0.0 betgarantimobilgiris.mobi
 0.0.0.0 betray-whatsapp.com.cn
 0.0.0.0 betvisitornet-hadiah-langsung.pages.dev
 0.0.0.0 bex-lor-biz-riv-nok-sp14ct3.pages.dev
@@ -2130,7 +2123,6 @@
 0.0.0.0 biitmartlogin.pages.dev
 0.0.0.0 biittmart-login.pages.dev
 0.0.0.0 binace.pages.dev
-0.0.0.0 binance-cc.net.cn
 0.0.0.0 binance-cn.net.cn
 0.0.0.0 binance-cn.org.cn
 0.0.0.0 binance-cnapp.com.cn
@@ -2401,7 +2393,6 @@
 0.0.0.0 bndpparibas-ia.digital
 0.0.0.0 bni-dna-portal.pages.dev
 0.0.0.0 bnllogin.pages.dev
-0.0.0.0 bnmlkj.shop
 0.0.0.0 bnp-paribas-securite.com
 0.0.0.0 bnpparibas-ia.com
 0.0.0.0 board-pudgypenguins.pages.dev
@@ -2439,7 +2430,6 @@
 0.0.0.0 bpi-appeal.co
 0.0.0.0 br-blockdag.pages.dev
 0.0.0.0 bradesco-atendimento.digital
-0.0.0.0 bradescoativacao.com
 0.0.0.0 bradesconet-empresa.com
 0.0.0.0 bradescopontospj.com
 0.0.0.0 braidge-trerzor.pages.dev
@@ -2849,6 +2839,7 @@
 0.0.0.0 caixabak.es
 0.0.0.0 caixaban.es
 0.0.0.0 cakrawala-hadiah-digital-permata777.pages.dev
+0.0.0.0 call-vvhatsapp.eu.cc
 0.0.0.0 callmeewhtsp.pages.dev
 0.0.0.0 callmewhatsapfds.pages.dev
 0.0.0.0 calvito-hemrani-biz-zorvani-plutero-sp11ct12.pages.dev
@@ -2941,7 +2932,6 @@
 0.0.0.0 ce-icloud-account-secure-authenticated-cgi-tls.ph
 0.0.0.0 ce-x-io-lgin.pages.dev
 0.0.0.0 ce41bsq7-appleid.pages.dev
-0.0.0.0 cekilis-binance.com
 0.0.0.0 celvarios.shop
 0.0.0.0 cemoriva-lanutiro.pages.dev
 0.0.0.0 cenphoria-vexphoria.pages.dev
@@ -4252,9 +4242,6 @@
 0.0.0.0 data-upheld-com-cdn.pages.dev
 0.0.0.0 datavote-nillion.pages.dev
 0.0.0.0 datemesssxx21.pages.dev
-0.0.0.0 daten-aktualisieren.net
-0.0.0.0 daten-aktualisierung-jetzt.de
-0.0.0.0 daten-aktualisierungsdienst.de
 0.0.0.0 datingmoom-whatsapp.pages.dev
 0.0.0.0 dawnarion-vault-agi.pages.dev
 0.0.0.0 dawnarion-vault.pages.dev
@@ -6522,6 +6509,7 @@
 0.0.0.0 faq-trzzio--start.pages.dev
 0.0.0.0 faq-trzzio-start.pages.dev
 0.0.0.0 faq-uphold-login-eng-us.pages.dev
+0.0.0.0 faq-vvhatsapp.eu.cc
 0.0.0.0 faq-wallett-exods.pages.dev
 0.0.0.0 faq-welcome-ledger-live-us.pages.dev
 0.0.0.0 faqcoinsmrt-login.pages.dev
@@ -6702,7 +6690,6 @@
 0.0.0.0 fluxaro.es
 0.0.0.0 fluxo-caixa-blacaman.pages.dev
 0.0.0.0 fmi-info-apple.com
-0.0.0.0 foluxaravi.cfd
 0.0.0.0 footjobvirgin-pamela-morrison-foot-show-and-toy-try.pages.dev
 0.0.0.0 formtowhatsapp.pages.dev
 0.0.0.0 formywhats4pp.pages.dev
@@ -7393,7 +7380,6 @@
 0.0.0.0 govptxx.top
 0.0.0.0 govtgu.shop
 0.0.0.0 govuao.cfd
-0.0.0.0 govxwe.shop
 0.0.0.0 govxwn.shop
 0.0.0.0 govzxb.shop
 0.0.0.0 gpt-3-v-adipex.com
@@ -7609,7 +7595,6 @@
 0.0.0.0 h-ou-whatsapp.com.cn
 0.0.0.0 h-tx-login-io.pages.dev
 0.0.0.0 h2sindrm.pages.dev
-0.0.0.0 h5-whatsapp.my
 0.0.0.0 hackroblox2023robux.pages.dev
 0.0.0.0 hadia-brlmo-fstvl.pages.dev
 0.0.0.0 hadiah-cuan-pajak4d.pages.dev
@@ -8384,7 +8369,6 @@
 0.0.0.0 hrs-exodso.pages.dev
 0.0.0.0 hs-binance.com.cn
 0.0.0.0 hsbcs.pages.dev
-0.0.0.0 hsbcsupporthub.com
 0.0.0.0 ht-binance.com.cn
 0.0.0.0 https-whatsapp-0821-8628lihatselengkapnya.pages.dev
 0.0.0.0 https-whatsapp-0857-4387lxxxxlihatselengkapnya.pages.dev
@@ -8453,7 +8437,6 @@
 0.0.0.0 hzt-w-hatsapp.hl.cn
 0.0.0.0 i--trust-capital-app.pages.dev
 0.0.0.0 i-dsma-icioud.site
-0.0.0.0 i-feiji.com.cn
 0.0.0.0 i-trusat-capital-auth.pages.dev
 0.0.0.0 i-trust-capital-app.pages.dev
 0.0.0.0 i-trust-login-io.pages.dev
@@ -9157,7 +9140,6 @@
 0.0.0.0 iokucoin.pages.dev
 0.0.0.0 ioledegr-start.pages.dev
 0.0.0.0 ioledgr-started.pages.dev
-0.0.0.0 ios-binance.cc
 0.0.0.0 ios-bridge-trzr.pages.dev
 0.0.0.0 ios-service-findmy.com
 0.0.0.0 ios-trezo-eng-star.pages.dev
@@ -9404,9 +9386,7 @@
 0.0.0.0 ketumoriv-xulinarop.pages.dev
 0.0.0.0 kevoniraf-lupimatro.pages.dev
 0.0.0.0 kexkra27.vip
-0.0.0.0 kexkra75.vip
 0.0.0.0 kexkra79.vip
-0.0.0.0 kexkra81.vip
 0.0.0.0 kexkra82.vip
 0.0.0.0 kexkra83.vip
 0.0.0.0 kexkra86.vip
@@ -12370,7 +12350,6 @@
 0.0.0.0 media-leedger-download.pages.dev
 0.0.0.0 medias-trustwallet.com
 0.0.0.0 medibank-glsgroup.com.ph
-0.0.0.0 meet-googlc-app.live
 0.0.0.0 meet-google-com.cc
 0.0.0.0 meet-google-com.pro
 0.0.0.0 meet-google3859855.pages.dev
@@ -12617,7 +12596,6 @@
 0.0.0.0 meta-viral-app.xyz
 0.0.0.0 meta-viral-crawl-auto.xyz
 0.0.0.0 meta-viral-growth-layout.xyz
-0.0.0.0 meta-viral-promote-segment.xyz
 0.0.0.0 meta-viral-robots.xyz
 0.0.0.0 meta-viral-title-app.xyz
 0.0.0.0 meta-vonther-analysis-loop-7b2.pages.dev
@@ -14336,7 +14314,6 @@
 0.0.0.0 payliveryat.com
 0.0.0.0 payliveryat.info
 0.0.0.0 payliverydelivery.sbs
-0.0.0.0 payliverypost.shop
 0.0.0.0 payliverywillhab.cfd
 0.0.0.0 payliverywillhaben.info
 0.0.0.0 paynow-sg-online.sbs
@@ -15115,7 +15092,6 @@
 0.0.0.0 qatarairways-glsgroup.com.ph
 0.0.0.0 qavmuro-mpt-zelqavi-k7x5pe93.pages.dev
 0.0.0.0 qcoin-access.pages.dev
-0.0.0.0 qdbsizm-freesdiplomsfreesdiplomsfreesdiplomsfrees-freesdiploms.click
 0.0.0.0 qelqavi-mpt-belmuro-p9h5ka71.pages.dev
 0.0.0.0 qelqavi-mpt-farzuno-p4h7me58.pages.dev
 0.0.0.0 qelqavi-mpt-felzuni-p5h2me97.pages.dev
@@ -15156,7 +15132,6 @@
 0.0.0.0 qevor-jalim-biz-salon-heluv-nd12kt12.pages.dev
 0.0.0.0 qevor-jalim-biz-selix-namor-nd11kt12.pages.dev
 0.0.0.0 qevor-lonex-biz-siral-homix-nd10kt12.pages.dev
-0.0.0.0 qevorihanu.cfd
 0.0.0.0 qid-icloud.com
 0.0.0.0 qiumenghui-official-qq.com.cn
 0.0.0.0 qiumenghui-qmh-login.com.cn
@@ -15395,7 +15370,6 @@
 0.0.0.0 revokecash-live.pages.dev
 0.0.0.0 revokecash-portal.pages.dev
 0.0.0.0 revokecash-rpc.pages.dev
-0.0.0.0 revokecash.run
 0.0.0.0 revokecashapp.pages.dev
 0.0.0.0 revokecashsap.pages.dev
 0.0.0.0 revokecashweb.pages.dev
@@ -15565,7 +15539,6 @@
 0.0.0.0 rovaneliq-mistufaro.pages.dev
 0.0.0.0 rovimatre-qulenavix.pages.dev
 0.0.0.0 rpc-revokecash.pages.dev
-0.0.0.0 rpv-w-hatsapp.hl.cn
 0.0.0.0 rsvspintviationcontouswitchs.cc
 0.0.0.0 rtg-cert-dmsu-gov-ua.site
 0.0.0.0 rtgyhuji.pages.dev
@@ -15660,7 +15633,6 @@
 0.0.0.0 santander-inicio.com
 0.0.0.0 santander-netbanco.digital
 0.0.0.0 santanderbanco.de-groene-opera.be
-0.0.0.0 santanderfunds.com
 0.0.0.0 santanderinvest.live
 0.0.0.0 saq-coinss-web.pages.dev
 0.0.0.0 saravo-meta-qantir-business-28126.pages.dev
@@ -17818,7 +17790,6 @@
 0.0.0.0 teg-page-ledger.pages.dev
 0.0.0.0 teganfraserlivechat.pages.dev
 0.0.0.0 teieparomn.co
-0.0.0.0 tejebrightnew.club
 0.0.0.0 tejebrightnew.work
 0.0.0.0 tejegapkmuz.wiki
 0.0.0.0 tejegdlpzu.click
@@ -17869,7 +17840,6 @@
 0.0.0.0 tejegqdzwa.club
 0.0.0.0 tejegqdzwa.ink
 0.0.0.0 tejegqdzwa.work
-0.0.0.0 tejegqhmrl.wiki
 0.0.0.0 tejegqhmrl.work
 0.0.0.0 tejegqiflx.club
 0.0.0.0 tejegqjrmkt.click
@@ -17914,14 +17884,12 @@
 0.0.0.0 tejegwhrlc.club
 0.0.0.0 tejegwhrlc.fit
 0.0.0.0 tejegwhrlc.work
-0.0.0.0 tejegwiqnb.wiki
 0.0.0.0 tejegwlmqso.ink
 0.0.0.0 tejegwrjzpk.club
 0.0.0.0 tejegwrjzpk.work
 0.0.0.0 tejegxnyrbt.fit
 0.0.0.0 tejegzcmru.wiki
 0.0.0.0 tejegzhmuar.fit
-0.0.0.0 tejegzloav.work
 0.0.0.0 tejegzplcnh.wiki
 0.0.0.0 tejegzsnwkf.fit
 0.0.0.0 tejelandmark.beer
@@ -17930,11 +17898,9 @@
 0.0.0.0 tejenebulace.work
 0.0.0.0 tejenexuspoi.help
 0.0.0.0 tejezonecent.fit
-0.0.0.0 tejezonecent.help
 0.0.0.0 tejrr-bridge-begin.pages.dev
 0.0.0.0 teleeproos.help
 0.0.0.0 teleeprosl.click
-0.0.0.0 teleeprosw.beer
 0.0.0.0 teleeprosw.luxe
 0.0.0.0 teleeprosw.shop
 0.0.0.0 teleeprosw.yoga
@@ -17955,24 +17921,19 @@
 0.0.0.0 teleoxlxqu.click
 0.0.0.0 teleproogr.click
 0.0.0.0 teleproogr.club
-0.0.0.0 teleproogr.shop
 0.0.0.0 teleproogu.click
-0.0.0.0 teleproogu.club
 0.0.0.0 teleproogu.shop
 0.0.0.0 telesroixs.beer
 0.0.0.0 telesroixs.luxe
 0.0.0.0 telesroixs.yoga
 0.0.0.0 telesrolog.help
 0.0.0.0 teletgyhuj.club
-0.0.0.0 teletlnexs.luxe
-0.0.0.0 teletlnexs.shop
 0.0.0.0 teletlnexs.yoga
-0.0.0.0 teletlnlxs.beer
 0.0.0.0 telexleade.luxe
 0.0.0.0 telexlinxz.club
 0.0.0.0 teleyprosm.help
 0.0.0.0 teleyproxs.club
-0.0.0.0 teleyprpxs.club
+0.0.0.0 teleyproxs.help
 0.0.0.0 telgramdatingsex.pages.dev
 0.0.0.0 telmexa-kxt-zorvani-a3x8dw45.pages.dev
 0.0.0.0 telmora-gld-zentari-c6x8dk57.pages.dev
@@ -18001,13 +17962,9 @@
 0.0.0.0 terapienaturalne.wloclawek.pl
 0.0.0.0 terbukti-link-login-alternatif-situs-toto-sgp-aman.pages.dev
 0.0.0.0 terepazplx.work
-0.0.0.0 tereqwomlu.fit
-0.0.0.0 tereuikplm.club
 0.0.0.0 tereuikplm.work
 0.0.0.0 tereuio-saerion.pages.dev
 0.0.0.0 tereujmikp.work
-0.0.0.0 tereujmplk.help
-0.0.0.0 tereujmplk.top
 0.0.0.0 tereujmqaz.click
 0.0.0.0 terezeor-bridge.pages.dev
 0.0.0.0 terezer-io-start.pages.dev
@@ -18073,11 +18030,9 @@
 0.0.0.0 terzuni-mpt-qorvani-r2x6ka94.pages.dev
 0.0.0.0 terzuni-mpt-qorvani-r6d2me51.pages.dev
 0.0.0.0 tether-giveaway-7pf.pages.dev
-0.0.0.0 teveqwmxpa.club
 0.0.0.0 tevetjpnqa.shop
 0.0.0.0 texeproxog.love
 0.0.0.0 texeroxsgf.love
-0.0.0.0 texeyxnpla.help
 0.0.0.0 text-esl-org-fraud.cfd
 0.0.0.0 tezarr-io-start.pages.dev
 0.0.0.0 tezeor-bridge-login.pages.dev
@@ -18204,9 +18159,6 @@
 0.0.0.0 tizor-io-com.pages.dev
 0.0.0.0 tkd-versand.de
 0.0.0.0 tkg-tapvrandunuz.site
-0.0.0.0 tkg-tapvzsurandevun.com
-0.0.0.0 tkg-tapvzsurandevunz.net
-0.0.0.0 tkg-tapvzsurandevunz.online
 0.0.0.0 tkg-tapvzsurandevunz.site
 0.0.0.0 tktok1.bid
 0.0.0.0 tktok8.bid
@@ -18282,7 +18234,6 @@
 0.0.0.0 tovrix-biz-melqon-18126.pages.dev
 0.0.0.0 tovrix-biz-melqon-27226.pages.dev
 0.0.0.0 toxicroblox.pages.dev
-0.0.0.0 tqb-w-hatsapp.hl.cn
 0.0.0.0 tr-betcioadresi2026-vip.pages.dev
 0.0.0.0 tr-eezor-io.pages.dev
 0.0.0.0 tr-ejor-start-io.pages.dev
@@ -19758,7 +19709,6 @@
 0.0.0.0 triezorr-bridge.pages.dev
 0.0.0.0 triizor-suiites.pages.dev
 0.0.0.0 trionexishoje.online
-0.0.0.0 tripsscan80.top
 0.0.0.0 trivone.gifts
 0.0.0.0 trizer-start-io.pages.dev
 0.0.0.0 trizior-io-strated.pages.dev
@@ -19888,6 +19838,7 @@
 0.0.0.0 trustwallet-usdt-airdrop-claim-eos453-ee3546w34-60dge3456.pages.dev
 0.0.0.0 trustwallet-usi.pages.dev
 0.0.0.0 trustwallet-validate.pages.dev
+0.0.0.0 trustwallet-verify.cc
 0.0.0.0 trustwallet3inbox.pages.dev
 0.0.0.0 trustwalletbackup.pages.dev
 0.0.0.0 trustwalletbox.pages.dev
@@ -20077,7 +20028,6 @@
 0.0.0.0 trzzr-logen.pages.dev
 0.0.0.0 trzzr-login.pages.dev
 0.0.0.0 trzzrr-bridge.pages.dev
-0.0.0.0 tsqllte-diplomrossiidiplomrossiidiplomrossii-diplomrossii.click
 0.0.0.0 tsuikaloginatesaki.pages.dev
 0.0.0.0 tt39login.lol
 0.0.0.0 ttreezor-bridge.pages.dev
@@ -20093,6 +20043,7 @@
 0.0.0.0 ttrezzzor-iostartee.pages.dev
 0.0.0.0 tuezer-iostart.pages.dev
 0.0.0.0 tupperware-in-omaggio-per-clienti-esselunga.cfd
+0.0.0.0 turbo-hiberix-ai.space
 0.0.0.0 turbo200-codrix.click
 0.0.0.0 turizor-suites.pages.dev
 0.0.0.0 turkiyeisbankasiyatirimfonu-co.pages.dev
@@ -20845,6 +20796,7 @@
 0.0.0.0 via-trezr-suite.pages.dev
 0.0.0.0 via-trezrsuite.pages.dev
 0.0.0.0 viasgph.icu
+0.0.0.0 viettel-internetwifi.com
 0.0.0.0 viettel-sqvmlaes.rest
 0.0.0.0 viettel-synergy.io.vn
 0.0.0.0 view-base-extension.pages.dev
@@ -20946,6 +20898,7 @@
 0.0.0.0 vultharion-oplivynex.pages.dev
 0.0.0.0 vuvdcvfr.pages.dev
 0.0.0.0 vvccard-trust.org
+0.0.0.0 vvhatsapp.eu.cc
 0.0.0.0 vwwgp-biz-vtorvex-p6b5y4d.pages.dev
 0.0.0.0 vyntra-metaq.click
 0.0.0.0 vyrqolen-belgium.com
@@ -21841,7 +21794,6 @@
 0.0.0.0 worldlibertyfinancia.pages.dev
 0.0.0.0 worldpay.work
 0.0.0.0 wostelvurnixm.online
-0.0.0.0 wrt-w-hatsapp.hl.cn
 0.0.0.0 ws1-whatsapp.top
 0.0.0.0 wsnews-whatapp.com.cn
 0.0.0.0 wsnews-whatapp.hl.cn
@@ -21867,7 +21819,6 @@
 0.0.0.0 www-block-fi-login.pages.dev
 0.0.0.0 www-bri-fstvl.pages.dev
 0.0.0.0 www-chat-watsapp.hl.cn
-0.0.0.0 www-comrzphototan-aktualisiere.com
 0.0.0.0 www-findity.com
 0.0.0.0 www-fstvlbrimo-com.pages.dev
 0.0.0.0 www-itrustcapital-com.pages.dev
