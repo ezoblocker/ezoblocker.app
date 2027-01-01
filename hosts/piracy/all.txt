@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,838 | Updated: 2027-01-01
+# Domains: 1,847 | Updated: 2027-01-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -468,6 +468,7 @@
 0.0.0.0 filmpalast.de
 0.0.0.0 filmywap.bihar.in
 0.0.0.0 filmywap.co.im
+0.0.0.0 filmywap.eat
 0.0.0.0 filmywap.moi
 0.0.0.0 filmywap.poker
 0.0.0.0 filmyzilla.holiday
@@ -859,6 +860,7 @@
 0.0.0.0 koraonline.mom
 0.0.0.0 koraonline.quest
 0.0.0.0 koraweb.site
+0.0.0.0 korawia.com
 0.0.0.0 korefilmizle.vip
 0.0.0.0 kuttymovies.ai.in
 0.0.0.0 kuttymovies.im
@@ -884,6 +886,8 @@
 0.0.0.0 lichphimmoi.com
 0.0.0.0 lifestyle.assist-all.co.jp
 0.0.0.0 limetorrent.net
+0.0.0.0 limetorrent.store
+0.0.0.0 limetorrents.org
 0.0.0.0 limetorrents.tv
 0.0.0.0 link.oploverz.ltd
 0.0.0.0 live.pcb.com.pk
@@ -975,6 +979,7 @@
 0.0.0.0 megabuscador.somoslumo.com.ar
 0.0.0.0 megafilmeseserieshd.vip
 0.0.0.0 megafilmeshd.asia
+0.0.0.0 megafilmeshd.cv
 0.0.0.0 megafilmeshd.help
 0.0.0.0 megafilmeshd.homes
 0.0.0.0 megafilmeshd.press
@@ -1011,6 +1016,7 @@
 0.0.0.0 mooreok.govbuilt.com
 0.0.0.0 mostbet-fit.pages.dev
 0.0.0.0 mostbet.fit
+0.0.0.0 motphimc.mom
 0.0.0.0 motphimchill.hair
 0.0.0.0 motphimchilll.art
 0.0.0.0 motphimchilll.autos
@@ -1026,6 +1032,7 @@
 0.0.0.0 movie44.com
 0.0.0.0 movie4u-official.live
 0.0.0.0 movieboxapp.to
+0.0.0.0 movieruluz.com
 0.0.0.0 movierulz.casa
 0.0.0.0 movierulz.center
 0.0.0.0 movierulzlink.net
@@ -1178,6 +1185,7 @@
 0.0.0.0 phimmoiii.cx
 0.0.0.0 phimmoin.fun
 0.0.0.0 phimmoiw.co
+0.0.0.0 phimmoiw.org.uk
 0.0.0.0 phimmoiw.to
 0.0.0.0 phutu.forumvi.com
 0.0.0.0 pinoyanimegroup.com
@@ -1297,6 +1305,7 @@
 0.0.0.0 repelis.mom
 0.0.0.0 repelis24.bz
 0.0.0.0 repelis24.company
+0.0.0.0 repelis24.living
 0.0.0.0 repelis24.nz
 0.0.0.0 repelis24.shop
 0.0.0.0 repelis24.watch

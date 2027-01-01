@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Ads
-# Domains: 481 | Updated: 2027-01-01
+# Domains: 474 | Updated: 2027-01-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/ads/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -31,7 +31,6 @@ adlywise-prebid.attekmi.co
 adm.vidyome.com
 adnex-prebid.attekmi.co
 *.adplugg.io
-adport.pbsadverxo.com
 ads-api-svr.6677g.com
 *.ads-cdn-3p.digitalturbine.com
 *.ads-cdn.digitalturbine.com
@@ -73,7 +72,6 @@ ads.nuba.io
 adx-sg.billowlink.com
 *.adx.io
 alchemyx.live
-alchemyx.online
 *.alvolia.com
 amcom-prebid.attekmi.co
 amp.smrtconnect.com
@@ -128,7 +126,6 @@ bid.rtbshark.com
 *.bidagent.xadchina.cn
 bidder-us-east-1.getblue.io
 bidder.onomagic.com
-bidsmind.pbsadverxo.com
 *.bidswitch.bidder.mediakeys.io
 *.bksnimages.com
 *.blockboardtech.com
@@ -180,7 +177,6 @@ cdn.orangeclickmedia.com
 *.cdnyeah.com
 cds.connatix.com
 *.cgnl.io
-cittamatra.com
 *.clickhubs.com
 client-api.apptimism.com
 *.cloud-cdn.co
@@ -340,7 +336,6 @@ pbs.dailyhunt.in
 pbs.kiviads.live
 *.pbs.phaistos.eu
 pbs.prebid-ownadx.com
-pbsadverxo.com
 *.pbscache.admaxmedia.io
 *.personaly.bid
 *.pfsrvs.com
@@ -388,7 +383,6 @@ rtb.dexerto.media
 rtb.dochaseadx.com
 rtb.hx.compasonline.com
 *.rtb.iageengineering.net
-rtb.lunamedia.live
 *.rtb.segmint.net
 *.rtb.servicesadmedia.com
 rtb.vuukle.com
@@ -456,7 +450,6 @@ us.matterfull.co
 useast2.logan.ai
 user-sync.alkimi-onboarding.com
 usync.rocketlab.ai
-usync.smxconv.com
 v.ex.co
 *.vast.adthos.com
 *.vhsrv.com

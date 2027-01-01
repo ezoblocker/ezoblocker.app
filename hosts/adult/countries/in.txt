@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Adult, India (in)
-# Domains: 59 | Updated: 2027-01-01
+# Domains: 62 | Updated: 2027-01-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/adult/countries/in.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -7,13 +7,16 @@
 0.0.0.0 5jhejlckw-stylesheet.nettoyagereunion.re
 0.0.0.0 chudachudi.lat
 0.0.0.0 degiottorope.com
+0.0.0.0 desi49.deals
 0.0.0.0 desi491.watch
 0.0.0.0 desi492.watch
 0.0.0.0 desi52.rest
+0.0.0.0 desidekho2.lol
 0.0.0.0 desidekho2.watch
 0.0.0.0 desidekho4.watch
 0.0.0.0 desidekho7.watch
 0.0.0.0 desiflix.co.im
+0.0.0.0 desihub16.digital
 0.0.0.0 desikaka2.watch
 0.0.0.0 desikaka3.watch
 0.0.0.0 desimaza.stream

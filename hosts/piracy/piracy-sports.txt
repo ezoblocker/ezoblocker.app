@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 792 | Updated: 2027-01-01
+# Domains: 793 | Updated: 2027-01-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -319,6 +319,7 @@
 0.0.0.0 koraonline.mom
 0.0.0.0 koraonline.quest
 0.0.0.0 koraweb.site
+0.0.0.0 korawia.com
 0.0.0.0 leedsunited.live
 0.0.0.0 librefutbol.vip
 0.0.0.0 librefutbolapk.com

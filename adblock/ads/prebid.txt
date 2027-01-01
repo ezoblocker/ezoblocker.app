@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Ads, ad exchange endpoints from Prebid.js / Prebid Server adapters
-! Domains: 147 | Updated: 2027-01-01
+! Domains: 140 | Updated: 2027-01-01
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/ads/prebid.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -16,7 +16,6 @@
 |adlywise-prebid.attekmi.co^
 |adm.vidyome.com^
 |adnex-prebid.attekmi.co^
-|adport.pbsadverxo.com^
 |ads-pbs.ads-altstarmedia.com^
 |ads-pbs.ads-rtbdemand.com^
 |ads-pbs.pre.vr-tb.com^
@@ -27,7 +26,6 @@
 |ads.nuba.io^
 |adx-sg.billowlink.com^
 |alchemyx.live^
-|alchemyx.online^
 |amcom-prebid.attekmi.co^
 |amp.smrtconnect.com^
 |an.cmertv.com^
@@ -48,13 +46,11 @@
 |bid.rtbshark.com^
 |bidder-us-east-1.getblue.io^
 |bidder.onomagic.com^
-|bidsmind.pbsadverxo.com^
 |bn.bidfuse.com^
 |capi.connatix.com^
 |cdn.dxtech.ai^
 |cdn.orangeclickmedia.com^
 |cds.connatix.com^
-|cittamatra.com^
 |content.adswag.ai^
 |cookie.lmgssp.com^
 |cs.engagemedia.tv^
@@ -99,7 +95,6 @@
 |pbs.dailyhunt.in^
 |pbs.kiviads.live^
 |pbs.prebid-ownadx.com^
-|pbsadverxo.com^
 |player.adswag.ai^
 |prebid-apac.attekmi.co^
 |prebid-eu.attekmi.co^
@@ -125,7 +120,6 @@
 |rtb.dexerto.media^
 |rtb.dochaseadx.com^
 |rtb.hx.compasonline.com^
-|rtb.lunamedia.live^
 |rtb.vuukle.com^
 |rtb.zentotem.net^
 |rtbinsight.ru^
@@ -144,7 +138,6 @@
 |useast2.logan.ai^
 |user-sync.alkimi-onboarding.com^
 |usync.rocketlab.ai^
-|usync.smxconv.com^
 |v.ex.co^
 |vpb-server.jwplayer.com^
 |web.hb.ad.cpe.dotomi.com^

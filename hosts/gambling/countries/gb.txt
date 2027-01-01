@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Gambling, United Kingdom (gb)
-# Domains: 144 | Updated: 2027-01-01
+# Domains: 145 | Updated: 2027-01-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/gambling/countries/gb.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -103,6 +103,7 @@
 0.0.0.0 notongamstopcasinos.co
 0.0.0.0 oadby-chippy.co.uk
 0.0.0.0 onlinecasinonogams.net
+0.0.0.0 onlinecasinosnogam.ing
 0.0.0.0 opx.co.uk
 0.0.0.0 oxideneutrino.co.uk
 0.0.0.0 paramountzone.com
