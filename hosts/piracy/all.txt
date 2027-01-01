@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,837 | Updated: 2027-01-01
+# Domains: 1,838 | Updated: 2027-01-01
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -575,6 +575,7 @@
 0.0.0.0 futemax.ventures
 0.0.0.0 futemax99.shop
 0.0.0.0 futemaxtv.fun
+0.0.0.0 fxmovie45.pages.dev
 0.0.0.0 fzmovies.live
 0.0.0.0 fzmovies.ng
 0.0.0.0 fztvseries.live
