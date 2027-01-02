@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security, ct
-! Domains: 21,591 | Updated: 2027-01-02
+! Domains: 21,180 | Updated: 2027-01-02
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/ct.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -16,7 +16,6 @@
 ||0messenger-verification-check-pass-login-alert.ph^
 ||0nline-whatsapp-axz.pages.dev^
 ||0nline-whatsapp-b7x.pages.dev^
-||0nline-whatsapp.pages.dev^
 ||0sr2ke-0ck9qb-19k2-sp1ru.pages.dev^
 ||0utl00k-0fflce-l0gln365-llve.pages.dev^
 ||0w-binance.com.cn^
@@ -118,7 +117,6 @@
 ||54-binance-polls.pages.dev^
 ||548029364129249253912wgsdfg345345663493205pdf.pages.dev^
 ||56-rewards-firelightfi.pages.dev^
-||5666565463534yty7nn6n7n76u6757.pages.dev^
 |571390245812.signin.aws.annazon.one^
 ||5f7e-482c-coinbase-listing.pages.dev^
 ||5wcq9511-appleid.pages.dev^
@@ -241,7 +239,6 @@
 ||access-ledger-live-wallet-en-us.pages.dev^
 ||access-ledger-live-wallet-eng-us.pages.dev^
 ||access-ledger-live.pages.dev^
-||access-ledger-start-com-cdn.pages.dev^
 ||access-ledger-start-com-faq.pages.dev^
 ||access-ledger-start.pages.dev^
 ||access-ledgerf-kash-login.pages.dev^
@@ -249,7 +246,6 @@
 ||access-ledgerlive-hub.pages.dev^
 ||access-ledgerlive.pages.dev^
 ||access-ledgr-com-start-secure-en.pages.dev^
-||access-ledgr-com-starts.pages.dev^
 ||access-ledgr-en-faq.pages.dev^
 ||access-ledgr-en-page.pages.dev^
 ||access-ledgr-en-start-us.pages.dev^
@@ -273,7 +269,6 @@
 ||access-lnvestec-co-za.pages.dev^
 ||access-login-robinhood-io-us.pages.dev^
 ||access-nndax-log-us-en.pages.dev^
-||access-qukoin-login.pages.dev^
 ||access-sqcoin-auth.pages.dev^
 ||access-sui-wallet-us.pages.dev^
 ||access-sui-wallet.pages.dev^
@@ -335,7 +330,6 @@
 ||active-glsgroup.com.ph^
 ||active-ndax-log.pages.dev^
 ||active-suiteterzor.pages.dev^
-||ad-account-control-center-avk.pages.dev^
 ||ad-account-defense-hub-drm.pages.dev^
 ||ad-account-insight-hub-e6z.pages.dev^
 ||adarrtt.com^
@@ -374,7 +368,6 @@
 ||adidasstaffingportal.com^
 ||adidasyeezy.it^
 ||adminbase-nodeview.pages.dev^
-||adobe-acrobat.space^
 ||adobe-doc.pages.dev^
 ||adobe-reader-updates-bd2aeff.pages.dev^
 ||adobe-reader-v-4-2-installer-critical-security-patch.pages.dev^
@@ -398,6 +391,7 @@
 ||advent-calendar-firelightfi.pages.dev^
 ||advent-event-firelightfi.pages.dev^
 ||advent-firelightfi.pages.dev^
+||advent-firelightfi.top^
 ||advertiser-alert-log-board.pages.dev^
 ||advertiser-business-network-disablement-violation.pages.dev^
 ||advertiser-business-network-violation-appeal.pages.dev^
@@ -423,7 +417,6 @@
 ||aeroxyz.pages.dev^
 ||aethir-eligible.pages.dev^
 ||aethir-price-prediction20250211.pages.dev^
-||afroflixapps.com^
 ||agencia-virtual-pb.site^
 ||agentes-openai-educativo.pages.dev^
 ||agifinancesa.org^
@@ -438,7 +431,6 @@
 ||ai-policy-radar-a32.pages.dev^
 ||ai-service-start-io-ldgeer.pages.dev^
 ||ai-start-trezir.pages.dev^
-||ai-start-trzxcrr.pages.dev^
 ||ai-treuzr-us.pages.dev^
 ||ai-trezer-io-start-io.pages.dev^
 ||ai-trezo-eng.pages.dev^
@@ -446,6 +438,7 @@
 ||ai-trzoo-strt.pages.dev^
 ||ai92r9-0ae-5h0-ugfu9-awp3.pages.dev^
 ||aiequinor.live^
+||air-dappradar.pages.dev^
 ||air-whatapp.com.cn^
 ||airdrop-pepeunchn-com.pages.dev^
 ||airdrop-pudgypenguins.pages.dev^
@@ -457,7 +450,6 @@
 ||airwallex.de.com^
 ||airwallexdeskchat.com^
 ||airwallexhelpchatdesk.com^
-||airwallexnawfinance.top^
 ||airwallexservices.com^
 ||airwallexwhitelist.com^
 ||aisle-whatsapp.com.cn^
@@ -466,7 +458,6 @@
 ||akbank-tr.info^
 ||akbank-tr.live^
 ||akbank-tr.pro^
-||aktivasi-akun-shopee-i.pages.dev^
 |aktivasi-dana-affiliance.getx1x.web.id^
 |aktivasi-dana-affiliance.hljx.my.id^
 |aktivasi-dana-paylater.getx1x.web.id^
@@ -496,7 +487,6 @@
 ||aliexpresspayment.pages.dev^
 ||aliexpresswt.org^
 ||aliverobloxid.pages.dev^
-||alixbouwkamp657ns.pages.dev^
 ||allocate-ethena.pages.dev^
 ||allocate-etherfi.pages.dev^
 ||allocation-ether-fi.pages.dev^
@@ -571,7 +561,6 @@
 ||amazonprime-support.fr^
 ||amazonquasenovo.pages.dev^
 ||amendesjusticegovmao.top^
-||america-first-credit.pages.dev^
 ||american-airline-customer-service-crisroy.pages.dev^
 ||american-airline-customer-service-helpdesk.pages.dev^
 ||american-airlines-customer-care-for-support.pages.dev^
@@ -597,7 +586,6 @@
 ||amex-keys.com^
 ||amex-safeguard.com^
 ||amex-sales.click^
-||amexstake.online^
 ||amiraly3244.workers.dev^
 ||amiralysaleh.workers.dev^
 ||amlwalletcheck.pages.dev^
@@ -609,7 +597,6 @@
 ||an-trezer-iostart.pages.dev^
 ||an4-viettel.pages.dev^
 ||analsis-ledgre-en.pages.dev^
-||andromeda-stream.pages.dev^
 ||ani-ldzr-start.pages.dev^
 ||anigozanthos-111.pages.dev^
 ||anmayso-shopee-link.pages.dev^
@@ -623,6 +610,7 @@
 ||ap-p-trzrsuits.pages.dev^
 |ap-south-1.signin.aws.annazon.one^
 |ap-south-1.signin.aws.sign-in-core.one^
+||apdsfiksahfkjsbdgkj024appa-sdfgkjhd1-1251cb.pages.dev^
 ||apex-omniii--wallttt-cloud.pages.dev^
 ||apfindmy.info^
 ||aphetubelivecame1.pages.dev^
@@ -638,11 +626,9 @@
 ||apinaga-apinagafun-login.pages.dev^
 ||apipaypalupdatepassword.pages.dev^
 ||apk-live-wallet-ldgor.pages.dev^
-||apo-kundenanpassungservice20268492742123.com^
 ||apobankd.de^
 ||app------trzr-hardware-wlle.pages.dev^
 ||app---ledegrlive-docs.pages.dev^
-||app---uphold-cdn--auth.pages.dev^
 ||app--co-enn--ledgrr--liive.pages.dev^
 ||app--coin-square.pages.dev^
 ||app--coins-quare.pages.dev^
@@ -853,7 +839,6 @@
 ||app-lle-28-7.pages.dev^
 ||app-loggin-auth-chime.pages.dev^
 ||app-logn-live.pages.dev^
-||app-logx-network.pages.dev^
 ||app-mitamashk-en.pages.dev^
 ||app-n-daxx.pages.dev^
 ||app-ndaex.pages.dev^
@@ -868,7 +853,6 @@
 ||app-pepecoin-io.pages.dev^
 ||app-phanto-or.pages.dev^
 ||app-phanton-wales.pages.dev^
-||app-portal-flare.pages.dev^
 ||app-portalflare.pages.dev^
 ||app-qubetics.pages.dev^
 ||app-renzoprotocol-com.pages.dev^
@@ -916,8 +900,6 @@
 ||app-suittrezor.pages.dev^
 ||app-suuit-trez.pages.dev^
 ||app-terezer-io-starts.pages.dev^
-||app-terezr-start.pages.dev^
-||app-terzer-io-start.pages.dev^
 ||app-traxorsuite.pages.dev^
 ||app-trazors-io.pages.dev^
 ||app-trazr-start.pages.dev^
@@ -934,7 +916,6 @@
 ||app-trezor.pages.dev^
 ||app-trezrio-suite.pages.dev^
 ||app-trezro-com.pages.dev^
-||app-trezxorio--start-5ab.pages.dev^
 ||app-trizersuite-en.pages.dev^
 ||app-trsutcapitl-i-login.pages.dev^
 ||app-trust-wallet.pages.dev^
@@ -1004,7 +985,6 @@
 ||app-us-legrlive.pages.dev^
 ||app-us-live-legr.pages.dev^
 ||app-whats4ppf0r-37am.pages.dev^
-||app-zerion.pages.dev^
 ||appart-verifpaygest42.com^
 ||appblockdexauth.pages.dev^
 ||appbridge-trezr.pages.dev^
@@ -1048,7 +1028,6 @@
 ||apple-gift.pages.dev^
 ||apple-helpcenter.com^
 ||apple-jp.pages.dev^
-||apple-localiser.app^
 ||apple-localizar.info^
 ||apple-locate.us^
 ||apple-lost-ug.com^
@@ -1058,7 +1037,6 @@
 ||apple-soport.com^
 ||apple-store.me^
 ||apple-suport.pages.dev^
-||apple-us.app^
 ||apple-web11.pages.dev^
 ||apple-website-2n0.pages.dev^
 ||apple-website-3uj.pages.dev^
@@ -1123,13 +1101,8 @@
 ||appleidsk-9e4d-drya6t.pages.dev^
 ||appleidsk-9e4d-w1chi2.pages.dev^
 ||appleitid.pages.dev^
-||appleitunesg.pages.dev^
-||appleituneyesg.pages.dev^
-||appleituneykrb.pages.dev^
-||appleituneysg.pages.dev^
 ||applesecurity.pages.dev^
 ||appleservice-af1cd994dfcb9286c394d142687ff5a0af1cd994dfcb9.pages.dev^
-||applesgitunesg.pages.dev^
 ||applesoporte.com.es^
 ||applesoporte.store^
 ||applesoporte.tienda^
@@ -1248,12 +1221,12 @@
 ||apps-us-ledgerlive.pages.dev^
 ||apps-whatsapps.com.cn^
 ||appsbotsconnect.pages.dev^
+||appsdocusign-secured.com^
 ||appsiostar-trezo.pages.dev^
 ||appsiostartrezo.pages.dev^
 ||appss-coin-square.pages.dev^
 ||appsstarto.pages.dev^
 ||appstore-itunesios12.ph^
-||appstrezxorio-start.pages.dev^
 ||appsuit-trez.pages.dev^
 ||apptrze-suite.pages.dev^
 ||apptrzeosute.pages.dev^
@@ -1442,7 +1415,6 @@
 ||auth-ldgrlive-desk.pages.dev^
 ||auth-ldgrlive.pages.dev^
 ||auth-ldzer-live.pages.dev^
-||auth-ledger-com-home.pages.dev^
 ||auth-ledger-live-wallet.pages.dev^
 ||auth-ledgerlive-help.pages.dev^
 ||auth-ledgr-live-app.pages.dev^
@@ -1479,8 +1451,6 @@
 ||auth-start-ledgrcom.pages.dev^
 ||auth-start-trezo-io.pages.dev^
 ||auth-strt-terezor-us.pages.dev^
-||auth-suite-io-trezer.pages.dev^
-||auth-suite-io-trezo-faq.pages.dev^
 ||auth-swyftx-au.pages.dev^
 ||auth-swyftx.pages.dev^
 ||auth-terezor-io.pages.dev^
@@ -1489,7 +1459,6 @@
 ||auth-trezor-hardware.pages.dev^
 ||auth-trezor-login-now.pages.dev^
 ||auth-trezor-sso-ex.pages.dev^
-||auth-trezor-wallet-en-us.pages.dev^
 ||auth-trezor-wallet-io-us-bsz.pages.dev^
 ||auth-trezor-wallett-en-us.pages.dev^
 ||auth-trezr-brdge-sso.pages.dev^
@@ -1563,7 +1532,6 @@
 ||auths-upheld-com-cdn.pages.dev^
 ||authsstart-terezor.pages.dev^
 ||authstarrt-terezor.pages.dev^
-||authstart-terezor-io.pages.dev^
 ||authstart-terezor-oux.pages.dev^
 ||authstrt-terezor.pages.dev^
 ||authu-trezrlog-en.pages.dev^
@@ -1770,7 +1738,6 @@
 ||benetton-eu.shop^
 ||bermita-krm-felxora-a2x7dw98.pages.dev^
 ||bermora-gld-belxora-a5v9fc38.pages.dev^
-||bermora-gld-zentari-c8t4fq95.pages.dev^
 ||bermora-nqx-belxora-r2t4hk73.pages.dev^
 ||bermora-nqx-felxora-p3t2fc97.pages.dev^
 ||bermora-zxt-qelvani-a1x6dk94.pages.dev^
@@ -1794,7 +1761,6 @@
 ||bestwallethub.pages.dev^
 ||bestwalletsjs.pages.dev^
 ||bestwalletsupport.pages.dev^
-||bestwalletverification.pages.dev^
 ||bestwestern-id-la95msl.com^
 |bet-up-sports-sign-bonus-344.hamdah.shop^
 ||beta-amazon-page.pages.dev^
@@ -1808,7 +1774,6 @@
 ||betflixtruewallet888b.pro^
 ||betray-whatsapp.com.cn^
 ||betvisitornet-hadiah-langsung.pages.dev^
-||bex-lor-biz-riv-nok-sp14ct3.pages.dev^
 ||bexlori-mpt-qazfanu-h7x4me86.pages.dev^
 ||bgfvdsfdgfhgj.es^
 ||bhs-links-alghoul.online^
@@ -2101,7 +2066,6 @@
 ||binance-recompensa-es.pages.dev^
 ||binance-security-check.pages.dev^
 ||binance-security-recheck.pages.dev^
-||binance-site.pages.dev^
 ||binance-support-frozen.pages.dev^
 ||binance-support.help^
 ||binance-wallet-verify.pages.dev^
@@ -2138,7 +2102,6 @@
 ||bintfhgv.com^
 ||bintfhqx.com^
 ||bintfiq.com^
-||bintfjcq.com^
 ||bintfjl.com^
 ||bintfjmu.com^
 ||bintfmdq.com^
@@ -2150,7 +2113,6 @@
 ||bintfrhg.com^
 ||bintfrn.com^
 ||bintfsje.com^
-||bintfskr.com^
 ||bintfuo.com^
 ||bintfuwd.com^
 ||bintfvo.com^
@@ -2239,8 +2201,6 @@
 ||bits-of-goldlogin-io-us.pages.dev^
 ||bitsofgoldlogin-io-us.pages.dev^
 ||bitstaamp-login-io-us.pages.dev^
-||bitstamp-2sb.pages.dev^
-||bitsupportfix.pages.dev^
 ||bitt-buy-login.pages.dev^
 ||bitt-buy-logn.pages.dev^
 ||bitt-buylogin.pages.dev^
@@ -2299,7 +2259,6 @@
 ||blockchain-transaction.help^
 ||blockchainwalletsupport.pages.dev^
 ||blockdag-networks-app.pages.dev^
-||blockdagtoken.pages.dev^
 ||blockdexapps.pages.dev^
 ||blockdexauthfix.pages.dev^
 ||blockdexauths.pages.dev^
@@ -2341,11 +2300,9 @@
 ||bloskdag-network.pages.dev^
 ||bloxlinkpro.bot^
 ||bluering-web-shop-paypal.pages.dev^
-||bluevault-dexeris.org^
 ||blueverifynection.pages.dev^
 ||bluewallet-fix.pages.dev^
 ||bmo-verification-access.site^
-||bnbrdansnabkcm.beer^
 ||bncanetempresarial-banmex.vip^
 ||bndpparibas-ia-digital.pages.dev^
 ||bndpparibas-ia.digital^
@@ -2359,7 +2316,6 @@
 ||bolockfi-login-en-start.pages.dev^
 ||bona-shen.workers.dev^
 ||bonk-manta-network.pages.dev^
-||book-iostarttrez.pages.dev^
 ||book-trezor-suite.pages.dev^
 ||booking-confirmation229368app.com^
 ||booking-confirmation301481app.online^
@@ -2439,15 +2395,12 @@
 ||bridge-io-en-trezr.pages.dev^
 ||bridge-io-terezeor.pages.dev^
 ||bridge-io-terezor.pages.dev^
-||bridge-io-trezor.pages.dev^
 ||bridge-io-trzrr.pages.dev^
 ||bridge-ioterezor.pages.dev^
-||bridge-iotrezer.pages.dev^
 ||bridge-iotrezo.pages.dev^
 ||bridge-iotrezor.pages.dev^
 ||bridge-iotrizor.pages.dev^
 ||bridge-ledg-live.pages.dev^
-||bridge-ledgur-login.pages.dev^
 ||bridge-oi-trerzor.pages.dev^
 ||bridge-teerezor.pages.dev^
 ||bridge-tere-zor-arw.pages.dev^
@@ -2497,7 +2450,6 @@
 ||bridge-trezirio.pages.dev^
 ||bridge-treziro.pages.dev^
 ||bridge-trezirr.pages.dev^
-||bridge-trezor-app.pages.dev^
 ||bridge-trezor-help-io.pages.dev^
 ||bridge-trezor-web-ece.pages.dev^
 ||bridge-trezr-help.pages.dev^
@@ -2535,13 +2487,11 @@
 ||bridges-trzro-eng.pages.dev^
 ||bridgetrezir.pages.dev^
 ||bridgetrezocdn.pages.dev^
-||bridgetrezor-cloud.pages.dev^
 ||bridgge-io-terezor.pages.dev^
 ||bridgge-io-trizr.pages.dev^
 ||bridgs-trezoeg.pages.dev^
 ||bridgs-trezoen.pages.dev^
 ||brig-trezr-start.pages.dev^
-||brig-trzzor-web.pages.dev^
 ||brige-connect-trez.pages.dev^
 ||brige-rezor.pages.dev^
 ||brige-trezor.pages.dev^
@@ -2550,7 +2500,6 @@
 ||briidge-terezor-bjp.pages.dev^
 ||briidge-terezor.pages.dev^
 ||briidge-trezor.pages.dev^
-||brimzor-quelvik-biz-tramnel-forsiq-sp11ct5.pages.dev^
 ||brings-privacy-trezur.pages.dev^
 ||brintaxio-flarvix-ai-platform.com^
 ||brintaxioflarvixsoft.com^
@@ -2562,7 +2511,6 @@
 ||brize-trezw.pages.dev^
 ||brlmo-fstvl-hadiah.pages.dev^
 ||bronik-qelvar-0cb846-hn1504gh-gb2406yro.pages.dev^
-||brontex-biz-lorqit-1326xfz.pages.dev^
 ||brookcrompton.pages.dev^
 ||browser---start-io.pages.dev^
 ||browser--extension--coin.pages.dev^
@@ -2615,9 +2563,7 @@
 ||business-for-advertisers-assessment-reporting.pages.dev^
 ||business-for-advertisers-assessment-support.pages.dev^
 ||business-for-advertisers-bullying-copyright.pages.dev^
-||business-for-advertisers-bullying-customer.pages.dev^
 ||business-for-advertisers-bullying-privacy.pages.dev^
-||business-for-advertisers-bullying-takedown.pages.dev^
 ||business-for-advertisers-claim-dispute.pages.dev^
 ||business-for-advertisers-compliance-harassment.pages.dev^
 ||business-for-advertisers-compliance-takedown.pages.dev^
@@ -2634,7 +2580,6 @@
 ||business-for-advertisers-disablement-control.pages.dev^
 ||business-for-advertisers-disablement-disclosur.pages.dev^
 ||business-for-advertisers-disclosur-customer.pages.dev^
-||business-for-advertisers-dispute-moderation.pages.dev^
 ||business-for-advertisers-eligibility-monetization.pages.dev^
 ||business-for-advertisers-enforcement-support.pages.dev^
 ||business-for-advertisers-evaluation-control.pages.dev^
@@ -2651,7 +2596,6 @@
 ||business-for-advertisers-messaging-privacy.pages.dev^
 ||business-for-advertisers-messaging-service.pages.dev^
 ||business-for-advertisers-messaging-takedown.pages.dev^
-||business-for-advertisers-monetization-standard.pages.dev^
 ||business-for-advertisers-monetization-transparency.pages.dev^
 ||business-for-advertisers-policy-privacy.pages.dev^
 ||business-for-advertisers-policy-support.pages.dev^
@@ -2666,7 +2610,6 @@
 ||business-for-advertisers-security-helps.pages.dev^
 ||business-for-advertisers-security-restriction.pages.dev^
 ||business-for-advertisers-security-violence.pages.dev^
-||business-for-advertisers-service-moderation.pages.dev^
 ||business-for-advertisers-service-reporting.pages.dev^
 ||business-for-advertisers-standard-takedown.pages.dev^
 ||business-for-advertisers-standard-verification.pages.dev^
@@ -2683,7 +2626,6 @@
 ||business-for-advertisers-violation-enforcement.pages.dev^
 ||business-for-advertisers-violation-standard.pages.dev^
 ||business-for-advertisers-violation-suspension.pages.dev^
-||business-for-advertisers-violence-bullying.pages.dev^
 ||business-for-advertisers-violence-copyright.pages.dev^
 ||business-for-advertisers-violence-guideline.pages.dev^
 ||business-for-axynor.pages.dev^
@@ -2781,6 +2723,7 @@
 ||c-oinsquarelogiapps.pages.dev^
 ||c-op-whatsapp.com.cn^
 ||ca-freedom-mobile5g.net^
+||ca-rbcsecure.com^
 ||caaaalllmeee452.pages.dev^
 ||cache-bank-class-gear.pages.dev^
 ||cadastrosbradesco.com^
@@ -2819,7 +2762,6 @@
 ||care-findmy.info^
 ||carino-biz-qelvar-27126.pages.dev^
 ||carino-biz-qelvar-28126.pages.dev^
-||carnel-biz-tivrox-11126.pages.dev^
 ||carnel-biz-tivrox-14126.pages.dev^
 ||carousell-verif.my^
 ||carrefourschoolback.pages.dev^
@@ -2904,12 +2846,12 @@
 ||center-trezo-enio.pages.dev^
 ||center-trezo-eo-en.pages.dev^
 ||center-trezoe-io-en-us.pages.dev^
+||center-trezoe-io-en.pages.dev^
 ||center-trezoen--io.pages.dev^
 ||center-trezoen-io.pages.dev^
 ||center-trezr-suite.pages.dev^
 ||center-trzzo-i-o.pages.dev^
 ||center-trzzo-io-en.pages.dev^
-||centertrezo-io-eng.pages.dev^
 ||central-dispatch.online^
 ||centrelink-2026reviewdoc.sbs^
 ||centrelink-eligibility-review2026.sbs^
@@ -2919,11 +2861,9 @@
 ||cetak-kupon-fstvl.pages.dev^
 ||cetakkuponfstvl.pages.dev^
 ||cex-io-exchnge-logn.pages.dev^
-||cex-ioexcnge-logn.pages.dev^
 ||cf-workers-github-5oq.pages.dev^
 ||cfcbdfgdfh.pages.dev^
 ||cgi-signin-aple-appleid-receiptc0nfirmations-billings.ph^
-||ch4ttttttwhats-aapps.pages.dev^
 ||chainbase-airdrop.pages.dev^
 ||chainbasevalidator.pages.dev^
 ||chains-dappresolution.pages.dev^
@@ -2932,7 +2872,6 @@
 ||charge-verify-4frontcu.cfd^
 ||charles-chwab-charles.sbs^
 ||chaseonlineaccesslogin.workers.dev^
-||chaseonlineaccesslogins.workers.dev^
 ||chat-fb-login.pages.dev^
 ||chat-whatsapp-com-bazo8udboor2o.pages.dev^
 ||chatgpt-plus-972.pages.dev^
@@ -2942,6 +2881,7 @@
 ||checkin-logitravel9783.com^
 ||checkinportal.us^
 ||checkoutairwallex.com^
+||cheeky-penguin-login.pages.dev^
 ||chengren-douyin3.cn^
 ||chengren-douyin5.cn^
 ||chengren-douyin8.cn^
@@ -3021,7 +2961,6 @@
 ||claim-pudgypenguins-com.pages.dev^
 ||claim-pudgypenguins.pages.dev^
 ||claim-qubetics.pages.dev^
-||claim-saharaai.live^
 ||claim-superformfoundation.pages.dev^
 ||claim-tokens-babydoge.pages.dev^
 ||claim-xrp.pages.dev^
@@ -3051,7 +2990,6 @@
 ||claims-remittix.pages.dev^
 ||claims-secure-esl-org.cfd^
 ||claims-secure-esl-org.sbs^
-||claims-waronusd1.com^
 ||claimsolaxy.pages.dev^
 ||claimspudgypenguin.pages.dev^
 ||claimstream-ai17s11ad-advisentryx.pages.dev^
@@ -3126,7 +3064,6 @@
 ||cloud-learn--coinsquare.pages.dev^
 ||cloud-ledg-live.pages.dev^
 ||cloud-ledger-live-us.pages.dev^
-||cloud-ledger-livelogin.pages.dev^
 ||cloud-ledgerr-liv-wallt.pages.dev^
 ||cloud-ledgerr-live.pages.dev^
 ||cloud-ledgr-ang.pages.dev^
@@ -3166,7 +3103,6 @@
 ||cloud-x-coinsquare.pages.dev^
 ||cloudadobe-f9a9511a-dbcb-420a-9a76-54dc5088bb30.pages.dev^
 ||cloudbedwarningalert.com^
-||cloudconnectdapp.pages.dev^
 ||cloude-ledger-com-auth.pages.dev^
 ||cloudflare-dns-ef8337gf1169g8h.pages.dev^
 ||cloudflare-google-speech.pages.dev^
@@ -3302,7 +3238,6 @@
 ||coinbase-prime-extension.pages.dev^
 ||coinbase-pro-secure.pages.dev^
 ||coinbase-restricted.pages.dev^
-||coinbase-reward.com^
 ||coinbase-secure-eun.pages.dev^
 ||coinbase-support.dynv6.net^
 ||coinbase-ung.pages.dev^
@@ -3348,7 +3283,6 @@
 ||coinbess-pro-login.pages.dev^
 ||coinbesspro-login.pages.dev^
 ||coinbse-pro-docs.pages.dev^
-||coinbspro-logn.pages.dev^
 ||coinbsse-help-cdn.pages.dev^
 ||coincase-logn.pages.dev^
 ||coincom-extnson.pages.dev^
@@ -3392,7 +3326,6 @@
 ||coinnbar561.com^
 ||coinnbar562.com^
 ||coinnbar566.com^
-||coinnbar571.com^
 ||coinnbase-login.pages.dev^
 ||coinnbase-loginn.pages.dev^
 ||coinnbase-strt-eng.pages.dev^
@@ -3577,7 +3510,6 @@
 ||com-start-ldgr.pages.dev^
 ||com-start-ldgrr.pages.dev^
 ||com-start-ledge.pages.dev^
-||com-start-lezor.pages.dev^
 ||com-start-lgero.pages.dev^
 ||com-start-lledger.pages.dev^
 ||com-start-lzers-en.pages.dev^
@@ -3744,7 +3676,6 @@
 ||connect-trexzor-bridge.pages.dev^
 ||connect-trez--bridge.pages.dev^
 ||connect-trez-ar-bridge.pages.dev^
-||connect-trez-bdg.pages.dev^
 ||connect-trez-bidge.pages.dev^
 ||connect-trez-bradge.pages.dev^
 ||connect-trez-braidge.pages.dev^
@@ -3887,7 +3818,6 @@
 ||connect-trezor-bridge-us.pages.dev^
 ||connect-trezor-bridge.pages.dev^
 ||connect-trezor-bridges.pages.dev^
-||connect-trezor-enn.pages.dev^
 ||connect-trezor-page.pages.dev^
 ||connect-trezor-us-io-start.pages.dev^
 ||connect-trezor.pages.dev^
@@ -3932,10 +3862,7 @@
 ||connect-wallet-multichains.pages.dev^
 ||connect-wallet-orca.pages.dev^
 ||connect-wallet-today.pages.dev^
-||connect-wallet-trezr.pages.dev^
 ||connect-wallet-v2.pages.dev^
-||connect-wallet.workers.dev^
-||connect-web3-exo.pages.dev^
 ||connect-with-trezor.pages.dev^
 ||connect-wllt-ledgr-auth.pages.dev^
 ||connect-x-bridge-trezir.pages.dev^
@@ -4042,14 +3969,12 @@
 ||crmwhatsapp.pages.dev^
 ||crocbincysiconat.pages.dev^
 ||cronetriumsystem-digital.pages.dev^
-||crontex-biz-lorqit-1326xfz.pages.dev^
 ||croobouyio.biz.id^
 ||crossbordernovexa.com^
 ||crpto-help-page.pages.dev^
 ||crpto-homepage.pages.dev^
 ||crpto-login-com.pages.dev^
 ||crpto-login-help.pages.dev^
-||crpto-login-io.pages.dev^
 ||crpto-trzr-start.pages.dev^
 ||crptofixserver.pages.dev^
 ||crptomanage.pages.dev^
@@ -4070,7 +3995,6 @@
 ||crypto-trezr-start-io.pages.dev^
 ||cryptodappresolution.pages.dev^
 ||cryptotrezr-suit.pages.dev^
-||csesiege-totalenergies.com^
 ||css-ldgr-ldestp.pages.dev^
 ||css-web3-exods.pages.dev^
 ||cssdufer-gouv-portail.pages.dev^
@@ -4081,6 +4005,7 @@
 ||customer-fb-supportadvertising.pages.dev^
 ||customer-support-american-airlines.pages.dev^
 ||customerlivedesk.info^
+||cvb-adfgkbdfkg-dfgkds-30sdfgkhksdfg.pages.dev^
 ||cvortex-alpha-5d04be-plsm-neptun.pages.dev^
 ||cvr-binance.cn^
 ||cw-kuailian.com.cn^
@@ -4106,6 +4031,7 @@
 ||dan4gratis-ambil-konfirmasi-danverifikasi.pages.dev^
 ||danatoto-login-google.pages.dev^
 ||dangky3g4g-viettel24h.online^
+||dangnhapfacebook.pages.dev^
 ||danielwellingtons.it^
 ||dapp-aave.pages.dev^
 ||dapp-resolution.pages.dev^
@@ -4117,6 +4043,16 @@
 ||dapp-walletfix.pages.dev^
 ||dappcentre-web.app^
 ||dappconnectwallets.pages.dev^
+||dappradar-5em.pages.dev^
+||dappradar-5qb.pages.dev^
+||dappradar-9d9.pages.dev^
+||dappradar-airdrop-kxw006.pages.dev^
+||dappradar-airdrop-kxw008.pages.dev^
+||dappradar-airdrop-kxw010.pages.dev^
+||dappradar-airdrop-kxw012.pages.dev^
+||dappradar-ecosystem.pages.dev^
+||dappradar-listing.pages.dev^
+||dappradari.pages.dev^
 ||dappreserveq-lab.pages.dev^
 ||dappresoluteta.pages.dev^
 ||dappresolutionlize.pages.dev^
@@ -4139,21 +4075,18 @@
 ||dappwalletfix.pages.dev^
 ||daqmuri-mpt-zelqavo-r9d5ka42.pages.dev^
 ||daravo-biz-qentir-29126.pages.dev^
-||darkmattermarket.vip^
 ||darmex-tivrol-biz-sornik-jalver-sp7ct12.pages.dev^
 ||dasdsfdsfkew1q2.click^
 ||dash-trezr-suite.pages.dev^
 ||dashboard-exoduswallet.pages.dev^
 ||dashboard-itrustcapital-app.pages.dev^
 ||dashboard-lightchain.pages.dev^
-||dashboardteamsinterlsndlacheckloglmlcrosoft365officeonllne.pages.dev^
 ||dashbord--en-ledglive.pages.dev^
 ||dashembolexlab.pro^
 ||daspigelta.workers.dev^
 ||dasrex-tivron-biz-selnar-haldor-sp14ct12.pages.dev^
 ||dat3-whats4pp.pages.dev^
 ||data-center-disablement-verification.pages.dev^
-||data-center-disablement-violation.pages.dev^
 ||data-center-disablement-violence.pages.dev^
 ||data-center-messenger-impersonation.pages.dev^
 ||data-center-messenger-verification.pages.dev^
@@ -4172,7 +4105,6 @@
 ||dazkelo-varkumo-melvori.pages.dev^
 ||dazmero-velkavi-rulzuko.pages.dev^
 ||db-zhifeiji.cn^
-||dbq-w-hatsapp.hl.cn^
 ||dc-crsorgi-gov-in.pages.dev^
 ||dcentralised-exods.pages.dev^
 ||dcohhilirenofwwlle.workers.dev^
@@ -4221,7 +4153,6 @@
 ||defiswapconnect.pages.dev^
 ||defult-dekstop-live.pages.dev^
 ||defult-krken.pages.dev^
-||degenlayer.pages.dev^
 ||dei-centralised-exods.pages.dev^
 ||dejlof-accupdate-securecheck-report.pages.dev^
 ||dekstop--en--live.pages.dev^
@@ -4278,7 +4209,6 @@
 ||depopself.cfd^
 ||depot-ledger-help.pages.dev^
 ||description--app-ldgr-live.pages.dev^
-||designplix-com.pages.dev^
 ||designtexbd.com^
 ||desigual-greeces.com^
 ||desk-ldgr-liv.pages.dev^
@@ -4308,7 +4238,6 @@
 ||desktop-ledger-usa.pages.dev^
 ||desktop-ledgr-eng-us.pages.dev^
 ||desktop-ledgr-io-us.pages.dev^
-||desktop-ledgrlive-cdn.pages.dev^
 ||desktop-ledjer-live-us.pages.dev^
 ||desktop-leedger.pages.dev^
 ||desktop-legden-us.pages.dev^
@@ -4319,7 +4248,6 @@
 ||desktop-live-ladgar.pages.dev^
 ||desktop-live-ledzr.pages.dev^
 ||desktop-live-legde.pages.dev^
-||desktop-liveledgr-cdn.pages.dev^
 ||desktop-liveledgr-page.pages.dev^
 ||desktop-lledgerrlive-action-us.pages.dev^
 ||desktop-logn--trezr-logo.pages.dev^
@@ -4551,7 +4479,6 @@
 ||doc-ledgar-com.pages.dev^
 ||doc-ledgeir-live-download.pages.dev^
 ||doc-ledger-com-azj.pages.dev^
-||doc-ledger-com-sttart.pages.dev^
 ||doc-ledgerdesktop.pages.dev^
 ||doc-ledgerr-live.pages.dev^
 ||doc-ledgerrliv.pages.dev^
@@ -4576,16 +4503,12 @@
 ||doc-trearzr-en.pages.dev^
 ||doc-treaz-eng.pages.dev^
 ||doc-treazr--en.pages.dev^
-||doc-treazr-cloud.pages.dev^
 ||doc-treazr-en-cdn.pages.dev^
 ||doc-treazr-en-us-io-auth.pages.dev^
 ||doc-treazr-en-usa.pages.dev^
 ||doc-treazr-en.pages.dev^
-||doc-treazr-eng.pages.dev^
 ||doc-treazre-en.pages.dev^
-||doc-treazre-eng.pages.dev^
 ||doc-treazrr-en.pages.dev^
-||doc-treazrs-eng.pages.dev^
 ||doc-treeazr-en.pages.dev^
 ||doc-treezo-start.pages.dev^
 ||doc-treezor--download.pages.dev^
@@ -4617,7 +4540,6 @@
 ||docs--start-live-web-app-download.pages.dev^
 ||docs-appledger.pages.dev^
 ||docs-blockfilogin.pages.dev^
-||docs-bridge-trezo.pages.dev^
 ||docs-brige-trerz.pages.dev^
 ||docs-coinnbase-leave.pages.dev^
 ||docs-coinsqu-are.pages.dev^
@@ -4661,7 +4583,6 @@
 ||docusign-agreement05874-ji04e2vb7osp6mhuk2aj5ctv.pages.dev^
 ||docusign-agreement22980-g1nfhy6bd55i9459achxsuor.pages.dev^
 ||docusign-agreement88237-2ua9a4trkg5bst9ct4syjsv7.pages.dev^
-||docusign-agreement93408-zrdwqtoaoiwqsn1lfif0fgwd.pages.dev^
 ||docusign-ingbank-docs.com.ph^
 ||docusign-serv.pages.dev^
 ||docusign-sev.pages.dev^
@@ -4782,17 +4703,16 @@
 ||drmartensshoesthailand.com^
 ||drone-metaq.site^
 ||dronex-kralink.pages.dev^
-||drontex-biz-lorqit-1326xfz.pages.dev^
+||drop-dappradar.pages.dev^
 ||droxivern-klyvontar.pages.dev^
-||drz-w-hatsapp.hl.cn^
 ||dsc-over-start-io.pages.dev^
-||dse-2nu4docusign03729510-signingnet-25e09398-0344-490c-8e5.pages.dev^
 ||dse-na4docusign03729510-signingnet-25e09398-0344-490c-8e53.pages.dev^
 ||dse-ne4docusign03729510-signingnet-25e09398-0344-490c-8e53.pages.dev^
 ||dse-nu4docusign03729510-signingnet-25e09398-0344-490c-8e53.pages.dev^
 ||dsf123dsff.pages.dev^
 ||dsfdgfhjkhgfdgfhgjkjlkjhgfhjkhgfhjkhgfdfhjkhgfhjkh.pages.dev^
 ||dsffsdfdssddf2424324.pages.dev^
+||dsgfdrgr4040.pages.dev^
 ||dsktop-live-ldger.pages.dev^
 ||dsktop-live-ldgr.pages.dev^
 ||dsonetech.kr^
@@ -4819,7 +4739,6 @@
 ||e-coinn-base-strat.pages.dev^
 ||e-coinn-base-strt.pages.dev^
 ||e-docs-io-trezor.pages.dev^
-||e-exod-sweb-us.pages.dev^
 ||e-ilwhatsapp.com.cn^
 ||e-portalflare.pages.dev^
 ||e-postban-bg-support.online^
@@ -4856,7 +4775,6 @@
 ||easy-trezo-start.pages.dev^
 ||easy-trezr-io.pages.dev^
 ||easyguestconfirmation.xyz^
-||echo-river.pages.dev^
 ||echorobloxid.pages.dev^
 ||eclipt-metaq.ink^
 ||ecstrasensi-iztnt-official.com^
@@ -4907,7 +4825,6 @@
 ||elyxa1-2qorin.pages.dev^
 ||email-esl-org.sbs^
 ||email-new-session-outlook-com-veryfing-031125hqi-successfu.pages.dev^
-||email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev^
 ||email-newsession-outlookf-241b-veryfing-5c2b26dsuccessfull.pages.dev^
 ||emersoncityhall.workers.dev^
 ||emeryvosika2tzd6.pages.dev^
@@ -4984,7 +4901,6 @@
 ||en-coinsquarer-chi.pages.dev^
 ||en-coinsquarer-log.pages.dev^
 ||en-coinsquarer.pages.dev^
-||en-coms-ledgre.pages.dev^
 ||en-conbase-login.pages.dev^
 ||en-connect--trezo.pages.dev^
 ||en-connect-trez.pages.dev^
@@ -5093,14 +5009,12 @@
 ||en-ledgarr-dsktop.pages.dev^
 ||en-ledger--desktop-us.pages.dev^
 ||en-ledger--desktop.pages.dev^
-||en-ledger-com-start-learn.pages.dev^
 ||en-ledger-live-us.pages.dev^
 ||en-ledger-live-wallett.pages.dev^
 ||en-ledger-log.pages.dev^
 ||en-ledger-start-io.pages.dev^
 ||en-ledgerlive-us-downlo.pages.dev^
 ||en-ledgerlive-us.pages.dev^
-||en-ledgerlivewallet.pages.dev^
 ||en-ledgerr-live.pages.dev^
 ||en-ledgie-live.pages.dev^
 ||en-ledglive-desktop.pages.dev^
@@ -5125,14 +5039,12 @@
 ||en-ledrlive-download.pages.dev^
 ||en-ledzr-start.pages.dev^
 ||en-leedger-lives.pages.dev^
-||en-leedger-start.pages.dev^
 ||en-legor-start-io-auths.pages.dev^
 ||en-lgen-upholdd-faqs.pages.dev^
 ||en-lgor-live.pages.dev^
 ||en-lgorr-live-download.pages.dev^
 ||en-live-app-ledgre.pages.dev^
 ||en-live-appledgr.pages.dev^
-||en-live-auth-faq-ledger.pages.dev^
 ||en-live-dekstop.pages.dev^
 ||en-live-doc-ledgr-auth.pages.dev^
 ||en-live-laedger.pages.dev^
@@ -5442,7 +5354,6 @@
 ||en-us-start-ledgar-com-start.pages.dev^
 ||en-us-start-ledgar-com.pages.dev^
 ||en-us-starte-trezzer.pages.dev^
-||en-us-staurt-trezzerr.pages.dev^
 ||en-us-step-bridge-trazer.pages.dev^
 ||en-us-suit-trez-app-iox.pages.dev^
 ||en-us-suit-trezor.pages.dev^
@@ -5459,7 +5370,6 @@
 ||en-us-terzoree.pages.dev^
 ||en-us-trazr-start.pages.dev^
 ||en-us-treuzre-help.pages.dev^
-||en-us-trezarsuite.pages.dev^
 ||en-us-trzeo-strt.pages.dev^
 ||en-us-trzo-suite.pages.dev^
 ||en-us-trzr-login.pages.dev^
@@ -5471,7 +5381,6 @@
 ||en-usa-suites-trezo.pages.dev^
 ||en-wallet-leder.pages.dev^
 ||en-wallet-ledgrr.pages.dev^
-||en-wallt-trezr.pages.dev^
 ||en-web-exod.pages.dev^
 ||en-web3--exods-us.pages.dev^
 ||en-web3-exo-dus.pages.dev^
@@ -5592,7 +5501,6 @@
 ||eng-trazorsuite-cdn.pages.dev^
 ||eng-trejo-strt-io.pages.dev^
 ||eng-trexzer-starts.pages.dev^
-||eng-trexzr.pages.dev^
 ||eng-trez-wallet.pages.dev^
 ||eng-trezer-io-start.pages.dev^
 ||eng-trezo--hub.pages.dev^
@@ -5640,7 +5548,6 @@
 ||engg---accntt---robinhoodd.pages.dev^
 ||engg---logiin--robinhoodd.pages.dev^
 ||engg--walltt--uphldd.pages.dev^
-||engs--suiites.pages.dev^
 ||engs-ledgerl.pages.dev^
 ||engs-ledgr-start-io.pages.dev^
 ||enliineasuras.top^
@@ -5684,6 +5591,7 @@
 ||epaslaugoslt.com^
 ||epicentre-exods.pages.dev^
 ||epicnpcroblox.pages.dev^
+||eprime-facture2.com^
 ||eqojay-whatsapp.hk.cn^
 ||ergsdfgh.pages.dev^
 ||erikarobloxid.pages.dev^
@@ -5712,7 +5620,6 @@
 ||ethena-symbiotic2-june23.pages.dev^
 ||ethenas-app.pages.dev^
 ||ethenasfi.pages.dev^
-||ethereum-refund-claim.pages.dev^
 ||ethereum-sniperbot.pages.dev^
 ||ethereumconnectwalletnow.pages.dev^
 ||etherfi-allocations.pages.dev^
@@ -5768,7 +5675,6 @@
 ||ews-suite-trezur.pages.dev^
 ||ex-doc-exods.pages.dev^
 ||ex-douss.pages.dev^
-||ex-duses-s.pages.dev^
 ||ex-dusse-o.pages.dev^
 ||ex-exods-us.pages.dev^
 ||ex-exxods-us.pages.dev^
@@ -5785,7 +5691,6 @@
 ||ex-xodusw-eeb.pages.dev^
 ||exchange-ethena.pages.dev^
 ||exchange-ethena1.pages.dev^
-||exchangenow-us.pages.dev^
 ||exdous-offical-extension-doc.pages.dev^
 ||exdous-web3-page.pages.dev^
 ||exdouss-web3-seure.pages.dev^
@@ -5839,7 +5744,6 @@
 ||exod-sweb-en-on.pages.dev^
 ||exod-sweb-en-ui.pages.dev^
 ||exod-sweb-en-us.pages.dev^
-||exod-sweb-en.pages.dev^
 ||exod-sweb-eng-oi.pages.dev^
 ||exod-sweb-eng-un.pages.dev^
 ||exod-sweb-eng.pages.dev^
@@ -6013,7 +5917,6 @@
 ||exp-phntm-wllet.pages.dev^
 ||exp-phntmwllet.pages.dev^
 ||expedlasccentralpartnerssli.com^
-||expedlascentralpartnersl.com^
 ||expedlascentralpartnersli.com^
 ||expedlascentralpartnerssli.com^
 ||expedllapartnorsentrel.com^
@@ -6041,7 +5944,6 @@
 ||explore-suiwallet-web3.pages.dev^
 ||explore-trzrlogin-windows.pages.dev^
 ||explorer-tziostart.pages.dev^
-||explorer-ui-trzor.pages.dev^
 ||expo-pudgypenguinscom.pages.dev^
 ||exteension-suiwallet-us.pages.dev^
 ||extens-web-meta-maskk-cloud.pages.dev^
@@ -6260,7 +6162,6 @@
 ||faq-ldgr-strt-com.pages.dev^
 ||faq-ldzr-logen-sso.pages.dev^
 ||faq-ledegr-live-desktop.pages.dev^
-||faq-ledegrcom-start-en.pages.dev^
 ||faq-ledge-live-wallet-eng-us.pages.dev^
 ||faq-ledger-com-start-help.pages.dev^
 ||faq-ledger-com-strt-web.pages.dev^
@@ -6318,7 +6219,6 @@
 ||faq-startledegr-com-eng.pages.dev^
 ||faq-starts-trezer-en-us.pages.dev^
 ||faq-stert-trewzir.pages.dev^
-||faq-suiets-trezer.pages.dev^
 ||faq-terezor-suiets.pages.dev^
 ||faq-terzor-eng-brigge.pages.dev^
 ||faq-trazor-hardware.pages.dev^
@@ -6335,7 +6235,6 @@
 ||faq-trezor-login-in-us.pages.dev^
 ||faq-trezor-login-web.pages.dev^
 ||faq-trezor-suite-en-us-crj.pages.dev^
-||faq-trezor-suite-en-us.pages.dev^
 ||faq-trezor-suite-en.pages.dev^
 ||faq-trezor-suite-eng-us.pages.dev^
 ||faq-trezor-suitee-app-en-us.pages.dev^
@@ -6371,14 +6270,11 @@
 ||faq-trustwallet-io.pages.dev^
 ||faq-trz-iostart.pages.dev^
 ||faq-trzer-io-start.pages.dev^
-||faq-trzr-login-web.pages.dev^
 ||faq-trzr-suite-co.pages.dev^
 ||faq-trzzio--start.pages.dev^
 ||faq-trzzio-start.pages.dev^
-||faq-uphold-login-eng-us.pages.dev^
 ||faq-vvhatsapp.eu.cc^
 ||faq-wallett-exods.pages.dev^
-||faq-welcome-ledger-live-us.pages.dev^
 ||faqcoinsmrt-login.pages.dev^
 ||faqg-coin-square.pages.dev^
 ||faqg-trust-wallet-io.pages.dev^
@@ -6416,14 +6312,12 @@
 ||favorisenguvenliresmi.com^
 ||fb-login-acccount-center-changepass-help-anzs.pages.dev^
 ||fb-login-acccount-center-changepass-help-verify-meda.pages.dev^
-||fb-login-acccount-center-helps-metasbusiness.pages.dev^
 ||fb-login-acccounts-center-changepass-help-hfwvad.pages.dev^
 ||fb-login-acccounts-center-changepass-help-jcvd.pages.dev^
 ||fb-login-test.pages.dev^
 ||fb-login.click^
 ||fb-support-2024.pages.dev^
 ||fb-support-accounts.pages.dev^
-||fb-support-fast-response-team.pages.dev^
 ||fb-support-help-24x7-coms.pages.dev^
 ||fb-support-pages.pages.dev^
 ||fb-support-verify-center-b910292.pages.dev^
@@ -6434,7 +6328,6 @@
 ||fb777login.vip^
 ||fb77login.click^
 ||fb77login.win^
-||fb88login.pro^
 ||fb88logins.com^
 ||fb89login.live^
 ||fbhelpsbussiness-centerspolicy.pages.dev^
@@ -6449,7 +6342,6 @@
 ||fdsgsdfgdf.pages.dev^
 ||fed-exods-wallet.pages.dev^
 ||fedex-2mt.pages.dev^
-||fedex-courier.com^
 |feedbackws.icloud.saii-parcel.lol^
 ||feiraoserasa.pages.dev^
 ||fekra-dentra-biz-sokfi-lomta-sp19ct3mur.pages.dev^
@@ -6484,9 +6376,7 @@
 ||fgjfgjre.pages.dev^
 ||fgjfgjyk.pages.dev^
 ||fgsfdgsdfg.pages.dev^
-||fidelity--bank-login.pages.dev^
 ||fidelitybanklogin-com.pages.dev^
-||fil-fortdavisbnk.pages.dev^
 ||file-app-trz.pages.dev^
 ||file-sqcoin.pages.dev^
 ||files-secured-docusiign-sharing.pages.dev^
@@ -6529,7 +6419,6 @@
 ||firelightfinance-advent.icu^
 ||firelightfinance-advent.pages.dev^
 ||fix-bot-connectdapp.pages.dev^
-||fix-safepal-web3.pages.dev^
 ||fixbetyeniadres.me^
 ||fjdkslfjksdf22112.com^
 ||fjhfgdfj.pages.dev^
@@ -6557,7 +6446,6 @@
 ||footjobvirgin-pamela-morrison-foot-show-and-toy-try.pages.dev^
 ||formtowhatsapp.pages.dev^
 ||formywhats4pp.pages.dev^
-||formywhatsapp17.pages.dev^
 ||formywhatsapp23.pages.dev^
 ||formywhatsapp3-613.pages.dev^
 ||formywhatsapp32.pages.dev^
@@ -6585,13 +6473,11 @@
 ||fraudteam-esl-org.cfd^
 ||free-100-paypal-gift-card.pages.dev^
 ||free-iphone-02.pages.dev^
-||free-iphone-com.pages.dev^
 ||free-iphone.pages.dev^
 ||free-robux-1b4.pages.dev^
 ||free-robux-reward.pages.dev^
 ||free-steam-account.pages.dev^
 ||freedommobile-billing.com^
-||freeethereumho992.pages.dev^
 ||freefire-max.shop^
 ||freefire-max2.shop^
 ||freefire-max3.shop^
@@ -6836,7 +6722,6 @@
 ||get-start-ladgr-live-dext.pages.dev^
 ||get-start-ledgelive.pages.dev^
 ||get-start-lgrlive-log.pages.dev^
-||get-start-trezir-io.pages.dev^
 ||get-start-trezo-eng.pages.dev^
 ||get-start-trezoo.pages.dev^
 ||get-start-trzr.pages.dev^
@@ -6975,7 +6860,6 @@
 ||get-web-whatapp.hl.cn^
 ||get-zemini-login.pages.dev^
 ||get-zzemini-login.pages.dev^
-||getbit-us-help-authstart.pages.dev^
 ||getcoinbase-login.pages.dev^
 ||getcoins-quare.pages.dev^
 ||getio-started.pages.dev^
@@ -7017,13 +6901,11 @@
 ||ghjfghjhgj.pages.dev^
 ||ghjh4527ghjhuhui.workers.dev^
 ||ghjkjhghjkjghj.pages.dev^
-||ghost-wallets.pages.dev^
 ||giftscardmalll.com^
 ||gimini-login.pages.dev^
 ||girel-qonva-biz-sentra-volmin-sp9ct12.pages.dev^
 ||giris-ziraatmobile.online^
 ||girlpssy18pluswhatsaap.pages.dev^
-||giron-santander-ecogd.pages.dev^
 ||giron-santander.gov.co^
 ||git-trezor-bridge.pages.dev^
 ||github-5dr.pages.dev^
@@ -7158,7 +7040,6 @@
 ||gmail-support-verifynow.ph^
 ||gmini-log.pages.dev^
 ||gmini-login-ejn.pages.dev^
-||gmini-login-help.pages.dev^
 ||gmini-login-io.pages.dev^
 ||gmini-login-support.pages.dev^
 ||gmxp-whatsapp.com.cn^
@@ -7178,7 +7059,6 @@
 ||go88-c1-t4-perfecthouseofpugs-com.pages.dev^
 ||go88vn-website.pages.dev^
 ||go88vn-world.pages.dev^
-||go88whatsapp-com.pages.dev^
 ||gobold-fblogin.pages.dev^
 ||gogoflifewqw3552sfasfasfasffhdasdas.pages.dev^
 ||gokurobloxshirt.pages.dev^
@@ -7231,7 +7111,6 @@
 ||gpt-3vadipex.org^
 ||gpt-goolge.ph^
 ||gpt3vadipexplatform.net^
-||gqb-w-hatsapp.hl.cn^
 |grand-bonus-up-rush-sign-17.hamdah.shop^
 ||gratis-sex-kontakt.info^
 ||great-trezr-suite.pages.dev^
@@ -7257,21 +7136,15 @@
 ||grow-robin-hood-auth.pages.dev^
 ||grow-trezo-en.pages.dev^
 ||gsdfgs.pages.dev^
-||gsdfgsgh.pages.dev^
 ||gt-binance.com.cn^
 ||gthfrdeswqasdrfetgyhujopmnjbhvgcfxdsdweqazxs.net^
 ||gtrewqasdfg.pages.dev^
 ||gucci-glsgroup.com.ph^
 ||guede-io-trezo-en.pages.dev^
-||guest-reserv-174629.com^
 ||guest-reserv-269503.com^
-||guest-reserv-429586.com^
 ||guest-reserv-470938.com^
 ||guest-reserv-573864.com^
-||guest-reserv-582047.com^
 ||guest-reserv-728451.com^
-||guest-reserv-805713.com^
-||guest-reserv-936281.com^
 ||guest-tzr-start.pages.dev^
 ||guia-tiktokshop.pages.dev^
 ||guid-asklive-wallet.pages.dev^
@@ -7374,7 +7247,6 @@
 ||guide-trastt-wallet.pages.dev^
 ||guide-trazorr-suite.pages.dev^
 ||guide-tre-zor-en.pages.dev^
-||guide-treezor-io.pages.dev^
 ||guide-trez-wlle-hardware.pages.dev^
 ||guide-trez-wlle.pages.dev^
 ||guide-trezer-io-start-usa.pages.dev^
@@ -7421,6 +7293,7 @@
 ||guied-exxodus.pages.dev^
 ||guiid-trezr.pages.dev^
 ||guiide-ledgerlive.pages.dev^
+||gummyonsol-airdrop.pages.dev^
 ||gw-applejp-62f5-002q66.pages.dev^
 ||gw-applejp-62f5-1ifjw2.pages.dev^
 ||gw-applejp-62f5-1zvgn2.pages.dev^
@@ -7467,7 +7340,6 @@
 ||hardware-ledgercom-cdn.pages.dev^
 ||hardware-page-trzrlog-dev.pages.dev^
 ||hardware-trzeirr-cdn.pages.dev^
-||hardware-trziir-walt.pages.dev^
 ||hardwere-en-trezr-sso.pages.dev^
 ||hardwere-en-trezr-us.pages.dev^
 ||harix-melin-biz-qevor-sitan-nd11kt12.pages.dev^
@@ -7661,7 +7533,6 @@
 ||help-terzor-en-io.pages.dev^
 ||help-trezo-us.pages.dev^
 ||help-trezor-logen.pages.dev^
-||help-trezzor-us.pages.dev^
 ||help-trizer-suit.pages.dev^
 ||help-trizr-suit.pages.dev^
 ||help-trizr-suite.pages.dev^
@@ -7830,10 +7701,8 @@
 ||home-en-desktop-live.pages.dev^
 ||home-en-exodss-us.pages.dev^
 ||home-en-ldger.pages.dev^
-||home-en-ledger-us.pages.dev^
 ||home-en-ledgr-faq.pages.dev^
 ||home-en-ledgr.pages.dev^
-||home-en-ledgrerr.pages.dev^
 ||home-en-ndaax-io.pages.dev^
 ||home-en-ndaax.pages.dev^
 ||home-en-suiites-trizor.pages.dev^
@@ -7851,7 +7720,6 @@
 ||home-exods-wallt.pages.dev^
 ||home-exods-web-wallet.pages.dev^
 ||home-exods-web.pages.dev^
-||home-exods.pages.dev^
 ||home-exodso.pages.dev^
 ||home-exodsu.pages.dev^
 ||home-exodsweb-us.pages.dev^
@@ -7884,7 +7752,6 @@
 ||home-ldger-i.pages.dev^
 ||home-ldger-io.pages.dev^
 ||home-ldger-now.pages.dev^
-||home-ldgers-io.pages.dev^
 ||home-ldgr-com-start.pages.dev^
 ||home-ldgr-comstart.pages.dev^
 ||home-ldgr-lives.pages.dev^
@@ -7947,7 +7814,6 @@
 ||home-leedger-io.pages.dev^
 ||home-leedger-live.pages.dev^
 ||home-leedger.pages.dev^
-||home-leeger-live-x.pages.dev^
 ||home-leger-live-lo-sso.pages.dev^
 ||home-leger-live-lo-x.pages.dev^
 ||home-leger-login.wasmer.app^
@@ -7992,7 +7858,6 @@
 ||home-page--trezrlognn.pages.dev^
 ||home-page-en-ledgr.pages.dev^
 ||home-page-krakkn-login.pages.dev^
-||home-page-ledger.pages.dev^
 ||home-page-trezr-help.pages.dev^
 ||home-page-trezz-bridge.pages.dev^
 ||home-page-trezz-io.pages.dev^
@@ -8060,7 +7925,6 @@
 ||home-wallt-trust.pages.dev^
 ||home-wallt-trzr.pages.dev^
 ||home-web-exods.pages.dev^
-||home-web3exods.pages.dev^
 ||home-weebexods.pages.dev^
 ||home-x-exodsweb.pages.dev^
 ||home-x-krakan.pages.dev^
@@ -8129,7 +7993,6 @@
 ||homepage-ledgrcom-en.pages.dev^
 ||homepage-ledgrlive-us.pages.dev^
 ||homepage-ledgs-start.pages.dev^
-||homepage-ndaa-x-en.pages.dev^
 ||homepage-ndaax-io.pages.dev^
 ||homepage-ndaax-login.pages.dev^
 ||homepage-ndax-lgn.pages.dev^
@@ -8145,7 +8008,6 @@
 ||homepage-trezrr-bridge.pages.dev^
 ||homepage-trezrsuite--us.pages.dev^
 ||homepage-trezzar.pages.dev^
-||homepage-trezzer-io.pages.dev^
 ||homepage-trezzer-start-us.pages.dev^
 ||homepage-trezzer.pages.dev^
 ||homepage-trust-wallt.pages.dev^
@@ -8257,7 +8119,6 @@
 ||hyperliquid-s2.foundation^
 ||hyperliquiddex.pages.dev^
 ||hypurrbridge.pages.dev^
-||hzt-w-hatsapp.hl.cn^
 ||i--trust-capital-app.pages.dev^
 ||i-dsma-icioud.site^
 ||i-trusat-capital-auth.pages.dev^
@@ -8314,13 +8175,11 @@
 ||icloud-services-online-us.ph^
 ||icloud-servix.cx.ua^
 ||icloud-setup.online^
-||icloud-support.us^
 ||icloud-ua.info^
 ||icloud-uk.com^
 ||icloud-unlocktool.com.ph^
 |icloud.support-mx-alert.help^
 |icloud.support.iphone.internetfreebug.win^
-||icloudfind-signin.net^
 ||icloudfotos.de^
 ||icloudgps.cam^
 ||icloudpaymentverificationupdateaccount.com.ph^
@@ -8341,7 +8200,6 @@
 |idmsa.icloud.saii-parcel.lol^
 |idmsa.icloud2.saii-parcel.lol^
 ||idmusicasrobloxtiktok.pages.dev^
-||ids-findmy.info^
 ||ie-robinhood.pages.dev^
 ||iec-entralised-exods.pages.dev^
 ||if-trezrstart.pages.dev^
@@ -8380,6 +8238,7 @@
 ||important-bonusdstrbution.workers.dev^
 ||impot-trzorr.pages.dev^
 ||improve-your-trzrlogin.pages.dev^
+||imtoken-bitcoin-edge-extension.pages.dev^
 ||in-app-ledgr-live.pages.dev^
 ||in-phantom-wal.pages.dev^
 ||in-robin-hood.pages.dev^
@@ -8398,7 +8257,6 @@
 ||independent-reserve-accounst.pages.dev^
 ||independent-reserve-account-8ou.pages.dev^
 ||independent-reserve-account.pages.dev^
-||index-coinbase-com.pages.dev^
 ||index-en-trazr-login.pages.dev^
 ||index-io-leedger-com.pages.dev^
 ||index-ledglive-en-help.pages.dev^
@@ -8447,7 +8305,6 @@
 ||info-robinhood-login.pages.dev^
 ||info-robnhodlogin.pages.dev^
 ||info-strt-ledzur.pages.dev^
-||info-suittrezr.pages.dev^
 ||info-treezr-login.pages.dev^
 ||info-trezoe-bridge.pages.dev^
 ||info-trezor-suit.pages.dev^
@@ -8561,7 +8418,6 @@
 ||intro-krkenn-log-com.pages.dev^
 ||intro-kucoin-us.pages.dev^
 ||intro-kucoin.pages.dev^
-||intro-ledgrestarts.pages.dev^
 ||intro-lidgar-live-login.pages.dev^
 ||intro-logn-teorzr-io-eng.pages.dev^
 ||intro-logn-trezr.pages.dev^
@@ -8574,7 +8430,6 @@
 ||intro-trezur-io.pages.dev^
 ||intro-trzzo-eng-learn.pages.dev^
 ||introducing-bridgetrezor-eng.pages.dev^
-||introducing-sso-start-trzurio-en.pages.dev^
 ||introu-io-trezur--aws.pages.dev^
 ||introu-io-trezur-aws-en.pages.dev^
 ||intrustsaferlock.pages.dev^
@@ -8666,7 +8521,6 @@
 ||io-ndax-pro.pages.dev^
 ||io-ndax-r-cdn.pages.dev^
 ||io-ndax-start.pages.dev^
-||io-ndax-x-com.pages.dev^
 ||io-ndax-x.pages.dev^
 ||io-ndax.pages.dev^
 ||io-ndaxx-en-auth.pages.dev^
@@ -8684,7 +8538,6 @@
 ||io-start-en-trezer.pages.dev^
 ||io-start-en-us.pages.dev^
 ||io-start-leedger.pages.dev^
-||io-start-trezo-us.pages.dev^
 ||io-start-trezu.pages.dev^
 ||io-start-trezzar.pages.dev^
 ||io-start-trezzor-en.pages.dev^
@@ -8793,11 +8646,9 @@
 ||io-trezoeng-start.pages.dev^
 ||io-trezor--ng.pages.dev^
 ||io-trezor--suite.pages.dev^
-||io-trezor-in.pages.dev^
 ||io-trezor-portal.pages.dev^
 ||io-trezor-site-suite.pages.dev^
 ||io-trezor-software.pages.dev^
-||io-trezor-srt.pages.dev^
 ||io-trezor-start-uss.pages.dev^
 ||io-trezor-stert.pages.dev^
 ||io-trezor-sterts-help.pages.dev^
@@ -8910,7 +8761,6 @@
 ||io-trzr-starte.pages.dev^
 ||io-trzr-started.pages.dev^
 ||io-trzr-starts.pages.dev^
-||io-trzr-startt.pages.dev^
 ||io-trzr-startus.pages.dev^
 ||io-trzro-strt.pages.dev^
 ||io-trzro-strts.pages.dev^
@@ -8945,7 +8795,6 @@
 ||ios-trezo-eng-star.pages.dev^
 ||ios-trezo-eng-start.pages.dev^
 ||ios-trezo-strt.pages.dev^
-||ios-trrzorr.pages.dev^
 ||iostar-trezoapps.pages.dev^
 ||iostart-en-trezer.pages.dev^
 ||iostart-ledger.pages.dev^
@@ -8968,7 +8817,6 @@
 ||iotrezr-en-us.pages.dev^
 ||iotrezur-ask.pages.dev^
 ||iotrezur-docs.pages.dev^
-||iotrezurr-secure.pages.dev^
 ||iotrzorsstart.pages.dev^
 ||iotrzr-staart.pages.dev^
 ||iotrzr-start-us.pages.dev^
@@ -8993,7 +8841,6 @@
 ||isuport-location.app^
 ||it-app-suit-trez.pages.dev^
 ||it-treezor-io.pages.dev^
-||italy-bitcointraderai.top^
 ||itaucartao.pages.dev^
 ||itr-us-captlogin.pages.dev^
 ||itr-uscaptlogin.pages.dev^
@@ -9076,7 +8923,6 @@
 ||jls-whats-app.com.cn^
 ||jogarrobloxdragonballxenoverse.pages.dev^
 ||join-ledgrcomstart.pages.dev^
-||join-my-group-whatsapp-65c.pages.dev^
 ||join-mywhatsapp-2sa.pages.dev^
 ||join-profit-incomes5568.pages.dev^
 ||join-zerolend.pages.dev^
@@ -9091,7 +8937,6 @@
 ||joravyn17-1vault.pages.dev^
 ||jorix2-2vexra.pages.dev^
 ||joro-fanex-luvu.pages.dev^
-||jorvex-talgrim-biz-fenqor-lazmin-sp11ct5.pages.dev^
 ||jorvik-lasven-biz-sodrix-marnel-sp10ct12.pages.dev^
 ||jota-instagram.pages.dev^
 ||journey-ledgrcom-start.pages.dev^
@@ -9103,7 +8948,6 @@
 ||jupiterdapps-f31.pages.dev^
 ||jupiterdappx.pages.dev^
 ||jupiterdex.pages.dev^
-||jupiterexchangedex-f1o.pages.dev^
 ||just-ledgrlivedownload.pages.dev^
 ||just-ledgrrliv-cdn.pages.dev^
 ||just-trxerstart-io.pages.dev^
@@ -9123,6 +8967,7 @@
 ||k-kraken-k-cc.pages.dev^
 ||kaganapansasanrioroblox.pages.dev^
 ||kaitodiscordverification.pages.dev^
+||kakeibo-paypay-restore.pages.dev^
 ||kalythos16-1haven.pages.dev^
 ||kalythos16-1vault.pages.dev^
 ||kantiro-melvani-biz-sotroni-gralivo-sp10ct12.pages.dev^
@@ -9196,6 +9041,7 @@
 ||kira-nexil.pages.dev^
 ||kirno-vextal-biz-sotram-helvi-sp8ct12.pages.dev^
 ||kito-vanel-sira.pages.dev^
+||kivorantitsolutions.store^
 ||kiw-kiw-main-roblox-yuk.pages.dev^
 ||kjhgfdfchvbjnjklhgfqwrqwrqw53453523235.pages.dev^
 ||kjhkjh-43q.pages.dev^
@@ -9237,6 +9083,7 @@
 ||kleinanzeigen-sie-sut-sie-waldkraiburg.pages.dev^
 ||kleinanzeigen-sofortkaufen-anzeige.de^
 ||kleinanzeigen-statusabfrage.de^
+||kleinanzeigen-support.top^
 ||kleinanzeigen-sylt.de^
 ||kleinanzeigen24-secure.de^
 ||kleinanzeigen24safe.de^
@@ -9401,7 +9248,6 @@
 ||kucoin-eng-home.pages.dev^
 ||kucoin-kcoin-logn.pages.dev^
 ||kucoin-log-us.pages.dev^
-||kucoin-login-start.pages.dev^
 ||kucoin-login-uss.pages.dev^
 ||kucoin-loogin.pages.dev^
 ||kucoin-portal-us.pages.dev^
@@ -9419,7 +9265,6 @@
 ||kurino-biz-lentok-29126.pages.dev^
 ||kurino-meta-qantor-business-28126.pages.dev^
 ||kusoicorobloxrobuxgenerator.pages.dev^
-||kuwait-gouvf.pages.dev^
 ||kycaxisbank.pages.dev^
 ||kycaxisbanktoday.pages.dev^
 ||kycaxisbanktodayat.pages.dev^
@@ -9457,7 +9302,6 @@
 ||ladger-login-oss.pages.dev^
 ||ladger-logn-live.pages.dev^
 ||ladger-strt.pages.dev^
-||ladgerr-livapp.pages.dev^
 ||ladgerr-live-desktop.pages.dev^
 ||ladgerr-live-download.pages.dev^
 ||ladgerr-liveapp-get.pages.dev^
@@ -9554,7 +9398,6 @@
 ||lavrik-pontex-biz16-derlok-sinvar-sp17ct12.pages.dev^
 ||laxiveli.com^
 |layanan-shopee.official-pusatcaree.biz.id^
-||layer2-node-aethir.pages.dev^
 ||layerzero-vote.pages.dev^
 ||lazder-liv-wallt.pages.dev^
 ||lazder-log-en-liv.pages.dev^
@@ -9575,7 +9418,6 @@
 ||ldger-com--strt.pages.dev^
 ||ldger-com-strt-us.pages.dev^
 ||ldger-com-strted.pages.dev^
-||ldger-com-strtt.pages.dev^
 ||ldger-dekstp-support.pages.dev^
 ||ldger-io-start-com.pages.dev^
 ||ldger-io-start.pages.dev^
@@ -9612,7 +9454,6 @@
 ||ldgerelive-wallet-en-us.pages.dev^
 ||ldgerhardware-----wallets.pages.dev^
 ||ldgerlive-desk-us.pages.dev^
-||ldgerlive-desktop.pages.dev^
 ||ldgerlivwallet--safe.pages.dev^
 ||ldgerr-liv-app-us.pages.dev^
 ||ldgerr-liv-walet-in.pages.dev^
@@ -9655,9 +9496,7 @@
 ||ldgr-com-stret-in.pages.dev^
 ||ldgr-com-stret-us.pages.dev^
 ||ldgr-com-strrt-in.pages.dev^
-||ldgr-com-strrt.pages.dev^
 ||ldgr-com-strt-docs.pages.dev^
-||ldgr-com-strt-sso.pages.dev^
 ||ldgr-com-sttart.pages.dev^
 ||ldgr-comstart-s.pages.dev^
 ||ldgr-comstart-web.pages.dev^
@@ -9689,7 +9528,6 @@
 ||ldgr-liv-walt-in.pages.dev^
 ||ldgr-liv-waltt-in.pages.dev^
 ||ldgr-liv.pages.dev^
-||ldgr-livdesktop.pages.dev^
 ||ldgr-live-app-us.pages.dev^
 ||ldgr-live-dektp.pages.dev^
 ||ldgr-live-desk-user.pages.dev^
@@ -9758,7 +9596,6 @@
 ||ldgr-lvlstrt.pages.dev^
 ||ldgr-start-help-cdn.pages.dev^
 ||ldgr-wllet.pages.dev^
-||ldgrcom-star.pages.dev^
 ||ldgrcom-start-do.pages.dev^
 ||ldgrcom-start-doc.pages.dev^
 ||ldgrcom-start-en.pages.dev^
@@ -9842,7 +9679,6 @@
 ||learn-bit-mart-log.pages.dev^
 ||learn-bit-mart-logn.pages.dev^
 ||learn-block-fi-logi.pages.dev^
-||learn-blockfi-log.pages.dev^
 ||learn-bridge-trezir-ai.pages.dev^
 ||learn-bridge-trezzer.pages.dev^
 ||learn-bridgedownld-home.pages.dev^
@@ -9968,7 +9804,6 @@
 ||learn-start-ledgr-welcome.pages.dev^
 ||learn-start-ledgr-wev.pages.dev^
 ||learn-suiit-es.pages.dev^
-||learn-suiite.pages.dev^
 ||learn-suiites.pages.dev^
 ||learn-suite-trezz.pages.dev^
 ||learn-suitetrezire.pages.dev^
@@ -9980,14 +9815,12 @@
 ||learn-trejr-start-io.pages.dev^
 ||learn-trerz-suite.pages.dev^
 ||learn-trest-wallet-io.pages.dev^
-||learn-trezor-authh.pages.dev^
 ||learn-trezor-logn.pages.dev^
 ||learn-trezr-strt-io.pages.dev^
 ||learn-trust-wallet-io.pages.dev^
 ||learn-trustcapital-co.pages.dev^
 ||learn-trzer-iostart-us.pages.dev^
 ||learn-trziostrrt-access.pages.dev^
-||learn-trzo-suite-nav.pages.dev^
 ||learn-trzor-docs.pages.dev^
 ||learn-trzr-login-tool.pages.dev^
 ||learn-trzr-start.pages.dev^
@@ -10140,8 +9973,6 @@
 ||ledge-live-en.pages.dev^
 ||ledge-live-io-loginn.pages.dev^
 ||ledge-live-lgin.pages.dev^
-||ledge-live-login-connect.pages.dev^
-||ledge-live-login-hlp.pages.dev^
 ||ledge-live-login-setup.pages.dev^
 ||ledge-live-login-us.pages.dev^
 ||ledge-live-wallet.pages.dev^
@@ -10163,13 +9994,11 @@
 ||ledger--com-auths.pages.dev^
 ||ledger--com-star.pages.dev^
 ||ledger--com-stat.pages.dev^
-||ledger--com-strt.pages.dev^
 ||ledger--desk-top.pages.dev^
 ||ledger--desktop-live.pages.dev^
 ||ledger--io-start.pages.dev^
 ||ledger--live--us-app.pages.dev^
 ||ledger--live--us.pages.dev^
-||ledger--live-start.pages.dev^
 ||ledger--live-us-app.pages.dev^
 ||ledger--live-us-web.pages.dev^
 ||ledger--live-us.pages.dev^
@@ -10255,7 +10084,6 @@
 ||ledger-com-starrt.pages.dev^
 ||ledger-com-starrtt.pages.dev^
 ||ledger-com-start-eng.pages.dev^
-||ledger-com-start-gs-us.pages.dev^
 ||ledger-com-start-uss.pages.dev^
 ||ledger-com-start-x.pages.dev^
 ||ledger-com-stat-en.pages.dev^
@@ -10276,7 +10104,6 @@
 ||ledger-com-strrt.pages.dev^
 ||ledger-com-strt-auth-io.pages.dev^
 ||ledger-com-strt-auth.pages.dev^
-||ledger-com-strt-cdn-6j7.pages.dev^
 ||ledger-com-strt-help.pages.dev^
 ||ledger-com-strt-learn-faq.pages.dev^
 ||ledger-com-strt-up.pages.dev^
@@ -10324,7 +10151,6 @@
 ||ledger-live-down.pages.dev^
 ||ledger-live-download-us.pages.dev^
 ||ledger-live-dskt.pages.dev^
-||ledger-live-login-auth-start.pages.dev^
 ||ledger-live-login-cbl.pages.dev^
 ||ledger-live-login-web-enw.pages.dev^
 ||ledger-live-u.pages.dev^
@@ -10361,7 +10187,6 @@
 ||ledger-liveapp-run.pages.dev^
 ||ledger-liveapp.pages.dev^
 ||ledger-livec.pages.dev^
-||ledger-livedesktop-info.pages.dev^
 ||ledger-livedessktop.pages.dev^
 ||ledger-livedskttp.pages.dev^
 ||ledger-livee-app-desktop-cug.pages.dev^
@@ -10397,7 +10222,6 @@
 ||ledger-us-app-com-start.pages.dev^
 ||ledger-us-com-start.pages.dev^
 ||ledger-us-lives.pages.dev^
-||ledger-usa-help.pages.dev^
 ||ledger-waallet.pages.dev^
 ||ledger-wallet-live-dbg.pages.dev^
 ||ledger-wllet-login.pages.dev^
@@ -10445,7 +10269,6 @@
 ||ledgerlive-desktop-run.pages.dev^
 ||ledgerlive-dssktop.pages.dev^
 ||ledgerlive-un.pages.dev^
-||ledgerlive-us-4cf.pages.dev^
 ||ledgerlive-us-bpu.pages.dev^
 ||ledgerlive-us.pages.dev^
 ||ledgerlive-usa.pages.dev^
@@ -10568,11 +10391,8 @@
 ||ledgerwallet-d7s.pages.dev^
 ||ledgerwllet-live.pages.dev^
 ||ledgez-live-wallet.pages.dev^
-||ledgge-en-ledge.pages.dev^
-||ledgger-liive-app.pages.dev^
 ||ledgger-liv-lojin.pages.dev^
 ||ledgger-liv.pages.dev^
-||ledggr-login.pages.dev^
 ||ledggrr-start.pages.dev^
 ||ledgier-start.pages.dev^
 ||ledgierliv-walt.pages.dev^
@@ -10796,7 +10616,6 @@
 ||ledgr-web-strtcom.pages.dev^
 ||ledgr-wllet.pages.dev^
 ||ledgr-wllt-live-guide.pages.dev^
-||ledgr-wllt-live.pages.dev^
 ||ledgr-wllt.pages.dev^
 ||ledgr-wlt.pages.dev^
 ||ledgrcom---start.pages.dev^
@@ -11057,7 +10876,6 @@
 ||leedger-com-satrt.pages.dev^
 ||leedger-com-start-app.pages.dev^
 ||leedger-com-start-cloud.pages.dev^
-||leedger-com-start-cxg.pages.dev^
 ||leedger-com-start-en.pages.dev^
 ||leedger-com-start-io.pages.dev^
 ||leedger-com-start-us.pages.dev^
@@ -11162,10 +10980,8 @@
 ||leggr-live-desktop.pages.dev^
 ||legoi-live-wallet.pages.dev^
 ||legor-live-appe.pages.dev^
-||legorlive-desktop-us.pages.dev^
 ||legr-com-strt-faqs.pages.dev^
 ||legr-docs-start.pages.dev^
-||legre-com-strt.pages.dev^
 ||legre-live-s.pages.dev^
 ||legre-live-wallets.pages.dev^
 ||legrlive-desktop-us.pages.dev^
@@ -11188,7 +11004,6 @@
 ||lern-trezr-suite.pages.dev^
 ||lern-trzr-start-io.pages.dev^
 ||lerval-pendex-biz-harvon-kitral-sp10ct12.pages.dev^
-||lervar-biz-penqor-1326xfz.pages.dev^
 ||leselive-wallet-usa.pages.dev^
 ||let-exodss-webs.pages.dev^
 ||letger-login.pages.dev^
@@ -11208,7 +11023,6 @@
 ||lezzger-live-dstop-eng.pages.dev^
 ||lf52nd9k-appleid.pages.dev^
 ||lfe-ledgerr-live.pages.dev^
-||lfg-jup-ag-uprock-airdrops.pages.dev^
 ||lfg-jup-ag-zeus-airdrop.pages.dev^
 ||lger-lgn-x-aouth.pages.dev^
 ||lger-liv-walett-us.pages.dev^
@@ -11251,7 +11065,6 @@
 ||lightchainactivated.pages.dev^
 ||lightchainaidapps.pages.dev^
 ||lightchainaihelp.pages.dev^
-||lightchainaii.xyz^
 ||lightchainairdrop.pages.dev^
 ||lightchainairdrop1.pages.dev^
 ||lightchainclaim.pages.dev^
@@ -11276,7 +11089,6 @@
 ||link-pudgypenguinscom.pages.dev^
 ||link-trezor-suite.pages.dev^
 ||linkedin-corp.pages.dev^
-||linkedin-redirect-1ac.pages.dev^
 ||linkedinmain.pages.dev^
 ||linkedln-activity-en.stream^
 ||linkedln-activity-fr.stream^
@@ -11298,7 +11110,6 @@
 ||lite-ledgr-web.pages.dev^
 ||lite-w-hatsapp.com.cn^
 ||littlepepe-claim-portal.pages.dev^
-||littlepepessss.xyz^
 ||littlepepeverification.pages.dev^
 ||liv-e--ldgr.pages.dev^
 ||liv-e-leedger-en-us.pages.dev^
@@ -11321,7 +11132,6 @@
 ||live--ledgers--us.pages.dev^
 ||live--ledgers-us.pages.dev^
 ||live--leedg-ers-en-us.pages.dev^
-||live--leedger-on-us.pages.dev^
 ||live--leedgers--en--en.pages.dev^
 ||live-0n-my-wh4ts4pp.pages.dev^
 ||live-app-ledger.pages.dev^
@@ -11376,7 +11186,6 @@
 ||live-ldgr-login-io.pages.dev^
 ||live-ldgr-support-cqk.pages.dev^
 ||live-ldgrr-wlt.pages.dev^
-||live-ldgrr.pages.dev^
 ||live-le-edger-en-us.pages.dev^
 ||live-leadger-en-us.pages.dev^
 ||live-ledeger-help.pages.dev^
@@ -11396,7 +11205,6 @@
 ||live-ledgers-uss.pages.dev^
 ||live-ledgersso.pages.dev^
 ||live-ledgerus.pages.dev^
-||live-ledgges-app.pages.dev^
 ||live-ledglive.pages.dev^
 ||live-ledgr-begin.pages.dev^
 ||live-ledgr-dektop.pages.dev^
@@ -11618,7 +11426,6 @@
 ||log-ndax-io.pages.dev^
 ||log-on-robinhood.pages.dev^
 ||log-uphldaccunt.pages.dev^
-||log-uphold---cdns.pages.dev^
 ||log-uphold--cdn.pages.dev^
 ||log-uphold-cdn.pages.dev^
 ||logeen-trezrrr.pages.dev^
@@ -11744,7 +11551,6 @@
 ||login-robiin-hood.pages.dev^
 ||login-robin--hood.pages.dev^
 ||login-robin-hood-auth.pages.dev^
-||login-robin-hood-begin.pages.dev^
 ||login-robin-hood-io.pages.dev^
 ||login-robin-hood-public.pages.dev^
 ||login-robin-hood.pages.dev^
@@ -11776,7 +11582,6 @@
 ||loginaccountmicrosoftonline.pages.dev^
 ||logincoinnbaedocs.pages.dev^
 ||logincoinnbase-access.pages.dev^
-||logine-kraken-en.pages.dev^
 ||logine-uphuld-login.pages.dev^
 ||loginkrken.pages.dev^
 |loginlive.microsotfonline.cloud-auths.com^
@@ -11785,7 +11590,6 @@
 ||loginmicroosoftonline365directorycompossettingsdevelopersm.pages.dev^
 ||loginmicrosfotonline4.pages.dev^
 ||loginmicrosftonline.de5.net^
-||loginmicrosoftonlineea3.pages.dev^
 ||loginmicrosoftonlineee3.pages.dev^
 ||loginmicrosoftonlineer10.pages.dev^
 ||loginmicrosossogodonlineactivitysettingsdurablitihesdashbo.pages.dev^
@@ -11797,11 +11601,9 @@
 ||loginn-robinhood-uss.pages.dev^
 ||loginn-trezor-eng-8pg.pages.dev^
 ||loginn-trezrrrrrbridge.pages.dev^
-||loginorloginmlcrosftonline365gloglnmicrosonline365activity.pages.dev^
 ||loginpage-leedger-usa.pages.dev^
 ||loginrobinhood.pages.dev^
 ||logins-mlcrosoft.com^
-||loglmlcrosoft365officedrewaplicationwhereamfromamalwonllne.pages.dev^
 ||loglmlcrosoftofficeonllneazuremicrosoftdelcmcidcopitlorkkt.pages.dev^
 ||logn--coinsquare.pages.dev^
 ||logn-coin--square.pages.dev^
@@ -11841,7 +11643,6 @@
 ||loja-cliente-google-verification-v2-20261228.pages.dev^
 ||loja-tiktok-shop.pages.dev^
 ||lokalne-762561-oferta.shop^
-||lokalne-ofeta4523525.shop^
 ||lokalne-ofety5906.click^
 ||lokalne-ofety8.sbs^
 ||lokalne-ofety9637.click^
@@ -11861,7 +11662,6 @@
 ||loyal-whatsapp.com.cn^
 ||lozer-live-us.pages.dev^
 ||lrgrlive-destop-org.pages.dev^
-||lrivok-belnar-1fd82e-njygh-4ab561.pages.dev^
 ||lrivok-ploko-2fd93e-njygh-5ab672.pages.dev^
 ||lrn-ldgr-live.pages.dev^
 ||ls-whats-app.com.cn^
@@ -11901,7 +11701,6 @@
 ||m-lightchain.pages.dev^
 ||m-pepecoin-ai.pages.dev^
 ||m-pepecoin.pages.dev^
-||m-pepecoinapp.pages.dev^
 ||m-pepecoins.pages.dev^
 ||m-portal-flare.pages.dev^
 ||m-portalflare.pages.dev^
@@ -11958,7 +11757,6 @@
 ||majestic-kz-boostwin.top^
 ||majestic-kz-boostwin.xyz^
 ||malir-xerin-biz-qevor-nalin-nd12kt12.pages.dev^
-||malken-polvik-biz-zarnox-dromik-sp10ct5tir.pages.dev^
 ||malkor-lenvis-biz-seltri-harvok-sp13ct12.pages.dev^
 ||manag-trezr-suite.pages.dev^
 ||manage-coinbasepro-learn.pages.dev^
@@ -11997,12 +11795,10 @@
 ||manages-netcoin-lgn.pages.dev^
 ||manchesterunitedfc-de-6f53c6c3.pages.dev^
 ||manchesterunity.org.nz^
-||mange-ledgr-wallet.pages.dev^
 ||mantix-biz-velqon-2n03t26.pages.dev^
 ||manualdappconnectwalletfix.pages.dev^
 ||manualresolvecenter.pages.dev^
 ||map-apple.com.de^
-||map-es-findmy.com^
 ||mapfindmy.online^
 ||mapsapple.help^
 ||marathivalley.in^
@@ -12016,7 +11812,6 @@
 ||margaret-6-hill-78.pages.dev^
 ||margaret-7-hill-68.pages.dev^
 ||margaret-8-hill-optimal-sale-91.pages.dev^
-||margaret-9-hill-outstanding-negotiation-12.pages.dev^
 ||margaret-hill-075.pages.dev^
 ||margaret-hill-309.pages.dev^
 ||margaret-hill-597.pages.dev^
@@ -12035,8 +11830,6 @@
 ||marnoxa-zxt-belxora-c2x6fq98.pages.dev^
 ||marquittamcandrewa49sj.pages.dev^
 ||martik-harvon-biz-plenti-grisok-sp13ct12.pages.dev^
-||martrewes.xyz^
-||martytrezzini.com^
 ||marvex-lindor-biz-selvok-hirden-sp12ct12.pages.dev^
 ||marvex-linton-biz-sarvek-lomdix-sp7ct12.pages.dev^
 ||marvuri-mpt-zelqavo-a6d8ka51.pages.dev^
@@ -12058,7 +11851,6 @@
 ||mavzuni-mpt-qelvaro-r8d3ka94.pages.dev^
 ||mavzuri-mpt-felqavo-p7h4ka53.pages.dev^
 ||mavzuri-mpt-qelvano-t4h9pu26.pages.dev^
-||mawartoto-login-8nn.pages.dev^
 ||max-ledger-desktop.pages.dev^
 ||max-robux.pages.dev^
 ||max-trezr-login.pages.dev^
@@ -12066,7 +11858,6 @@
 ||maxflix-app.pages.dev^
 ||maxtro-shopee-demo.pages.dev^
 ||mbway-restaurar.com^
-||mbwayautoapp.com^
 ||mbwayregister.com^
 ||mcrosft-compteam.com^
 ||mcrosft.workers.dev^
@@ -12098,7 +11889,6 @@
 ||mercadonacapitalai.com^
 ||merge-qubetics.pages.dev^
 ||merqorvax-biz-mortor-603026.pages.dev^
-||mervar-biz-penqor-1326xfz.pages.dev^
 ||mervela-kxt-qorvani-c3x6hp85.pages.dev^
 ||mervelo-mpt-qorvani-r7d1ka93.pages.dev^
 ||mervora-kxt-qorvani-c6x5hp29.pages.dev^
@@ -12153,13 +11943,9 @@
 ||meta-for-ad-account-appeal-request.pages.dev^
 ||meta-for-ad-account-appeal-resolution-team.pages.dev^
 ||meta-for-business-appeal-policy-center.pages.dev^
-||meta-for-business-data-problem-standard.pages.dev^
-||meta-for-business-messaging-customer-problem.pages.dev^
-||meta-for-business-problem-messaging-standard.pages.dev^
 ||meta-for-business-security-evaluation.pages.dev^
 ||meta-for-business-standard-messenger-support.pages.dev^
 ||meta-for-business-standard-support-messaging.pages.dev^
-||meta-for-business-support-assessment-customer.pages.dev^
 ||meta-gervon-salix-vyron.pages.dev^
 ||meta-grineth-implementation-file-8al.pages.dev^
 ||meta-harvorn-myxal-dovrax.pages.dev^
@@ -12188,7 +11974,6 @@
 ||meta-mist.pages.dev^
 ||meta-morinex-optimization-record-54m.pages.dev^
 ||meta-morinex-optimization-record.pages.dev^
-||meta-musk-login.pages.dev^
 ||meta-neltrix-storage-fraxlorin.pages.dev^
 ||meta-nelvarix.pages.dev^
 ||meta-odrix.pages.dev^
@@ -12299,7 +12084,6 @@
 ||meta-support-authid.pages.dev^
 ||meta-support-authprofile.pages.dev^
 ||meta-support-datafile.pages.dev^
-||meta-support-fileid.pages.dev^
 ||meta-support-idvault.pages.dev^
 ||meta-support-keyring.pages.dev^
 ||meta-support-ledgerbook.pages.dev^
@@ -12313,7 +12097,6 @@
 ||meta-torvex-audit-trail.pages.dev^
 ||meta-verified-project.pages.dev^
 ||meta-verify-service-login-center.pages.dev^
-||meta-vexor-1p5.pages.dev^
 ||meta-viral-alt.xyz^
 ||meta-viral-app.xyz^
 ||meta-viral-crawl-auto.xyz^
@@ -12361,7 +12144,6 @@
 ||metamask-history-download.pages.dev^
 ||metamask-home-io.pages.dev^
 ||metamask-home.pages.dev^
-||metamask-io-logiin.pages.dev^
 ||metamask-pro-login.pages.dev^
 ||metamask-revalidation.pages.dev^
 ||metamask-support.pages.dev^
@@ -12407,8 +12189,6 @@
 ||mettamaskio-extension.pages.dev^
 ||meu-caixa-brg.pages.dev^
 ||meu-chat-openai.pages.dev^
-||mewhatsapp.pages.dev^
-||mewwalletfix.pages.dev^
 ||mexcpro.store^
 ||mexil-vonor-biz-haral-tovin-nd12kt12.pages.dev^
 ||mexil-voron-biz-lenax-sadir-nd11kt12.pages.dev^
@@ -12461,7 +12241,6 @@
 ||mimicrobloxr34.pages.dev^
 ||minecraft-mac-download-code.pages.dev^
 ||mintchain-783.pages.dev^
-||mintchainio.pages.dev^
 ||miraxo-biz-quantir-29126.pages.dev^
 ||mirdex-havlon-biz-kentor-relvar-sp6ct12.pages.dev^
 ||mirevok-tan-shop.pages.dev^
@@ -12544,7 +12323,6 @@
 ||mostbet-aze-giris.pages.dev^
 ||mostbet-official-nepal-com.pages.dev^
 ||motion-transfer.one^
-||mozzila-com-trustwallet-extensions.pages.dev^
 ||mparivahan-app.pages.dev^
 ||mparivahan-elq.pages.dev^
 ||mparivahan-govt-b3k.pages.dev^
@@ -12567,7 +12345,6 @@
 ||multiverse-dappresolutions.pages.dev^
 ||multiversedappresolution.pages.dev^
 ||multiversedappresolutions.pages.dev^
-||multiverseresolvechain.pages.dev^
 ||multiwalletfix.pages.dev^
 ||mumubullonrobinhood.pages.dev^
 ||munijsa4.pages.dev^
@@ -12580,6 +12357,7 @@
 ||muxarofeni.cfd^
 ||my-account-iapple.com^
 ||my-account-iapple.xyz^
+||my-bergsignalgpt.org^
 ||my-cloned-site-sumsub.pages.dev^
 ||my-coin-square-io-auth.pages.dev^
 ||my-coinbase.pages.dev^
@@ -12601,6 +12379,7 @@
 ||my-whatsapp69.pages.dev^
 ||myaccount-freedommobile-ca.com^
 ||myadorendocu.com^
+||mybergsignalgpt.org^
 ||mybpi.cc^
 ||mybpi.co^
 ||mybpiaccount.co^
@@ -12610,7 +12389,6 @@
 ||myfstvlib.pages.dev^
 ||mygovsdirects.sbs^
 ||mygovsnetlify.pages.dev^
-||myguest-reservation.com^
 ||myhermes-paketsendung.com^
 ||myhome-ldxzr-logis.pages.dev^
 ||myledgerdiagnostics.com^
@@ -12618,8 +12396,6 @@
 ||mymoneroweb.com^
 ||mynavorn-haven.pages.dev^
 ||mynavorn-vault.pages.dev^
-||myonlyfans-anq.pages.dev^
-||myonlyfanss.pages.dev^
 ||mypersonalwhatsappdate.pages.dev^
 ||mypinnaclesignalgpt.org^
 ||myprepaidventer.com^
@@ -12634,7 +12410,6 @@
 ||myspecialroomwhatsapp.pages.dev^
 ||myt-rsutportal.pages.dev^
 ||mytherion-haven.pages.dev^
-||mytiktokflux.pages.dev^
 ||mytrackingfees-worldpay.services^
 ||mytrezorsuite.com^
 ||mytrsut-portal.pages.dev^
@@ -12642,10 +12417,8 @@
 ||mytrsutportal.pages.dev^
 ||mytrzrstart.pages.dev^
 ||myvertexzone.com^
-||mywebwave.com^
 ||mywhats4ppsex.pages.dev^
 ||mywhatsaaplivcamb.pages.dev^
-||mywhatsaapsex.pages.dev^
 ||mywhatsapp12-0lc.pages.dev^
 ||mywhatsapp151.pages.dev^
 ||mywhatsapp956.pages.dev^
@@ -12656,7 +12429,6 @@
 ||mywhatsappmee.pages.dev^
 ||mywhatsappsex.pages.dev^
 ||mywhtspp.pages.dev^
-||myyonlyfanss.pages.dev^
 ||n-arwhatsapp.com.cn^
 ||n-dax-log-en.pages.dev^
 ||n-dax-loggin.pages.dev^
@@ -12665,7 +12437,6 @@
 ||n-p-s-whatsapp.com.cn^
 ||n-trzr-start.pages.dev^
 ||n9invt2nbafasfiasfasfasfas.pages.dev^
-||na-metaamsk-run.pages.dev^
 ||nabconnect-support.pages.dev^
 ||nabconnectaccountsupport.com^
 ||nabconnectagent.com^
@@ -12678,7 +12449,6 @@
 ||naga303login.info^
 ||naga33-login-gameonline.pages.dev^
 ||naga5000-login.online^
-||naga88login.win^
 ||nairatrader-ai-app-com.pages.dev^
 ||naitcoin-login-ask.pages.dev^
 ||nalivoren-duximatre.pages.dev^
@@ -12925,14 +12695,12 @@
 ||nervelo-mpt-felqavi-p7d4fe58.pages.dev^
 ||nervelo-mpt-felqavo-a6h1ka95.pages.dev^
 ||nervol-biz-pelqir-123zwv26.pages.dev^
-||nervoro-kxt-zanvori-c4x7fc21.pages.dev^
 ||nervoro-kxt-zanvori-c7x1fc684.pages.dev^
 ||nervoro-kxt-zanvori-c7x4fc18.pages.dev^
 ||net--coins-login-io.pages.dev^
 ||net-bitt-mar-lggin.pages.dev^
 ||net-coiins-logiin.pages.dev^
 ||net-coin-llogin.pages.dev^
-||net-coin-login-io.pages.dev^
 ||net-coins-logn.pages.dev^
 ||net-en-ledgr.pages.dev^
 ||net-io-leedger-live.pages.dev^
@@ -13030,7 +12798,6 @@
 ||news-suiite.pages.dev^
 ||newseventpubgmobile.workers.dev^
 ||newtrezr-io.pages.dev^
-||newwhats4ppadult.pages.dev^
 ||newwhats4ppadult21.pages.dev^
 ||nexai-tiktok-fb-7c1634.pages.dev^
 ||nexalu.lat^
@@ -13055,7 +12822,6 @@
 ||nexvira-lp.xyz^
 ||nezertronix-ai.pro^
 ||nezertronixpro-soft-com.pages.dev^
-||nezertronixpro-spain.sbs^
 ||nezertronixpro.ink^
 ||nezertronixpro.sbs^
 ||nfbsuperyui.click^
@@ -13102,7 +12868,6 @@
 ||norqula-zxt-felxora-r4x2dw86.pages.dev^
 ||norqumi-nqx-felxora-r2x9dw83.pages.dev^
 ||norquna-gld-belxora-c8m7hq24.pages.dev^
-||norta-lentra-biz-sokfi-lomra-sp19ct3pel.pages.dev^
 ||norveta-gld-felxora-p1x3hp76-7er.pages.dev^
 ||norvex-biz-pelqir-20126.pages.dev^
 ||norvexo-gld-parquli-p9x2fw31.pages.dev^
@@ -13239,7 +13004,6 @@
 ||official-ledgr-live-desktop.pages.dev^
 ||official-ledgr-start.pages.dev^
 ||official-ledgr.pages.dev^
-||official-ledgre.pages.dev^
 ||official-ledgrecom.pages.dev^
 ||official-ledgrecomstart.pages.dev^
 ||official-ledgrestart.pages.dev^
@@ -13325,42 +13089,19 @@
 ||okx-login-us.pages.dev^
 ||okx-login.pages.dev^
 ||okx-oe7.cn^
-||okx-web3-tron-usdt-trc20-000000281.pages.dev^
-||okx-web3-tron-usdt-trc20-000000288.pages.dev^
-||okx-web3-tron-usdt-trc20-000000290.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000291.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000292.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000296.pages.dev^
-||okx-web3-tron-usdt-trc20-000000298.pages.dev^
-||okx-web3-tron-usdt-trc20-000000306.pages.dev^
-||okx-web3-tron-usdt-trc20-000000307.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000310.pages.dev^
-||okx-web3-tron-usdt-trc20-000000320.pages.dev^
-||okx-web3-tron-usdt-trc20-000000323.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000324.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000326.pages.dev^
-||okx-web3-tron-usdt-trc20-000000331.pages.dev^
-||okx-web3-tron-usdt-trc20-000000334.pages.dev^
-||okx-web3-tron-usdt-trc20-000000336.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000341.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000344.pages.dev^
-||okx-web3-tron-usdt-trc20-000000346.pages.dev^
-||okx-web3-tron-usdt-trc20-000000352.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000354.pages.dev^
-||okx-web3-tron-usdt-trc20-000000357.pages.dev^
-||okx-web3-tron-usdt-trc20-000000361.pages.dev^
-||okx-web3-tron-usdt-trc20-000000364.pages.dev^
-||okx-web3-tron-usdt-trc20-000000369.pages.dev^
-||okx-web3-tron-usdt-trc20-000000370.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000371.pages.dev^
-||okx-web3-tron-usdt-trc20-000000373.pages.dev^
-||okx-web3-tron-usdt-trc20-000000376.pages.dev^
-||okx-web3-tron-usdt-trc20-000000379.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000381.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000385.pages.dev^
-||okx-web3-tron-usdt-trc20-000000386.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000387.pages.dev^
-||okx-web3-tron-usdt-trc20-000000388.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000391.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000392.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000395.pages.dev^
@@ -13384,7 +13125,6 @@
 ||okx-web3-tron-usdt-trc20-000000457.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000458.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000467.pages.dev^
-||okx-web3-tron-usdt-trc20-000000468.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000473.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000477.pages.dev^
 ||okx-web3-tron-usdt-trc20-000000479.pages.dev^
@@ -13483,7 +13223,6 @@
 ||okxweb78016.pages.dev^
 ||okxweb78019.pages.dev^
 ||olhh-dostawkaa24ukrr.workers.dev^
-||olikuytrfdesxcvbnjkiuytrewqaszxcvbhjiouygfdxcvbnjkiuygfdsw.pages.dev^
 ||ollo4d-login-dqj.pages.dev^
 ||ollo4d-login-site.pages.dev^
 ||olxeasywin.live^
@@ -13583,7 +13322,6 @@
 ||onedrivefilespin99.pages.dev^
 ||onedrivefilesyes.pages.dev^
 ||onedrivefilexx.pages.dev^
-||onedrivefilexxx.pages.dev^
 ||onedrivefizzzz.pages.dev^
 ||onedrivefree-online-5k2.pages.dev^
 ||onedrivefree-online.pages.dev^
@@ -13595,7 +13333,6 @@
 ||online-findmy.info^
 ||online-ldgr-com-start.pages.dev^
 ||online-ldgr-com-started.pages.dev^
-||online-ldgr-login-live.pages.dev^
 ||online-ledger-liv.pages.dev^
 ||online-ledgrr-live.pages.dev^
 ||online-mlscrosftomlineverlidration029405020.org^
@@ -13644,7 +13381,6 @@
 ||openchatgptplus.com^
 ||opense-logii-en.pages.dev^
 ||opensea-wallet-login.pages.dev^
-||opensea-wallet-ogin.pages.dev^
 ||openseaconnectwallet.pages.dev^
 ||opensee-login-io.pages.dev^
 ||ophlurix-zynqora.pages.dev^
@@ -13672,7 +13408,6 @@
 ||orgs-ledgrcomstart-en.pages.dev^
 ||orinix.tech^
 ||orlin-vextar-biz-dralex-hornik-fdp1812.pages.dev^
-||orvexa-mabes369.space^
 ||orvexalio-app.com^
 ||orvexalio-reviews.com^
 ||orvexalio.com^
@@ -13752,7 +13487,6 @@
 ||pacwazkaplotik24.lat^
 ||pacwazkazlot.cyou^
 ||pacwazkazlot.sbs^
-||pacwazlotborig.cfd^
 ||pacwazzkawazka24.lat^
 ||pacwazzkawazka24.sbs^
 ||pag-coinsquare-eng.pages.dev^
@@ -13770,7 +13504,6 @@
 ||page-en-us-ledgre.pages.dev^
 ||page-enledglive.pages.dev^
 ||page-gemini-joines.pages.dev^
-||page-home-trezorr.pages.dev^
 ||page-io-ndaaxx.pages.dev^
 ||page-io-trezozor-ssstrat.pages.dev^
 ||page-join-ledgr-comstat.pages.dev^
@@ -13814,7 +13547,6 @@
 ||page-opensea-signup.pages.dev^
 ||page-qoinbase-wallet-ext.pages.dev^
 ||page-suite--trizo.pages.dev^
-||page-suite--trizor.pages.dev^
 ||page-suite-trizor.pages.dev^
 ||page-suites-trezir.pages.dev^
 ||page-suites-trezire.pages.dev^
@@ -13849,7 +13581,6 @@
 ||pagebwh-enter12.com^
 ||pagebwh-enter13.com^
 ||pagebwh-enter15.com^
-||pagebwh-enter16.com^
 ||pagebwh-enter17.com^
 ||pagebwh-enter18.com^
 ||pagel-trezr-suite.pages.dev^
@@ -13908,7 +13639,6 @@
 ||pages-trezo-en--io.pages.dev^
 ||pages-trezo-en-io.pages.dev^
 ||pages-trezo-guide.pages.dev^
-||pages-trezor-ai.pages.dev^
 ||pages-trezosuiteapp.pages.dev^
 ||pages-trezr-ssuits.pages.dev^
 ||pages-trezr-suites-en.pages.dev^
@@ -13927,11 +13657,9 @@
 ||pagesbussiness-centerpolicy.pages.dev^
 ||pagetrezr-suite.pages.dev^
 ||pageweb-ledgercom.pages.dev^
-||paki-lumo-biz-sari-nexo-sp12ct3.pages.dev^
 ||pal-custpmer-services.pages.dev^
 ||palnix-korvex-biz16-haslin-porvex-sp17ct12.pages.dev^
 ||palvix-rontex-biz16-haslin-sarvik-sp17ct12.pages.dev^
-||pancakeswap-claiming.pages.dev^
 ||panel-terezor.pages.dev^
 ||panenracingclick-login-a15-dz6.pages.dev^
 ||panggung-hadiah-digital-permata777.pages.dev^
@@ -13952,7 +13680,6 @@
 ||parvik-dentok-biz15-heslin-sarvix-sp16ct12.pages.dev^
 ||parvik-dentol-biz16-selrox-havmon-sp17ct12.pages.dev^
 ||pasfasfasfasfasfas.pages.dev^
-||patientflnance.pages.dev^
 ||pawaczzkazlot24.sbs^
 ||pawbabydoge-claim.pages.dev^
 ||pawbabydoge.pages.dev^
@@ -13996,7 +13723,6 @@
 ||pdf-0nliineqatevvayimage.workers.dev^
 ||pel-ero-biz-uup-jre-sp8ct3.pages.dev^
 ||pelis24-hd6j.pages.dev^
-||pelo-nari-biz-tavo-kesi-sp12ct3.pages.dev^
 ||pelqorvax-biz-mantix-5n03t26.pages.dev^
 ||pelumaret-vonireqax.pages.dev^
 ||pelvex-nardok-biz-hilpex-tarvon-sp14ct12.pages.dev^
@@ -14018,7 +13744,6 @@
 ||penter-larvix-biz-jonrex-sandor-sp9ct12.pages.dev^
 ||pentor-kasvik-biz-harvon-tildax-sp10ct12.pages.dev^
 ||penvex-lindar-biz-marpex-hiltox-sp14ct12.pages.dev^
-||pepe-airdrop-claim.com^
 ||pepe-unchain.pages.dev^
 ||pepe-unchaine.pages.dev^
 ||pepe-unchained-en.pages.dev^
@@ -14033,7 +13758,6 @@
 ||pepecoin-io.pages.dev^
 ||pepecoin-ioo.pages.dev^
 ||pepecoin-m.pages.dev^
-||pepecoin-support.pages.dev^
 ||pepecoin-website.pages.dev^
 ||pepecoinfi.pages.dev^
 ||pepecoinn-io.pages.dev^
@@ -14125,7 +13849,6 @@
 ||phntm-wlletup.pages.dev^
 ||phntmwllet-up.pages.dev^
 ||phorterendowale.live^
-||photo-tan.info^
 ||phototan-login.info^
 ||php-whatapp.hl.cn^
 ||phrase-whats-app.com.cn^
@@ -14133,7 +13856,6 @@
 ||phylora-vault.pages.dev^
 ||piano-organ-mercado-neurone.pages.dev^
 ||pichinchaenlinea.pages.dev^
-||pim-lar-biz-tor-vex-sp14ct3.pages.dev^
 ||pinnacle-pnc-login.com^
 ||pinnaclefinspirex.pro^
 ||pinnaclesignal-gpt.org^
@@ -14142,7 +13864,6 @@
 ||pinterestdew.pages.dev^
 ||pisangjitunet-pusat-tabel-bayaran.pages.dev^
 ||pivaro-meta-qantir-business-28126.pages.dev^
-||pjlska-bitradex.top^
 ||pk-dostawa649307inpost.cyou^
 ||pkobp-pl-weryfikacja.com^
 ||pl-oferta1282392.sbs^
@@ -14249,11 +13970,9 @@
 ||portal-flare.pages.dev^
 ||portal-flarenetwork-a.pages.dev^
 ||portal-flarenetwork.pages.dev^
-||portal-htx-login-io.pages.dev^
 ||portal-io-ndax.pages.dev^
 ||portal-itrustcapital-cdn.pages.dev^
 ||portal-itrustcapital-com.pages.dev^
-||portal-kraken-en-auth.pages.dev^
 ||portal-krakken-auth-com.pages.dev^
 ||portal-krken-com.pages.dev^
 ||portal-laedger--live.pages.dev^
@@ -14394,13 +14113,11 @@
 ||poshmarkp.help^
 ||poshmarkpaid.com^
 ||poshmarkproceed.icu^
-||poshmarkverifyme.com^
 ||poshmarkvrffly.cfd^
 ||post-finance.click^
 |postbank.customer-support.cc^
 ||poste-inbox.pages.dev^
 ||postfinance-empfangen.digital^
-||postfinance-receipt.help^
 ||postfinance-werbeartikel.ch^
 ||postfinancesecure0b90c6bb09f447342bcabf6666636e919.pages.dev^
 ||postfinancesecure0b90c6bd09f447342bcabf6366636e911.pages.dev^
@@ -14570,7 +14287,6 @@
 ||promoresgateliberado.pages.dev^
 ||proposal-curvefinance.icu^
 ||proposal-curvefinance.pages.dev^
-||prose-blockchain-virus-capitalization.pages.dev^
 ||protal-io-ndaxx.pages.dev^
 ||protal-krkenlogin.pages.dev^
 ||protal-live-enledgr.pages.dev^
@@ -14715,7 +14431,6 @@
 ||pusat-bantuan-gopay.biz.id^
 ||push--lledgr.pages.dev^
 ||push-lledgr.pages.dev^
-||pv-penslonsverslcherung.com^
 ||pypal-online-help.pages.dev^
 ||pypal.com^
 ||q-r-whats-app.hl.cn^
@@ -14822,7 +14537,6 @@
 ||qubetics-en.pages.dev^
 ||qubetics-hub.pages.dev^
 ||qubetics-m.pages.dev^
-||qubetics-rewards.pages.dev^
 ||qubetics-sales.pages.dev^
 ||qubetics-scan.pages.dev^
 ||qubeticsclaims.pages.dev^
@@ -14961,7 +14675,6 @@
 ||remotedappresolve.pages.dev^
 ||remove-violation-account.pages.dev^
 ||rendaxo.com^
-||rentavo-trade.com^
 ||renzoprotocol-1eg.pages.dev^
 ||renzoprotocol-app.pages.dev^
 ||renzoprotocol-claims.pages.dev^
@@ -15012,7 +14725,6 @@
 ||revokecashweb.pages.dev^
 ||revolutgetsupport.com^
 ||revs-stonks.pages.dev^
-||rewards-megaeth.com^
 ||rewards-rayls.xyz^
 ||rewards-zerolendxyz.pages.dev^
 ||rewqasde.pages.dev^
@@ -15047,7 +14759,6 @@
 ||ro-bin-eng-hood-login.pages.dev^
 ||ro-binhuld-login.pages.dev^
 ||ro-binhuld-loginn.pages.dev^
-||roadmap-firelight.xyz^
 ||robeenhould-login.pages.dev^
 ||robeenhuld-login.pages.dev^
 ||robi-nhood-login.pages.dev^
@@ -15131,10 +14842,8 @@
 ||roblox-chest-teleport-script.pages.dev^
 ||roblox-chet.ru^
 ||roblox-chewing-simulator-script-auto-chew.pages.dev^
-||roblox-free-online-log-in.pages.dev^
 ||roblox-login-page.pages.dev^
 ||roblox-oven-tycoon-script.pages.dev^
-||roblox-security-system-on-pc.pages.dev^
 ||roblox-signin.pages.dev^
 ||roblox0robuxheadlessmethod2026.pages.dev^
 ||roblox200robuxgiftcard.pages.dev^
@@ -15165,7 +14874,6 @@
 ||roomhotel-stconfirms122.com^
 ||root-neosurf-online-pokies-co.pages.dev^
 ||root-neosurf-online-pokies-info.pages.dev^
-||root-neosurf-online-pokies-pro.pages.dev^
 ||root-neosurfonlinepokies-biz.pages.dev^
 ||root-neosurfonlinepokies-co.pages.dev^
 ||root-neosurfonlinepokies-info.pages.dev^
@@ -15201,8 +14909,6 @@
 ||runtex-balrix-biz-sorlon-hestik-sp8ct12.pages.dev^
 ||rust-wallet-browserr-ex-tension.pages.dev^
 ||rusts-wallt-browser-extension.pages.dev^
-||rwdsuilend.pages.dev^
-||rwsuilend.pages.dev^
 ||rxyy524k-teiegarm.pages.dev^
 ||rylto-melvo-biz-gynex-lentra.pages.dev^
 ||rythavel16-1vault.pages.dev^
@@ -15267,7 +14973,6 @@
 ||sanal-market-gunun-firsatlari-migros.webredirect.org^
 ||sanalmarket-migros.ddns.net^
 ||sandesh-clipzo-facebook-contect-us.pages.dev^
-||santander-inicio.com^
 ||santander-netbanco.digital^
 |santanderbanco.de-groene-opera.be^
 ||santanderinvest.live^
@@ -15284,10 +14989,8 @@
 ||sasffsharpointdocxs-filesfxsdocxpdfdanloadcxszxwasharpdfdx.pages.dev^
 ||satrt-trewzr-io-eng.pages.dev^
 ||saturn-credit.app^
-||savassi-whatsapp.pages.dev^
 ||save--coinpro-log-en.pages.dev^
 ||save-wallet.pages.dev^
-||savi-pavo-biz-lori-navi-sp12ct3.pages.dev^
 ||saway-newwinterarrivals.shop^
 ||sb-standardbank.co.za^
 ||sbtpudgypenguins.qzz.io^
@@ -15297,7 +15000,6 @@
 ||schylling-official.us^
 ||scotiaonline-fraudprevention-scotiabank.com^
 ||scotiaonline-login-secure.com^
-||scs-nt-coins-pro.pages.dev^
 ||scuffersstoreuk.com^
 ||sdf88sdfuhjsdfij2j3nb234.pages.dev^
 ||sdfas99asvas.pages.dev^
@@ -15379,7 +15081,6 @@
 ||secure-kucion-authd-cdn.pages.dev^
 ||secure-kucoin-eng.pages.dev^
 ||secure-kucoinapp-en.pages.dev^
-||secure-ldger-wallet.pages.dev^
 ||secure-ldgrlive.pages.dev^
 ||secure-ledg-live-cin.pages.dev^
 ||secure-ledg-live.pages.dev^
@@ -15416,7 +15117,6 @@
 ||secure-metamarks.pages.dev^
 ||secure-metamask-com.pages.dev^
 ||secure-metamask-log.pages.dev^
-||secure-metamask.pages.dev^
 ||secure-metamsk-loginn.pages.dev^
 ||secure-nda-x-support.pages.dev^
 ||secure-nda-xx-io.pages.dev^
@@ -15426,7 +15126,6 @@
 ||secure-ndax-en.pages.dev^
 ||secure-ndax-eng-web.pages.dev^
 ||secure-ndax-eng.pages.dev^
-||secure-ndax-feq.pages.dev^
 ||secure-ndax-in.pages.dev^
 ||secure-ndax-learn-access.pages.dev^
 ||secure-ndax-log-web.pages.dev^
@@ -15742,7 +15441,6 @@
 ||set--ldgr-log.pages.dev^
 ||set-ldgr-log.pages.dev^
 ||set-ledger-com.pages.dev^
-||set-trezu-io-logn.pages.dev^
 ||set-up-exodus.pages.dev^
 ||set-up-io-trezr.pages.dev^
 ||set-up-live-wallet.pages.dev^
@@ -15831,7 +15529,6 @@
 ||si-trezer-io-start.pages.dev^
 ||sidrachain.pages.dev^
 ||sigma-live-login-ldger.pages.dev^
-||sigma-whatsapp.com^
 |sign-amzn.serv2-account-recovery.info^
 ||sign-coin-base.pages.dev^
 |sign-in-aol-verification-8p4gl.cloudscope.vip^
@@ -15951,7 +15648,6 @@
 ||smokepxrpp-paypal-spam.pages.dev^
 ||smokepxrpp-paypalsite.pages.dev^
 ||snap-explore-ledglive.pages.dev^
-||snapchat-plus.pages.dev^
 ||snapchatplussfree.pages.dev^
 |snapengage.icloud.saii-parcel.lol^
 ||snorix-valten-4d0cb8-tt1504gh-p2406vde.pages.dev^
@@ -15984,7 +15680,6 @@
 ||som-whatsapp.com.cn^
 ||somil-xalor-biz-qevun-nelox-nd12kt12.pages.dev^
 ||sonfrsltar2371.info^
-||soniclabs-migrate.net^
 ||soniclabs-voteproposal.pages.dev^
 ||sonir-velox-biz-qoriv-halin-nd11kt12.pages.dev^
 ||sonkzclsyrzbrdans.com^
@@ -15992,7 +15687,6 @@
 ||sorav-lenon-biz-helur-qevor-nd12kt12.pages.dev^
 ||sorex1-2zalra.pages.dev^
 ||sorkin-lavto-biz-metrol-qarven-sp9ct12.pages.dev^
-||sorvelio.click^
 ||sorythrax-haven.pages.dev^
 ||sorythrax-vault.pages.dev^
 ||sos-exdussweb3-wallet-do.pages.dev^
@@ -16096,8 +15790,6 @@
 ||sp26ct-zotek-biz-munel-qaver.pages.dev^
 ||sp28ct-rumel-biz-zavel-qonak.pages.dev^
 ||sp29ct-nivor-biz-kemul-ravti.pages.dev^
-||sp30ct-madex-biz-zurel-qonik.pages.dev^
-||sp30ct-munav-biz-korex-zalik.pages.dev^
 ||sp30ct-qanik-biz-vorex-zadul.pages.dev^
 ||sp30ct-zavik-biz-vonel-qadex.pages.dev^
 ||sp30ct-zurex-biz-kavel-vonad.pages.dev^
@@ -16123,7 +15815,6 @@
 ||sp3ct10-davmelo-biz-zorvani.pages.dev^
 ||sp3ct10-kelvemi-biz-zorvani.pages.dev^
 ||sp3ct10-kelzavo-biz-rumviro.pages.dev^
-||sp3ct10-lumviro-biz-kelzaro-dgt.pages.dev^
 ||sp3ct10-lumviro-biz-kelzaro.pages.dev^
 ||sp3ct10-lumviro-biz-nazreko.pages.dev^
 ||sp3ct10-rumviro-biz-kavzuni.pages.dev^
@@ -16173,7 +15864,6 @@
 ||sso-auth-kraken-cdn.pages.dev^
 ||sso-bitmart-learning.pages.dev^
 ||sso-bitmart-logiin.pages.dev^
-||sso-blockfi-login-us.pages.dev^
 ||sso-cdn-kraken-login.pages.dev^
 ||sso-coiins-mart-en.pages.dev^
 ||sso-coin-cqur-nav.pages.dev^
@@ -16272,10 +15962,7 @@
 ||sso-krraken-login.pages.dev^
 ||sso-krrakin-login.pages.dev^
 ||sso-ladger-co-quick-accunt-set.pages.dev^
-||sso-ldgrlogin-en.pages.dev^
-||sso-ledger-com-strt-fao.pages.dev^
 ||sso-ledger-live-strt.pages.dev^
-||sso-ledger-strt-faq.pages.dev^
 ||sso-ledgr-com-satrt.pages.dev^
 ||sso-ledgr-live-wllt-io.pages.dev^
 ||sso-leedger.pages.dev^
@@ -16316,7 +16003,6 @@
 ||sso-uphld-com-cdn--authd.pages.dev^
 ||sso-uphld-com-cdn-auth.pages.dev^
 ||sso-uphold-docs.pages.dev^
-||sso-uphold-wallet.pages.dev^
 ||sso-uphuld-login-en-us.pages.dev^
 ||sso-uphuld-login-en.pages.dev^
 ||sso-uphuld-login.pages.dev^
@@ -16334,7 +16020,6 @@
 ||stage6-asterdex.net^
 ||stake-etherfi.pages.dev^
 ||stake-lispro-07.click^
-||stake-manerix-0-6.site^
 ||stakepudgypenguins.pages.dev^
 ||stakewise-io.pages.dev^
 ||stakewise-v2.pages.dev^
@@ -16465,7 +16150,6 @@
 ||start-io-terezor.pages.dev^
 ||start-io-terezorr.pages.dev^
 ||start-io-terzor-eng.pages.dev^
-||start-io-trezo-io.pages.dev^
 ||start-io-trezure.pages.dev^
 ||start-io-trzoirr-eng.pages.dev^
 ||start-io-trzor-en-us.pages.dev^
@@ -16523,9 +16207,7 @@
 ||start-ledgarcom-cdn.pages.dev^
 ||start-ledgarcom-en.pages.dev^
 ||start-ledgarcom.pages.dev^
-||start-ledger-com-start-web.pages.dev^
 ||start-ledger-dext.pages.dev^
-||start-ledger-live-ai.pages.dev^
 ||start-ledggercom-en.pages.dev^
 ||start-ledglivewallet.pages.dev^
 ||start-ledgr-live-lgn.pages.dev^
@@ -16584,7 +16266,6 @@
 ||start-treazer-io.pages.dev^
 ||start-treazr-dev.pages.dev^
 ||start-treazr-io.pages.dev^
-||start-treejor-visit.pages.dev^
 ||start-treer-io.pages.dev^
 ||start-trexzr-io.pages.dev^
 ||start-trez-help.pages.dev^
@@ -16605,7 +16286,6 @@
 ||start-trezoe-usa.pages.dev^
 ||start-trezor-bridge.pages.dev^
 ||start-trezor-sso.pages.dev^
-||start-trezor-start-com.pages.dev^
 ||start-trezor-wallet-setup.pages.dev^
 ||start-trezorio-help.pages.dev^
 ||start-trezr-dev-home.pages.dev^
@@ -16655,7 +16335,6 @@
 ||start-trzir-io.pages.dev^
 ||start-trzor-io-be0.pages.dev^
 ||start-trzr-bridge-ioo.pages.dev^
-||start-trzr-brige.pages.dev^
 ||start-trzr-io-2oj.pages.dev^
 ||start-trzr-oss.pages.dev^
 ||start-trzren.pages.dev^
@@ -16779,7 +16458,6 @@
 ||starttt---ldgrrr----commm---scurrr.pages.dev^
 ||starttt---trzr--iiiooo.pages.dev^
 ||starty-trezur-io.pages.dev^
-||statementaccountonlineserviceupdate.info^
 ||static-embedded-sites-plugin-booking-com.pages.dev^
 ||stay-verification.info^
 ||steam-gift-rewards.pages.dev^
@@ -16831,7 +16509,6 @@
 ||strt-ledgarcom.pages.dev^
 ||strt-ledger-com-strt.pages.dev^
 ||strt-ledger-en.pages.dev^
-||strt-ledgercom-doc.pages.dev^
 ||strt-ledgercom-get.pages.dev^
 ||strt-ledgero-web-com.pages.dev^
 ||strt-ledgrlive-desk.pages.dev^
@@ -16854,7 +16531,6 @@
 ||strttreazr.pages.dev^
 ||stussyofficialshops-comqq.pages.dev^
 ||stussys-japans.com^
-||subito-ricevere-order.click^
 ||subito-verifica-processo75623.cfd^
 ||subito-verlflca.cfd^
 ||succes-lonn-com.pages.dev^
@@ -17018,7 +16694,6 @@
 ||suites-cdn-trezr-io.pages.dev^
 ||suites-en-trezr.pages.dev^
 ||suites-io-trezr.pages.dev^
-||suites-terezor.pages.dev^
 ||suites-trezir.pages.dev^
 ||suites-trezo-app.pages.dev^
 ||suites-trezo-com.pages.dev^
@@ -17083,7 +16758,6 @@
 ||sunswirlstudio.com^
 ||sup-port-live-ledger.pages.dev^
 ||superbetin-guncelerisim.vip^
-||superbetingirisadresin.vip^
 ||superformfoundation.pages.dev^
 ||suport--ledgr-eng.pages.dev^
 ||suport--ledgr-helps.pages.dev^
@@ -17122,10 +16796,8 @@
 ||suppo-rt-ledgr-helps.pages.dev^
 ||support--icloudfind.com^
 ||support-account-appleid.ph^
-||support-appie-iphone-id3453.ph^
 ||support-apple.group^
 ||support-auspost-au.info^
-||support-bitbuy-ca-web.pages.dev^
 ||support-bitmart-lgn.pages.dev^
 ||support-brdge-trezor.pages.dev^
 ||support-bridge-en-trezr.pages.dev^
@@ -17151,7 +16823,6 @@
 ||support-en-mettamusk.pages.dev^
 ||support-en-trezr.pages.dev^
 ||support-exods-web.pages.dev^
-||support-for-endorsement-meta-30051340.pages.dev^
 ||support-hyperliquid-xyz-en.pages.dev^
 ||support-i-io-trezur.pages.dev^
 ||support-io-ldger.pages.dev^
@@ -17164,7 +16835,6 @@
 ||support-ldgr-com-start-afg.pages.dev^
 ||support-ldgr-com-start.pages.dev^
 ||support-ldgr-live-desk.pages.dev^
-||support-ldgr-live-io.pages.dev^
 ||support-ldgr-live-sso.pages.dev^
 ||support-ldgr-live-web.pages.dev^
 ||support-ldgr-login.pages.dev^
@@ -17213,7 +16883,6 @@
 ||support-ndaax-log-doc.pages.dev^
 ||support-ndax-en.pages.dev^
 ||support-ndax-lgn.pages.dev^
-||support-open-sea-logi-n-docs.pages.dev^
 ||support-open-sea-login-io.pages.dev^
 ||support-opensea-wallet.pages.dev^
 ||support-pudgypenguins.pages.dev^
@@ -17225,7 +16894,6 @@
 ||support-setting-apple.ph^
 ||support-suit-trazor.pages.dev^
 ||support-suites-trezorr-us.pages.dev^
-||support-terezor-github-io.pages.dev^
 ||support-terezr-logni.pages.dev^
 ||support-terzer-io-start.pages.dev^
 ||support-terzr-logni.pages.dev^
@@ -17299,12 +16967,10 @@
 ||sync-officialcentrelink-service.icu^
 ||sync-onlinecentrelink-service.icu^
 ||syncdappresolved.pages.dev^
-||syncledger.pages.dev^
 ||syncledger.tech^
 ||syncledgerlive.pages.dev^
 ||syncswap-onchain.pages.dev^
 ||syncswap-rectify.pages.dev^
-||syncswap-uk9.pages.dev^
 ||syncswap.dev^
 ||syncswapchecker.pages.dev^
 ||syncswaps.pages.dev^
@@ -17415,8 +17081,6 @@
 ||tejegnhpxco.work^
 ||tejegqbnxz.click^
 ||tejegqbnxz.fit^
-||tejegqcavyn.click^
-||tejegqcavyn.fit^
 ||tejegqdzwa.click^
 ||tejegqdzwa.club^
 ||tejegqdzwa.ink^
@@ -17429,16 +17093,11 @@
 ||tejegsglwop.club^
 ||tejegsglwop.top^
 ||tejegsntuqv.club^
-||tejegstxwcu.click^
 ||tejegtmzqwh.ink^
 ||tejegtncvur.fit^
-||tejegtncvur.work^
 ||tejegtphnb.club^
 ||tejegtphnb.wiki^
-||tejegtvyamq.fit^
 ||tejegtvyamq.ink^
-||tejegtwqkfj.fit^
-||tejeguvapdf.club^
 ||tejeguvapdf.fit^
 ||tejeguxzbr.top^
 ||tejegvdvqa.club^
@@ -17449,17 +17108,13 @@
 ||tejegvkytv.fit^
 ||tejegvkytv.work^
 ||tejegvmqdo.club^
-||tejegvvhzlm.work^
 ||tejegvwrxz.club^
 ||tejegvwrxz.work^
-||tejegwfrsqt.click^
-||tejegwfrsqt.work^
 ||tejegwhrlc.club^
 ||tejegwhrlc.fit^
 ||tejegwhrlc.work^
 ||tejegwlmqso.ink^
 ||tejegwrjzpk.club^
-||tejegxnyrbt.fit^
 ||tejegzcmru.wiki^
 ||tejegzhmuar.fit^
 ||tejegzplcnh.wiki^
@@ -17510,7 +17165,6 @@
 ||telmexa-kxt-zorvani-a3x8dw45.pages.dev^
 ||telmora-gld-zentari-c6x8dk57.pages.dev^
 ||telmora-zxt-qorvani-r6t8hp37.pages.dev^
-||telo-feki-biz-lori-navi-sp12ct3.pages.dev^
 ||telqavi-mpt-zanvoro-a6d3ka94.pages.dev^
 ||telqavi-mpt-zunvoro-a5d7me34.pages.dev^
 ||telqon-core.pages.dev^
@@ -17541,7 +17195,6 @@
 ||terezer-io-start.pages.dev^
 ||terezor-bdg.pages.dev^
 ||terezor-bridg.pages.dev^
-||terezor-bridge-en.pages.dev^
 ||terezor-bridge-io.pages.dev^
 ||terezor-bridge.pages.dev^
 ||terezor-bridges.pages.dev^
@@ -17600,7 +17253,7 @@
 ||terzuni-mpt-qorvani-r2x6ka94.pages.dev^
 ||terzuni-mpt-qorvani-r6d2me51.pages.dev^
 ||tether-giveaway-7pf.pages.dev^
-||tevetjpnqa.shop^
+||tevehzvplo.click^
 ||texeplanpr.work^
 ||texeproxog.love^
 ||texeroxsgf.love^
@@ -17866,7 +17519,6 @@
 ||trazeer-iostart.pages.dev^
 ||trazeer-logen-connect.pages.dev^
 ||trazer--io--start.pages.dev^
-||trazer-hardware-wallet.pages.dev^
 ||trazer-io--start.pages.dev^
 ||trazer-io-start-up.pages.dev^
 ||trazer-io-start-ups.pages.dev^
@@ -17895,7 +17547,6 @@
 ||trazor-suiite-help.pages.dev^
 ||trazor-suite-co.pages.dev^
 ||trazor-web--io.pages.dev^
-||trazor-web-bridge.pages.dev^
 ||trazor-wel-i-us.pages.dev^
 ||trazorr-bridge-main.pages.dev^
 ||trazorr-bridge.pages.dev^
@@ -18058,7 +17709,6 @@
 ||trejor-ask-io-start-access.pages.dev^
 ||trejor-io-strat.pages.dev^
 ||trejor-iostarte-support.pages.dev^
-||trejor-s-tart-io-ddk.pages.dev^
 ||trejor-s-tart-io.pages.dev^
 ||trejor-sart-io-learn.pages.dev^
 ||trejor-sta-rt-io.pages.dev^
@@ -18476,7 +18126,6 @@
 ||trezoenone-en.pages.dev^
 ||trezoeshuit.pages.dev^
 ||trezoos-start-io.pages.dev^
-||trezor----hardware--wallet.pages.dev^
 ||trezor---io--bridge.pages.dev^
 ||trezor--a-io-startt.pages.dev^
 ||trezor--bridge--support.pages.dev^
@@ -18523,7 +18172,6 @@
 ||trezor-io-wel.pages.dev^
 ||trezor-ioget.pages.dev^
 ||trezor-iosrt-asked.pages.dev^
-||trezor-iostar.pages.dev^
 ||trezor-iostart-59o.pages.dev^
 ||trezor-iostart-new.pages.dev^
 ||trezor-iq-start.pages.dev^
@@ -18577,7 +18225,6 @@
 ||trezor-suiite-connect.pages.dev^
 ||trezor-suiite-docs.pages.dev^
 ||trezor-suiite-en.pages.dev^
-||trezor-suiite-eng.pages.dev^
 ||trezor-suiite-get.pages.dev^
 ||trezor-suiite-w.pages.dev^
 ||trezor-suiite-web.pages.dev^
@@ -18592,7 +18239,6 @@
 ||trezor-suite--eu-web.pages.dev^
 ||trezor-suite-adv.pages.dev^
 ||trezor-suite-ai-cloud.pages.dev^
-||trezor-suite-ai.pages.dev^
 ||trezor-suite-app-us-connect.pages.dev^
 ||trezor-suite-c.pages.dev^
 ||trezor-suite-cco.pages.dev^
@@ -18616,7 +18262,6 @@
 ||trezor-suite-connect-download.pages.dev^
 ||trezor-suite-connect.pages.dev^
 ||trezor-suite-coo.pages.dev^
-||trezor-suite-crp.pages.dev^
 ||trezor-suite-cwc.pages.dev^
 ||trezor-suite-e-n.pages.dev^
 ||trezor-suite-e.pages.dev^
@@ -18653,7 +18298,6 @@
 ||trezor-suite-explo.pages.dev^
 ||trezor-suite-explor.pages.dev^
 ||trezor-suite-exso.pages.dev^
-||trezor-suite-online.com^
 ||trezor-suite-started-eng.pages.dev^
 ||trezor-suite-strt.pages.dev^
 ||trezor-suite-trezro.pages.dev^
@@ -18674,12 +18318,9 @@
 ||trezor-suitees.pages.dev^
 ||trezor-us-brdge.pages.dev^
 ||trezor-us-com.pages.dev^
-||trezor-us-io-suite.pages.dev^
 ||trezor-usa-bridg.pages.dev^
 ||trezor-usa-bridge.pages.dev^
 ||trezor-validatewallet.pages.dev^
-||trezor-wab-io.pages.dev^
-||trezor-wallet-login-homee.pages.dev^
 ||trezor-wallet-us-help.pages.dev^
 ||trezor-wallet-web-learn.pages.dev^
 ||trezor-web-io-start-blz.pages.dev^
@@ -18919,7 +18560,6 @@
 ||trezr-stat-io.pages.dev^
 ||trezr-su-ite.pages.dev^
 ||trezr-su-iten.pages.dev^
-||trezr-su-ites.pages.dev^
 ||trezr-sui-te-sso.pages.dev^
 ||trezr-sui-te.pages.dev^
 ||trezr-suiite-app.pages.dev^
@@ -18937,7 +18577,6 @@
 ||trezr-suite--us.pages.dev^
 ||trezr-suite-alc.pages.dev^
 ||trezr-suite-apk.pages.dev^
-||trezr-suite-ask.pages.dev^
 ||trezr-suite-bung.pages.dev^
 ||trezr-suite-cap.pages.dev^
 ||trezr-suite-cid.pages.dev^
@@ -19097,7 +18736,6 @@
 ||trezrr-bridgee-dowload-in.pages.dev^
 ||trezrr-bridgee.pages.dev^
 ||trezrr-bridges-io.pages.dev^
-||trezrr-io-start.pages.dev^
 ||trezrr-suiite-app-en.pages.dev^
 ||trezrrr-bridge-us.pages.dev^
 ||trezrrstart-io.pages.dev^
@@ -19118,7 +18756,6 @@
 ||trezrsuite--en.pages.dev^
 ||trezrsuite--io.pages.dev^
 ||trezrsuite-centr.pages.dev^
-||trezrsuite-crypto.pages.dev^
 ||trezrsuite-docs.pages.dev^
 ||trezrsuite-en-io.pages.dev^
 ||trezrsuite-en-us.pages.dev^
@@ -19231,7 +18868,6 @@
 ||trezzor-get-io-start.pages.dev^
 ||trezzor-io-starit.pages.dev^
 ||trezzor-io-start-n.pages.dev^
-||trezzor-suite.pages.dev^
 ||trezzor-suitte-app.pages.dev^
 ||trezzr-suite-tread.pages.dev^
 ||trezzrr-io-start.pages.dev^
@@ -19252,7 +18888,6 @@
 ||trizoor-suites.pages.dev^
 ||trizoorr-suite.pages.dev^
 ||trizor--suites-dty.pages.dev^
-||trizor-r-suites.pages.dev^
 ||trizor-suiite-dae.pages.dev^
 ||trizor-suiite.pages.dev^
 ||trizor-suiites.pages.dev^
@@ -19322,7 +18957,6 @@
 ||trust--walletus.pages.dev^
 ||trust-capital-cloud.pages.dev^
 ||trust-capital-logn.pages.dev^
-||trust-login-trzrr.pages.dev^
 ||trust-robinhood.pages.dev^
 ||trust-tools-wallt.pages.dev^
 ||trust-wallet--io.pages.dev^
@@ -19385,7 +19019,6 @@
 ||trustwalletdev.pages.dev^
 ||trustwalletdrainer.pages.dev^
 ||trustwalletextension.net^
-||trustwalletglobal.pages.dev^
 ||trustwalletvalidator.pages.dev^
 ||trxorsuiteusapp.pages.dev^
 ||try-kucoinn.pages.dev^
@@ -19439,7 +19072,6 @@
 ||trzor-brdge-en.pages.dev^
 ||trzor-lo-start-doc.pages.dev^
 ||trzor-login-oss.pages.dev^
-||trzor-start-oss.pages.dev^
 ||trzor-start-wallet.pages.dev^
 ||trzore-en-suites-us.pages.dev^
 ||trzorrsuite.pages.dev^
@@ -19633,14 +19265,11 @@
 ||unicreditapp.cc^
 ||unicreditsanpaolo.com^
 ||uniqe-page-ledger.pages.dev^
-||unisat-supporrt.pages.dev^
 ||uniswap-cheque.pages.dev^
 ||uniswap-proposal.pages.dev^
 ||uniswap-v2-web.pages.dev^
 ||uniswap-v2.sbs^
-||uniswap-v4-pool.pages.dev^
 ||uniswap-v4.pages.dev^
-||uniswap-v55.me^
 ||uniswap-view.pages.dev^
 ||uniswap-views.pages.dev^
 ||uniswap-votedhub.pages.dev^
@@ -19696,7 +19325,6 @@
 ||updats-new-led.pages.dev^
 ||updatserverwarningfaildeliverysystemwrendghenshjkshf.pages.dev^
 ||updts-finalboklng.com^
-||uph-oldlo-gin-hub.pages.dev^
 ||uphauld-logo.pages.dev^
 ||upheld-home-login-io.pages.dev^
 ||upheld-log-us.pages.dev^
@@ -19904,7 +19532,6 @@
 ||us-ledger-liv.pages.dev^
 ||us-ledger-live-io.pages.dev^
 ||us-ledger-live.pages.dev^
-||us-ledger-login.pages.dev^
 ||us-ledger-lyv.pages.dev^
 ||us-ledger-us.pages.dev^
 ||us-ledger-usa.pages.dev^
@@ -20102,7 +19729,6 @@
 ||uytgfdcxzwsdcvbnmgfdsawsd02bhjkoolpl8mnbvcxzawertyuhgvcxse.pages.dev^
 ||uztelegram-app.pages.dev^
 ||v-a-s-h-d-i-p-l-o-m-v-a-s-h-d-i-p-l-o-m-vashdiplom-xxibsvc.live^
-||v-whats-app.sh.cn^
 ||v1-app-ledgr.pages.dev^
 ||v2-pancakeswap.pages.dev^
 ||v2ledgr-walle-app.pages.dev^
@@ -20159,7 +19785,6 @@
 ||velquenoria.com^
 ||velrix-jindor-biz-salvek-harvon-sp10ct12.pages.dev^
 ||velro-hyxen-tino.pages.dev^
-||veltrixai-crypto.com^
 ||veltrixai-trading.com^
 ||veltrixai-trading.net^
 ||velystra-vault.pages.dev^
@@ -20194,7 +19819,6 @@
 ||verifydappresolver.pages.dev^
 ||verifyguest-bedsroom.com^
 ||verifyziegen.de^
-||veriif-account-kl.de^
 ||veriification.workers.dev^
 ||veriify.workers.dev^
 ||verinex-lume.pages.dev^
@@ -20308,7 +19932,6 @@
 ||via-trezr-suite.pages.dev^
 ||via-trezrsuite.pages.dev^
 ||viasgph.icu^
-||viettel-internetwifi.com^
 ||viettel-sqvmlaes.rest^
 ||viettel-synergy.io.vn^
 ||view-base-extension.pages.dev^
@@ -20323,7 +19946,6 @@
 ||view-io-ledgr--starts.pages.dev^
 ||view-io-trezo-en-us.pages.dev^
 ||view-ldgr-lie.pages.dev^
-||view-ledegr-logn-cdn.pages.dev^
 ||view-ledgr-livedesktop.pages.dev^
 ||view-logn-live.pages.dev^
 ||view-metextension.pages.dev^
@@ -20398,7 +20020,6 @@
 ||votehub-rayls.pages.dev^
 ||votes-flaresnetwork.app^
 ||votesz-app.pages.dev^
-||voting-yieldbasis.pages.dev^
 ||votingforconcorsof.click^
 ||vrynexor-droxphoria.pages.dev^
 ||vultharion-oplivynex.pages.dev^
@@ -20421,6 +20042,7 @@
 ||w1-whatsapp.hl.cn^
 ||w2-whatsapp.com.cn^
 ||wab-kqcoin.pages.dev^
+||wah-tsp.vip^
 ||wahtsapp-web.com^
 ||wal-let-up-huld-logon.pages.dev^
 ||walat-ledgeo-sso-eng.pages.dev^
@@ -20670,10 +20292,8 @@
 ||web-connect-trez-bridge.pages.dev^
 ||web-connect-trezr-bridge.pages.dev^
 ||web-crptocom.pages.dev^
-||web-docexods.pages.dev^
 ||web-en-base-extn.pages.dev^
 ||web-exod-en.pages.dev^
-||web-exodss-web3.pages.dev^
 ||web-exodusweb3.pages.dev^
 ||web-exxodus.pages.dev^
 ||web-index-log-in.pages.dev^
@@ -20681,7 +20301,6 @@
 ||web-io-krakeen-access.pages.dev^
 ||web-io-ledger-us.pages.dev^
 ||web-io-trez-help.pages.dev^
-||web-io-trezeer-strt-sso.pages.dev^
 ||web-io-trezor-suite.pages.dev^
 ||web-io-trezr-start-learn.pages.dev^
 ||web-iondax.pages.dev^
@@ -20697,7 +20316,6 @@
 ||web-ku-coinn.pages.dev^
 ||web-kucoin-auth.pages.dev^
 ||web-kukoin-en-cdn.pages.dev^
-||web-kukoin-en-docs.pages.dev^
 ||web-kukoin-io.pages.dev^
 ||web-ladger-wllet.pages.dev^
 ||web-ladgr-logen.pages.dev^
@@ -20735,7 +20353,6 @@
 ||web-ledzr-com-strt.pages.dev^
 ||web-leedgr-com-start.pages.dev^
 ||web-lesdger-logiins-us-en.pages.dev^
-||web-lightchain.pages.dev^
 ||web-live-dekstop.pages.dev^
 ||web-live-ledgercom-cdn.pages.dev^
 ||web-livewallet.pages.dev^
@@ -20806,7 +20423,6 @@
 ||web-walletfix.pages.dev^
 ||web3-bitcoinlithium.pages.dev^
 ||web3-bitget-com-en.pages.dev^
-||web3-exo-eng.pages.dev^
 ||web3-exxod.pages.dev^
 ||web3-exxods-wallet.pages.dev^
 ||web3-multichainconnect-dapps-listing.pages.dev^
@@ -20889,7 +20505,6 @@
 ||wel-ledgr-liv-eng.pages.dev^
 ||wel-ledgr-live-desktop-io.pages.dev^
 ||wel-ledgr-live-desktop.pages.dev^
-||wel-ledgr-live.pages.dev^
 ||wel-ledgrlive-learn.pages.dev^
 ||wel-metamask-feq-x.pages.dev^
 ||wel-metamask-feq.pages.dev^
@@ -20946,7 +20561,6 @@
 ||welcome-ledger-com-strt.pages.dev^
 ||welcome-ledger-com-stsrt.pages.dev^
 ||welcome-ledger-io-com-strt.pages.dev^
-||welcome-ledger-live-us.pages.dev^
 ||welcome-ledgerlive.pages.dev^
 ||welcome-ledgr-com-start.pages.dev^
 ||welcome-ledgr-live-auth.pages.dev^
@@ -20959,7 +20573,6 @@
 ||welcome-page-ledge-en.pages.dev^
 ||welcome-page-ledgrcom.pages.dev^
 ||welcome-rezor.pages.dev^
-||welcome-start-io-leggr.pages.dev^
 ||welcome-to-up-hold-lggin.pages.dev^
 ||welcome-us-coins-quare.pages.dev^
 ||welcome-us-ledgr-com-start.pages.dev^
@@ -20992,6 +20605,7 @@
 ||whatappp-16a.org.cn^
 ||whatappp-19a.org.cn^
 ||whatappp-1a.org.cn^
+||whatappp-20a.org.cn^
 ||whatappp-22a.org.cn^
 ||whatappp-23a.org.cn^
 ||whatappp-25a.org.cn^
@@ -21045,7 +20659,6 @@
 ||whatsaapmeprivatecountent.pages.dev^
 ||whatsaapmeprivatecountentt.pages.dev^
 ||whatsaapnumber.pages.dev^
-||whatsaapp-49a.pages.dev^
 ||whatsaaps.pages.dev^
 ||whatsaapsexx.pages.dev^
 ||whatsaapsite.pages.dev^
@@ -21058,8 +20671,6 @@
 ||whatsap-cumm69.pages.dev^
 ||whatsapap.pages.dev^
 ||whatsapapkme98.pages.dev^
-||whatsapapnew.pages.dev^
-||whatsapapp.pages.dev^
 ||whatsapp-1yq.pages.dev^
 ||whatsapp-ai-product-pack.pages.dev^
 ||whatsapp-aissyst.pages.dev^
@@ -21092,16 +20703,10 @@
 ||whatsapp-love-me.pages.dev^
 ||whatsapp-manager-app.pages.dev^
 ||whatsapp-manager-ebu.pages.dev^
-||whatsapp-marianmae164.pages.dev^
 ||whatsapp-mass-dm.pages.dev^
-||whatsapp-number-3tv.pages.dev^
 ||whatsapp-pc.ru^
-||whatsapp-platform-fe-user.pages.dev^
 ||whatsapp-redirect-js.pages.dev^
 ||whatsapp-reminders.pages.dev^
-||whatsapp-saas.pages.dev^
-||whatsapp-sanneines-b8u.pages.dev^
-||whatsapp-sex-girl.pages.dev^
 ||whatsapp-status-saver-site.pages.dev^
 ||whatsapp-ty.com.cn^
 ||whatsapp-ud.com.cn^
@@ -21119,14 +20724,10 @@
 ||whatsappdate-6xs.pages.dev^
 ||whatsappdate-forxxx.pages.dev^
 ||whatsappdate-join5xl.pages.dev^
-||whatsappdate.pages.dev^
 ||whatsappdatebyanna.pages.dev^
-||whatsappdatee345.pages.dev^
 ||whatsappdatelive.pages.dev^
 ||whatsappdateliveroom.pages.dev^
 ||whatsappdateme-53x.pages.dev^
-||whatsappdateme.pages.dev^
-||whatsappdatemee.pages.dev^
 ||whatsappdatenew.pages.dev^
 ||whatsappdatepersonal.pages.dev^
 ||whatsappdateprivate69.pages.dev^
@@ -21140,7 +20741,6 @@
 ||whatsappdatespecial.pages.dev^
 ||whatsappdatespecialsarah.pages.dev^
 ||whatsappdating-1e8.pages.dev^
-||whatsappdating-3v5.pages.dev^
 ||whatsappdating-6kr.pages.dev^
 ||whatsappdating-joinme.pages.dev^
 ||whatsappdating-meetme.pages.dev^
@@ -21152,9 +20752,7 @@
 ||whatsappdating18plus.pages.dev^
 ||whatsappdating2-1sc.pages.dev^
 ||whatsappdating2.pages.dev^
-||whatsappdating29.pages.dev^
 ||whatsappdating3.pages.dev^
-||whatsappdating72.pages.dev^
 ||whatsappdatingbyanna.pages.dev^
 ||whatsappdatingfree-45g.pages.dev^
 ||whatsappdatingg.pages.dev^
@@ -21195,7 +20793,6 @@
 ||whatsappsexss.pages.dev^
 ||whatsappsexx-b5i.pages.dev^
 ||whatsappsexx819.pages.dev^
-||whatsappsexx8937.pages.dev^
 ||whatsappu.cc^
 ||whatsappwangyebanguanwang.com^
 ||whatsappwebchina.com^
@@ -21271,7 +20868,6 @@
 ||worldarabasiastarzivote.pages.dev^
 ||worldlibertyfinancia.pages.dev^
 ||worldpay.work^
-||wostelvurnixm.online^
 ||ws1-whatsapp.top^
 ||wtpkasf090as9fasfas.pages.dev^
 ||wvs-whaiuapp.com^
@@ -21294,7 +20890,6 @@
 ||www-bitmart-login.pages.dev^
 ||www-block-fi-login.pages.dev^
 ||www-bri-fstvl.pages.dev^
-||www-chat-watsapp.hl.cn^
 ||www-findity.com^
 ||www-fstvlbrimo-com.pages.dev^
 ||www-itrustcapital-com.pages.dev^
@@ -21346,7 +20941,6 @@
 ||wwxg0-e9b-tc51-valtq-17-09-2026-hh.pages.dev^
 ||wx-whatssapp.com.cn^
 ||wzlpafsasfasfasfasfsa.pages.dev^
-||wzn-w-hatsapp.hl.cn^
 ||x-coinbas-pro.pages.dev^
 ||x-exods-web3.pages.dev^
 ||x-ldgr-hub-dekstop.pages.dev^
@@ -21448,7 +21042,6 @@
 ||xuqorvalen.online^
 ||xylor-brynek-davin.pages.dev^
 ||xyran-kryliv-movac.pages.dev^
-||xyzverse-io.pages.dev^
 ||yandexmail.casa^
 ||yang-whatapp.hl.cn^
 ||yarnol-biz-pelqir-123zwv26.pages.dev^
@@ -21493,7 +21086,6 @@
 ||zavruni-mpt-felqavo-h5d1ka79.pages.dev^
 ||zaylumen-click.pages.dev^
 ||ze-delivery-entrega-6uq.pages.dev^
-||ze-delivery-entrega.pages.dev^
 ||zelaro-meta-lentok-business-28126.pages.dev^
 ||zelav-firax-biz-melon-qoriv-nd10kt12.pages.dev^
 ||zelkavixqor-shop.pages.dev^
@@ -21528,7 +21120,6 @@
 ||zerolend-el4.pages.dev^
 ||zerolend-ext.pages.dev^
 ||zerolend-io.pages.dev^
-||zerolend-l2.pages.dev^
 ||zerolend-layer.pages.dev^
 ||zerolendchecker.pages.dev^
 ||zestprotocol-allocation.pages.dev^
@@ -21548,7 +21139,6 @@
 ||ziraa-app.website^
 ||zivtor-mentex-biz-jardon-vilrex-sp14ct12.pages.dev^
 ||zk-manta-airdrop.pages.dev^
-||zksync-contract.pages.dev^
 ||zlp-whatsapp.com.cn^
 ||znsdiscordverificationprotocol.pages.dev^
 ||zolvik-dentor-biz-pelvex-talvon-sp9ct12.pages.dev^
@@ -21561,7 +21151,6 @@
 ||zoom-schedule-meeting.click^
 ||zoom-us-1b4.pages.dev^
 ||zoom-usweb-live-08.pages.dev^
-||zoom06invte.pages.dev^
 ||zoominvi.pages.dev^
 ||zoominviteus04.pages.dev^
 ||zoommeet.pages.dev^

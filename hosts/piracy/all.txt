@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,850 | Updated: 2027-01-02
+# Domains: 1,859 | Updated: 2027-01-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -90,6 +90,7 @@
 0.0.0.0 animeflv.at
 0.0.0.0 animeflv.ba
 0.0.0.0 animeflv.chatovod.com
+0.0.0.0 animeflv.com.im
 0.0.0.0 animeflv.gr
 0.0.0.0 animeflv.my
 0.0.0.0 animeflv.one
@@ -99,6 +100,7 @@
 0.0.0.0 animepahe.ch
 0.0.0.0 animepahe.net
 0.0.0.0 animepahe.ng
+0.0.0.0 animerco-official.cyou
 0.0.0.0 animesonline.cloud
 0.0.0.0 animesonline.io
 0.0.0.0 animesonlinecc.to
@@ -354,6 +356,7 @@
 0.0.0.0 dizibox.now
 0.0.0.0 diziboxizle.com
 0.0.0.0 diziboxum.com
+0.0.0.0 dizifab.com
 0.0.0.0 dizifilmizle.to
 0.0.0.0 dizigom.cv
 0.0.0.0 dizigom.icu
@@ -652,6 +655,7 @@
 0.0.0.0 hdfilmcehennemi.nl
 0.0.0.0 hdfilmcehennemi.one
 0.0.0.0 hdfilmcehennemi4.co
+0.0.0.0 hdfilmcehennemini.org
 0.0.0.0 hdfilmizle.live
 0.0.0.0 hdfilmizle.to
 0.0.0.0 hdfilmizlede.cc
@@ -660,6 +664,8 @@
 0.0.0.0 hdfilmizlesene.to
 0.0.0.0 hdfull.company
 0.0.0.0 hdhub4u.bi
+0.0.0.0 hdhub4u.md
+0.0.0.0 hdhub4u.ms
 0.0.0.0 hdhub4udl.app
 0.0.0.0 hdlivehd7.live
 0.0.0.0 hdrezka.fi
@@ -860,6 +866,7 @@
 0.0.0.0 koraliveeg.com
 0.0.0.0 koraliveivo.com
 0.0.0.0 koraliveoum.com
+0.0.0.0 koraon-line.com
 0.0.0.0 koraonline.mom
 0.0.0.0 koraonline.quest
 0.0.0.0 koraweb.site
@@ -1396,6 +1403,8 @@
 0.0.0.0 saas.spochak.com
 0.0.0.0 salina.govbuilt.com
 0.0.0.0 samehadaku.care
+0.0.0.0 samehadaku.casa
+0.0.0.0 samehadaku.fit
 0.0.0.0 samehadaku.io
 0.0.0.0 samehadaku.li
 0.0.0.0 scoreman123.com

@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,850 | Updated: 2027-01-02
+# Domains: 1,859 | Updated: 2027-01-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -90,6 +90,7 @@ animefire.apkcafe.pt
 *.animeflv.at
 *.animeflv.ba
 animeflv.chatovod.com
+*.animeflv.com.im
 *.animeflv.gr
 *.animeflv.my
 *.animeflv.one
@@ -99,6 +100,7 @@ animeflv.chatovod.com
 *.animepahe.ch
 *.animepahe.net
 *.animepahe.ng
+*.animerco-official.cyou
 *.animesonline.cloud
 *.animesonline.io
 *.animesonlinecc.to
@@ -354,6 +356,7 @@ directory.acci.gr
 *.dizibox.now
 *.diziboxizle.com
 *.diziboxum.com
+*.dizifab.com
 *.dizifilmizle.to
 *.dizigom.cv
 *.dizigom.icu
@@ -652,6 +655,7 @@ hdfilm-izle.website.org
 *.hdfilmcehennemi.nl
 *.hdfilmcehennemi.one
 *.hdfilmcehennemi4.co
+*.hdfilmcehennemini.org
 *.hdfilmizle.live
 *.hdfilmizle.to
 *.hdfilmizlede.cc
@@ -660,6 +664,8 @@ hdfilm-izle.website.org
 *.hdfilmizlesene.to
 *.hdfull.company
 *.hdhub4u.bi
+*.hdhub4u.md
+*.hdhub4u.ms
 *.hdhub4udl.app
 *.hdlivehd7.live
 *.hdrezka.fi
@@ -860,6 +866,7 @@ kora-star.misrlinks.com
 *.koraliveeg.com
 *.koraliveivo.com
 *.koraliveoum.com
+*.koraon-line.com
 *.koraonline.mom
 *.koraonline.quest
 *.koraweb.site
@@ -1396,6 +1403,8 @@ s1s.designq.kr
 saas.spochak.com
 salina.govbuilt.com
 *.samehadaku.care
+*.samehadaku.casa
+*.samehadaku.fit
 *.samehadaku.io
 *.samehadaku.li
 *.scoreman123.com
