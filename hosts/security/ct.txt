@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Security, ct
-# Domains: 21,591 | Updated: 2027-01-01
+# Domains: 21,591 | Updated: 2027-01-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/security/ct.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4905,6 +4905,7 @@
 0.0.0.0 elyntra-labs.pages.dev
 0.0.0.0 elytrix-haven.pages.dev
 0.0.0.0 elyxa1-2qorin.pages.dev
+0.0.0.0 email-esl-org.sbs
 0.0.0.0 email-new-session-outlook-com-veryfing-031125hqi-successfu.pages.dev
 0.0.0.0 email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev
 0.0.0.0 email-newsession-outlookf-241b-veryfing-5c2b26dsuccessfull.pages.dev
@@ -5737,7 +5738,6 @@
 0.0.0.0 ethgasfouundation.org
 0.0.0.0 ethgasfundation.org
 0.0.0.0 ethgasfuondation.org
-0.0.0.0 etilangi.cc
 0.0.0.0 etilangl.cc
 0.0.0.0 etilangr.cc
 0.0.0.0 etilangx.cc
@@ -11288,6 +11288,7 @@
 0.0.0.0 linkedln-activity.stream
 0.0.0.0 linkmantap.pages.dev
 0.0.0.0 linkmantapmangga2bet.pages.dev
+0.0.0.0 linkmygovsconnect.cc
 0.0.0.0 linkmygovsconnect.sbs
 0.0.0.0 linksmygovsonline.sbs
 0.0.0.0 liogins.com
@@ -13926,7 +13927,6 @@
 0.0.0.0 pagesbussiness-centerpolicy.pages.dev
 0.0.0.0 pagetrezr-suite.pages.dev
 0.0.0.0 pageweb-ledgercom.pages.dev
-0.0.0.0 paketzustellungsservice.com
 0.0.0.0 paki-lumo-biz-sari-nexo-sp12ct3.pages.dev
 0.0.0.0 pal-custpmer-services.pages.dev
 0.0.0.0 palnix-korvex-biz16-haslin-porvex-sp17ct12.pages.dev
@@ -17804,6 +17804,7 @@
 0.0.0.0 tr-betcioadresi2026-vip.pages.dev
 0.0.0.0 tr-ejor-start-io.pages.dev
 0.0.0.0 tr-ezr-start.pages.dev
+0.0.0.0 tr-param-guvende.link
 0.0.0.0 tr-zr-start.pages.dev
 0.0.0.0 tr-zrstart.pages.dev
 0.0.0.0 tracks-ledger-live.pages.dev
@@ -21562,7 +21563,6 @@
 0.0.0.0 zoom-usweb-live-08.pages.dev
 0.0.0.0 zoom06invte.pages.dev
 0.0.0.0 zoominvi.pages.dev
-0.0.0.0 zoominvite.org
 0.0.0.0 zoominviteus04.pages.dev
 0.0.0.0 zoommeet.pages.dev
 0.0.0.0 zoommeeting.us.ci

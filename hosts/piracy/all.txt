@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy
-# Domains: 1,847 | Updated: 2027-01-01
+# Domains: 1,849 | Updated: 2027-01-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/all.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -259,6 +259,7 @@
 0.0.0.0 cinecalidadonline.xyz
 0.0.0.0 cityofsurrey.perfectmind.com
 0.0.0.0 clare.gaa.ie
+0.0.0.0 coflix.lifestyle
 0.0.0.0 cokeandpopcorn-official.cyou
 0.0.0.0 colatv77.live
 0.0.0.0 comprariptv.com
@@ -280,7 +281,6 @@
 0.0.0.0 crackstreams.guru
 0.0.0.0 crackstreams.in
 0.0.0.0 crackstreams.mobile
-0.0.0.0 crackstreams.mx
 0.0.0.0 crackstreams.onl
 0.0.0.0 crackstreams.so
 0.0.0.0 crackstreams1.cx
@@ -721,6 +721,7 @@
 0.0.0.0 iptvireland-4k.irish
 0.0.0.0 iptvireland.homes
 0.0.0.0 iptvireland.io
+0.0.0.0 iptvireland.online
 0.0.0.0 iptvireland.tv
 0.0.0.0 iptvirelandpro.irish
 0.0.0.0 iptvlatinoamerica.us
@@ -744,6 +745,7 @@
 0.0.0.0 isaimini.here
 0.0.0.0 isaimini.makeup
 0.0.0.0 isaimini.men
+0.0.0.0 isaimini.ninja
 0.0.0.0 isaimini.poker
 0.0.0.0 isaimini.sale
 0.0.0.0 isaimini.sarl

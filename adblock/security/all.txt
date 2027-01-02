@@ -1,5 +1,5 @@
 ! Title: EZOBLOCKER Security
-! Domains: 21,603 | Updated: 2027-01-01
+! Domains: 21,603 | Updated: 2027-01-02
 ! Homepage: https://github.com/ezoblocker/ezoblocker.app
 ! Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/adblock/security/all.txt
 ! License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -4907,6 +4907,7 @@
 ||elyntra-labs.pages.dev^
 ||elytrix-haven.pages.dev^
 ||elyxa1-2qorin.pages.dev^
+||email-esl-org.sbs^
 ||email-new-session-outlook-com-veryfing-031125hqi-successfu.pages.dev^
 ||email-new-session-outlook-comf-241op-veryfing-00753hqi-suc.pages.dev^
 ||email-newsession-outlookf-241b-veryfing-5c2b26dsuccessfull.pages.dev^
@@ -5739,7 +5740,6 @@
 ||ethgasfouundation.org^
 ||ethgasfundation.org^
 ||ethgasfuondation.org^
-||etilangi.cc^
 ||etilangl.cc^
 ||etilangr.cc^
 ||etilangx.cc^
@@ -11295,6 +11295,7 @@
 ||linkedln-activity.stream^
 ||linkmantap.pages.dev^
 ||linkmantapmangga2bet.pages.dev^
+||linkmygovsconnect.cc^
 ||linkmygovsconnect.sbs^
 ||linksmygovsonline.sbs^
 ||liogins.com^
@@ -13934,7 +13935,6 @@
 ||pagesbussiness-centerpolicy.pages.dev^
 ||pagetrezr-suite.pages.dev^
 ||pageweb-ledgercom.pages.dev^
-||paketzustellungsservice.com^
 ||paki-lumo-biz-sari-nexo-sp12ct3.pages.dev^
 ||pal-custpmer-services.pages.dev^
 ||palnix-korvex-biz16-haslin-porvex-sp17ct12.pages.dev^
@@ -17816,6 +17816,7 @@
 ||tr-betcioadresi2026-vip.pages.dev^
 ||tr-ejor-start-io.pages.dev^
 ||tr-ezr-start.pages.dev^
+||tr-param-guvende.link^
 ||tr-zr-start.pages.dev^
 ||tr-zrstart.pages.dev^
 ||tracks-ledger-live.pages.dev^
@@ -21574,7 +21575,6 @@
 ||zoom-usweb-live-08.pages.dev^
 ||zoom06invte.pages.dev^
 ||zoominvi.pages.dev^
-||zoominvite.org^
 ||zoominviteus04.pages.dev^
 ||zoommeet.pages.dev^
 ||zoommeeting.us.ci^

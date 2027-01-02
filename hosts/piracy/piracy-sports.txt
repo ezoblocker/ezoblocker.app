@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 793 | Updated: 2027-01-01
+# Domains: 792 | Updated: 2027-01-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/hosts/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -102,7 +102,6 @@
 0.0.0.0 crackstreams.guru
 0.0.0.0 crackstreams.in
 0.0.0.0 crackstreams.mobile
-0.0.0.0 crackstreams.mx
 0.0.0.0 crackstreams.onl
 0.0.0.0 crackstreams.so
 0.0.0.0 crackstreams1.cx
