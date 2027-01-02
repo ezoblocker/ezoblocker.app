@@ -1,5 +1,5 @@
 # Title: EZOBLOCKER Piracy, illegal sports streams
-# Domains: 792 | Updated: 2027-01-02
+# Domains: 793 | Updated: 2027-01-02
 # Homepage: https://github.com/ezoblocker/ezoblocker.app
 # Source: https://raw.githubusercontent.com/ezoblocker/ezoblocker.app/main/lists/piracy/piracy-sports.txt
 # License: CC0 1.0, public domain. Use it like your own; a mention makes our day.
@@ -161,6 +161,7 @@ filmora.wondershare.kr
 *.footy-bite.blog
 *.footybite.beauty
 *.footybite.boats
+*.footybite.buzz
 *.footybite.com.co
 *.footybite.cx
 *.footybite.cyou
